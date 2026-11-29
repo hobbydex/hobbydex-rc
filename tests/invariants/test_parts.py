@@ -1,8 +1,8 @@
 """Parts: names and categories (the data-only checks of the daily audit, under their audit names)."""
 import collections, json, re
 
-from rules import (is_aircraft_part, item_scales_contradict, kit_words, scaled_name_scales,
-                   tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
+from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, scaled_name_scales,
+                   spec_dump_problem, SPEC_RADIO_UNITS, tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
 
 
 def test_name_unbalanced_bracket(ratchet, db):
@@ -14,6 +14,24 @@ def test_name_unbalanced_bracket(ratchet, db):
         AND NOT (json_extract(data, '$.name_source') IN ('manufacturer', 'manual')
           AND instr(coalesce(json_extract(data, '$.notes'), ''), 'kept as printed by the maker') > 0)""")
     ratchet("name-unbalanced-bracket", [(pid, f"name {name!r}") for pid, name in rows if unbalanced(name)])
+
+
+def test_part_notes_spec_dump(hard, db):
+    """A part's notes hold no spec dump: three or more "Label: value" clauses, or a clause that only repeats a field
+    the part has ("Weight: 39.9 g" where weight_g = 39.9). What a field holds is a field; the rest is on the maker's
+    page the part links (owner, 2026-11-24). Parts with no maker page keep their text; transmitters, receivers and
+    sets are read by hobbydex-tools tools/data/linkers/radio_specs.toml. Fix: extend
+    tools/data/linkers/spec_text.toml (a head, a read, a repeat), never copy spec text into notes."""
+    rows = db.execute("""SELECT id, data FROM records WHERE kind = 'part' AND json_extract(data, '$.notes') REGEXP '[:：]|\\d'""")
+    out = []
+    for pid, data in rows:
+        d = json.loads(data)
+        if d.get("category") == "radio" and d.get("radio_unit") in SPEC_RADIO_UNITS or not has_maker_page(d.get("links")):
+            continue
+        why = spec_dump_problem(d.get("notes"), d)
+        if why:
+            out.append((pid, why))
+    hard(out, name="part-notes-spec-dump")
 
 
 def test_bearing_rebuild_kit(ratchet):

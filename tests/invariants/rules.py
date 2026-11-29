@@ -681,3 +681,76 @@ def dimension_problems(dims, scale):
     if tracks and wd and min(tracks) > 1.05 * max(wd):   # a track measured over the tyres may equal the width
         out.append(f"track {min(tracks):g} mm wider than the width {max(wd):g} mm")
     return out
+
+
+# part-notes-spec-dump: the maker's spec text copied into a part's notes (owner, 2026-11-24: "Extract to standardized
+# fields, the rest the user can look up by going to the page of the manufacturer"). The notes split into clauses at
+# ";", "|" and a sentence end (never inside brackets or quotes); a spec dump is three or more clauses or comma items
+# that are "Label: value", or a clause that is only a labelled figure the part holds in a field ("Weight: 39.9 g" where
+# weight_g = 39.9). hobbydex-tools tools/data/linkers/spec_text.toml takes them out.
+SPEC_CLAUSE_SPLIT = re.compile(r"\s*[;|]\s*|(?<=[^\s.])\.\s+(?=[A-Z0-9\"])")
+SPEC_ITEM_SPLIT = re.compile(r",\s+(?=[A-Za-z][^,:：]{0,40}[:：])")
+SPEC_LABELLED = re.compile(r"^[A-Za-z][\w .()/&+-]{0,40}?(?:(?<!\d)\s*[:：]|\s*[:：](?!\d))\s*\S")   # not a ratio ("1:8")
+_NUM = r"(\d+(?:[.,]\d+)?)"
+SPEC_REPEATS = {   # field: the whole clause, group 1 the value
+    "weight_g": re.compile(r"(?i)^(?:net\s+)?weight\s*[:：]?\s*(?:about\s+)?" + _NUM + r"\s*g\.?$"),
+    "torque_kgcm": re.compile(r"(?i)^torque\s*[:：]?\s*" + _NUM + r"\s*kg[・·.\s-]*cm\.?$"),
+    "speed_s": re.compile(r"(?i)^speed\s*[:：]?\s*" + _NUM + r"\s*s(?:ec)?\s*/\s*60\s*(?:°|deg)\.?$"),
+    "capacity_mah": re.compile(r"(?i)^capacity\s*[:：]?\s*(\d+)\s*mAh\.?$"),
+    "kv": re.compile(r"(?i)^kv\s*[:：]?\s*(\d+)\.?$"),
+    "displacement_cc": re.compile(r"(?i)^displacement\s*[:：]?\s*" + _NUM + r"\s*cc\.?$"),
+    "bore_mm": re.compile(r"(?i)^bore\s*[:：]?\s*" + _NUM + r"\s*mm\.?$"),
+    "stroke_mm": re.compile(r"(?i)^stroke\s*[:：]?\s*" + _NUM + r"\s*mm\.?$"),
+}
+SPEC_REPEAT_DIMS = re.compile(r"(?i)^(?:dimensions?|size)\s*[:：]?\s*" + _NUM + r"\s*(?:mm)?\s*[x×*]\s*" + _NUM
+                              + r"\s*(?:mm)?\s*(?:[x×*]\s*" + _NUM + r")?\s*mm\.?$")
+SPEC_RADIO_UNITS = ("transmitter", "receiver", "set")   # read by radio_specs.toml, which keeps a text it cannot place
+
+
+def spec_clauses(notes):
+    """The clauses of a part's notes: split at ";", "|" and a sentence end, never inside brackets or quotes."""
+    inside, depth, quote = [], 0, False
+    for ch in notes:
+        if ch in "(（[":
+            depth += 1
+        elif ch in ")）]":
+            depth = max(0, depth - 1)
+        elif ch == '"':
+            quote = not quote
+        inside.append(depth > 0 or quote)
+    out, last = [], 0
+    for m in SPEC_CLAUSE_SPLIT.finditer(notes):
+        if m.end() > m.start() and not inside[m.start()]:
+            out.append(notes[last:m.start()].strip())
+            last = m.end()
+    out.append(notes[last:].strip())
+    return [c for c in out if c]
+
+
+def _figure(x):
+    return float(x.replace(",", "."))
+
+
+def spec_dump_problem(notes, part):
+    """Why a part's notes are a spec dump (see SPEC_CLAUSE_SPLIT), or None."""
+    clauses = spec_clauses(notes or "")
+    items = [i for c in clauses for i in SPEC_ITEM_SPLIT.split(c)]
+    labelled = [i for i in items if SPEC_LABELLED.match(i.strip())]
+    if len(labelled) >= 3:
+        return f"{len(labelled)} 'Label: value' clauses in notes ({labelled[0][:40]!r}, ...)"
+    for c in clauses:
+        for field, rx in SPEC_REPEATS.items():
+            m = rx.match(c)
+            v = part.get(field)
+            if m and isinstance(v, (int, float)) and not isinstance(v, bool) and abs(_figure(m.group(1)) - v) < 1e-9:
+                return f"notes repeat {field} = {v!r}: {c!r}"
+        m = SPEC_REPEAT_DIMS.match(c)
+        dims = part.get("dimensions_mm")
+        if m and isinstance(dims, list) and sorted(_figure(x) for x in m.groups() if x) == sorted(float(x) for x in dims):
+            return f"notes repeat dimensions_mm = {dims!r}: {c!r}"
+    return None
+
+
+def has_maker_page(links):
+    """A link of the part's own (no kind), or of kind maker or archive: the page the rest of the spec is on."""
+    return any(isinstance(l, dict) and l.get("kind") in (None, "maker", "archive") for l in links or [])

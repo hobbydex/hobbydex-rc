@@ -658,13 +658,24 @@ settings), `bool`, `enum` (one of `values`), `enums` (a list of `values`), `part
 `{ part = "part/..." }` for a model the data has or `{ name = "T16D" }` with the maker's model code for one it
 has not, and an optional `note` with what the maker writes in brackets after the model: `{ name = "T8S", note = "BT" }`,
 `{ part = "part/radiolink/RC4GS", note = "version with P.D AFTER 180101" }`), `string` and `dims`. A field with `cite = true` names the page
-that states it in the part's `sources` table (`sources.range_m = "https://..."`); fields without it are older fields
-with their own rules, listed so the spec is complete. tools/validate.py checks every part of the category against its
+that states it in the part's `sources` table (`sources.range_m = "https://..."`); a field without it is stated by the
+maker's page the part links, and is type-checked when its entry gives bounds (`min`, `max`); the others are older
+fields with their own rules, listed so the spec is complete. tools/validate.py checks every part of the category against its
 category's entries, and the site shows them as the part's spec table, in the category's order.
 
 The maker's spec text is not copied into `notes` (owner, 2026-11-24): what a field holds is a field, and the rest is
 on the maker's page, which the part links. A note may keep a short plain sentence a field cannot hold (where the record
 comes from, the maker's statement of its status), never a spec list.
+
+Chargers, servos, motors, ESCs, batteries, engines and wires define their spec the same way (data/categories/<slug>.toml),
+and so do the categories whose parts the maker gives only a weight and size for (electronics, tools, gears, steering,
+screws, chassis, wheels, drivetrain, hydraulics, tires: `weight_g` and `dimensions_mm`). New fields: a charger's
+`discharge_current_a`, `discharge_power_w` and `balance_current_ma` (per cell or channel, as the maker states it), a
+motor's `max_rpm`. hobbydex-tools tools/data/linkers/spec_text.toml reads them from the maker's spec text an importer
+copied into `notes` ("Specifications: ...", "KO Propo specifications: ...", "TechSpec: ...") and then takes that text
+out of the notes, with any clause that only repeats a field the part has ("Weight: 39.9 g"); the clauses that say
+where the record comes from, its status, the shop's SKU or what comes in the box stay. A part with no maker page keeps
+its text. The invariant `part-notes-spec-dump` (docs/invariants.md) keeps the notes free of them.
 
 Radios (data/categories/radio.toml) define a transmitter's and a receiver's spec: `channels`, `protocol`,
 `frequency_band` ("2.4GHz", "27MHz", ...), `range_m` (the control distance on the ground; a range in the air is not
