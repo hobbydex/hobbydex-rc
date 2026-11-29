@@ -46,7 +46,7 @@ def test_counts_from_the_dry_run():
 def test_missing_binary_gives_no_count():
     got = audit.maker_page_checks(tools_with(None), 5)
     for name in ("maker-page-unlinked", "maker-link-page-gone"):
-        assert got[name]["count"] is None and "not found" in got[name]["fix"]
+        assert got[name]["count"] is None and "not found" in got[name]["fix"] and "error" not in got[name]
 
 
 def test_failed_run_gives_no_count():
@@ -54,6 +54,7 @@ def test_failed_run_gives_no_count():
     for name in ("maker-page-unlinked", "maker-link-page-gone"):
         assert got[name]["count"] is None
         assert "failed (exit 1): linkmaker: no crawl queue" in got[name]["fix"]
+        assert "failed (exit 1)" in got[name]["error"]   # an error of the run (exit 1), not a skip
 
 
 if __name__ == "__main__":
