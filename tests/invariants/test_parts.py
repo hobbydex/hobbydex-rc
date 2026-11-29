@@ -2,7 +2,7 @@
 import collections, json, re
 
 from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
-                   scale_divisor, scaled_name_scales, small_line, spec_dump_problem, SPEC_RADIO_UNITS,
+                   scale_divisor, scaled_name_scales, small_line, stated_part_scales, spec_dump_problem, SPEC_RADIO_UNITS,
                    tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
 
 
@@ -128,7 +128,8 @@ def test_fits_scale_contradicts_kit(ratchet, db):
     notes state a scale for every car they list and none is the kit's ("1/18 Ruckus 4WD" fitted to the 1/10 Ruckus
     4WD); or the part's name, applies_to or notes put a scale right before the name of a kit that states none, while
     the brand holds a kit of that scale and that name ("1/16 Mini Slash" fitted to the Mini Slash 4X4, not the 1/16
-    Slash). Move the row to the kit of the listed scale (the importer's car alias), or remove it."""
+    Slash). Move the row to the kit of the listed scale (the importer's car alias), or remove it; a fit the maker itself
+    states on that kit carries cross_scale = true."""
     kits = {kid: (json.loads(d) if d else {}) for kid, d in db.execute("SELECT id, data FROM records WHERE kind = 'kit'")}
     brand_names = {bid: (json.loads(d) or {}).get("name", "") for bid, d in db.execute(
         "SELECT id, data FROM records WHERE kind = 'brand'")}
@@ -143,6 +144,8 @@ def test_fits_scale_contradicts_kit(ratchet, db):
         row = json.loads(row)
         k = kits.get(row.get("kit"))
         if not k:
+            continue
+        if row.get("cross_scale") is True:   # the maker states the fit at the kit's scale
             continue
         notes = row.get("notes") or ""
         listed = " ; ".join(x for x in (applies if isinstance(applies, str) else "", notes) if x)
@@ -185,14 +188,14 @@ def test_fits_small_line_to_large_kit(hard, db):
 
 
 def test_fits_part_scale_contradicts_kit(ratchet, db):
-    """A part that states its scale (scale or scales) fits a kit of another size class (1/18 against 1/10; 1/10 and
+    """A part that states its scale (scale or scales, else the one scale its name states: "1/10 Atlas - GRILLE") fits a kit of another size class (1/18 against 1/10; 1/10 and
     1/12 or 1/24 and 1/27 share parts and pass): the fits row names the wrong kit, or the part's scale is wrong. Fix the
     side the maker's page contradicts; a fit the maker itself states across sizes carries cross_scale = true."""
     rows = []
     for pid, p, row, scale in _fits_with_kit_scale(db):
         if row.get("cross_scale") is True:
             continue
-        stated = [p["scale"]] if p.get("scale") else list(p.get("scales") or ())
+        stated = stated_part_scales(p)
         if part_scales_contradict(stated, scale):
             rows.append((pid, f"part {', '.join(stated)} fits {row['kit']} ({scale}), source {row.get('source', '-')}"))
     ratchet("fits-part-scale-contradicts-kit", rows)

@@ -580,10 +580,12 @@ fits = [
 
 `type` is direct (bolt-on), replaces (replaces a stock part) or modification
 (needs changes or extra parts; see notes). `cross_scale = true` (optional) marks a
-row whose kit is another size class than the part's own `scale` (1.5 times or more
-apart: a 1/16 tyre on the 1/10 Savage XS) where the maker states that fit itself;
-the row's `source` is that maker document and its notes may quote it. Without the
-mark such a row is a data error (invariant fits-part-scale-contradicts-kit). `family` is the less certain fit: the
+row whose kit is of another scale than the part's own (its `scale`, else the one its
+name states; 1.5 times or more apart: a 1/16 tyre on the 1/10 Savage XS) or than the
+car its applies_to names ("1/24 All" on a 1/10 AMP) where the maker states that fit
+itself; the row's `source` is that maker document and its notes may quote it. Without the
+mark such a row is a data error (invariants fits-part-scale-contradicts-kit and
+fits-scale-contradicts-kit). `family` is the less certain fit: the
 part's name (or its applies_to) names the brand and one car family ("Arrma Kraton",
 "Traxxas Slash") and no model of it, so the part fits every kit of that family that
 shares its size (tools/link_car_kits.py --family). Only a part with no other fit gets

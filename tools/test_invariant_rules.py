@@ -393,6 +393,23 @@ class FitsPartScale(unittest.TestCase):
         self.assertFalse(rules.part_scales_contradict(["1/27"], None))
         self.assertEqual(rules.scale_divisor("1/14.5"), 14.5)
 
+    def test_the_vehicle_scale_a_name_states(self):
+        # the same cases as hobbydex-tools tests/fixtures/scale_class_stated.tsv
+        for name, want in [("ARRMA 1/18 MOJAVE Upgrade", ["1/18"]), ("for SCX10 III TRX4 D90 1:10 RC Cars", ["1/10"]),
+                           ("Fits: 1/16th E-Revo", ["1/16"]), ("1/14.5 Q-Series", ["1/14.5"]),
+                           ("Slash 4x4 1/10", ["1/10"]), ("1/18 - 1/12 - Utility trailer", ["1/18", "1/12"]),
+                           ('1/8 in hex, 1/8" shaft, 11/10', []), ("Steel Pinion Gear (24T) 1/48 Pitch", []),
+                           ("Pro Ball Bearings 1/4 x 3/8 x 1/8 Fl", []), ("Ceramic Bearing 1/8x5/16x9/64", []),
+                           ("FT Aluminum Pinion Gear, 17T 48P, 1/8 shaft", []), ("FT Chassis Weights, 1/4 oz", []),
+                           ("Steel Ball For 1/8 Differential Washer", []), ("Diff balls. 1/8 ceramic", []),
+                           ("Metal 1/17 Ratio Planetary", []), ("Axle Gears (1/14 Underdrive 43%)", []),
+                           ("Gears (1/12T Gears (Underdrive 33%))", []), ("Axle Gears (1/10 (-20%))", []),
+                           ("PILOT NUT 1/4-28x8.5mm", []), ("Hardware, 1/2 x 3/4 Bearing", [])]:
+            self.assertEqual(rules.name_scales(name), want, name)
+        self.assertEqual(rules.stated_part_scales({"name": "1/10 Atlas - GRILLE"}), ["1/10"])
+        self.assertEqual(rules.stated_part_scales({"scale": "1/18", "name": "1/10 x"}), ["1/18"])
+        self.assertEqual(rules.stated_part_scales({"name": "for 1/18 and 1/24 crawlers"}), [])
+
 class DimensionPlausible(unittest.TestCase):
     """dimension-plausible: figures times the scale divisor are full-size figures in bounds."""
 
