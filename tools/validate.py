@@ -1083,7 +1083,7 @@ SPEC_FIELD_TYPES = {"int", "number", "range", "numbers", "bool", "enum", "enums"
 
 
 def spec_field_def_problems(path, d):
-    """The `spec_fields` of a category file: each entry a field, label and type, enums with their values."""
+    """The `spec_fields` of a category file: each entry a field, label and type, enums with their values and labels."""
     errors = []
     seen = set()
     for e in d.get("spec_fields", []):
@@ -1097,6 +1097,9 @@ def spec_field_def_problems(path, d):
             errors.append(f"{path}: spec_fields {e['field']}: values go with type enum or enums, and only with them")
         if not isinstance(e.get("cite", False), bool):
             errors.append(f"{path}: spec_fields {e['field']}: cite is true or false")
+        labels = e.get("labels", {})
+        if not (isinstance(labels, dict) and all(isinstance(v, str) and v for v in labels.values())) or not set(labels) <= set(e.get("values") or []):
+            errors.append(f"{path}: spec_fields {e['field']}: labels is a table of value = \"display label\" for values it lists")
         w = e.get("when", {})
         if not (isinstance(w, dict) and all(isinstance(v, list) and v for v in w.values())):
             errors.append(f"{path}: spec_fields {e['field']}: when is a table of field = [values]")

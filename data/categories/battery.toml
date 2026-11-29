@@ -18,7 +18,7 @@ key_fields = [
 # an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
 # maker's spec text, which then leaves the notes.
 spec_fields = [
-  { field = "chemistry", label = "Chemistry", type = "enum", values = ["lipo", "lihv", "life", "liion", "nimh"] },
+  { field = "chemistry", label = "Chemistry", type = "enum", values = ["lipo", "lihv", "life", "liion", "nimh"], labels = { lipo = "LiPo", lihv = "LiHV", life = "LiFe", liion = "Li-ion", nimh = "NiMH" } },
   { field = "cells", label = "Cells", type = "int" },
   { field = "voltage", label = "Voltage", type = "number", unit = "V" },
   { field = "capacity_mah", label = "Capacity", type = "int", unit = "mAh" },

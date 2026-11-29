@@ -15,7 +15,7 @@ key_fields = [
 spec_fields = [
   { field = "channels", label = "Channels", type = "int", when = { radio_unit = ["transmitter", "set", "receiver"] } },
   { field = "protocol", label = "Protocol", type = "string", when = { radio_unit = ["transmitter", "set", "receiver"] } },
-  { field = "frequency_band", label = "Frequency band", type = "enum", values = ["2.4GHz", "27MHz", "35MHz", "40MHz", "72MHz", "75MHz"], cite = true, when = { radio_unit = ["transmitter", "set", "receiver"] } },
+  { field = "frequency_band", label = "Frequency band", type = "enum", values = ["2.4GHz", "27MHz", "35MHz", "40MHz", "72MHz", "75MHz"], labels = { "2.4GHz" = "2.4 GHz", "27MHz" = "27 MHz", "35MHz" = "35 MHz", "40MHz" = "40 MHz", "72MHz" = "72 MHz", "75MHz" = "75 MHz" }, cite = true, when = { radio_unit = ["transmitter", "set", "receiver"] } },
   { field = "range_m", label = "Range (ground)", type = "range", unit = "m", min = 1, max = 10000, cite = true, when = { radio_unit = ["transmitter", "set", "receiver"] } },
   { field = "latency_ms", label = "Response latency", type = "numbers", unit = "ms", min = 0.1, max = 100, cite = true, when = { radio_unit = ["transmitter", "set"] } },
   { field = "model_memory", label = "Model memory", type = "int", min = 1, max = 1000, cite = true, when = { radio_unit = ["transmitter", "set"] } },
@@ -24,7 +24,7 @@ spec_fields = [
   { field = "battery_included", label = "Battery included", type = "bool", cite = true, when = { radio_unit = ["transmitter", "set"] } },
   { field = "outputs", label = "Outputs", type = "enums", values = ["PWM", "PPM", "S.BUS", "S.BUS2", "i-BUS", "i-BUS2", "CRSF", "SRXL2", "XBUS"], cite = true, when = { radio_unit = ["transmitter", "set", "receiver"] } },
   { field = "gyro", label = "Built-in gyro", type = "bool", cite = true, when = { radio_unit = ["set", "receiver"] } },
-  { field = "telemetry", label = "Telemetry", type = "enums", values = ["model-voltage", "rssi", "temperature", "rpm", "speed"], cite = true, when = { radio_unit = ["transmitter", "set", "receiver"] } },
+  { field = "telemetry", label = "Telemetry", type = "enums", values = ["model-voltage", "rssi", "temperature", "rpm", "speed"], labels = { model-voltage = "model voltage", rssi = "RSSI" }, cite = true, when = { radio_unit = ["transmitter", "set", "receiver"] } },
   { field = "antenna", label = "Antenna", type = "enum", values = ["built-in", "single", "dual"], cite = true, when = { radio_unit = ["transmitter", "set", "receiver"] } },
   { field = "antenna_mm", label = "Antenna length", type = "number", unit = "mm", min = 1, max = 1000, cite = true, when = { radio_unit = ["transmitter", "set", "receiver"] } },
   { field = "compatible_receivers", label = "Compatible receivers", type = "parts", cite = true, when = { radio_unit = ["transmitter", "set"] } },
