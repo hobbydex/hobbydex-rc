@@ -57,9 +57,18 @@ hobbydex-tools tools/data/linkers/radio_specs.toml; the rules are in `tests/inva
 Fit scales (`test_parts.py`): `fits-small-line-to-large-kit` (hard) fails a fits row that puts a part of a small-scale
 line (Kyosho MZ/MD Mini-Z, DN dNaNo by number, or Mini-Z/dNaNo in the name of a part not made for any car) on a kit of
 1/18 or larger; `fits-part-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part states a scale
-(`scale`, `scales`) of another size class than the kit's (1/18 against 1/10; 1/10 and 1/12 or 1/24 and 1/27 pass); a
-row marked `cross_scale = true` (the maker states that fit across sizes, docs/schema.md "fits") passes. The importers
-and car linkers of hobbydex-tools refuse such a fit by the same ratio (tools/scale_class.py). The lines are
+(`scale`, `scales`, else the one vehicle scale its name states: "1/10 Atlas - GRILLE", not "1/48 Pitch", "1/8 shaft",
+"1/4 x 3/8" or "1/17 Ratio"; `name_scales`) of another size class than the kit's (1/18 against 1/10; 1/10 and 1/12 or
+1/24 and 1/27 pass); `fits-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part's applies_to or
+row notes name the car at another scale than the kit's ("1/24 4WD Temper" on the 1/18 Temper). A row marked
+`cross_scale = true` (the maker states that fit, docs/schema.md "fits") passes both. The importers and car linkers of
+hobbydex-tools, and the record writers they share, refuse such a fit by the same ratio and the same name rule
+(tools/scale_class.py).
+
+Video dates (`test_releases.py`, hard): `video-names-another-brand` fails a video document that lists a release while
+its title names another brand that shares a YouTube channel with the release's brand (their `youtube` lists) and not
+the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a video the maker's product page embeds
+(its `page`) and that dates nothing passes. The video dating of hobbydex-tools refuses such a title. The lines are
 `SMALL_LINES` in `tests/invariants/rules.py`.
 
 ## Adding an invariant

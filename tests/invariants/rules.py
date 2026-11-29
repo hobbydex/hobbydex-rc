@@ -633,6 +633,42 @@ def scale_divisor(scale):
 SCALE_CLASS_RATIO = 1.5
 
 
+# fits-part-scale-contradicts-kit: the vehicle scale a part's name states ("1/10", "1:10", "1/10th", divisor 5 to 43).
+# Not a scale: an inch or other measure ("1/8 in", '1/8"', "1/4 oz", "1/48 Pitch", "1/8 shaft", "1/4 x 3/8",
+# "1/8x5/16", "1/4-28"), a ball size ("1/8 Ball", "Diff balls 1/8"), a gear ratio or gear ("1/17 Ratio",
+# "1/14 Underdrive", "1/12T", "1/10 (-20%)"), a fraction inside a number ("11/10"). The same rule as hobbydex-tools
+# tools/scale_class.py stated(), which the importers and linkers ask before they write a fit.
+NAME_SCALE = re.compile(
+    r"(?<![\d./])(?<![\d\s][x*]\s)(?<![\d\s][x*])1\s*[/:]\s*(\d{1,2}(?:\.\d)?)(?:th)?"
+    r"(?![\d.]?\d|[\"\u201d\u2033'\u2019]|-\d|\s*[x*]\s*\d|\s*\(?[-+]\d+\s*%"
+    r"|\s*(?:in|inch|inches|oz|pitch|p|mm|t|balls?|shaft|bore|ratio|underdrive|overdrive)\b)", re.I)
+NAME_SCALE_BALL = re.compile(r"\bballs?\b[.\s]*(?:\w+\s+)?$", re.I)
+
+
+def name_scales(text):
+    """The vehicle scales a name states, as "1/N", in order, each once (NAME_SCALE)."""
+    text = (text or "").replace("\u00d7", "x")
+    out = []
+    for m in NAME_SCALE.finditer(text):
+        n = m.group(1)
+        if not 5 <= float(n) <= 43 or NAME_SCALE_BALL.search(text[max(0, m.start() - 24):m.start()]):
+            continue
+        s = "1/" + (n[:-2] if n.endswith(".0") else n)
+        if s not in out:
+            out.append(s)
+    return out
+
+
+def stated_part_scales(part):
+    """The scales a part states: its scale, else its scales, else the one scale its name states."""
+    if part.get("scale"):
+        return [part["scale"]]
+    if part.get("scales"):
+        return list(part["scales"])
+    named = name_scales(part.get("name"))
+    return named if len(named) == 1 else []
+
+
 def part_scales_contradict(part_scales, kit_scale):
     """True when a part states its scales and every one is another size class than the kit's stated scale."""
     k = scale_divisor(kit_scale)
