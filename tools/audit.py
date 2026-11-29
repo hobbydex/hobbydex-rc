@@ -445,11 +445,12 @@ def load_tools(tools):
             out["doc_links"] = mod
         except Exception as e:
             print(f"note: sync_doc_links not loaded ({e})", file=sys.stderr)
+    os.environ.setdefault("HOBBYDEX_RC", RC)   # the tools' paths.py (manual_link_rules, translate_de import it) reads the data checkout
     out["manual_mod"] = None
-    out["manual_kind"] = None   # the kind a manual's file name states (tools/link_manual_numbers.py): None for safety sheets, press releases, gear tables
-    lmn = os.path.join(tools, "tools", "link_manual_numbers.py")
+    out["manual_kind"] = None   # the kind a manual's file name states (tools/manual_link_rules.py): None for safety sheets, press releases, gear tables
+    lmn = os.path.join(tools, "tools", "manual_link_rules.py")
     if os.path.exists(lmn):
-        spec = importlib.util.spec_from_file_location("link_manual_numbers", lmn)
+        spec = importlib.util.spec_from_file_location("manual_link_rules", lmn)
         mod = importlib.util.module_from_spec(spec)
         sys.path.insert(0, os.path.join(tools, "tools"))
         try:
@@ -457,11 +458,10 @@ def load_tools(tools):
             out["manual_kind"] = mod.kind_from_name
             out["manual_mod"] = mod   # file_url: a cached copy's address by its name (the linker's rule)
         except Exception as e:  # the manual check counts every file without it
-            print(f"note: link_manual_numbers not loaded ({e})", file=sys.stderr)
+            print(f"note: manual_link_rules not loaded ({e})", file=sys.stderr)
         finally:
             sys.path.remove(os.path.join(tools, "tools"))
     tdir = os.path.join(tools, "tools")
-    os.environ.setdefault("HOBBYDEX_RC", RC)   # the tools' paths.py (translate_de imports it) reads the data checkout
     for mname in ("name_shop", "translate_de"):   # the shop-text cleaner and the German glossary the importers use
         mp = os.path.join(tdir, mname + ".py")
         if os.path.exists(mp):
@@ -666,7 +666,7 @@ def main():
                 url_of.setdefault(os.path.relpath(path, tools["cache"]) if path.startswith(tools["cache"]) else path, url)
             con.close()
         # a copy cached under another item's number has no crawl row of its own: its address is the row of its name
-        # (tools/link_manual_numbers.py file_url), so a document linked through one copy links every copy
+        # (tools/manual_link_rules.py file_url), so a document linked through one copy links every copy
         lmn = tools["manual_mod"]
         urls_by_name = lmn.queue_urls_by_name(tools["cache"]) if lmn and hasattr(lmn, "file_url") else {}
         # a record's file name and its URL's file name match a cached copy whatever the case: the maker's own copy of a
