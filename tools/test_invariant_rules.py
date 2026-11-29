@@ -368,6 +368,31 @@ class FitsScale(unittest.TestCase):
         self.assertEqual(rules.kit_words("1/16 Slash 4X4"), {"slash"})
         self.assertLessEqual(rules.kit_words("1/16 Slash 4X4"), rules.kit_words("Mini Slash"))
 
+
+class FitsPartScale(unittest.TestCase):
+    """fits-small-line-to-large-kit and fits-part-scale-contradicts-kit: the scale or line a part states itself."""
+
+    def test_kyosho_mini_z_and_dnano_by_number(self):
+        self.assertEqual(rules.small_line("brand/kyosho", "MZN24", "Lamborghini Jota SVR", "body"), ("Mini-Z", 24))
+        self.assertEqual(rules.small_line("brand/kyosho", "DNX304", "Ferrari F40", "body"), ("dNaNo", 24))
+        self.assertEqual(rules.small_line("brand/kyosho", "MD001", "Front Main Chassis Set", "chassis")[0], "Mini-Z")
+        self.assertIsNone(rules.small_line("brand/kyosho", "IF101", "Inferno arm", "suspension"))
+        self.assertIsNone(rules.small_line("brand/mst", "MZ001", "Arm", "suspension"))   # the prefix is Kyosho's
+
+    def test_a_name_states_the_line_unless_the_part_is_for_any_car(self):
+        self.assertEqual(rules.small_line("brand/pn-racing", "MR3001", "Mini-Z MR03 Motor Mount", "chassis")[0], "Mini-Z")
+        self.assertIsNone(rules.small_line("brand/kyosho", "96177", "Mini-Z Low Friction Spray MF-One", "oil-grease"))
+
+    def test_scales_of_another_size_class(self):
+        self.assertTrue(rules.part_scales_contradict(["1/27"], "1/10"))
+        self.assertTrue(rules.part_scales_contradict(["1/18"], "1/10"))
+        self.assertFalse(rules.part_scales_contradict(["1/12"], "1/10"))
+        self.assertFalse(rules.part_scales_contradict(["1/24"], "1/27"))
+        self.assertFalse(rules.part_scales_contradict(["1/18", "1/10"], "1/10"))
+        self.assertFalse(rules.part_scales_contradict([], "1/10"))
+        self.assertFalse(rules.part_scales_contradict(["1/27"], None))
+        self.assertEqual(rules.scale_divisor("1/14.5"), 14.5)
+
 class DimensionPlausible(unittest.TestCase):
     """dimension-plausible: figures times the scale divisor are full-size figures in bounds."""
 

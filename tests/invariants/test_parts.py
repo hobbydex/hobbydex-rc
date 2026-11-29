@@ -1,8 +1,9 @@
 """Parts: names and categories (the data-only checks of the daily audit, under their audit names)."""
 import collections, json, re
 
-from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, scaled_name_scales,
-                   spec_dump_problem, SPEC_RADIO_UNITS, tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
+from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
+                   scale_divisor, scaled_name_scales, small_line, spec_dump_problem, SPEC_RADIO_UNITS,
+                   tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
 
 
 def test_name_unbalanced_bracket(ratchet, db):
@@ -157,6 +158,42 @@ def test_fits_scale_contradicts_kit(ratchet, db):
         if other:
             rows.append((pid, f"fits {row['kit']} (no scale), listed at {'/'.join(sorted(at))}: {other[0]}"))
     ratchet("fits-scale-contradicts-kit", rows)
+
+
+def _fits_with_kit_scale(db):
+    """(part id, part, fits row, kit scale) of every fits row whose kit states a scale."""
+    kit_scale = {kid: s for kid, s in db.execute(
+        "SELECT id, json_extract(data, '$.scale') FROM records WHERE kind = 'kit' AND json_extract(data, '$.scale') IS NOT NULL")}
+    for pid, data, row in db.execute("""SELECT r.id, r.data, l.row FROM list_rows l JOIN records r ON r.id = l.owner
+            WHERE l.field = 'fits' AND r.kind = 'part'"""):
+        row = json.loads(row)
+        if row.get("kit") in kit_scale:
+            yield pid, json.loads(data), row, kit_scale[row["kit"]]
+
+
+def test_fits_small_line_to_large_kit(hard, db):
+    """A part of a small-scale line (its number: Kyosho MZ and MD are Mini-Z, DN is dNaNo; or its name says Mini-Z or
+    dNaNo) fits a kit of a larger scale than the line has (a Mini-Z body fitted to a 1/10 kit by its car's name). Move
+    the row to the line's kit or remove it; a part made for any car (oil, tools) is not bound to its line."""
+    rows = []
+    for pid, p, row, scale in _fits_with_kit_scale(db):
+        line = small_line(p.get("brand"), p.get("number"), p.get("name"), p.get("category"))
+        d = scale_divisor(scale)
+        if line and d and d < line[1]:
+            rows.append((pid, f"{line[0]} part fits {row['kit']} ({scale}), source {row.get('source', '-')}"))
+    hard(rows)
+
+
+def test_fits_part_scale_contradicts_kit(ratchet, db):
+    """A part that states its scale (scale or scales) fits a kit of another size class (1/18 against 1/10; 1/10 and
+    1/12 or 1/24 and 1/27 share parts and pass): the fits row names the wrong kit, or the part's scale is wrong. Fix the
+    side the maker's page contradicts."""
+    rows = []
+    for pid, p, row, scale in _fits_with_kit_scale(db):
+        stated = [p["scale"]] if p.get("scale") else list(p.get("scales") or ())
+        if part_scales_contradict(stated, scale):
+            rows.append((pid, f"part {', '.join(stated)} fits {row['kit']} ({scale}), source {row.get('source', '-')}"))
+    ratchet("fits-part-scale-contradicts-kit", rows)
 
 
 def test_spec_unlinked(ratchet):
