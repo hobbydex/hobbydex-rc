@@ -9,3 +9,8 @@ category = "drivetrain"
 equivalent_to = [
   { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
 ]
+fits = [
+  { kit = "kit/traxxas/rustler-2wd", type = "replaces", source = "doc/hot-racing/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/traxxas/slash-2wd", type = "replaces", source = "doc/hot-racing/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/traxxas/stampede-2wd", type = "replaces", source = "doc/hot-racing/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+]
