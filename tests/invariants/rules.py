@@ -622,6 +622,45 @@ def item_scales_contradict(text, kit_scale):
     return bool(kit_scale) and bool(per) and all(per) and kit_scale not in set().union(*per)
 
 
+def scale_divisor(scale):
+    """The divisor of a "1/N" scale (1/14.5 is 14.5), or None."""
+    m = re.fullmatch(r"1/(\d+(?:\.\d+)?)", scale or "")
+    return float(m.group(1)) if m else None
+
+
+# fits-part-scale-contradicts-kit: scales this far apart are another size class (1/10 and 1/16, not 1/10 and 1/12 or
+# 1/24 and 1/27, which share parts)
+SCALE_CLASS_RATIO = 1.5
+
+
+def part_scales_contradict(part_scales, kit_scale):
+    """True when a part states its scales and every one is another size class than the kit's stated scale."""
+    k = scale_divisor(kit_scale)
+    ds = [d for d in map(scale_divisor, part_scales or ()) if d]
+    return bool(k) and bool(ds) and all(max(d, k) / min(d, k) >= SCALE_CLASS_RATIO for d in ds)
+
+
+# fits-small-line-to-large-kit: the small-scale product lines a part states by its number (the maker's prefix) or by
+# its name, and the largest scale (smallest divisor) a kit of the line has. Kyosho: MZ and MD are Mini-Z (1/24 to
+# 1/28), DN is dNaNo (1/43; its screws also fit the 1/24 Mini-Z Buggy).
+SMALL_LINES = (
+    ("Mini-Z", {"brand/kyosho": ("MZ", "MD")}, re.compile(r"(?i)\bmini-z\b"), 24),
+    ("dNaNo", {"brand/kyosho": ("DN",)}, re.compile(r"(?i)\bdnano\b"), 24),
+)
+# categories made for any car, whatever line the name names (Kyosho's "Mini-Z Low Friction Spray" is for any car)
+ANY_SCALE_CATEGORIES = frozenset({"oil-grease", "tool", "glue", "paint", "merchandise", "charger"})
+
+
+def small_line(brand, number, name, category):
+    """(line, smallest kit divisor) of the small-scale line a part states by its number or name, or None."""
+    for line, prefixes, word, divisor in SMALL_LINES:
+        if (number or "").upper().startswith(prefixes.get(brand, ())):
+            return line, divisor
+        if category not in ANY_SCALE_CATEGORIES and word.search(name or ""):
+            return line, divisor
+    return None
+
+
 def kit_words(name):
     """The words of a kit's name without its scale and its drive, power and package words."""
     return set(re.findall(r"[a-z0-9]+", KIT_TRIM.sub(" ", re.sub(r"^\d+/\d+\s+", "", name or "")).lower()))

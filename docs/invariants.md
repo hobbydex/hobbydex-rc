@@ -54,6 +54,12 @@ or more "Label: value" clauses or comma items) or a clause that only repeats one
 user can look up by going to the page of the manufacturer"). Transmitters, receivers and radio sets are left to
 hobbydex-tools tools/data/linkers/radio_specs.toml; the rules are in `tests/invariants/rules.py` (`spec_dump_problem`).
 
+Fit scales (`test_parts.py`): `fits-small-line-to-large-kit` (hard) fails a fits row that puts a part of a small-scale
+line (Kyosho MZ/MD Mini-Z, DN dNaNo by number, or Mini-Z/dNaNo in the name of a part not made for any car) on a kit of
+1/18 or larger; `fits-part-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part states a scale
+(`scale`, `scales`) of another size class than the kit's (1/18 against 1/10; 1/10 and 1/12 or 1/24 and 1/27 pass). The
+lines are `SMALL_LINES` in `tests/invariants/rules.py`.
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.
