@@ -187,9 +187,11 @@ def test_fits_small_line_to_large_kit(hard, db):
 def test_fits_part_scale_contradicts_kit(ratchet, db):
     """A part that states its scale (scale or scales) fits a kit of another size class (1/18 against 1/10; 1/10 and
     1/12 or 1/24 and 1/27 share parts and pass): the fits row names the wrong kit, or the part's scale is wrong. Fix the
-    side the maker's page contradicts."""
+    side the maker's page contradicts; a fit the maker itself states across sizes carries cross_scale = true."""
     rows = []
     for pid, p, row, scale in _fits_with_kit_scale(db):
+        if row.get("cross_scale") is True:
+            continue
         stated = [p["scale"]] if p.get("scale") else list(p.get("scales") or ())
         if part_scales_contradict(stated, scale):
             rows.append((pid, f"part {', '.join(stated)} fits {row['kit']} ({scale}), source {row.get('source', '-')}"))

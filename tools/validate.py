@@ -1516,6 +1516,8 @@ def main():
                     errors.append(f"{path}: contains[{i}].listed_in is the row's own source; it names the earlier listing")
         # a fit narrowed to the releases the maker lists the part for (releases of that kit, at least one), or to a car
         for i, f in enumerate(d.get("fits", []) if kind == "part" else []):
+            if "cross_scale" in f and (f["cross_scale"] is not True or not f.get("source")):
+                errors.append(f"{path}: fits[{i}].cross_scale is only true, on a row whose source is the maker document that states the fit")
             if "car" in f:   # the car the maker lists the part for, when none of the kit's releases is that car
                 if not (isinstance(f["car"], str) and f["car"].strip()):
                     errors.append(f"{path}: fits[{i}].car should be the car's name as the maker lists it")

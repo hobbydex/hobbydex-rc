@@ -57,8 +57,10 @@ hobbydex-tools tools/data/linkers/radio_specs.toml; the rules are in `tests/inva
 Fit scales (`test_parts.py`): `fits-small-line-to-large-kit` (hard) fails a fits row that puts a part of a small-scale
 line (Kyosho MZ/MD Mini-Z, DN dNaNo by number, or Mini-Z/dNaNo in the name of a part not made for any car) on a kit of
 1/18 or larger; `fits-part-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part states a scale
-(`scale`, `scales`) of another size class than the kit's (1/18 against 1/10; 1/10 and 1/12 or 1/24 and 1/27 pass). The
-lines are `SMALL_LINES` in `tests/invariants/rules.py`.
+(`scale`, `scales`) of another size class than the kit's (1/18 against 1/10; 1/10 and 1/12 or 1/24 and 1/27 pass); a
+row marked `cross_scale = true` (the maker states that fit across sizes, docs/schema.md "fits") passes. The importers
+and car linkers of hobbydex-tools refuse such a fit by the same ratio (tools/scale_class.py). The lines are
+`SMALL_LINES` in `tests/invariants/rules.py`.
 
 ## Adding an invariant
 

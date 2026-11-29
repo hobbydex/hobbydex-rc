@@ -3,12 +3,13 @@ brand = "brand/hobby-details"
 number = "arrma-1-18-mojave-upgrade-parts"
 name = "ARRMA 1/18 MOJAVE Upgrade Parts"
 scale = "1/18"
+applies_to = "MOJAVE"
+fits = [
+  { kit = "kit/arrma/mojave-grom", type = "replaces", source = "doc/hobby-details/store" },
+]
 links = [
   { site = "Hobby Details", url = "https://hobbydetailsstore.com/products/arrma-1-18-mojave-upgrade-parts" },
   { site = "Hobby Details", url = "https://hobbydetailsretails.myshopify.com/products/arrma-1-18-mojave-upgrade-parts" },
 ]
 category = "misc"
 category_source = "fallback"
-fits = [
-  { kit = "kit/arrma/mojave", type = "replaces", source = "doc/hobby-details/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
-]
