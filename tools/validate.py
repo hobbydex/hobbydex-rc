@@ -1097,6 +1097,8 @@ def spec_field_def_problems(path, d):
             errors.append(f"{path}: spec_fields {e['field']}: values go with type enum or enums, and only with them")
         if not isinstance(e.get("cite", False), bool):
             errors.append(f"{path}: spec_fields {e['field']}: cite is true or false")
+        if "at" in e and not (isinstance(e["at"], str) and e["at"] != e["field"] and any(isinstance(o, dict) and o.get("field") == e["at"] for o in d.get("spec_fields", []))):
+            errors.append(f"{path}: spec_fields {e['field']}: at names another field of spec_fields")
         labels = e.get("labels", {})
         if not (isinstance(labels, dict) and all(isinstance(v, str) and v for v in labels.values())) or not set(labels) <= set(e.get("values") or []):
             errors.append(f"{path}: spec_fields {e['field']}: labels is a table of value = \"display label\" for values it lists")

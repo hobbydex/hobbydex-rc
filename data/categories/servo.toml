@@ -40,9 +40,9 @@ terms = [
 # an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
 # maker's spec text, which then leaves the notes.
 spec_fields = [
-  { field = "torque_kgcm", label = "Torque", type = "number", unit = "kg·cm" },
-  { field = "speed_s", label = "Speed", type = "number", unit = "s/60°" },
-  { field = "voltage", label = "at", type = "number", unit = "V" },
+  { field = "torque_kgcm", label = "Torque", type = "number", unit = "kg·cm", at = "voltage" },
+  { field = "speed_s", label = "Speed", type = "number", unit = "s/60°", at = "voltage" },
+  { field = "voltage", label = "Voltage", type = "number", unit = "V" },
   { field = "voltage_range", label = "Voltage range", type = "string" },
   { field = "motor", label = "Motor", type = "enum", values = ["cored", "coreless", "brushless"] },
   { field = "gear_material", label = "Gears", type = "string" },

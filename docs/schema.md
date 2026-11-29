@@ -652,7 +652,7 @@ category radio, or esc for an ESC with a receiver.
 
 A category file (data/categories/<slug>.toml) may define the spec of its parts once, in `spec_fields`: one entry per
 field with `field`, `label`, `type` and, where they apply, `unit`, `min`, `max`, `values` (the allowed values of an
-enum), `labels` (how the site shows a value that is not shown as written: `labels = { lipo = "LiPo", liion = "Li-ion" }`), `when` (the parts it applies to, as field = [values]: `{ radio_unit = ["receiver"] }`) and `cite`. The types:
+enum), `labels` (how the site shows a value that is not shown as written: `labels = { lipo = "LiPo", liion = "Li-ion" }`), `at` (the field a figure is stated at, shown in its row: a servo's torque `at = "voltage"` reads "13.56 kg·cm at 8.4 V", and the field has no row of its own), `when` (the parts it applies to, as field = [values]: `{ radio_unit = ["receiver"] }`) and `cite`. The types:
 `int`, `number`, `range` (a number, or `[min, max]` for a stated from-to), `numbers` (a list, such as selectable
 settings), `bool`, `enum` (one of `values`), `enums` (a list of `values`), `parts` (a list of rows, each
 `{ part = "part/..." }` for a model the data has or `{ name = "T16D" }` with the maker's model code for one it

@@ -23,7 +23,7 @@ spec_fields = [
   { field = "kv", label = "kV", type = "int" },
   { field = "turns", label = "Turns", type = "number", unit = "T" },
   { field = "sensored", label = "Sensored", type = "bool" },
-  { field = "lipo_cells", label = "LiPo", type = "range" },
+  { field = "lipo_cells", label = "LiPo", type = "range", unit = "S" },
   { field = "power_w", label = "Power", type = "number", unit = "W" },
   { field = "current_a", label = "Max current", type = "number", unit = "A" },
   { field = "max_rpm", label = "Max rpm", type = "int", unit = "rpm", min = 100, max = 200000 },

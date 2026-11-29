@@ -21,8 +21,8 @@ key_fields = [
 spec_fields = [
   { field = "engine_class", label = "Class", type = "string" },
   { field = "displacement_cc", label = "Displacement", type = "number", unit = "cc" },
-  { field = "output_hp", label = "Output", type = "number", unit = "hp" },
-  { field = "output_rpm", label = "at", type = "number", unit = "rpm" },
+  { field = "output_hp", label = "Output", type = "number", unit = "hp", at = "output_rpm" },
+  { field = "output_rpm", label = "Output rpm", type = "number", unit = "rpm" },
   { field = "fuel", label = "Fuel", type = "enum", values = ["nitro", "gasoline"] },
   { field = "bore_mm", label = "Bore", type = "number", unit = "mm" },
   { field = "stroke_mm", label = "Stroke", type = "number", unit = "mm" },

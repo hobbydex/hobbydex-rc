@@ -61,6 +61,13 @@ class SpecFields(unittest.TestCase):
         self.assertTrue(validate.spec_field_def_problems("c.toml", entry({"nimh": "NiMH"})))
         self.assertTrue(validate.spec_field_def_problems("c.toml", entry({"lipo": ""})))
 
+    def test_at_names_another_field(self):
+        defs = lambda at: {"spec_fields": [{"field": "torque_kgcm", "label": "Torque", "type": "number", "at": at},
+                                           {"field": "voltage", "label": "Voltage", "type": "number"}]}
+        self.assertEqual(validate.spec_field_def_problems("c.toml", defs("voltage")), [])
+        self.assertTrue(validate.spec_field_def_problems("c.toml", defs("volts")))
+        self.assertTrue(validate.spec_field_def_problems("c.toml", defs("torque_kgcm")))
+
 
 if __name__ == "__main__":
     unittest.main()
