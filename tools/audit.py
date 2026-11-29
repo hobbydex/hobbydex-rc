@@ -13,7 +13,7 @@ fix. The full list of one check: --list NAME. JSON for scripts: --json FILE.
 
 Exit code 0 always: this is a to-do list. Runs in well under five minutes.
 """
-import argparse, collections, csv, importlib.util, json, os, re, subprocess, sys, tempfile, tomllib, urllib.parse
+import argparse, collections, csv, importlib.util, json, os, re, subprocess, sys, tomllib, urllib.parse
 
 SITE = "https://hobbydex.com"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -379,7 +379,7 @@ def load_linker_drift(tools):
 
 
 CHILD_TIMEOUT = 3600   # seconds a tool the audit runs may take; past it the check says "child timed out" and the audit goes on.
-# A cold run of link_maker_pages.py takes about 21 minutes; a kill also loses what it parsed, so the limit leaves room.
+# A cold maker link dry run (hobbydex-linkmaker) took about 21 minutes in Python; the limit leaves room.
 
 
 def run_child(args, timeout=CHILD_TIMEOUT, **kw):
@@ -568,6 +568,36 @@ def printed_pair(a, b, printed):
     return str(a["number"]) in printed and str(b["number"]) in printed
 
 
+def maker_page_checks(tools_root, examples):
+    """maker-page-unlinked and maker-link-page-gone from the maker link writer's dry run (hobbydex-tools
+    cache/bin/hobbydex-linkmaker --dry-run --json, the services' build; the daily derive step links or prunes them).
+    A missing binary, a failed run or a timeout gives both checks no count and says why."""
+    lmp = os.path.join(tools_root, "cache", "bin", "hobbydex-linkmaker")
+    def none(why):
+        return {name: {"fix": why, "count": None, "examples": [], "all": []}
+                for name in ("maker-page-unlinked", "maker-link-page-gone")}
+    if not os.path.exists(lmp):
+        return none("hobbydex-tools cache/bin/hobbydex-linkmaker not found (--tools: the services' build of the maker link writer)")
+    run = run_child([lmp, "--dry-run", "--json", "--rc", RC, "--tools", tools_root], cwd=tools_root)
+    if run is None:   # the child timed out: no counts, and the check says so
+        return none("child timed out (hobbydex-linkmaker --dry-run)")
+    if run.returncode != 0:   # a failed dry run is no count of 0
+        return none(f"hobbydex-linkmaker --dry-run failed (exit {run.returncode}): {run.stderr.strip()[-300:]}")
+    report = json.loads(run.stdout)
+    unlinked = {b: c["linked"] for b, c in report["brands"].items() if c["linked"]}
+    pruned = dict(report["gone"])
+    flagged = [{"id": r[1], "url": r[4]} for r in report["sample"]]   # brand, number, name, title, url, file
+    return {
+        "maker-page-unlinked": {
+            "fix": "run hobbydex-linkmaker --apply (the daily derive step does it); a cached 200 page that names the part gives it the link",
+            "count": sum(unlinked.values()), "examples": flagged[:examples],
+            "all": sorted({r["id"] for r in flagged}), "per_brand": sorted(unlinked.items(), key=lambda x: -x[1])},
+        "maker-link-page-gone": {
+            "fix": "the crawl has the page as 404 on a recheck; the daily derive step marks the link gone (hobbydex-linkmaker) and an archive link follows once a capture is cached",
+            "count": sum(pruned.values()), "examples": [], "all": [], "per_brand": sorted(pruned.items(), key=lambda x: -x[1])},
+    }
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--tools", default=os.path.join(RC, "..", "hobbydex-tools"))
@@ -729,36 +759,7 @@ def main():
         results["manual-unlinked"] = {"fix": "hobbydex-tools cache not found (--tools)", "count": None, "examples": [], "all": []}
 
     # 10. parts with a cached maker product page but no maker link, and maker links to pages the crawl has as 404
-    # (hobbydex-tools tools/link_maker_pages.py --dry-run reports both per brand; the daily derive step links or prunes them)
-    lmp = os.path.join(os.path.abspath(args.tools), "tools", "link_maker_pages.py")
-    if os.path.exists(lmp):
-        with tempfile.NamedTemporaryFile("r", suffix=".tsv") as sample:
-            env = dict(os.environ, HOBBYDEX_RC=RC, SAMPLE_OUT=sample.name)
-            run = run_child([sys.executable, "-I", lmp, "--dry-run"], cwd=os.path.abspath(args.tools), env=env)
-            if run is None:   # the child timed out: no counts, and the check says so
-                timed_out = "child timed out (tools/link_maker_pages.py --dry-run)"
-                results["maker-page-unlinked"] = {"fix": timed_out, "count": None, "examples": [], "all": []}
-                results["maker-link-page-gone"] = {"fix": timed_out, "count": None, "examples": [], "all": []}
-            else:
-                unlinked, pruned, rows = {}, {}, []
-                for line in run.stdout.splitlines():
-                    m = re.match(r"(\S+): parts \d+, linked (\d+)", line)
-                    if m and int(m[2]):
-                        unlinked[m[1]] = int(m[2])
-                    m = re.match(r"(\S+): links (?:removed \(page gone\)|marked gone) (\d+)", line)
-                    if m:
-                        pruned[m[1]] = int(m[2])
-                rows = [r.rstrip("\n").split("\t") for r in sample]
-                flagged = [{"id": r[1], "url": r[4]} for r in rows]
-                results["maker-page-unlinked"] = {
-                    "fix": "run hobbydex-linkmaker --apply (the daily derive step does it); a cached 200 page that names the part gives it the link",
-                    "count": sum(unlinked.values()), "examples": flagged[:args.examples],
-                    "all": sorted({r["id"] for r in flagged}), "per_brand": sorted(unlinked.items(), key=lambda x: -x[1])}
-                results["maker-link-page-gone"] = {
-                    "fix": "the crawl has the page as 404 on a recheck; the daily derive step marks the link gone (hobbydex-linkmaker) and an archive link follows once a capture is cached",
-                    "count": sum(pruned.values()), "examples": [], "all": [], "per_brand": sorted(pruned.items(), key=lambda x: -x[1])}
-    else:
-        results["maker-page-unlinked"] = {"fix": "hobbydex-tools link_maker_pages.py not found (--tools)", "count": None, "examples": [], "all": []}
+    results.update(maker_page_checks(os.path.abspath(args.tools), args.examples))
 
     # 9b. barcodes the cache states for a record that has no gtin (tools/gtin_sweep.py in hobbydex-tools finds them)
     if tools["gtin_holes"] is not None:
