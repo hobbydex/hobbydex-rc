@@ -687,7 +687,9 @@ def dimension_problems(dims, scale):
 # fields, the rest the user can look up by going to the page of the manufacturer"). The notes split into clauses at
 # ";", "|" and a sentence end (never inside brackets or quotes); a spec dump is three or more clauses or comma items
 # that are "Label: value", or a clause that is only a labelled figure the part holds in a field ("Weight: 39.9 g" where
-# weight_g = 39.9). hobbydex-tools tools/data/linkers/spec_text.toml takes them out.
+# weight_g = 39.9), with or without the colon, or a servo's torque or speed at each voltage its `performance` rows hold
+# ("Stall torque 11.82 kg.cm at 6 V, 13.56 kg.cm at 8.4 V"). hobbydex-tools tools/data/linkers/spec_text.toml takes
+# them out.
 SPEC_CLAUSE_SPLIT = re.compile(r"\s*[;|]\s*|(?<=[^\s.])\.\s+(?=[A-Z0-9\"])")
 SPEC_ITEM_SPLIT = re.compile(r",\s+(?=[A-Za-z][^,:：]{0,40}[:：])")
 SPEC_LABELLED = re.compile(r"^[A-Za-z][\w .()/&+-]{0,40}?(?:(?<!\d)\s*[:：]|\s*[:：](?!\d))\s*\S")   # not a ratio ("1:8")
@@ -704,6 +706,14 @@ SPEC_REPEATS = {   # field: the whole clause, group 1 the value
 }
 SPEC_REPEAT_DIMS = re.compile(r"(?i)^(?:dimensions?|size)\s*[:：]?\s*" + _NUM + r"\s*(?:mm)?\s*[x×*]\s*" + _NUM
                               + r"\s*(?:mm)?\s*(?:[x×*]\s*" + _NUM + r")?\s*mm\.?$")
+# a servo's torque or speed as a list of "<figure> <unit> at <volts> V", each pair one of its performance rows (or its
+# torque_kgcm or speed_s at its voltage)
+_AT_V = r"\s*(?:at|@)\s*" + _NUM + r"\s*V"
+SPEC_PER_VOLTAGE = {
+    "torque_kgcm": (re.compile(r"(?i)^(?:stall\s+)?torque\s*[:：]?\s*(.+?)\.?$"), re.compile(r"(?i)^" + _NUM + r"\s*kg[・·.\s-]*cm" + _AT_V + r"$")),
+    "speed_s": (re.compile(r"(?i)^speed\s*[:：]?\s*(.+?)\.?$"), re.compile(r"(?i)^" + _NUM + r"\s*s(?:ec)?\s*/\s*60\s*(?:°|deg)" + _AT_V + r"$")),
+}
+SPEC_WATERPROOF = re.compile(r"(?i)^waterproof(?:\s*\(stated in the features\))?\.?$")   # the part's waterproof = true
 SPEC_RADIO_UNITS = ("transmitter", "receiver", "set")   # read by radio_specs.toml, which keeps a text it cannot place
 
 
@@ -744,6 +754,17 @@ def spec_dump_problem(notes, part):
             v = part.get(field)
             if m and isinstance(v, (int, float)) and not isinstance(v, bool) and abs(_figure(m.group(1)) - v) < 1e-9:
                 return f"notes repeat {field} = {v!r}: {c!r}"
+        for field, (head, item) in SPEC_PER_VOLTAGE.items():
+            m = head.match(c)
+            held = {(float(r["voltage"]), float(r[field])) for r in part.get("performance") or []
+                    if isinstance(r, dict) and isinstance(r.get("voltage"), (int, float)) and isinstance(r.get(field), (int, float))}
+            if isinstance(part.get(field), (int, float)) and isinstance(part.get("voltage"), (int, float)):
+                held.add((float(part["voltage"]), float(part[field])))
+            pairs = [item.match(x.strip()) for x in m.group(1).split(",")] if m else []
+            if pairs and all(pairs) and all((_figure(p.group(2)), _figure(p.group(1))) in held for p in pairs):
+                return f"notes repeat {field} per voltage: {c!r}"
+        if part.get("waterproof") is True and SPEC_WATERPROOF.match(c):
+            return f"notes repeat waterproof = true: {c!r}"
         m = SPEC_REPEAT_DIMS.match(c)
         dims = part.get("dimensions_mm")
         if m and isinstance(dims, list) and sorted(_figure(x) for x in m.groups() if x) == sorted(float(x) for x in dims):
