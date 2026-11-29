@@ -21,6 +21,17 @@ class SpecDump(unittest.TestCase):
         self.assertTrue(rules.spec_dump_problem("Discontinued. Weight: 39.9 g.", {"weight_g": 39.9}))
         self.assertTrue(rules.spec_dump_problem("Size: 41x31.8x21 mm", {"dimensions_mm": [41, 21, 31.8]}))
 
+    def test_torque_and_speed_per_voltage_are_flagged(self):
+        part = {"performance": [{"voltage": 6, "torque_kgcm": 11.82, "speed_s": 0.13}, {"voltage": 8.4, "torque_kgcm": 13.56, "speed_s": 0.11}]}
+        self.assertTrue(rules.spec_dump_problem("JX files it under Low Profile servo; Stall torque 11.82 kg.cm at 6 V, 13.56 kg.cm at 8.4 V", part))
+        self.assertTrue(rules.spec_dump_problem("Speed 0.13 s/60deg at 6 V, 0.11 s/60deg at 8.4 V.", part))
+        self.assertTrue(rules.spec_dump_problem("Torque 9 kg.cm at 6 V", {"torque_kgcm": 9, "voltage": 6}))
+        self.assertIsNone(rules.spec_dump_problem("Product page adds: 6.8V 20.3 kg-cm, 0.14 s/60deg.", part))
+        self.assertIsNone(rules.spec_dump_problem("Stall torque 12 kg.cm at 7.4 V", part))   # a voltage no row holds
+        self.assertIsNone(rules.spec_dump_problem("speed 50 rpm at 6 V (continuous rotation)", part))
+        self.assertTrue(rules.spec_dump_problem("Low Profile servo; waterproof (stated in the features).", {"waterproof": True}))
+        self.assertIsNone(rules.spec_dump_problem("Low Profile servo; waterproof (stated in the features).", {}))
+
     def test_prose_and_other_figures_are_not(self):
         self.assertIsNone(rules.spec_dump_problem("Weight 70 g with wires.", {"weight_g": 70}))
         self.assertIsNone(rules.spec_dump_problem("Weight: 40 g.", {"weight_g": 39.9}))
