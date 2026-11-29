@@ -5,12 +5,13 @@ name = "Aluminum Front Upper Arm Set For ARRMA 1/18 MOJAVE Upgrade Parts"
 pack_qty = 2
 material = "aluminium"
 scale = "1/18"
+applies_to = "MOJAVE"
+fits = [
+  { kit = "kit/arrma/mojave-grom", type = "replaces", source = "doc/hobby-details/store" },
+]
 links = [
   { site = "Hobby Details", url = "https://hobbydetailsstore.com/products/aluminum-front-upper-arm-set-for-arrma-1-18-mojave-upgrade-parts-2pcs" },
   { site = "Hobby Details", url = "https://hobbydetailsretails.myshopify.com/products/aluminum-front-upper-arm-set-for-arrma-1-18-mojave-upgrade-parts-2pcs" },
 ]
 pack_qty_basis = "name"
 category = "suspension"
-fits = [
-  { kit = "kit/arrma/mojave", type = "replaces", source = "doc/hobby-details/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
-]
