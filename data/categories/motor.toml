@@ -14,3 +14,22 @@ key_fields = [
   { field = "lipo_cells", label = "LiPo", from = "part", format = "cells" },
   { field = "weight_g", label = "Weight", from = "part", unit = "g", compare_only = true },
 ]
+# The spec of a part of the category (docs/schema.md "Spec fields"): the fields it is read for, each with its type and
+# unit. Fields without `cite` are stated by the maker's own page the part links; tools/validate.py checks the type of
+# an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
+# maker's spec text, which then leaves the notes.
+spec_fields = [
+  { field = "motor_type", label = "Type", type = "enum", values = ["brushed", "brushless"] },
+  { field = "kv", label = "kV", type = "int" },
+  { field = "turns", label = "Turns", type = "number", unit = "T" },
+  { field = "sensored", label = "Sensored", type = "bool" },
+  { field = "lipo_cells", label = "LiPo", type = "range" },
+  { field = "power_w", label = "Power", type = "number", unit = "W" },
+  { field = "current_a", label = "Max current", type = "number", unit = "A" },
+  { field = "max_rpm", label = "Max rpm", type = "int", unit = "rpm", min = 100, max = 200000 },
+  { field = "shaft_mm", label = "Shaft", type = "number", unit = "mm" },
+  { field = "diameter_mm", label = "Diameter", type = "number", unit = "mm" },
+  { field = "length_mm", label = "Length", type = "number", unit = "mm" },
+  { field = "motor_connector", label = "Motor plug", type = "string" },
+  { field = "weight_g", label = "Weight", type = "number", unit = "g" },
+]

@@ -13,3 +13,19 @@ key_fields = [
   { field = "connector", label = "Plug", from = "part" },
   { field = "weight_g", label = "Weight", from = "part", unit = "g", compare_only = true },
 ]
+# The spec of a part of the category (docs/schema.md "Spec fields"): the fields it is read for, each with its type and
+# unit. Fields without `cite` are stated by the maker's own page the part links; tools/validate.py checks the type of
+# an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
+# maker's spec text, which then leaves the notes.
+spec_fields = [
+  { field = "chemistry", label = "Chemistry", type = "enum", values = ["lipo", "lihv", "life", "liion", "nimh"] },
+  { field = "cells", label = "Cells", type = "int" },
+  { field = "voltage", label = "Voltage", type = "number", unit = "V" },
+  { field = "capacity_mah", label = "Capacity", type = "int", unit = "mAh" },
+  { field = "c_rating", label = "C", type = "number" },
+  { field = "case", label = "Case", type = "enum", values = ["hard", "soft", "shorty"] },
+  { field = "connector", label = "Plug", type = "string" },
+  { field = "balance_connector", label = "Balance plug", type = "string" },
+  { field = "weight_g", label = "Weight", type = "number", unit = "g" },
+  { field = "dimensions_mm", label = "Size", type = "dims", unit = "mm" },
+]

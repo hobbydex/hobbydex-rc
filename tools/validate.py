@@ -1105,8 +1105,8 @@ def spec_field_def_problems(path, d):
 
 def spec_field_problems(path, d, fields, ids):
     """A part's values of its category's spec fields: the type, range and values each entry sets, only on the parts its
-    `when` names, and a `sources` page for each cited value. Fields without `cite` are older fields with their own
-    checks; only their place in the spec is declared here."""
+    `when` names, and a `sources` page for each cited value. A field without `cite` is checked when its entry gives
+    bounds (min, max); the others are older fields with their own checks, only their place in the spec is declared."""
     errors = []
 
     def num(x, lo, hi):
@@ -1115,7 +1115,7 @@ def spec_field_problems(path, d, fields, ids):
     srcs = d.get("sources") or {}
     for e in fields:
         f = e["field"]
-        if f not in d or not e.get("cite"):
+        if f not in d or not (e.get("cite") or "min" in e or "max" in e):
             continue
         v, t = d[f], e["type"]
         lo, hi = e.get("min", float("-inf")), e.get("max", float("inf"))
@@ -1142,7 +1142,7 @@ def spec_field_problems(path, d, fields, ids):
                     "enums": f"a list of {e.get('values')}", "parts": "a list of rows { part = <existing part id> } or { name = <the maker's model code> }, each with an optional note"}.get(t, t)
             bounds = f" ({lo}..{hi})" if "min" in e or "max" in e else ""
             errors.append(f"{path}: {f} {v!r} should be {hint}{bounds}")
-        if f not in srcs:
+        if e.get("cite") and f not in srcs:
             errors.append(f"{path}: {f} needs sources.{f}, the maker's page that states it")
     return errors
 

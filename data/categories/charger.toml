@@ -13,3 +13,28 @@ key_fields = [
   { field = "output_connector", label = "Output plug", from = "part", format = "plugs", multi = true, plug = true, pick = true },
   { field = "weight_g", label = "Weight", from = "part", unit = "g", compare_only = true },
 ]
+# The spec of a part of the category (docs/schema.md "Spec fields"): the fields it is read for, each with its type and
+# unit. Fields without `cite` are stated by the maker's own page the part links; tools/validate.py checks the type of
+# an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
+# maker's spec text, which then leaves the notes.
+spec_fields = [
+  { field = "charges", label = "Charges", type = "enums", values = ["lipo", "lihv", "life", "liion", "nimh", "nicd", "pb", "nizn"] },
+  { field = "power_w", label = "Power", type = "number", unit = "W" },
+  { field = "power_ac_w", label = "Power on AC", type = "number", unit = "W" },
+  { field = "power_dc_w", label = "Power on DC", type = "number", unit = "W" },
+  { field = "charge_current_a", label = "Max charge current", type = "number", unit = "A" },
+  { field = "discharge_current_a", label = "Max discharge current", type = "number", unit = "A", min = 0.01, max = 100 },
+  { field = "discharge_power_w", label = "Max discharge power", type = "number", unit = "W", min = 0.1, max = 5000 },
+  { field = "balance_current_ma", label = "Balance current", type = "number", unit = "mA", min = 1, max = 10000 },
+  { field = "channels", label = "Channels", type = "int" },
+  { field = "lipo_cells", label = "Lithium cells", type = "range" },
+  { field = "nimh_cells", label = "NiMH cells", type = "range" },
+  { field = "ac_input_v", label = "AC input", type = "range", unit = "V" },
+  { field = "dc_input_v", label = "DC input", type = "range", unit = "V" },
+  { field = "mains_plug", label = "Mains plug", type = "enum", values = ["EU", "UK", "US", "AU"] },
+  { field = "dc_input_connector", label = "DC input plug", type = "string" },
+  { field = "output_connector", label = "Output plug", type = "string" },
+  { field = "balance_ports", label = "Balance ports", type = "string" },
+  { field = "weight_g", label = "Weight", type = "number", unit = "g" },
+  { field = "dimensions_mm", label = "Size", type = "dims", unit = "mm" },
+]

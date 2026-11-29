@@ -47,6 +47,12 @@ ratchet `fact-<category>-<fact>` counts the parts that lack the fact and mark it
 "Required facts"); `required-fact-unstated-valid` (hard) checks the markers. A new category or fact in the file needs
 its count in baseline.toml (the run names it).
 
+Spec text (`test_parts.py`, hard): `part-notes-spec-dump` fails a part whose notes hold the maker's spec text (three
+or more "Label: value" clauses or comma items) or a clause that only repeats one of its fields ("Weight: 39.9 g" where
+`weight_g = 39.9`), when the part links a maker page (owner 2026-11-24: "Extract to standardized fields, the rest the
+user can look up by going to the page of the manufacturer"). Transmitters, receivers and radio sets are left to
+hobbydex-tools tools/data/linkers/radio_specs.toml; the rules are in `tests/invariants/rules.py` (`spec_dump_problem`).
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.

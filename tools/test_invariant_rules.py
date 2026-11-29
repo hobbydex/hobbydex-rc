@@ -8,6 +8,27 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import rules  # noqa: E402
 
 
+class SpecDump(unittest.TestCase):
+    """part-notes-spec-dump: the maker's spec text in notes, or a clause that only repeats a field."""
+
+    def test_a_spec_text_is_flagged(self):
+        self.assertTrue(rules.spec_dump_problem("Specifications: Input voltage: DC 6~28V; Heating wattage: Max 50W; "
+                                                "Type-C output: Max 20W; Shop SKU TK43100", {}))
+        self.assertTrue(rules.spec_dump_problem("TechSpec: Input Signal: PWM, Operating Voltage: 4.8V-7.4V, "
+                                                "Operating Current: 20mA @ 6V", {}))
+
+    def test_a_repeated_field_is_flagged(self):
+        self.assertTrue(rules.spec_dump_problem("Discontinued. Weight: 39.9 g.", {"weight_g": 39.9}))
+        self.assertTrue(rules.spec_dump_problem("Size: 41x31.8x21 mm", {"dimensions_mm": [41, 21, 31.8]}))
+
+    def test_prose_and_other_figures_are_not(self):
+        self.assertIsNone(rules.spec_dump_problem("Weight 70 g with wires.", {"weight_g": 70}))
+        self.assertIsNone(rules.spec_dump_problem("Weight: 40 g.", {"weight_g": 39.9}))
+        self.assertIsNone(rules.spec_dump_problem("Thrust A8 ECO sensorless 1:8 brushless ESC, waterproof: BEC 6 V; "
+                                                  "no longer on absima.shop (2026-10-12): discontinued", {}))
+        self.assertIsNone(rules.spec_dump_problem("Discontinued (no longer in the shop; manuals: still up; a: b)", {}))
+
+
 class PlaceholderTitle(unittest.TestCase):
     """doc-placeholder-title: a title of item numbers only, or one that repeats a token."""
 

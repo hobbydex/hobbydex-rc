@@ -35,3 +35,25 @@ terms = [
   { term = "Torque and speed per voltage", text = "Both rise with the supply voltage, because the motor gets more power. Makers state them at each voltage, so compare servos at the same voltage and check the voltage you will run." },
   { term = "Programmable", text = "A programmable servo keeps settings such as direction, end points or speed in its own memory, changed with a programming box or a setup menu. The maker's manual lists what can be set." },
 ]
+# The spec of a part of the category (docs/schema.md "Spec fields"): the fields it is read for, each with its type and
+# unit. Fields without `cite` are stated by the maker's own page the part links; tools/validate.py checks the type of
+# an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
+# maker's spec text, which then leaves the notes.
+spec_fields = [
+  { field = "torque_kgcm", label = "Torque", type = "number", unit = "kg·cm" },
+  { field = "speed_s", label = "Speed", type = "number", unit = "s/60°" },
+  { field = "voltage", label = "at", type = "number", unit = "V" },
+  { field = "voltage_range", label = "Voltage range", type = "string" },
+  { field = "motor", label = "Motor", type = "enum", values = ["cored", "coreless", "brushless"] },
+  { field = "gear_material", label = "Gears", type = "string" },
+  { field = "material", label = "Case", type = "string" },
+  { field = "bearings", label = "Bearings", type = "int" },
+  { field = "bearing_kind", label = "Bearing kind", type = "enum", values = ["ball", "bushing"] },
+  { field = "connector", label = "Plug", type = "string" },
+  { field = "frequency_hz", label = "Frequency", type = "number", unit = "Hz" },
+  { field = "dead_band_us", label = "Dead band", type = "number", unit = "µs" },
+  { field = "rotation_deg", label = "Throw", type = "number", unit = "°" },
+  { field = "waterproof", label = "Waterproof", type = "bool" },
+  { field = "weight_g", label = "Weight", type = "number", unit = "g" },
+  { field = "dimensions_mm", label = "Size", type = "dims", unit = "mm" },
+]
