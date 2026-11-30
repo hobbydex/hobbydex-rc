@@ -12,3 +12,25 @@ key_fields = [
   { field = "sensored", label = "Sensor port", from = "part", format = "yesno" },
   { field = "weight_g", label = "Weight", from = "part", unit = "g", compare_only = true },
 ]
+# The spec of a part of the category (docs/schema.md "Spec fields"): the fields it is read for, each with its type and
+# unit. Fields without `cite` are stated by the maker's own page the part links; tools/validate.py checks the type of
+# an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
+# maker's spec text, which then leaves the notes.
+spec_fields = [
+  { field = "motor_type", label = "Type", type = "enum", values = ["brushed", "brushless", "both"], labels = { both = "brushed and brushless" } },
+  { field = "current_a", label = "Continuous current", type = "number", unit = "A" },
+  { field = "peak_current_a", label = "Peak current", type = "number", unit = "A" },
+  { field = "lipo_cells", label = "LiPo", type = "range", unit = "S" },
+  { field = "nimh_cells", label = "NiMH", type = "range", unit = "cells" },
+  { field = "bec_v", label = "BEC", type = "numbers", unit = "V" },
+  { field = "bec_a", label = "BEC current", type = "number", unit = "A" },
+  { field = "sensored", label = "Sensor port", type = "bool" },
+  { field = "waterproof", label = "Waterproof", type = "bool" },
+  { field = "resistance_mohm", label = "Resistance", type = "number", unit = "mΩ" },
+  { field = "motor_limit_t", label = "Motor limit", type = "number", unit = "T" },
+  { field = "programming", label = "Programming", type = "enums", values = ["card", "box", "app", "bluetooth", "wifi", "buttons"], labels = { card = "program card", box = "program box", app = "phone app", bluetooth = "Bluetooth", wifi = "Wi-Fi" } },
+  { field = "connector", label = "Battery plug", type = "string" },
+  { field = "motor_connector", label = "Motor plug", type = "string" },
+  { field = "weight_g", label = "Weight", type = "number", unit = "g" },
+  { field = "dimensions_mm", label = "Size", type = "dims", unit = "mm" },
+]

@@ -1,0 +1,20 @@
+id = "part/ds-servo/BLS4355"
+brand = "brand/ds-servo"
+number = "BLS4355"
+name = "BLS4355 Brushless"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 61
+voltage = 8.4
+motor = "brushless"
+performance = [
+  { voltage = 8.4, torque_kgcm = 61, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-bls4355-ds030", kind = "dealer" },
+]
+
+[unstated]
+speed = "doc/ds-servo/robitronic-shop"
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

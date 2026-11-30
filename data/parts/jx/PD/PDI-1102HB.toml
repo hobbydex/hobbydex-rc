@@ -18,12 +18,12 @@ equivalent_to = [
 ]
 dead_band_us = 2
 frequency_hz = 300
-notes = "JX files it under Mini servo; Stall torque 0.19 kg.cm at 4.8 V, 0.24 kg.cm at 6 V; speed 0.11 s/60deg at 4.8 V, 0.09 s/60deg at 6 V; lead 100 mm."
+notes = "JX files it under Mini servo; lead 100 mm."
 material = "plastic"
 links = [
   { site = "JX Servo", url = "http://www.jx-servo.com/en/Product/micro/MD/2025-07-31/626.html" },
 ]
 performance = [
-  { voltage = 4.8, speed_s = 0.11, source = "doc/jx/product-pages-jx-servo-com" },
-  { voltage = 6, speed_s = 0.09, source = "doc/jx/product-pages-jx-servo-com" },
+  { voltage = 4.8, torque_kgcm = 0.19, speed_s = 0.11, source = "doc/jx/product-pages-jx-servo-com" },
+  { voltage = 6, torque_kgcm = 0.24, speed_s = 0.09, source = "doc/jx/product-pages-jx-servo-com" },
 ]

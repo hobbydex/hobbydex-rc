@@ -1,0 +1,20 @@
+id = "part/ds-servo/AS3103-180"
+brand = "brand/ds-servo"
+number = "AS3103-180"
+name = "AS3103-180"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 5.5
+speed_s = 0.22
+voltage = 6
+rotation_deg = 180
+performance = [
+  { voltage = 6, torque_kgcm = 5.5, speed_s = 0.22, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-as3103-180-ds002", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"
