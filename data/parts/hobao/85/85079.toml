@@ -7,5 +7,8 @@ notes = "Name from the Hobao manual's parts list"
 category = "screw"
 documents = ["doc/hobao/cml-hb-vste-c150gn-instruction-manual", "doc/hobao/cml-hb-vste-instruction-manual", "doc/hobao/cml-hobao-hyper-vs2-manual-instruction-manual"]
 
+fits = [
+  { kit = "kit/hobao/hyper-vs2", type = "direct", source = "doc/hobao/store" },
+]
 [sources]
 name = "https://www.cmldistribution.co.uk/manuals?brand=HoBao"
