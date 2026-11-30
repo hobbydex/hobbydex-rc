@@ -35,6 +35,17 @@ def test_includes_item_unique(ratchet):
         HAVING count(*) > 1""")
 
 
+def test_contains_kit_and_listed(ratchet):
+    """No part both in the box (role kit) and "also listed" (role listed) for one release: the in-box row says it all,
+    so a writer that learns a part is in the box writes the kit row in place of the listed one (Rlaarlo's standard
+    parts, hobbydex-tools tools/import_rlaarlo.py)."""
+    ratchet("contains-kit-and-listed", """SELECT k.owner AS record, 'contains ' || json_extract(k.row, '$.part') || ' in the box and also listed' AS problem
+        FROM list_rows k JOIN list_rows l ON l.owner = k.owner AND l.field = 'contains'
+          AND json_extract(l.row, '$.part') = json_extract(k.row, '$.part') AND json_extract(l.row, '$.role') = 'listed'
+        WHERE k.field = 'contains' AND json_extract(k.row, '$.role') = 'kit'
+        GROUP BY k.owner, json_extract(k.row, '$.part')""")
+
+
 def test_contains_row_unique(ratchet):
     """No part twice in a release's contains with the same role, source and step: one row per part and source, its
     qty summed over the steps (docs/schema.md "release")."""
