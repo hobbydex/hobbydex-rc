@@ -1,0 +1,22 @@
+id = "release/team-associated/6062"
+kit = "kit/team-associated/rc10"
+brand = "brand/team-associated"
+number = "6062"
+name = "RC10 Factory Team USA Edition Kit"
+kind = "kit"
+status = "released"
+announced = "2026-11-24"
+announced_source = "https://www.associatedelectrics.com/news/latest_products/3104-new-rc10-factory-team-usa-edition-kit/"
+gtin = "784695060623"
+dimensions = { length_mm = 380, width_mm = 226.8, wheelbase_mm = 266.7, source = "https://60years.associatedelectrics.com/rc10-factory-team-usa-edition-kit/" }
+links = [
+  { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc10-factory-team-usa-edition-kit/" },
+]
+documents = ["doc/team-associated/6062-page", "doc/team-associated/6062-rc10-usa-ft-race-kit-manual-10-12-2026", "doc/team-associated/news-2026-11-24-new-rc10-factory-team-usa-edition-kit", "doc/team-associated/youtube-CS-IRoGyhZs"]
+needs = [
+  { item = "motor", source = "doc/team-associated/6062-page" },
+  { item = "esc", source = "doc/team-associated/6062-page" },
+  { item = "battery", source = "doc/team-associated/6062-page" },
+  { item = "servo", source = "doc/team-associated/6062-page" },
+  { item = "radio", source = "doc/team-associated/6062-page", note = "Radio and Receiver" },
+]

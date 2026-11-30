@@ -6,6 +6,10 @@ seen_by = "2025-11-10"
 seen_by_source = "https://web.archive.org/web/20251110194752/http://hobbydetails.com/?p=190&a=view&r=1853"
 pack_qty = 2
 scale = "1/18"
+applies_to = "MOJAVE"
+fits = [
+  { kit = "kit/arrma/mojave-grom", type = "replaces", source = "doc/hobby-details/store" },
+]
 links = [
   { site = "Hobby Details", url = "https://hobbydetailsstore.com/products/metal-rear-drive-shaft-cvd-for-arrma-1-18-mojave-upgrade-parts-2pcs" },
   { site = "Hobby Details", url = "http://hobbydetails.com/?p=190&a=view&r=1853" },
@@ -13,6 +17,3 @@ links = [
 ]
 pack_qty_basis = "name"
 category = "drivetrain"
-fits = [
-  { kit = "kit/arrma/mojave", type = "replaces", source = "doc/hobby-details/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
-]

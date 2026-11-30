@@ -43,8 +43,30 @@ class SpecFields(unittest.TestCase):
         es = validate.spec_field_problems("p.toml", {"radio_unit": "receiver", "latency_ms": [3], "sources": {"latency_ms": SRC}}, FIELDS, IDS)
         self.assertTrue(any("only on parts with radio_unit" in e for e in es))
 
+    def test_a_field_without_cite_is_checked_when_it_has_bounds(self):
+        with open(os.path.join(HERE, "..", "data", "categories", "charger.toml"), "rb") as fh:
+            charger = tomllib.load(fh)
+        self.assertEqual(validate.spec_field_def_problems("charger.toml", charger), [])
+        check = lambda **f: validate.spec_field_problems("p.toml", {"category": "charger", **f}, charger["spec_fields"], IDS)
+        self.assertEqual(check(discharge_current_a=1.5, weight_g=410), [])   # no page in sources: the part's own page states it
+        self.assertTrue(check(discharge_current_a=1500))
+        self.assertTrue(check(balance_current_ma="800mA"))
+
     def test_a_bad_definition(self):
         self.assertTrue(validate.spec_field_def_problems("c.toml", {"spec_fields": [{"field": "x", "label": "X", "type": "enum"}]}))
+
+    def test_labels_name_listed_values(self):
+        entry = lambda labels: {"spec_fields": [{"field": "x", "label": "X", "type": "enum", "values": ["lipo"], "labels": labels}]}
+        self.assertEqual(validate.spec_field_def_problems("c.toml", entry({"lipo": "LiPo"})), [])
+        self.assertTrue(validate.spec_field_def_problems("c.toml", entry({"nimh": "NiMH"})))
+        self.assertTrue(validate.spec_field_def_problems("c.toml", entry({"lipo": ""})))
+
+    def test_at_names_another_field(self):
+        defs = lambda at: {"spec_fields": [{"field": "torque_kgcm", "label": "Torque", "type": "number", "at": at},
+                                           {"field": "voltage", "label": "Voltage", "type": "number"}]}
+        self.assertEqual(validate.spec_field_def_problems("c.toml", defs("voltage")), [])
+        self.assertTrue(validate.spec_field_def_problems("c.toml", defs("volts")))
+        self.assertTrue(validate.spec_field_def_problems("c.toml", defs("torque_kgcm")))
 
 
 if __name__ == "__main__":

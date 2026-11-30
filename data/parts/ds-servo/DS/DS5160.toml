@@ -1,0 +1,19 @@
+id = "part/ds-servo/DS5160"
+brand = "brand/ds-servo"
+number = "DS5160"
+name = "DS5160 Digital"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 70
+speed_s = 0.13
+voltage = 8.4
+performance = [
+  { voltage = 8.4, torque_kgcm = 70, speed_s = 0.13, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-ds5160-ds023", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

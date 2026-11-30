@@ -4,9 +4,13 @@ number = "DTEL01068"
 name = "1.9 Rainbow Colored Beadlock Wheel Rim Aluminum Wheel for SCX10 TRX4 90046 1/10 cars"
 name_source = "dealer"
 links = [
-  { site = "AsiaTees", url = "https://www.asiatees.com/display?Miscellaneous-All-Parts-Hop-Ups-Upgrades&brand=Miscellaneous&model=All&id=242765&pid=1", kind = "dealer" },
+  { site = "Hobby Details", url = "http://hobbydetails.com/?p=197&a=view&r=1595" },
 ]
 category = "wheel"
 material = "aluminium"
 scale = "1/10"
 beadlock = true
+fits = [
+  { kit = "kit/axial/scx10", type = "replaces", source = "doc/hobby-details/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/traxxas/trx-4", type = "replaces", source = "doc/hobby-details/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+]

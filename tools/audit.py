@@ -11,9 +11,11 @@ fix. The full list of one check: --list NAME. JSON for scripts: --json FILE.
     python3 -I tools/audit.py --json work/audit.json
     python3 -I tools/audit.py --tools ../hobbydex-tools --site ../hobbydex
 
-Exit code 0 always: this is a to-do list. Runs in well under five minutes.
+Exit code 0 when every check ran: this is a to-do list. Exit 1 when a check could not run because something failed (a
+hobbydex-tools module that is there but does not load, a tool that crashed): its entry has no count and an "error", and
+stderr names it. A check whose input is absent (no --tools checkout) is skipped, not failed. Runs in well under five minutes.
 """
-import argparse, collections, csv, importlib.util, json, os, re, subprocess, sys, tempfile, tomllib, urllib.parse
+import argparse, collections, csv, importlib.util, json, os, re, subprocess, sys, tomllib, urllib.parse
 
 SITE = "https://hobbydex.com"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -379,7 +381,7 @@ def load_linker_drift(tools):
 
 
 CHILD_TIMEOUT = 3600   # seconds a tool the audit runs may take; past it the check says "child timed out" and the audit goes on.
-# A cold run of link_maker_pages.py takes about 21 minutes; a kill also loses what it parsed, so the limit leaves room.
+# A cold maker link dry run (hobbydex-linkmaker) took about 21 minutes in Python; the limit leaves room.
 
 
 def run_child(args, timeout=CHILD_TIMEOUT, **kw):
@@ -429,79 +431,61 @@ def check_spans(tools, environ=None):
     return record
 
 
+def load_tool_module(tools, name, errors):
+    """hobbydex-tools tools/<name>.py as a module, with tools/ on the import path while it loads. None when the file is
+    absent (a checkout without it: the checks that need it say so). A file that is there and fails to load is an error:
+    errors[name] gets "<type>: <message>", and the audit reports the checks that need it as failed and exits 1, never a
+    count from a fallback rule."""
+    tdir = os.path.join(tools, "tools")
+    path = os.path.join(tdir, name + ".py")
+    if not os.path.exists(path):
+        return None
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.path.insert(0, tdir)
+    try:
+        spec.loader.exec_module(mod)
+        return mod
+    except Exception as e:
+        errors[name] = f"{type(e).__name__}: {e}"
+        print(f"error: hobbydex-tools tools/{name}.py failed to load ({errors[name]}); the checks that need it fail",
+              file=sys.stderr)
+        return None
+    finally:
+        sys.path.remove(tdir)
+
+
+def load_failed(tools, *names):
+    """The fix line of a check that cannot run because a module it needs failed to load (load_tool_module), or None."""
+    bad = [f"tools/{n}.py ({tools['load_errors'][n]})" for n in names if n in tools.get("load_errors", {})]
+    return f"not run: hobbydex-tools {', '.join(bad)} failed to load" if bad else None
+
+
+def failed_result(why):
+    """A check that could not run: no count, and an error the run reports (exit 1)."""
+    return {"fix": why, "count": None, "examples": [], "all": [], "error": why}
+
+
 def load_tools(tools):
-    """The modules and cache files of hobbydex-tools the Python checks read (None when absent)."""
-    out = {"cache": None, "near": None, "english_table": None}
+    """The modules and cache files of hobbydex-tools the Python checks read (None when absent). load_errors names each
+    module that is there but failed to load, with its error."""
+    out = {"cache": None, "near": None, "english_table": None, "load_errors": {}}
+    errors = out["load_errors"]
     english = os.path.join(tools, "tools", "data", "english_variants.toml")
     if os.path.isfile(english):
         out["english_table"] = english
-    out["doc_links"] = None   # the holds and pairs of tools/sync_doc_links.py: one definition for both
-    dlp = os.path.join(tools, "tools", "sync_doc_links.py")
-    if os.path.exists(dlp):
-        spec = importlib.util.spec_from_file_location("sync_doc_links", dlp)
-        mod = importlib.util.module_from_spec(spec)
-        try:
-            spec.loader.exec_module(mod)
-            out["doc_links"] = mod
-        except Exception as e:
-            print(f"note: sync_doc_links not loaded ({e})", file=sys.stderr)
-    out["manual_mod"] = None
-    out["manual_kind"] = None   # the kind a manual's file name states (tools/link_manual_numbers.py): None for safety sheets, press releases, gear tables
-    lmn = os.path.join(tools, "tools", "link_manual_numbers.py")
-    if os.path.exists(lmn):
-        spec = importlib.util.spec_from_file_location("link_manual_numbers", lmn)
-        mod = importlib.util.module_from_spec(spec)
-        sys.path.insert(0, os.path.join(tools, "tools"))
-        try:
-            spec.loader.exec_module(mod)
-            out["manual_kind"] = mod.kind_from_name
-            out["manual_mod"] = mod   # file_url: a cached copy's address by its name (the linker's rule)
-        except Exception as e:  # the manual check counts every file without it
-            print(f"note: link_manual_numbers not loaded ({e})", file=sys.stderr)
-        finally:
-            sys.path.remove(os.path.join(tools, "tools"))
-    tdir = os.path.join(tools, "tools")
-    os.environ.setdefault("HOBBYDEX_RC", RC)   # the tools' paths.py (translate_de imports it) reads the data checkout
+    os.environ.setdefault("HOBBYDEX_RC", RC)   # the tools' paths.py (manual_link_rules, translate_de import it) reads the data checkout
+    out["doc_links"] = load_tool_module(tools, "sync_doc_links", errors)   # the holds and pairs: one definition for both
+    # the kind a manual's file name states (tools/manual_link_rules.py): None for safety sheets, press releases, gear
+    # tables; file_url: a cached copy's address by its name (the linker's rule)
+    out["manual_mod"] = load_tool_module(tools, "manual_link_rules", errors)
+    out["manual_kind"] = out["manual_mod"].kind_from_name if out["manual_mod"] else None
     for mname in ("name_shop", "translate_de"):   # the shop-text cleaner and the German glossary the importers use
-        mp = os.path.join(tdir, mname + ".py")
-        if os.path.exists(mp):
-            spec = importlib.util.spec_from_file_location(mname, mp)
-            mod = importlib.util.module_from_spec(spec)
-            sys.path.insert(0, tdir)
-            try:
-                spec.loader.exec_module(mod)
-                out[mname] = mod
-            except Exception as e:  # the checks are skipped without them
-                print(f"note: {mname} not loaded ({e})", file=sys.stderr)
-            finally:
-                sys.path.remove(tdir)
-    ocr = os.path.join(tools, "tools", "ocr_numbers.py")
-    if os.path.exists(ocr):
-        spec = importlib.util.spec_from_file_location("ocr_numbers", ocr)
-        mod = importlib.util.module_from_spec(spec)
-        sys.path.insert(0, os.path.dirname(ocr))   # ocr_numbers imports paths.py from the tools
-        try:
-            spec.loader.exec_module(mod)
-            out["near"] = mod.near
-        except Exception as e:  # the local rule (near_local) is used instead
-            print(f"note: ocr_numbers not loaded ({e})", file=sys.stderr)
-        finally:
-            sys.path.remove(os.path.dirname(ocr))
-    out["maker_page_docs"] = None   # the PDFs a maker's product page lists, held against the data (tools/maker_page_docs.py)
-    mpd = os.path.join(tools, "tools", "maker_page_docs.py")
-    if os.path.exists(mpd):
-        spec = importlib.util.spec_from_file_location("maker_page_docs", mpd)
-        mod = importlib.util.module_from_spec(spec)
-        sys.path.insert(0, os.path.join(tools, "tools"))
-        os.environ.setdefault("HOBBYDEX_RC", RC)
-        try:
-            spec.loader.exec_module(mod)
-            out["maker_page_docs"] = mod
-        except Exception as e:  # the check then reports itself as not run, with this error
-            out["maker_page_docs_error"] = f"{type(e).__name__}: {e}"
-            print(f"note: maker_page_docs not loaded ({e})", file=sys.stderr)
-        finally:
-            sys.path.remove(os.path.join(tools, "tools"))
+        out[mname] = load_tool_module(tools, mname, errors)
+    ocr = load_tool_module(tools, "ocr_numbers", errors)   # absent: the local rule (near_local) is used instead
+    out["near"] = ocr.near if ocr else None
+    # the PDFs a maker's product page lists, held against the data (tools/maker_page_docs.py)
+    out["maker_page_docs"] = load_tool_module(tools, "maker_page_docs", errors)
     out["text_layer"] = os.path.join(tools, "cache", "notes", "tamiya", "text-layer-numbers.tsv")
     out["gtin_holes"] = load_gtin_holes(tools)
     out["linker_drift"] = load_linker_drift(tools)
@@ -509,20 +493,8 @@ def load_tools(tools):
     if os.path.isdir(os.path.join(cache, "manuals")):
         out["cache"] = cache
     # the PDF an archive document's listing page links (RC Documents, Valkyrie: tools/archive_pdf.py resolve)
-    out["archive_resolve"] = None
-    ap = os.path.join(tools, "tools", "archive_pdf.py")
-    if os.path.exists(ap):
-        spec = importlib.util.spec_from_file_location("archive_pdf", ap)
-        mod = importlib.util.module_from_spec(spec)
-        sys.path.insert(0, os.path.join(tools, "tools"))
-        os.environ.setdefault("HOBBYDEX_RC", RC)   # the tools' paths.py reads the data checkout from it
-        try:
-            spec.loader.exec_module(mod)
-            out["archive_resolve"] = mod.resolve
-        except Exception as e:  # the archive documents then count no file
-            print(f"note: archive_pdf not loaded ({e})", file=sys.stderr)
-        finally:
-            sys.path.remove(os.path.join(tools, "tools"))
+    ap = load_tool_module(tools, "archive_pdf", errors)
+    out["archive_resolve"] = ap.resolve if ap else None
     return out
 
 
@@ -568,6 +540,37 @@ def printed_pair(a, b, printed):
     return str(a["number"]) in printed and str(b["number"]) in printed
 
 
+def maker_page_checks(tools_root, examples):
+    """maker-page-unlinked and maker-link-page-gone from the maker link writer's dry run (hobbydex-tools
+    cache/bin/hobbydex-linkmaker --dry-run --json, the services' build; the daily derive step links or prunes them).
+    A missing binary, a failed run or a timeout gives both checks no count and says why; a failed run or a timeout is an
+    error of the run (failed_result)."""
+    lmp = os.path.join(tools_root, "cache", "bin", "hobbydex-linkmaker")
+    def none(why, failed=False):   # failed: the run broke (an error the audit reports), not an absent input
+        return {name: failed_result(why) if failed else {"fix": why, "count": None, "examples": [], "all": []}
+                for name in ("maker-page-unlinked", "maker-link-page-gone")}
+    if not os.path.exists(lmp):
+        return none("hobbydex-tools cache/bin/hobbydex-linkmaker not found (--tools: the services' build of the maker link writer)")
+    run = run_child([lmp, "--dry-run", "--json", "--rc", RC, "--tools", tools_root], cwd=tools_root)
+    if run is None:   # the child timed out: no counts, and the check says so
+        return none("child timed out (hobbydex-linkmaker --dry-run)", failed=True)
+    if run.returncode != 0:   # a failed dry run is no count of 0
+        return none(f"hobbydex-linkmaker --dry-run failed (exit {run.returncode}): {run.stderr.strip()[-300:]}", failed=True)
+    report = json.loads(run.stdout)
+    unlinked = {b: c["linked"] for b, c in report["brands"].items() if c["linked"]}
+    pruned = dict(report["gone"])
+    flagged = [{"id": r[1], "url": r[4]} for r in report["sample"]]   # brand, number, name, title, url, file
+    return {
+        "maker-page-unlinked": {
+            "fix": "run hobbydex-linkmaker --apply (the daily derive step does it); a cached 200 page that names the part gives it the link",
+            "count": sum(unlinked.values()), "examples": flagged[:examples],
+            "all": sorted({r["id"] for r in flagged}), "per_brand": sorted(unlinked.items(), key=lambda x: -x[1])},
+        "maker-link-page-gone": {
+            "fix": "the crawl has the page as 404 on a recheck; the daily derive step marks the link gone (hobbydex-linkmaker) and an archive link follows once a capture is cached",
+            "count": sum(pruned.values()), "examples": [], "all": [], "per_brand": sorted(pruned.items(), key=lambda x: -x[1])},
+    }
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--tools", default=os.path.join(RC, "..", "hobbydex-tools"))
@@ -610,7 +613,13 @@ def main():
             spans(name, results[name]["count"])
 
     # 6. downloaded manuals (hobbydex-tools cache/manuals) not linked to a release
-    if tools["cache"]:
+    manual_failed = load_failed(tools, "manual_link_rules", "archive_pdf")   # their rules decide which files are gaps
+    if tools["cache"] and manual_failed:
+        results["manual-unlinked"] = failed_result(manual_failed)
+    elif tools["cache"] and not tools["manual_mod"]:   # without the rules every file would count: no count instead
+        results["manual-unlinked"] = {"fix": "hobbydex-tools tools/manual_link_rules.py not found (--tools)", "count": None,
+                                      "examples": [], "all": []}
+    elif tools["cache"]:
         # cache/manuals/** and cache/notes/<brand>/pdf/**; paths are relative to cache/
         pdf_dirs = [os.path.join(tools["cache"], "manuals")]
         notes = os.path.join(tools["cache"], "notes")
@@ -636,7 +645,7 @@ def main():
                 url_of.setdefault(os.path.relpath(path, tools["cache"]) if path.startswith(tools["cache"]) else path, url)
             con.close()
         # a copy cached under another item's number has no crawl row of its own: its address is the row of its name
-        # (tools/link_manual_numbers.py file_url), so a document linked through one copy links every copy
+        # (tools/manual_link_rules.py file_url), so a document linked through one copy links every copy
         lmn = tools["manual_mod"]
         urls_by_name = lmn.queue_urls_by_name(tools["cache"]) if lmn and hasattr(lmn, "file_url") else {}
         # a record's file name and its URL's file name match a cached copy whatever the case: the maker's own copy of a
@@ -729,36 +738,7 @@ def main():
         results["manual-unlinked"] = {"fix": "hobbydex-tools cache not found (--tools)", "count": None, "examples": [], "all": []}
 
     # 10. parts with a cached maker product page but no maker link, and maker links to pages the crawl has as 404
-    # (hobbydex-tools tools/link_maker_pages.py --dry-run reports both per brand; the daily derive step links or prunes them)
-    lmp = os.path.join(os.path.abspath(args.tools), "tools", "link_maker_pages.py")
-    if os.path.exists(lmp):
-        with tempfile.NamedTemporaryFile("r", suffix=".tsv") as sample:
-            env = dict(os.environ, HOBBYDEX_RC=RC, SAMPLE_OUT=sample.name)
-            run = run_child([sys.executable, "-I", lmp, "--dry-run"], cwd=os.path.abspath(args.tools), env=env)
-            if run is None:   # the child timed out: no counts, and the check says so
-                timed_out = "child timed out (tools/link_maker_pages.py --dry-run)"
-                results["maker-page-unlinked"] = {"fix": timed_out, "count": None, "examples": [], "all": []}
-                results["maker-link-page-gone"] = {"fix": timed_out, "count": None, "examples": [], "all": []}
-            else:
-                unlinked, pruned, rows = {}, {}, []
-                for line in run.stdout.splitlines():
-                    m = re.match(r"(\S+): parts \d+, linked (\d+)", line)
-                    if m and int(m[2]):
-                        unlinked[m[1]] = int(m[2])
-                    m = re.match(r"(\S+): links (?:removed \(page gone\)|marked gone) (\d+)", line)
-                    if m:
-                        pruned[m[1]] = int(m[2])
-                rows = [r.rstrip("\n").split("\t") for r in sample]
-                flagged = [{"id": r[1], "url": r[4]} for r in rows]
-                results["maker-page-unlinked"] = {
-                    "fix": "run hobbydex-linkmaker --apply (the daily derive step does it); a cached 200 page that names the part gives it the link",
-                    "count": sum(unlinked.values()), "examples": flagged[:args.examples],
-                    "all": sorted({r["id"] for r in flagged}), "per_brand": sorted(unlinked.items(), key=lambda x: -x[1])}
-                results["maker-link-page-gone"] = {
-                    "fix": "the crawl has the page as 404 on a recheck; the daily derive step marks the link gone (hobbydex-linkmaker) and an archive link follows once a capture is cached",
-                    "count": sum(pruned.values()), "examples": [], "all": [], "per_brand": sorted(pruned.items(), key=lambda x: -x[1])}
-    else:
-        results["maker-page-unlinked"] = {"fix": "hobbydex-tools link_maker_pages.py not found (--tools)", "count": None, "examples": [], "all": []}
+    results.update(maker_page_checks(os.path.abspath(args.tools), args.examples))
 
     # 9b. barcodes the cache states for a record that has no gtin (tools/gtin_sweep.py in hobbydex-tools finds them)
     if tools["gtin_holes"] is not None:
@@ -784,19 +764,20 @@ def main():
     MPD_FIX = ("run the brand's importer (sources.py run associated-electrics-com in hobbydex-tools, into an rc worktree): it makes the "
                "document from the page and links it; a PDF not queued or not landed waits for tools/fetch_associated.py (the crawl job "
                "associated); what the importer still leaves out is a class to fix in it (tools/maker_page_docs.py lists every PDF by class)")
-    if tools.get("maker_page_docs") and tools["cache"]:
+    if load_failed(tools, "maker_page_docs"):
+        results["maker-page-doc-unlinked"] = failed_result(load_failed(tools, "maker_page_docs"))
+    elif tools.get("maker_page_docs") and tools["cache"]:
         try:
             holes = tools["maker_page_docs"].holes(RC, tools["cache"])
         except Exception as e:  # reported as not run, never as zero
             print(f"maker-page-doc-unlinked: not run ({type(e).__name__}: {e})", file=sys.stderr)
-            results["maker-page-doc-unlinked"] = {"fix": f"tools/maker_page_docs.py failed: {type(e).__name__}: {e}", "count": None, "examples": [], "all": []}
+            results["maker-page-doc-unlinked"] = failed_result(f"tools/maker_page_docs.py failed: {type(e).__name__}: {e}")
         else:
             check("maker-page-doc-unlinked", MPD_FIX, [h[0] for h in holes], count=len(holes),
                   per_class=sorted(collections.Counter(h[3] for h in holes).items()))
             results["maker-page-doc-unlinked"]["examples"] = [{"id": h[0], "url": h[1], "pdf": h[2], "class": h[3]} for h in holes[:args.examples]]
     else:
-        results["maker-page-doc-unlinked"] = {"fix": "hobbydex-tools tools/maker_page_docs.py or its cache not found (--tools)"
-                                              + (f": {tools['maker_page_docs_error']}" if tools.get("maker_page_docs_error") else ""),
+        results["maker-page-doc-unlinked"] = {"fix": "hobbydex-tools tools/maker_page_docs.py or its cache not found (--tools)",
                                               "count": None, "examples": [], "all": []}
 
     # multi-item-whole-part, name-count-no-pack-qty, name-callout-or-count, colour-word-no-color, hw-no-material,
@@ -816,6 +797,8 @@ def main():
         one_sided = sorted({p[1] for p in dl.pairs(rel_by_id, docs) if p[2] not in held})
     check("doc-not-back-linked", "run tools/sync_doc_links.py --write in hobbydex-tools (adds the missing side; catalogues, shared shop pages and dealer listings it holds are not gaps)",
           one_sided)
+    if load_failed(tools, "sync_doc_links"):   # its holds decide which pairs are gaps: no count without them
+        results["doc-not-back-linked"] = failed_result(load_failed(tools, "sync_doc_links"))
 
     # 24. maker links that have an English address the record does not use
     foreign = []
@@ -863,6 +846,9 @@ def main():
     shop = [p for p in parts if ns is not None and ns.has_shop_text(p.get("name", "") or "")]
     check("name-shop-text", "strip the shop's price, stock or button text from the name (tools/name_shop.py clean; the maker's name is what is left)",
           shop, per_brand=per_brand(shop))
+    if ns is None:   # no cleaner: no count, never 0
+        results["name-shop-text"] = (failed_result(load_failed(tools, "name_shop")) if load_failed(tools, "name_shop") else
+                                     {"fix": "hobbydex-tools tools/name_shop.py not found (--tools)", "count": None, "examples": [], "all": []})
 
     # names with German words left (German makers' manuals and listings, German dealers; tools/translate_de.py and its
     # glossary give them English on write): a word missing from the glossary, or a name no importer rewrote since
@@ -874,6 +860,9 @@ def main():
           [x for x, _ in german_de], per_brand=per_brand([x for x, _ in german_de]))
     results["name-german"]["examples"] = [{"id": f"{x['id']} ({x.get('name')!r}: {', '.join(w)})", "url": url_for(x)}
                                           for x, w in german_de[:args.examples]]
+    if gw is None:   # no glossary: no count, never 0
+        results["name-german"] = (failed_result(load_failed(tools, "translate_de")) if load_failed(tools, "translate_de") else
+                                  {"fix": "hobbydex-tools tools/translate_de.py (german_words) not found (--tools)", "count": None, "examples": [], "all": []})
 
     near = tools["near"] or near_local
     by_name = collections.defaultdict(list)   # (brand, name) of OCR-named parts -> parts
@@ -901,6 +890,8 @@ def main():
     check("ocr-number-twins", "settle the number: the scan's digit may be misread (5/6, 3/8, 0/8, 1/7); check the maker's page and fold the wrong one into the right one",
           [x["id"] for pair in twins for x in pair], count=len(twins), per_brand=per_brand([a for a, _ in twins]))
     results["ocr-number-twins"]["examples"] = [{"id": f"{a['id']} ~ {b['id']}", "url": url_for(a)} for a, b in twins[:args.examples]]
+    if load_failed(tools, "ocr_numbers"):   # the tools' rule failed to load: no count from the local one
+        results["ocr-number-twins"] = failed_result(load_failed(tools, "ocr_numbers"))
 
     # Horizon-owned brands: parts with no maker link (the Horizon page linker of hobbydex-tools links the item's page; a part Horizon does not list stays unlinked)
     hz = [p for p in parts if p.get("brand") in horizon and not any(l.get("kind") not in ("dealer", "fan-site") for l in p.get("links", []))]
@@ -928,13 +919,14 @@ def main():
           sorted(open_leads))
     ranked = sorted((n for n in results if results[n]["count"] and not results[n].get("info")), key=lambda n: -results[n]["count"])
     info = [n for n in results if results[n]["count"] and results[n].get("info")]
-    skipped = [n for n in results if results[n]["count"] is None]
+    failed = [n for n in results if results[n].get("error")]
+    skipped = [n for n in results if results[n]["count"] is None and n not in failed]
     if args.list:
         res = results.get(args.list, {})
         kit_of = res.get("kit_of", {})
         for i in res.get("all", []):
             print(f"{i}\t{kit_of[i]}" if kit_of else i)
-        return
+        return report_failures(results, failed)
     print(f"{'check':34} {'count':>7}  examples (hobbydex.com)  ->  fix")
     for n in ranked:
         r = results[n]
@@ -965,12 +957,24 @@ def main():
         print(f"{n:34} {'ok':>7}  {results[n]['detail']}")
     for n in skipped:
         print(f"{n:34} {'skipped':>7}  {results[n]['fix']}")
+    for n in failed:
+        print(f"{n:34} {'FAILED':>7}  {results[n]['error']}")
     if args.json:
         out = {n: {k: v for k, v in r.items() if k != "all"} | {"all": r.get("all", [])} for n, r in results.items()}
         with open(args.json, "w", encoding="utf-8") as f:
             json.dump(out, f, indent=1, default=str)
+    return report_failures(results, failed)
+
+
+def report_failures(results, failed):
+    """Exit status of the run: 1, with one stderr line per check, when a check failed (its "error"); else 0."""
+    for n in failed:
+        print(f"error: check {n} failed: {results[n]['error']}", file=sys.stderr)
+    if failed:
+        print(f"error: {len(failed)} checks failed and have no count: {', '.join(failed)}", file=sys.stderr)
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
     os.nice(19)   # a run from a terminal yields the CPU to the owner's other work
-    main()
+    sys.exit(main())

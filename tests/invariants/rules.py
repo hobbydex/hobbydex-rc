@@ -622,6 +622,81 @@ def item_scales_contradict(text, kit_scale):
     return bool(kit_scale) and bool(per) and all(per) and kit_scale not in set().union(*per)
 
 
+def scale_divisor(scale):
+    """The divisor of a "1/N" scale (1/14.5 is 14.5), or None."""
+    m = re.fullmatch(r"1/(\d+(?:\.\d+)?)", scale or "")
+    return float(m.group(1)) if m else None
+
+
+# fits-part-scale-contradicts-kit: scales this far apart are another size class (1/10 and 1/16, not 1/10 and 1/12 or
+# 1/24 and 1/27, which share parts)
+SCALE_CLASS_RATIO = 1.5
+
+
+# fits-part-scale-contradicts-kit: the vehicle scale a part's name states ("1/10", "1:10", "1/10th", divisor 5 to 43).
+# Not a scale: an inch or other measure ("1/8 in", '1/8"', "1/4 oz", "1/48 Pitch", "1/8 shaft", "1/4 x 3/8",
+# "1/8x5/16", "1/4-28"), a ball size ("1/8 Ball", "Diff balls 1/8"), a gear ratio or gear ("1/17 Ratio",
+# "1/14 Underdrive", "1/12T", "1/10 (-20%)"), a fraction inside a number ("11/10"). The same rule as hobbydex-tools
+# tools/scale_class.py stated(), which the importers and linkers ask before they write a fit.
+NAME_SCALE = re.compile(
+    r"(?<![\d./])(?<![\d\s][x*]\s)(?<![\d\s][x*])1\s*[/:]\s*(\d{1,2}(?:\.\d)?)(?:th)?"
+    r"(?![\d.]?\d|[\"\u201d\u2033'\u2019]|-\d|\s*[x*]\s*\d|\s*\(?[-+]\d+\s*%"
+    r"|\s*(?:in|inch|inches|oz|pitch|p|mm|t|balls?|shaft|bore|ratio|underdrive|overdrive)\b)", re.I)
+NAME_SCALE_BALL = re.compile(r"\bballs?\b[.\s]*(?:\w+\s+)?$", re.I)
+
+
+def name_scales(text):
+    """The vehicle scales a name states, as "1/N", in order, each once (NAME_SCALE)."""
+    text = (text or "").replace("\u00d7", "x")
+    out = []
+    for m in NAME_SCALE.finditer(text):
+        n = m.group(1)
+        if not 5 <= float(n) <= 43 or NAME_SCALE_BALL.search(text[max(0, m.start() - 24):m.start()]):
+            continue
+        s = "1/" + (n[:-2] if n.endswith(".0") else n)
+        if s not in out:
+            out.append(s)
+    return out
+
+
+def stated_part_scales(part):
+    """The scales a part states: its scale, else its scales, else the one scale its name states."""
+    if part.get("scale"):
+        return [part["scale"]]
+    if part.get("scales"):
+        return list(part["scales"])
+    named = name_scales(part.get("name"))
+    return named if len(named) == 1 else []
+
+
+def part_scales_contradict(part_scales, kit_scale):
+    """True when a part states its scales and every one is another size class than the kit's stated scale."""
+    k = scale_divisor(kit_scale)
+    ds = [d for d in map(scale_divisor, part_scales or ()) if d]
+    return bool(k) and bool(ds) and all(max(d, k) / min(d, k) >= SCALE_CLASS_RATIO for d in ds)
+
+
+# fits-small-line-to-large-kit: the small-scale product lines a part states by its number (the maker's prefix) or by
+# its name, and the largest scale (smallest divisor) a kit of the line has. Kyosho: MZ and MD are Mini-Z (1/24 to
+# 1/28), DN is dNaNo (1/43; its screws also fit the 1/24 Mini-Z Buggy).
+SMALL_LINES = (
+    ("Mini-Z", {"brand/kyosho": ("MZ", "MD")}, re.compile(r"(?i)\bmini-z\b"), 24),
+    ("dNaNo", {"brand/kyosho": ("DN",)}, re.compile(r"(?i)\bdnano\b"), 24),
+)
+# categories made for any car, whatever line the name names (Kyosho's "Mini-Z Low Friction Spray" is for any car)
+ANY_SCALE_CATEGORIES = frozenset({"oil-grease", "tool", "glue", "paint", "merchandise", "charger"})
+
+
+def small_line(brand, number, name, category):
+    """(line, smallest kit divisor) of the small-scale line a part states by its number or name, or None."""
+    for line, prefixes, word, divisor in SMALL_LINES:
+        if (number or "").upper().startswith(prefixes.get(brand, ())):
+            return line, divisor
+        if category not in ANY_SCALE_CATEGORIES and word.search(name or ""):
+            return line, divisor
+    return None
+
+
 def kit_words(name):
     """The words of a kit's name without its scale and its drive, power and package words."""
     return set(re.findall(r"[a-z0-9]+", KIT_TRIM.sub(" ", re.sub(r"^\d+/\d+\s+", "", name or "")).lower()))
@@ -681,3 +756,97 @@ def dimension_problems(dims, scale):
     if tracks and wd and min(tracks) > 1.05 * max(wd):   # a track measured over the tyres may equal the width
         out.append(f"track {min(tracks):g} mm wider than the width {max(wd):g} mm")
     return out
+
+
+# part-notes-spec-dump: the maker's spec text copied into a part's notes (owner, 2026-11-24: "Extract to standardized
+# fields, the rest the user can look up by going to the page of the manufacturer"). The notes split into clauses at
+# ";", "|" and a sentence end (never inside brackets or quotes); a spec dump is three or more clauses or comma items
+# that are "Label: value", or a clause that is only a labelled figure the part holds in a field ("Weight: 39.9 g" where
+# weight_g = 39.9), with or without the colon, or a servo's torque or speed at each voltage its `performance` rows hold
+# ("Stall torque 11.82 kg.cm at 6 V, 13.56 kg.cm at 8.4 V"). hobbydex-tools tools/data/linkers/spec_text.toml takes
+# them out.
+SPEC_CLAUSE_SPLIT = re.compile(r"\s*[;|]\s*|(?<=[^\s.])\.\s+(?=[A-Z0-9\"])")
+SPEC_ITEM_SPLIT = re.compile(r",\s+(?=[A-Za-z][^,:：]{0,40}[:：])")
+SPEC_LABELLED = re.compile(r"^[A-Za-z][\w .()/&+-]{0,40}?(?:(?<!\d)\s*[:：]|\s*[:：](?!\d))\s*\S")   # not a ratio ("1:8")
+_NUM = r"(\d+(?:[.,]\d+)?)"
+SPEC_REPEATS = {   # field: the whole clause, group 1 the value
+    "weight_g": re.compile(r"(?i)^(?:net\s+)?weight\s*[:：]?\s*(?:about\s+)?" + _NUM + r"\s*g\.?$"),
+    "torque_kgcm": re.compile(r"(?i)^torque\s*[:：]?\s*" + _NUM + r"\s*kg[・·.\s-]*cm\.?$"),
+    "speed_s": re.compile(r"(?i)^speed\s*[:：]?\s*" + _NUM + r"\s*s(?:ec)?\s*/\s*60\s*(?:°|deg)\.?$"),
+    "capacity_mah": re.compile(r"(?i)^capacity\s*[:：]?\s*(\d+)\s*mAh\.?$"),
+    "kv": re.compile(r"(?i)^kv\s*[:：]?\s*(\d+)\.?$"),
+    "displacement_cc": re.compile(r"(?i)^displacement\s*[:：]?\s*" + _NUM + r"\s*cc\.?$"),
+    "bore_mm": re.compile(r"(?i)^bore\s*[:：]?\s*" + _NUM + r"\s*mm\.?$"),
+    "stroke_mm": re.compile(r"(?i)^stroke\s*[:：]?\s*" + _NUM + r"\s*mm\.?$"),
+}
+SPEC_REPEAT_DIMS = re.compile(r"(?i)^(?:dimensions?|size)\s*[:：]?\s*" + _NUM + r"\s*(?:mm)?\s*[x×*]\s*" + _NUM
+                              + r"\s*(?:mm)?\s*(?:[x×*]\s*" + _NUM + r")?\s*mm\.?$")
+# a servo's torque or speed as a list of "<figure> <unit> at <volts> V", each pair one of its performance rows (or its
+# torque_kgcm or speed_s at its voltage)
+_AT_V = r"\s*(?:at|@)\s*" + _NUM + r"\s*V"
+SPEC_PER_VOLTAGE = {
+    "torque_kgcm": (re.compile(r"(?i)^(?:stall\s+)?torque\s*[:：]?\s*(.+?)\.?$"), re.compile(r"(?i)^" + _NUM + r"\s*kg[・·.\s-]*cm" + _AT_V + r"$")),
+    "speed_s": (re.compile(r"(?i)^speed\s*[:：]?\s*(.+?)\.?$"), re.compile(r"(?i)^" + _NUM + r"\s*s(?:ec)?\s*/\s*60\s*(?:°|deg)" + _AT_V + r"$")),
+}
+SPEC_WATERPROOF = re.compile(r"(?i)^waterproof(?:\s*\(stated in the features\))?\.?$")   # the part's waterproof = true
+SPEC_RADIO_UNITS = ("transmitter", "receiver", "set")   # read by radio_specs.toml, which keeps a text it cannot place
+
+
+def spec_clauses(notes):
+    """The clauses of a part's notes: split at ";", "|" and a sentence end, never inside brackets or quotes."""
+    inside, depth, quote = [], 0, False
+    for ch in notes:
+        if ch in "(（[":
+            depth += 1
+        elif ch in ")）]":
+            depth = max(0, depth - 1)
+        elif ch == '"':
+            quote = not quote
+        inside.append(depth > 0 or quote)
+    out, last = [], 0
+    for m in SPEC_CLAUSE_SPLIT.finditer(notes):
+        if m.end() > m.start() and not inside[m.start()]:
+            out.append(notes[last:m.start()].strip())
+            last = m.end()
+    out.append(notes[last:].strip())
+    return [c for c in out if c]
+
+
+def _figure(x):
+    return float(x.replace(",", "."))
+
+
+def spec_dump_problem(notes, part):
+    """Why a part's notes are a spec dump (see SPEC_CLAUSE_SPLIT), or None."""
+    clauses = spec_clauses(notes or "")
+    items = [i for c in clauses for i in SPEC_ITEM_SPLIT.split(c)]
+    labelled = [i for i in items if SPEC_LABELLED.match(i.strip())]
+    if len(labelled) >= 3:
+        return f"{len(labelled)} 'Label: value' clauses in notes ({labelled[0][:40]!r}, ...)"
+    for c in clauses:
+        for field, rx in SPEC_REPEATS.items():
+            m = rx.match(c)
+            v = part.get(field)
+            if m and isinstance(v, (int, float)) and not isinstance(v, bool) and abs(_figure(m.group(1)) - v) < 1e-9:
+                return f"notes repeat {field} = {v!r}: {c!r}"
+        for field, (head, item) in SPEC_PER_VOLTAGE.items():
+            m = head.match(c)
+            held = {(float(r["voltage"]), float(r[field])) for r in part.get("performance") or []
+                    if isinstance(r, dict) and isinstance(r.get("voltage"), (int, float)) and isinstance(r.get(field), (int, float))}
+            if isinstance(part.get(field), (int, float)) and isinstance(part.get("voltage"), (int, float)):
+                held.add((float(part["voltage"]), float(part[field])))
+            pairs = [item.match(x.strip()) for x in m.group(1).split(",")] if m else []
+            if pairs and all(pairs) and all((_figure(p.group(2)), _figure(p.group(1))) in held for p in pairs):
+                return f"notes repeat {field} per voltage: {c!r}"
+        if part.get("waterproof") is True and SPEC_WATERPROOF.match(c):
+            return f"notes repeat waterproof = true: {c!r}"
+        m = SPEC_REPEAT_DIMS.match(c)
+        dims = part.get("dimensions_mm")
+        if m and isinstance(dims, list) and sorted(_figure(x) for x in m.groups() if x) == sorted(float(x) for x in dims):
+            return f"notes repeat dimensions_mm = {dims!r}: {c!r}"
+    return None
+
+
+def has_maker_page(links):
+    """A link of the part's own (no kind), or of kind maker or archive: the page the rest of the spec is on."""
+    return any(isinstance(l, dict) and l.get("kind") in (None, "maker", "archive") for l in links or [])
