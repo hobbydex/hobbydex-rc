@@ -47,6 +47,30 @@ ratchet `fact-<category>-<fact>` counts the parts that lack the fact and mark it
 "Required facts"); `required-fact-unstated-valid` (hard) checks the markers. A new category or fact in the file needs
 its count in baseline.toml (the run names it).
 
+Spec text (`test_parts.py`, hard): `part-notes-spec-dump` fails a part whose notes hold the maker's spec text (three
+or more "Label: value" clauses or comma items) or a clause that only repeats one of its fields ("Weight: 39.9 g" where
+`weight_g = 39.9`, "Waterproof" where `waterproof = true`, a servo's "Stall torque 11.82 kg.cm at 6 V, 13.56 kg.cm at
+8.4 V" or "speed ... s/60deg at ... V" whose pairs its `performance` rows hold), when the part links a maker page (owner 2026-11-24: "Extract to standardized fields, the rest the
+user can look up by going to the page of the manufacturer"). Transmitters, receivers and radio sets are left to
+hobbydex-tools tools/data/linkers/radio_specs.toml; the rules are in `tests/invariants/rules.py` (`spec_dump_problem`).
+
+Fit scales (`test_parts.py`): `fits-small-line-to-large-kit` (hard) fails a fits row that puts a part of a small-scale
+line (Kyosho MZ/MD Mini-Z, DN dNaNo by number, or Mini-Z/dNaNo in the name of a part not made for any car) on a kit of
+1/18 or larger; `fits-part-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part states a scale
+(`scale`, `scales`, else the one vehicle scale its name states: "1/10 Atlas - GRILLE", not "1/48 Pitch", "1/8 shaft",
+"1/4 x 3/8" or "1/17 Ratio"; `name_scales`) of another size class than the kit's (1/18 against 1/10; 1/10 and 1/12 or
+1/24 and 1/27 pass); `fits-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part's applies_to or
+row notes name the car at another scale than the kit's ("1/24 4WD Temper" on the 1/18 Temper). A row marked
+`cross_scale = true` (the maker states that fit, docs/schema.md "fits") passes both. The importers and car linkers of
+hobbydex-tools, and the record writers they share, refuse such a fit by the same ratio and the same name rule
+(tools/scale_class.py).
+
+Video dates (`test_releases.py`, hard): `video-names-another-brand` fails a video document that lists a release while
+its title names another brand that shares a YouTube channel with the release's brand (their `youtube` lists) and not
+the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a video the maker's product page embeds
+(its `page`) and that dates nothing passes. The video dating of hobbydex-tools refuses such a title. The lines are
+`SMALL_LINES` in `tests/invariants/rules.py`.
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.

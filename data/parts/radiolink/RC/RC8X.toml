@@ -10,12 +10,27 @@ channels = 8
 protocol = "FHSS"
 weight_g = 438.5
 dimensions_mm = [121, 163, 209]
-notes = "RadioLink comparison of surface transmitters: Channels: 8; Control Distance: 600 meters; Response Latency: 3ms, 4ms, 14ms can be selected; Operating Voltage: 7V~17V DC; Screen: 4.3 inches, 800*480 full-color, backlit IPS touch screen; Storage Model Quantity: 200 groups; Signal support: PWM&SBUS&PPM; Weight: 438.5g; Dimension: 121*163*209mm. Compatible receivers: R8FG, R16F, R16SM, R12F, R8FGH, R8EF, R8FM, R8SM, R8XM, R7FG, R6FG, R6F, R4FGM. RadioLink specifications: Operating Voltage: 7-17V DC (8 pieces of AAA batteries or a 2S-4S LiPo battery or a 6S Ni-MH battery); Operating Current: 250mA±10mA@8.4V(the IPS screen light on), 190mA±10mA@8.4V(the IPS screen light off); Antenna Length: Built-in antenna; Channel Resolution: 4096 with regular jitter of 0.25us; Dimension of Battery Case: L*W*H =92*52*14.5mm(3.62” *2.05” *0.57”); Response Latency: 3ms, 4ms, 14ms can be selected."
 includes = [
   { part = "part/radiolink/R8FG", qty = 1, source = "doc/radiolink/rc8x" },
   { part = "part/radiolink/R4FGM", qty = 1, source = "doc/radiolink/rc8x" },
 ]
 radio_unit = "set"
-documents = ["doc/radiolink/rc8x", "doc/radiolink/rc8x-specifications", "doc/radiolink/rc8x-manual", "doc/radiolink/comparison-of-surface-transmitters"]
+range_m = 600
+latency_ms = [3, 4, 14]
+operating_v = [7, 17]
+model_memory = 200
+outputs = ["PWM", "S.BUS", "PPM"]
+compatible_receivers = [{ part = "part/radiolink/R8FG", note = "Standard" }, { part = "part/radiolink/R16F" }, { name = "R16SM" }, { part = "part/radiolink/R12F" }, { part = "part/radiolink/R8FGH" }, { part = "part/radiolink/R8EF" }, { part = "part/radiolink/R8FM" }, { name = "R8SM" }, { part = "part/radiolink/R8XM" }, { part = "part/radiolink/R7FG" }, { part = "part/radiolink/R6FG" }, { part = "part/radiolink/R6F" }, { part = "part/radiolink/R4FGM" }]
+antenna = "built-in"
+documents = ["doc/radiolink/rc8x", "doc/radiolink/rc8x-specifications", "doc/radiolink/rc8x-manual", "doc/radiolink/comparison-of-surface-transmitters", "doc/radiolink/youtube-0hWwRhiDdZE", "doc/radiolink/youtube-6YpKuzUdwQQ", "doc/radiolink/youtube-6qy8rpKV1CM", "doc/radiolink/youtube-CAd1faXFgkY", "doc/radiolink/youtube-EvUJzLEMPHE", "doc/radiolink/youtube-HzF-aUUkwPs", "doc/radiolink/youtube-OpRpab2nsWY", "doc/radiolink/youtube-RA0NasTZS90", "doc/radiolink/youtube-ULw-8ui4Bco", "doc/radiolink/youtube-WV7ubyNHp2k", "doc/radiolink/youtube-W_5y_OxVn2o", "doc/radiolink/youtube-XD9ycqagQeo", "doc/radiolink/youtube-_3ybd9drjC4", "doc/radiolink/youtube-cUAxwb3nxuw", "doc/radiolink/youtube-dSL-cWzmfv4", "doc/radiolink/youtube-fIBKCq7quLY", "doc/radiolink/youtube-hrZDX-brquw", "doc/radiolink/youtube-jQoF1mJWu6o", "doc/radiolink/youtube-jS46WNhg-d0", "doc/radiolink/youtube-k2BCKLvqfLw", "doc/radiolink/youtube-kss9N4sx_LE", "doc/radiolink/youtube-m00C4pvAyfI", "doc/radiolink/youtube-n1r9-XVVEAY", "doc/radiolink/youtube-pRnrocA0kKI", "doc/radiolink/youtube-uDIiyr9tmYA"]
 links = [ { site = "RadioLink", url = "https://www.radiolink.com/rc8x" } ]
 protocols = ["spec/protocol/radiolink-fhss"]
+
+[sources]
+range_m = "https://www.radiolink.com/comparison_of_surface_transmitters"
+latency_ms = "https://www.radiolink.com/comparison_of_surface_transmitters"
+operating_v = "https://www.radiolink.com/comparison_of_surface_transmitters"
+model_memory = "https://www.radiolink.com/comparison_of_surface_transmitters"
+outputs = "https://www.radiolink.com/comparison_of_surface_transmitters"
+compatible_receivers = "https://www.radiolink.com/rc8x_specifications"
+antenna = "https://www.radiolink.com/rc8x_specifications"

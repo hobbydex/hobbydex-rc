@@ -14,3 +14,19 @@ key_fields = [
   { field = "rpm_range", label = "Practical rpm", from = "part", format = "range", compare_only = true },
   { field = "weight_g", label = "Weight", from = "part", unit = "g", compare_only = true },
 ]
+# The spec of a part of the category (docs/schema.md "Spec fields"): the fields it is read for, each with its type and
+# unit. Fields without `cite` are stated by the maker's own page the part links; tools/validate.py checks the type of
+# an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
+# maker's spec text, which then leaves the notes.
+spec_fields = [
+  { field = "engine_class", label = "Class", type = "string" },
+  { field = "displacement_cc", label = "Displacement", type = "number", unit = "cc" },
+  { field = "output_hp", label = "Output", type = "number", unit = "hp", at = "output_rpm" },
+  { field = "output_rpm", label = "Output rpm", type = "number", unit = "rpm" },
+  { field = "fuel", label = "Fuel", type = "enum", values = ["nitro", "gasoline"] },
+  { field = "bore_mm", label = "Bore", type = "number", unit = "mm" },
+  { field = "stroke_mm", label = "Stroke", type = "number", unit = "mm" },
+  { field = "rpm_range", label = "Practical rpm", type = "range", unit = "rpm" },
+  { field = "weight_g", label = "Weight", type = "number", unit = "g" },
+  { field = "dimensions_mm", label = "Size", type = "dims", unit = "mm" },
+]

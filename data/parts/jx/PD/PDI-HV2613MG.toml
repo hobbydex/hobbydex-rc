@@ -2,6 +2,8 @@ id = "part/jx/PDI-HV2613MG"
 brand = "brand/jx"
 number = "PDI-HV2613MG"
 name = "PDI-HV2613MG 13KG Torque HV Waterproof Digital Metal Gear Servo"
+seen_by = "2026-11-03"
+seen_by_source = "http://www.jx-servo.com/en/Product/LOW1/2025-11-01/651.html"
 category = "servo"
 category_source = "curated"
 torque_kgcm = 13
@@ -18,7 +20,8 @@ equivalent_to = [
 ]
 dead_band_us = 4
 frequency_hz = 330
-notes = "JX files it under Medium servo; Stall torque 11 kg.cm at 4.8 V, 13 kg.cm at 7.4 V; speed 0.13 s/60deg at 4.8 V, 0.11 s/60deg at 7.4 V; lead 220 mm; waterproof, IP67."
+notes = "JX files it under Medium servo; lead 220 mm; IP67."
+waterproof = true
 links = [{ site = "JX Servo", url = "http://www.jx-servo.com/en/Product/LOW1/2025-11-01/651.html" }]
 performance = [
   { voltage = 4.8, torque_kgcm = 11, speed_s = 0.13, source = "doc/jx/product-pages-jx-servo-com" },

@@ -1,0 +1,20 @@
+id = "part/ds-servo/DS3245"
+brand = "brand/ds-servo"
+number = "DS3245"
+name = "DS3245 Digital Coreless"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 51
+speed_s = 0.11
+voltage = 8.4
+motor = "coreless"
+performance = [
+  { voltage = 8.4, torque_kgcm = 51, speed_s = 0.11, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-ds3245-ds012", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

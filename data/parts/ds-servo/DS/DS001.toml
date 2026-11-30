@@ -1,0 +1,21 @@
+id = "part/ds-servo/DS001"
+brand = "brand/ds-servo"
+number = "DS001"
+name = "9g coreless"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 8
+speed_s = 0.1
+voltage = 8.4
+motor = "coreless"
+notes = "Numbered with Robitronic's article number; the shop's title names no DS Servo model code."
+performance = [
+  { voltage = 8.4, torque_kgcm = 8, speed_s = 0.1, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-9g-coreless-ds001", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

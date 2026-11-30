@@ -8,6 +8,38 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import rules  # noqa: E402
 
 
+class SpecDump(unittest.TestCase):
+    """part-notes-spec-dump: the maker's spec text in notes, or a clause that only repeats a field."""
+
+    def test_a_spec_text_is_flagged(self):
+        self.assertTrue(rules.spec_dump_problem("Specifications: Input voltage: DC 6~28V; Heating wattage: Max 50W; "
+                                                "Type-C output: Max 20W; Shop SKU TK43100", {}))
+        self.assertTrue(rules.spec_dump_problem("TechSpec: Input Signal: PWM, Operating Voltage: 4.8V-7.4V, "
+                                                "Operating Current: 20mA @ 6V", {}))
+
+    def test_a_repeated_field_is_flagged(self):
+        self.assertTrue(rules.spec_dump_problem("Discontinued. Weight: 39.9 g.", {"weight_g": 39.9}))
+        self.assertTrue(rules.spec_dump_problem("Size: 41x31.8x21 mm", {"dimensions_mm": [41, 21, 31.8]}))
+
+    def test_torque_and_speed_per_voltage_are_flagged(self):
+        part = {"performance": [{"voltage": 6, "torque_kgcm": 11.82, "speed_s": 0.13}, {"voltage": 8.4, "torque_kgcm": 13.56, "speed_s": 0.11}]}
+        self.assertTrue(rules.spec_dump_problem("JX files it under Low Profile servo; Stall torque 11.82 kg.cm at 6 V, 13.56 kg.cm at 8.4 V", part))
+        self.assertTrue(rules.spec_dump_problem("Speed 0.13 s/60deg at 6 V, 0.11 s/60deg at 8.4 V.", part))
+        self.assertTrue(rules.spec_dump_problem("Torque 9 kg.cm at 6 V", {"torque_kgcm": 9, "voltage": 6}))
+        self.assertIsNone(rules.spec_dump_problem("Product page adds: 6.8V 20.3 kg-cm, 0.14 s/60deg.", part))
+        self.assertIsNone(rules.spec_dump_problem("Stall torque 12 kg.cm at 7.4 V", part))   # a voltage no row holds
+        self.assertIsNone(rules.spec_dump_problem("speed 50 rpm at 6 V (continuous rotation)", part))
+        self.assertTrue(rules.spec_dump_problem("Low Profile servo; waterproof (stated in the features).", {"waterproof": True}))
+        self.assertIsNone(rules.spec_dump_problem("Low Profile servo; waterproof (stated in the features).", {}))
+
+    def test_prose_and_other_figures_are_not(self):
+        self.assertIsNone(rules.spec_dump_problem("Weight 70 g with wires.", {"weight_g": 70}))
+        self.assertIsNone(rules.spec_dump_problem("Weight: 40 g.", {"weight_g": 39.9}))
+        self.assertIsNone(rules.spec_dump_problem("Thrust A8 ECO sensorless 1:8 brushless ESC, waterproof: BEC 6 V; "
+                                                  "no longer on absima.shop (2026-10-12): discontinued", {}))
+        self.assertIsNone(rules.spec_dump_problem("Discontinued (no longer in the shop; manuals: still up; a: b)", {}))
+
+
 class PlaceholderTitle(unittest.TestCase):
     """doc-placeholder-title: a title of item numbers only, or one that repeats a token."""
 
@@ -335,6 +367,48 @@ class FitsScale(unittest.TestCase):
         self.assertEqual(rules.scaled_name_scales("1/16 Mini Slash", "Slash", "Traxxas"), set())   # "Mini" is not the brand
         self.assertEqual(rules.kit_words("1/16 Slash 4X4"), {"slash"})
         self.assertLessEqual(rules.kit_words("1/16 Slash 4X4"), rules.kit_words("Mini Slash"))
+
+
+class FitsPartScale(unittest.TestCase):
+    """fits-small-line-to-large-kit and fits-part-scale-contradicts-kit: the scale or line a part states itself."""
+
+    def test_kyosho_mini_z_and_dnano_by_number(self):
+        self.assertEqual(rules.small_line("brand/kyosho", "MZN24", "Lamborghini Jota SVR", "body"), ("Mini-Z", 24))
+        self.assertEqual(rules.small_line("brand/kyosho", "DNX304", "Ferrari F40", "body"), ("dNaNo", 24))
+        self.assertEqual(rules.small_line("brand/kyosho", "MD001", "Front Main Chassis Set", "chassis")[0], "Mini-Z")
+        self.assertIsNone(rules.small_line("brand/kyosho", "IF101", "Inferno arm", "suspension"))
+        self.assertIsNone(rules.small_line("brand/mst", "MZ001", "Arm", "suspension"))   # the prefix is Kyosho's
+
+    def test_a_name_states_the_line_unless_the_part_is_for_any_car(self):
+        self.assertEqual(rules.small_line("brand/pn-racing", "MR3001", "Mini-Z MR03 Motor Mount", "chassis")[0], "Mini-Z")
+        self.assertIsNone(rules.small_line("brand/kyosho", "96177", "Mini-Z Low Friction Spray MF-One", "oil-grease"))
+
+    def test_scales_of_another_size_class(self):
+        self.assertTrue(rules.part_scales_contradict(["1/27"], "1/10"))
+        self.assertTrue(rules.part_scales_contradict(["1/18"], "1/10"))
+        self.assertFalse(rules.part_scales_contradict(["1/12"], "1/10"))
+        self.assertFalse(rules.part_scales_contradict(["1/24"], "1/27"))
+        self.assertFalse(rules.part_scales_contradict(["1/18", "1/10"], "1/10"))
+        self.assertFalse(rules.part_scales_contradict([], "1/10"))
+        self.assertFalse(rules.part_scales_contradict(["1/27"], None))
+        self.assertEqual(rules.scale_divisor("1/14.5"), 14.5)
+
+    def test_the_vehicle_scale_a_name_states(self):
+        # the same cases as hobbydex-tools tests/fixtures/scale_class_stated.tsv
+        for name, want in [("ARRMA 1/18 MOJAVE Upgrade", ["1/18"]), ("for SCX10 III TRX4 D90 1:10 RC Cars", ["1/10"]),
+                           ("Fits: 1/16th E-Revo", ["1/16"]), ("1/14.5 Q-Series", ["1/14.5"]),
+                           ("Slash 4x4 1/10", ["1/10"]), ("1/18 - 1/12 - Utility trailer", ["1/18", "1/12"]),
+                           ('1/8 in hex, 1/8" shaft, 11/10', []), ("Steel Pinion Gear (24T) 1/48 Pitch", []),
+                           ("Pro Ball Bearings 1/4 x 3/8 x 1/8 Fl", []), ("Ceramic Bearing 1/8x5/16x9/64", []),
+                           ("FT Aluminum Pinion Gear, 17T 48P, 1/8 shaft", []), ("FT Chassis Weights, 1/4 oz", []),
+                           ("Steel Ball For 1/8 Differential Washer", []), ("Diff balls. 1/8 ceramic", []),
+                           ("Metal 1/17 Ratio Planetary", []), ("Axle Gears (1/14 Underdrive 43%)", []),
+                           ("Gears (1/12T Gears (Underdrive 33%))", []), ("Axle Gears (1/10 (-20%))", []),
+                           ("PILOT NUT 1/4-28x8.5mm", []), ("Hardware, 1/2 x 3/4 Bearing", [])]:
+            self.assertEqual(rules.name_scales(name), want, name)
+        self.assertEqual(rules.stated_part_scales({"name": "1/10 Atlas - GRILLE"}), ["1/10"])
+        self.assertEqual(rules.stated_part_scales({"scale": "1/18", "name": "1/10 x"}), ["1/18"])
+        self.assertEqual(rules.stated_part_scales({"name": "for 1/18 and 1/24 crawlers"}), [])
 
 class DimensionPlausible(unittest.TestCase):
     """dimension-plausible: figures times the scale divisor are full-size figures in bounds."""
