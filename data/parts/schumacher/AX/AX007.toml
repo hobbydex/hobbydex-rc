@@ -2,6 +2,8 @@ id = "part/schumacher/AX007"
 brand = "brand/schumacher"
 number = "AX007"
 name = "Aerox Razor Wing - 1.00mm"
+seen_by = "2020-08-10"
+seen_by_source = "https://web.archive.org/web/20200810053040/https://www.racing-cars.com/1-10th-touring/mi7/aerox-razor-wing-1-00mm-ax007"
 links = [
   { site = "Schumacher", url = "https://www.racing-cars.com/aerox-razor-wing-1-00mm-ax007" },
 ]
@@ -9,3 +11,8 @@ category = "wing"
 gtin = "5051294129057"
 thickness_mm = 1
 thickness_basis = "name"
+fits = [
+  { kit = "kit/schumacher/mi7", releases = ["release/schumacher/mi7"], type = "replaces", source = "doc/schumacher/mi7-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/schumacher/mi8", releases = ["release/schumacher/mi8"], type = "replaces", source = "doc/schumacher/mi8-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/schumacher/mission-ft", releases = ["release/schumacher/mission-ft"], type = "replaces", source = "doc/schumacher/mission-ft-manual-v2", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

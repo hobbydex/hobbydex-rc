@@ -2,8 +2,13 @@ id = "part/schumacher/AX019"
 brand = "brand/schumacher"
 number = "AX019"
 name = "Aerox Front Wing - LD2/3"
+seen_by = "2021-10-20"
+seen_by_source = "https://web.archive.org/web/20211020001444/https://www.racing-cars.com/product/image/medium/ax019_1.jpg"
 links = [
   { site = "Schumacher", url = "https://www.racing-cars.com/aerox-front-wing-ld2-3-ax019" },
 ]
 category = "wing"
 gtin = "5051294161781"
+fits = [
+  { kit = "kit/schumacher/cougar-ld2", releases = ["release/schumacher/cougar-ld2"], type = "replaces", source = "doc/schumacher/ld2-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
