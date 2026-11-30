@@ -2,8 +2,8 @@ id = "part/jx/RD-5622MG-300"
 brand = "brand/jx"
 number = "RD-5622MG-300"
 name = "RD-5622MG-300 22kg.cm, 300° Digital, metal gear robot servo"
-seen_by = "2025-08-03"
-seen_by_source = "https://web.archive.org/web/20250803145045/http://jx-servo.com/en/Product/B/424.html"
+seen_by = "2019-05-28"
+seen_by_source = "https://web.archive.org/web/20190528051206/http://jx-servo.com:80/en/Product/MS/"
 category = "servo"
 category_source = "curated"
 torque_kgcm = 22
@@ -23,6 +23,6 @@ frequency_hz = 330
 notes = "JX files it under Biaxial servo; Stall torque 14.8 kg.cm at 4.8 V, 17.6 kg.cm at 6 V, 22 kg.cm at 7.4 V; speed 0.22 s/60deg at 4.8 V, 0.2 s/60deg at 6 V; lead 200 mm."
 links = [{ site = "JX Servo", url = "http://www.jx-servo.com/en/Product/B/424.html" }]
 performance = [
-  { voltage = 4.8, speed_s = 0.22, source = "doc/jx/product-pages-jx-servo-com" },
+  { voltage = 4.8, torque_kgcm = 14.8, speed_s = 0.22, source = "doc/jx/product-pages-jx-servo-com" },
   { voltage = 7.4, torque_kgcm = 22, source = "doc/jx/product-pages-jx-servo-com" },
 ]

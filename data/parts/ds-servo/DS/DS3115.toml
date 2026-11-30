@@ -1,0 +1,28 @@
+id = "part/ds-servo/DS3115"
+brand = "brand/ds-servo"
+number = "DS3115"
+name = "DS3115 Digital"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 17
+speed_s = 0.14
+voltage = 6.8
+voltage_range = "4.8V - 6.8V"
+dimensions_mm = [40, 20, 40.5]
+weight_g = 60
+bearings = 2
+waterproof = true
+dead_band_us = 3
+frequency_hz = [50, 330]
+notes = "Waterproof to IP66 (DS Servo datasheet)."
+performance = [
+  { voltage = 5, torque_kgcm = 15, speed_s = 0.16, source = "doc/ds-servo/ds3115-datasheet" },
+  { voltage = 6.8, torque_kgcm = 17, speed_s = 0.14, source = "doc/ds-servo/ds3115-datasheet" },
+]
+documents = ["doc/ds-servo/ds3115-datasheet"]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-ds3115-ds003", kind = "dealer" },
+]
+
+[unstated]
+size = "doc/ds-servo/ds3115-datasheet"

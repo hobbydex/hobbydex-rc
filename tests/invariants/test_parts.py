@@ -1,7 +1,8 @@
 """Parts: names and categories (the data-only checks of the daily audit, under their audit names)."""
 import collections, json, re
 
-from rules import (is_aircraft_part, item_scales_contradict, kit_words, scaled_name_scales,
+from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
+                   scale_divisor, scaled_name_scales, small_line, stated_part_scales, spec_dump_problem, SPEC_RADIO_UNITS,
                    tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
 
 
@@ -14,6 +15,24 @@ def test_name_unbalanced_bracket(ratchet, db):
         AND NOT (json_extract(data, '$.name_source') IN ('manufacturer', 'manual')
           AND instr(coalesce(json_extract(data, '$.notes'), ''), 'kept as printed by the maker') > 0)""")
     ratchet("name-unbalanced-bracket", [(pid, f"name {name!r}") for pid, name in rows if unbalanced(name)])
+
+
+def test_part_notes_spec_dump(hard, db):
+    """A part's notes hold no spec dump: three or more "Label: value" clauses, or a clause that only repeats a field
+    the part has ("Weight: 39.9 g" where weight_g = 39.9). What a field holds is a field; the rest is on the maker's
+    page the part links (owner, 2026-11-24). Parts with no maker page keep their text; transmitters, receivers and
+    sets are read by hobbydex-tools tools/data/linkers/radio_specs.toml. Fix: extend
+    tools/data/linkers/spec_text.toml (a head, a read, a repeat), never copy spec text into notes."""
+    rows = db.execute("""SELECT id, data FROM records WHERE kind = 'part' AND json_extract(data, '$.notes') REGEXP '[:：]|\\d'""")
+    out = []
+    for pid, data in rows:
+        d = json.loads(data)
+        if d.get("category") == "radio" and d.get("radio_unit") in SPEC_RADIO_UNITS or not has_maker_page(d.get("links")):
+            continue
+        why = spec_dump_problem(d.get("notes"), d)
+        if why:
+            out.append((pid, why))
+    hard(out, name="part-notes-spec-dump")
 
 
 def test_bearing_rebuild_kit(ratchet):
@@ -109,7 +128,8 @@ def test_fits_scale_contradicts_kit(ratchet, db):
     notes state a scale for every car they list and none is the kit's ("1/18 Ruckus 4WD" fitted to the 1/10 Ruckus
     4WD); or the part's name, applies_to or notes put a scale right before the name of a kit that states none, while
     the brand holds a kit of that scale and that name ("1/16 Mini Slash" fitted to the Mini Slash 4X4, not the 1/16
-    Slash). Move the row to the kit of the listed scale (the importer's car alias), or remove it."""
+    Slash). Move the row to the kit of the listed scale (the importer's car alias), or remove it; a fit the maker itself
+    states on that kit carries cross_scale = true."""
     kits = {kid: (json.loads(d) if d else {}) for kid, d in db.execute("SELECT id, data FROM records WHERE kind = 'kit'")}
     brand_names = {bid: (json.loads(d) or {}).get("name", "") for bid, d in db.execute(
         "SELECT id, data FROM records WHERE kind = 'brand'")}
@@ -125,6 +145,8 @@ def test_fits_scale_contradicts_kit(ratchet, db):
         k = kits.get(row.get("kit"))
         if not k:
             continue
+        if row.get("cross_scale") is True:   # the maker states the fit at the kit's scale
+            continue
         notes = row.get("notes") or ""
         listed = " ; ".join(x for x in (applies if isinstance(applies, str) else "", notes) if x)
         if k.get("scale"):
@@ -139,6 +161,44 @@ def test_fits_scale_contradicts_kit(ratchet, db):
         if other:
             rows.append((pid, f"fits {row['kit']} (no scale), listed at {'/'.join(sorted(at))}: {other[0]}"))
     ratchet("fits-scale-contradicts-kit", rows)
+
+
+def _fits_with_kit_scale(db):
+    """(part id, part, fits row, kit scale) of every fits row whose kit states a scale."""
+    kit_scale = {kid: s for kid, s in db.execute(
+        "SELECT id, json_extract(data, '$.scale') FROM records WHERE kind = 'kit' AND json_extract(data, '$.scale') IS NOT NULL")}
+    for pid, data, row in db.execute("""SELECT r.id, r.data, l.row FROM list_rows l JOIN records r ON r.id = l.owner
+            WHERE l.field = 'fits' AND r.kind = 'part'"""):
+        row = json.loads(row)
+        if row.get("kit") in kit_scale:
+            yield pid, json.loads(data), row, kit_scale[row["kit"]]
+
+
+def test_fits_small_line_to_large_kit(hard, db):
+    """A part of a small-scale line (its number: Kyosho MZ and MD are Mini-Z, DN is dNaNo; or its name says Mini-Z or
+    dNaNo) fits a kit of a larger scale than the line has (a Mini-Z body fitted to a 1/10 kit by its car's name). Move
+    the row to the line's kit or remove it; a part made for any car (oil, tools) is not bound to its line."""
+    rows = []
+    for pid, p, row, scale in _fits_with_kit_scale(db):
+        line = small_line(p.get("brand"), p.get("number"), p.get("name"), p.get("category"))
+        d = scale_divisor(scale)
+        if line and d and d < line[1]:
+            rows.append((pid, f"{line[0]} part fits {row['kit']} ({scale}), source {row.get('source', '-')}"))
+    hard(rows)
+
+
+def test_fits_part_scale_contradicts_kit(ratchet, db):
+    """A part that states its scale (scale or scales, else the one scale its name states: "1/10 Atlas - GRILLE") fits a kit of another size class (1/18 against 1/10; 1/10 and
+    1/12 or 1/24 and 1/27 share parts and pass): the fits row names the wrong kit, or the part's scale is wrong. Fix the
+    side the maker's page contradicts; a fit the maker itself states across sizes carries cross_scale = true."""
+    rows = []
+    for pid, p, row, scale in _fits_with_kit_scale(db):
+        if row.get("cross_scale") is True:
+            continue
+        stated = stated_part_scales(p)
+        if part_scales_contradict(stated, scale):
+            rows.append((pid, f"part {', '.join(stated)} fits {row['kit']} ({scale}), source {row.get('source', '-')}"))
+    ratchet("fits-part-scale-contradicts-kit", rows)
 
 
 def test_spec_unlinked(ratchet):

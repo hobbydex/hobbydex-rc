@@ -1,0 +1,19 @@
+id = "part/ds-servo/DS4125"
+brand = "brand/ds-servo"
+number = "DS4125"
+name = "DS4125 Low Profile"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 29
+speed_s = 0.15
+voltage = 7.4
+performance = [
+  { voltage = 7.4, torque_kgcm = 29, speed_s = 0.15, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-ds4125-ds027", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

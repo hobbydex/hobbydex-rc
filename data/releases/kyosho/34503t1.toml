@@ -7,9 +7,10 @@ year = 2026
 released = "2026-10"
 released_source = "https://rc.kyosho.com/en/newitem/34503t1.html"
 kind = "rtr"
-status = "announced"
+status = "released"
 gtin = "4548565529940"
-documents = ["doc/kyosho/34503t1-product-page", "doc/kyosho/34503-nissansilvia-s13-opc", "doc/kyosho/34551-t01-fazer-d2-chassiskit-spop", "doc/kyosho/34551-t01-fazer-d2-chassiskit-im", "doc/kyosho/youtube-EUUAVP9RerU", "doc/kyosho/youtube-ZJ0HYGPkUBg"]
+dimensions = { length_mm = 484, width_mm = 208, height_mm = 136, weight_g = 1450, source = "https://rc.kyosho.com/en/34503t1.html" }
+documents = ["doc/kyosho/34503t1-product-page", "doc/kyosho/34503-nissansilvia-s13-opc", "doc/kyosho/34551-t01-fazer-d2-chassiskit-spop", "doc/kyosho/34551-t01-fazer-d2-chassiskit-im", "doc/kyosho/youtube-EUUAVP9RerU", "doc/kyosho/youtube-ZJ0HYGPkUBg", "doc/kyosho/fzd2-t04-ex", "doc/kyosho/fzd2-t04-im", "doc/kyosho/fzd2-t04-spop"]
 name_ja = "フェーザーD2 FZD2 日産 シルビア S13 チューンド・バージョン"
 depicts = { make = "Nissan", model = "Silvia S13", wikidata = "Q1480095", wikipedia = "Nissan Silvia" }
 color = "purple"
@@ -218,3 +219,6 @@ contains = [
   { part = "part/kyosho/FAB716BK", role = "option", source = "doc/kyosho/34551-t01-fazer-d2-chassiskit-spop" },
   { part = "part/kyosho/FAB606SL", role = "option", source = "doc/kyosho/34551-t01-fazer-d2-chassiskit-spop" },
 ]
+
+[sources]
+status = "https://rc.kyosho.com/en/34503t1.html"
