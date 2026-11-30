@@ -10,8 +10,13 @@ gtin = "5051294188849"
 chemistry = "lipo"
 voltage = 7.4
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-8200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 2
+capacity_mah = 8200
+c_rating = 130
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-cells = "https://www.racing-cars.com/aerox-elite-lipo-8200mah-stick-7-4v-130c-25mm-ax045"
-capacity = "https://www.racing-cars.com/aerox-elite-lipo-8200mah-stick-7-4v-130c-25mm-ax045"
-c-rating = "https://www.racing-cars.com/aerox-elite-lipo-8200mah-stick-7-4v-130c-25mm-ax045"
 connector = "https://www.racing-cars.com/aerox-elite-lipo-8200mah-stick-7-4v-130c-25mm-ax045"

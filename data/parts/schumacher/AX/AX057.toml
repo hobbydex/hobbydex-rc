@@ -10,8 +10,13 @@ gtin = "5051294222338"
 chemistry = "lipo"
 voltage = 7.4
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5600mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 2
+capacity_mah = 5600
+c_rating = 150
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-cells = "https://www.racing-cars.com/aerox-elite-lipo-5600mah-stick-7-4v-150c-16-5mm-ax057"
-capacity = "https://www.racing-cars.com/aerox-elite-lipo-5600mah-stick-7-4v-150c-16-5mm-ax057"
-c-rating = "https://www.racing-cars.com/aerox-elite-lipo-5600mah-stick-7-4v-150c-16-5mm-ax057"
 connector = "https://www.racing-cars.com/aerox-elite-lipo-5600mah-stick-7-4v-150c-16-5mm-ax057"
