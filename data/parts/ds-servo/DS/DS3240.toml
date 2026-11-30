@@ -1,0 +1,19 @@
+id = "part/ds-servo/DS3240"
+brand = "brand/ds-servo"
+number = "DS3240"
+name = "DS3240 Digital"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 45
+speed_s = 0.17
+voltage = 6.8
+performance = [
+  { voltage = 6.8, torque_kgcm = 45, speed_s = 0.17, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-ds3240-ds007", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

@@ -2,8 +2,8 @@ id = "part/jx/PDI-HV1151MG"
 brand = "brand/jx"
 number = "PDI-HV1151MG"
 name = "PDI-HV1151MG 15g Full waterproof HV mini digital servo"
-seen_by = "2020-08-11"
-seen_by_source = "https://web.archive.org/web/20200811151054/http://jx-servo.com/en/Product/WATERPROOF/2020-06-05/606.html"
+seen_by = "2020-08-03"
+seen_by_source = "https://web.archive.org/web/20200803091542/http://jx-servo.com/en/Product/CORELESS1/"
 category = "servo"
 category_source = "curated"
 torque_kgcm = 4.5
@@ -21,7 +21,8 @@ bearings = 2
 bearing_kind = "ball"
 dead_band_us = 2
 frequency_hz = 330
-notes = "JX files it under Waterproof servo; Stall torque 3.5 kg.cm at 6 V, 4.5 kg.cm at 8.4 V; speed 0.12 s/60deg at 6 V, 0.1 s/60deg at 8.4 V; lead 265 mm; waterproof."
+notes = "JX files it under Waterproof servo; lead 265 mm."
+waterproof = true
 links = [{ site = "JX Servo", url = "http://www.jx-servo.com/en/Product/WATERPROOF/2020-06-05/606.html" }]
 performance = [
   { voltage = 6, torque_kgcm = 3.5, speed_s = 0.12, source = "doc/jx/product-pages-jx-servo-com" },

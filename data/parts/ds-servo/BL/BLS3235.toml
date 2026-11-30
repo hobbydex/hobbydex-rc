@@ -1,0 +1,20 @@
+id = "part/ds-servo/BLS3235"
+brand = "brand/ds-servo"
+number = "BLS3235"
+name = "BLS3235 Brushless"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 37
+speed_s = 0.072
+voltage = 8.4
+motor = "brushless"
+performance = [
+  { voltage = 8.4, torque_kgcm = 37, speed_s = 0.072, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-bls3235-ds014", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

@@ -2,6 +2,8 @@ id = "part/addiction-rc/ADC-42"
 brand = "brand/addiction-rc"
 number = "ADC-42"
 name = "M3×6×6mm Spacer"
+seen_by = "2026-11-20"
+seen_by_source = "http://addiction-rc-design.jp/index_detail.php?tar=4580377884824"
 category = "washer-shim"
 gtin = "4580377884824"
 links = [
@@ -9,3 +11,6 @@ links = [
 ]
 name_ja = "M3×6×6mm スペーサー"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja)"
+equivalent_to = [
+  { spec = "spec/washer/3x6x6", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

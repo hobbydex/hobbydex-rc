@@ -2,8 +2,8 @@ id = "part/jx/DC5821LV"
 brand = "brand/jx"
 number = "DC5821LV"
 name = "DC5821LV 20KG Full waterproof digital high quality servo"
-seen_by = "2019-09-20"
-seen_by_source = "https://web.archive.org/web/20190920102603/http://jx-servo.com/en/Product/WATERPROOF/425.html"
+seen_by = "2019-05-28"
+seen_by_source = "https://web.archive.org/web/20190528051206/http://jx-servo.com:80/en/Product/MS/"
 category = "servo"
 category_source = "curated"
 torque_kgcm = 21.8
@@ -21,7 +21,8 @@ bearings = 2
 bearing_kind = "ball"
 dead_band_us = 2
 frequency_hz = 330
-notes = "JX files it under Waterproof servo; Stall torque 16.5 kg.cm at 4.8 V, 21.8 kg.cm at 6 V; speed 0.18 s/60deg at 4.8 V, 0.16 s/60deg at 6 V; lead 265 mm; waterproof."
+notes = "JX files it under Waterproof servo; lead 265 mm."
+waterproof = true
 links = [{ site = "JX Servo", url = "http://www.jx-servo.com/en/Product/WATERPROOF/425.html" }]
 performance = [
   { voltage = 4.8, torque_kgcm = 16.5, speed_s = 0.18, source = "doc/jx/product-pages-jx-servo-com" },
