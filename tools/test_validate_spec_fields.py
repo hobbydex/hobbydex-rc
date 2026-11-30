@@ -55,6 +55,19 @@ class SpecFields(unittest.TestCase):
     def test_a_bad_definition(self):
         self.assertTrue(validate.spec_field_def_problems("c.toml", {"spec_fields": [{"field": "x", "label": "X", "type": "enum"}]}))
 
+    def test_labels_name_listed_values(self):
+        entry = lambda labels: {"spec_fields": [{"field": "x", "label": "X", "type": "enum", "values": ["lipo"], "labels": labels}]}
+        self.assertEqual(validate.spec_field_def_problems("c.toml", entry({"lipo": "LiPo"})), [])
+        self.assertTrue(validate.spec_field_def_problems("c.toml", entry({"nimh": "NiMH"})))
+        self.assertTrue(validate.spec_field_def_problems("c.toml", entry({"lipo": ""})))
+
+    def test_at_names_another_field(self):
+        defs = lambda at: {"spec_fields": [{"field": "torque_kgcm", "label": "Torque", "type": "number", "at": at},
+                                           {"field": "voltage", "label": "Voltage", "type": "number"}]}
+        self.assertEqual(validate.spec_field_def_problems("c.toml", defs("voltage")), [])
+        self.assertTrue(validate.spec_field_def_problems("c.toml", defs("volts")))
+        self.assertTrue(validate.spec_field_def_problems("c.toml", defs("torque_kgcm")))
+
 
 if __name__ == "__main__":
     unittest.main()
