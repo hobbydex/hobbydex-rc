@@ -579,7 +579,13 @@ fits = [
 ```
 
 `type` is direct (bolt-on), replaces (replaces a stock part) or modification
-(needs changes or extra parts; see notes). `family` is the less certain fit: the
+(needs changes or extra parts; see notes). `cross_scale = true` (optional) marks a
+row whose kit is of another scale than the part's own (its `scale`, else the one its
+name states; 1.5 times or more apart: a 1/16 tyre on the 1/10 Savage XS) or than the
+car its applies_to names ("1/24 All" on a 1/10 AMP) where the maker states that fit
+itself; the row's `source` is that maker document and its notes may quote it. Without the
+mark such a row is a data error (invariants fits-part-scale-contradicts-kit and
+fits-scale-contradicts-kit). `family` is the less certain fit: the
 part's name (or its applies_to) names the brand and one car family ("Arrma Kraton",
 "Traxxas Slash") and no model of it, so the part fits every kit of that family that
 shares its size (tools/link_car_kits.py --family). Only a part with no other fit gets
@@ -652,19 +658,30 @@ category radio, or esc for an ESC with a receiver.
 
 A category file (data/categories/<slug>.toml) may define the spec of its parts once, in `spec_fields`: one entry per
 field with `field`, `label`, `type` and, where they apply, `unit`, `min`, `max`, `values` (the allowed values of an
-enum), `when` (the parts it applies to, as field = [values]: `{ radio_unit = ["receiver"] }`) and `cite`. The types:
+enum), `labels` (how the site shows a value that is not shown as written: `labels = { lipo = "LiPo", liion = "Li-ion" }`), `at` (the field a figure is stated at, shown in its row: a servo's torque `at = "voltage"` reads "13.56 kg·cm at 8.4 V", and the field has no row of its own), `when` (the parts it applies to, as field = [values]: `{ radio_unit = ["receiver"] }`) and `cite`. The types:
 `int`, `number`, `range` (a number, or `[min, max]` for a stated from-to), `numbers` (a list, such as selectable
 settings), `bool`, `enum` (one of `values`), `enums` (a list of `values`), `parts` (a list of rows, each
 `{ part = "part/..." }` for a model the data has or `{ name = "T16D" }` with the maker's model code for one it
 has not, and an optional `note` with what the maker writes in brackets after the model: `{ name = "T8S", note = "BT" }`,
 `{ part = "part/radiolink/RC4GS", note = "version with P.D AFTER 180101" }`), `string` and `dims`. A field with `cite = true` names the page
-that states it in the part's `sources` table (`sources.range_m = "https://..."`); fields without it are older fields
-with their own rules, listed so the spec is complete. tools/validate.py checks every part of the category against its
+that states it in the part's `sources` table (`sources.range_m = "https://..."`); a field without it is stated by the
+maker's page the part links, and is type-checked when its entry gives bounds (`min`, `max`); the others are older
+fields with their own rules, listed so the spec is complete. tools/validate.py checks every part of the category against its
 category's entries, and the site shows them as the part's spec table, in the category's order.
 
 The maker's spec text is not copied into `notes` (owner, 2026-11-24): what a field holds is a field, and the rest is
 on the maker's page, which the part links. A note may keep a short plain sentence a field cannot hold (where the record
 comes from, the maker's statement of its status), never a spec list.
+
+Chargers, servos, motors, ESCs, batteries, engines and wires define their spec the same way (data/categories/<slug>.toml),
+and so do the categories whose parts the maker gives only a weight and size for (electronics, tools, gears, steering,
+screws, chassis, wheels, drivetrain, hydraulics, tires: `weight_g` and `dimensions_mm`). New fields: a charger's
+`discharge_current_a`, `discharge_power_w` and `balance_current_ma` (per cell or channel, as the maker states it), a
+motor's `max_rpm`. hobbydex-tools tools/data/linkers/spec_text.toml reads them from the maker's spec text an importer
+copied into `notes` ("Specifications: ...", "KO Propo specifications: ...", "TechSpec: ...") and then takes that text
+out of the notes, with any clause that only repeats a field the part has ("Weight: 39.9 g"); the clauses that say
+where the record comes from, its status, the shop's SKU or what comes in the box stay. A part with no maker page keeps
+its text. The invariant `part-notes-spec-dump` (docs/invariants.md) keeps the notes free of them.
 
 Radios (data/categories/radio.toml) define a transmitter's and a receiver's spec: `channels`, `protocol`,
 `frequency_band` ("2.4GHz", "27MHz", ...), `range_m` (the control distance on the ground; a range in the air is not

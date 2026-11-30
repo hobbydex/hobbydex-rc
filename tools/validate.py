@@ -1083,7 +1083,7 @@ SPEC_FIELD_TYPES = {"int", "number", "range", "numbers", "bool", "enum", "enums"
 
 
 def spec_field_def_problems(path, d):
-    """The `spec_fields` of a category file: each entry a field, label and type, enums with their values."""
+    """The `spec_fields` of a category file: each entry a field, label and type, enums with their values and labels."""
     errors = []
     seen = set()
     for e in d.get("spec_fields", []):
@@ -1097,6 +1097,11 @@ def spec_field_def_problems(path, d):
             errors.append(f"{path}: spec_fields {e['field']}: values go with type enum or enums, and only with them")
         if not isinstance(e.get("cite", False), bool):
             errors.append(f"{path}: spec_fields {e['field']}: cite is true or false")
+        if "at" in e and not (isinstance(e["at"], str) and e["at"] != e["field"] and any(isinstance(o, dict) and o.get("field") == e["at"] for o in d.get("spec_fields", []))):
+            errors.append(f"{path}: spec_fields {e['field']}: at names another field of spec_fields")
+        labels = e.get("labels", {})
+        if not (isinstance(labels, dict) and all(isinstance(v, str) and v for v in labels.values())) or not set(labels) <= set(e.get("values") or []):
+            errors.append(f"{path}: spec_fields {e['field']}: labels is a table of value = \"display label\" for values it lists")
         w = e.get("when", {})
         if not (isinstance(w, dict) and all(isinstance(v, list) and v for v in w.values())):
             errors.append(f"{path}: spec_fields {e['field']}: when is a table of field = [values]")
@@ -1105,8 +1110,8 @@ def spec_field_def_problems(path, d):
 
 def spec_field_problems(path, d, fields, ids):
     """A part's values of its category's spec fields: the type, range and values each entry sets, only on the parts its
-    `when` names, and a `sources` page for each cited value. Fields without `cite` are older fields with their own
-    checks; only their place in the spec is declared here."""
+    `when` names, and a `sources` page for each cited value. A field without `cite` is checked when its entry gives
+    bounds (min, max); the others are older fields with their own checks, only their place in the spec is declared."""
     errors = []
 
     def num(x, lo, hi):
@@ -1115,7 +1120,7 @@ def spec_field_problems(path, d, fields, ids):
     srcs = d.get("sources") or {}
     for e in fields:
         f = e["field"]
-        if f not in d or not e.get("cite"):
+        if f not in d or not (e.get("cite") or "min" in e or "max" in e):
             continue
         v, t = d[f], e["type"]
         lo, hi = e.get("min", float("-inf")), e.get("max", float("inf"))
@@ -1142,7 +1147,7 @@ def spec_field_problems(path, d, fields, ids):
                     "enums": f"a list of {e.get('values')}", "parts": "a list of rows { part = <existing part id> } or { name = <the maker's model code> }, each with an optional note"}.get(t, t)
             bounds = f" ({lo}..{hi})" if "min" in e or "max" in e else ""
             errors.append(f"{path}: {f} {v!r} should be {hint}{bounds}")
-        if f not in srcs:
+        if e.get("cite") and f not in srcs:
             errors.append(f"{path}: {f} needs sources.{f}, the maker's page that states it")
     return errors
 
@@ -1516,6 +1521,8 @@ def main():
                     errors.append(f"{path}: contains[{i}].listed_in is the row's own source; it names the earlier listing")
         # a fit narrowed to the releases the maker lists the part for (releases of that kit, at least one), or to a car
         for i, f in enumerate(d.get("fits", []) if kind == "part" else []):
+            if "cross_scale" in f and (f["cross_scale"] is not True or not f.get("source")):
+                errors.append(f"{path}: fits[{i}].cross_scale is only true, on a row whose source is the maker document that states the fit")
             if "car" in f:   # the car the maker lists the part for, when none of the kit's releases is that car
                 if not (isinstance(f["car"], str) and f["car"].strip()):
                     errors.append(f"{path}: fits[{i}].car should be the car's name as the maker lists it")

@@ -12,9 +12,9 @@ fits = [
   { kit = "kit/hosim/x07w", type = "direct", source = "doc/hosim/store" },
   { kit = "kit/hosim/x08", type = "direct", source = "doc/hosim/store" },
   { kit = "kit/hosim/x15w", type = "direct", source = "doc/hosim/store" },
-  { kit = "kit/hosim/x17", type = "direct", source = "doc/hosim/store" },
-  { kit = "kit/hosim/x25", type = "direct", source = "doc/hosim/store" },
-  { kit = "kit/hosim/x27", type = "direct", source = "doc/hosim/store" },
+  { kit = "kit/hosim/x17", type = "direct", source = "doc/hosim/store", cross_scale = true },
+  { kit = "kit/hosim/x25", type = "direct", source = "doc/hosim/store", cross_scale = true },
+  { kit = "kit/hosim/x27", type = "direct", source = "doc/hosim/store", cross_scale = true },
 ]
 chemistry = "lipo"
 cells = 3
