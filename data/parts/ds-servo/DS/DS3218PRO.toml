@@ -1,0 +1,19 @@
+id = "part/ds-servo/DS3218PRO"
+brand = "brand/ds-servo"
+number = "DS3218PRO"
+name = "DS3218 PRO High Speed"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 23.5
+speed_s = 0.1
+voltage = 6.8
+performance = [
+  { voltage = 6.8, torque_kgcm = 23.5, speed_s = 0.1, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-ds3218-pro-ds005", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

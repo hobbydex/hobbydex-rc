@@ -9,12 +9,12 @@ released_source = "https://rc.kyosho.com/en/32541y.html"
 kind = "rtr"
 power = "brushed"
 power_source = "doc/kyosho/32541y-product-page"
-status = "announced"
+status = "released"
 gtin = "4548565532131"
 color = "yellow"
 range = "kyosho/mini-z-4x4-readyset-suzuki-jimny-sierra-colours"
 dimensions = { length_mm = 193, width_mm = 84, height_mm = 90, wheelbase_mm = 120, weight_g = 242, source = "https://rc.kyosho.com/en/32541y.html" }
-documents = ["doc/kyosho/32541y-product-page", "doc/kyosho/mini-z-4x4-series-2023-exploded-view", "doc/kyosho/mini-z-4x4-series-2023-spare-and-option-parts", "doc/kyosho/mini-z-4x4-series-2023-manual"]
+documents = ["doc/kyosho/32541y-product-page", "doc/kyosho/mini-z-4x4-series-2023-exploded-view", "doc/kyosho/mini-z-4x4-series-2023-spare-and-option-parts", "doc/kyosho/mini-z-4x4-series-2023-manual", "doc/kyosho/32522gm-minizcr-t02-ex", "doc/kyosho/32522gm-minizcr-t02-im", "doc/kyosho/32522gm-minizcr-t02-sp"]
 notes = "Kyosho lists the sale date as November 2026, coming soon; Chassis MX-01"
 depicts = { make = "Suzuki", model = "Jimny Sierra" }
 contains = [
@@ -56,3 +56,6 @@ contains = [
   { part = "part/kyosho/BRG002SUS", role = "listed", source = "doc/kyosho/mini-z-4x4-series-2023-manual" },
   { part = "part/kyosho/MXW006", role = "listed", source = "doc/kyosho/mini-z-4x4-series-2023-manual" },
 ]
+
+[sources]
+status = "https://rc.kyosho.com/en/32541y.html"
