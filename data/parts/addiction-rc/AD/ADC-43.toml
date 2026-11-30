@@ -2,6 +2,8 @@ id = "part/addiction-rc/ADC-43"
 brand = "brand/addiction-rc"
 number = "ADC-43"
 name = "M2 E-ring"
+seen_by = "2026-11-20"
+seen_by_source = "http://addiction-rc-design.jp/index_detail.php?tar=4580377884831"
 gtin = "4580377884831"
 links = [
   { site = "ADDICTION", url = "http://addiction-rc-design.jp/index_detail.php?tar=4580377884831" },
@@ -9,3 +11,6 @@ links = [
 name_ja = "M2 Eリング"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja)"
 category = "clip"
+equivalent_to = [
+  { spec = "spec/eclip/2mm", match = "functional", notes = "Shaft size from the name" },
+]

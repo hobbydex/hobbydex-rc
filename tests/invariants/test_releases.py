@@ -298,3 +298,77 @@ def test_release_editions_review(ratchet, db):
     ratchet("release-editions-review", [(rid, "same range or separate releases? " + ", ".join(ps[:3])
                                          + (f" and {len(ps) - 3} more" if len(ps) > 3 else ""))
                                         for rid, ps in sorted(found.items())], blocking=False)
+
+
+LISTING_PHRASE = re.compile(r"(?i)(?<![\w.])(?:HorizonHobby\.com Exclusive|HH\.com Exclusive|Online Exclusive|Limited Edition|Exclusive)!?(?![\w.])")
+
+
+def test_variant_listing_phrase(hard, db):
+    """No release name with a shop or marketing phrase ("Limited Edition", "HH.com Exclusive") that none of its
+    sibling variants (one master number with T codes) on the same maker product page carry: the store's variant title, not the product's name. The
+    importers take it off (hobbydex-tools names.drop_listing_phrases); a sold-only-there fact goes in the notes."""
+    pages = {i for (i,) in db.execute("SELECT id FROM records WHERE kind = 'doc' AND json_extract(data, '$.kind') = 'product_page'")}
+    names, stem = {}, {}
+    for rid, n, num in db.execute("""SELECT id, json_extract(data, '$.name'), json_extract(data, '$.number') FROM records
+            WHERE kind = 'release'"""):
+        m = re.fullmatch(r"(.+\d)T\d", str(num or ""), re.I)   # a variant number: the master's number and a T code (ARA4437T3)
+        if isinstance(n, str) and m:
+            names[rid], stem[rid] = n, m.group(1).upper()
+    on_page = collections.defaultdict(list)
+    for owner, d in db.execute("SELECT owner, value FROM list_values WHERE field = 'documents'"):
+        if d in pages and owner in names:
+            on_page[(d, stem[owner])].append(owner)
+    rows = []
+    for (d, _), rids in on_page.items():
+        if len(rids) < 2:
+            continue
+        for rid in rids:
+            for m in LISTING_PHRASE.finditer(names[rid]):
+                if not any(LISTING_PHRASE.search(names[o]) and m.group(0).lower().rstrip("!") in names[o].lower() for o in rids if o != rid):
+                    rows.append((rid, f"name carries {m.group(0)!r}, which no other variant on {d} has"))
+                    break
+    hard(rows, name="variant-listing-phrase")
+
+
+# words that name a brand besides its own name and slug: Team Losi Racing's titles say Losi or TLR for either brand
+BRAND_ALIASES = {"brand/tlr": {"losi", "team losi"}, "brand/losi": {"tlr"}}
+
+
+def test_video_names_another_brand(hard, db):
+    """A video document lists a release (it dates it or shows it) while its title names another brand that shares a
+    YouTube channel with the release's brand (both brands' youtube lists name it) and not the release's own brand: Horizon's
+    channel serves ARRMA and Duratrax, and ARRMA's Vendetta video was put on the 2005 Duratrax Vendetta. Remove the
+    release from the document, and the date the video gave (the video dating in hobbydex-tools refuses such a title by
+    the same rule, other_brand). A title names a brand by its name, its id or an @handle that starts with it. A video
+    the maker's product page embeds (the document's page) shows the release and passes, unless it dates it."""
+    def norm(s):
+        return " " + re.sub(r"[^a-z0-9]+", " ", str(s or "").lower()).strip() + " "
+    words, channels = {}, {}
+    for bid, data in db.execute("SELECT id, data FROM records WHERE kind = 'brand'"):
+        d = json.loads(data)
+        name, slug = norm(d.get("name")), norm(bid.split("/", 1)[1])
+        words[bid] = {name, slug, " " + slug.replace(" ", "") + " "} | {f" {a} " for a in BRAND_ALIASES.get(bid, ())}
+        yt = d.get("youtube") or []
+        channels[bid] = {str(u).lower().rstrip("/") for u in (yt if isinstance(yt, list) else [yt])}
+    mates = {b: {o for o in channels if o != b and channels[o] & channels[b]} for b in channels if channels[b]}
+    brand_of, dated_by = {}, {}
+    for rid, b, a, sb in db.execute("""SELECT id, json_extract(data, '$.brand'), json_extract(data, '$.announced_source'),
+            json_extract(data, '$.seen_by_source') FROM records WHERE kind = 'release'"""):
+        brand_of[rid], dated_by[rid] = b, {str(a or ""), str(sb or "")}
+    rows = []
+    for did, title, url, page, rels in db.execute("""SELECT id, json_extract(data, '$.title'), json_extract(data, '$.url'),
+            json_extract(data, '$.page'), json_extract(data, '$.releases') FROM records
+            WHERE kind = 'doc' AND json_extract(data, '$.kind') = 'video' AND json_type(data, '$.releases') = 'array'"""):
+        handles = " ".join(re.findall(r"@(\w+)", title or ""))
+        t = norm(re.sub(r"[#@]\w+", " ", title or ""))
+        h = norm(handles)
+        def names(b):
+            return any(w in t for w in words[b]) or any(f" {w.strip()}" in h for w in words[b] if w.strip())
+        for rid in json.loads(rels):
+            own = brand_of.get(rid)
+            if not own or own not in mates or names(own) or (page and url not in dated_by[rid]):
+                continue
+            other = sorted(b for b in mates[own] if names(b))
+            if other:
+                rows.append((rid, f"{did} {title!r} names {', '.join(other)}, not {own}"))
+    hard(rows)

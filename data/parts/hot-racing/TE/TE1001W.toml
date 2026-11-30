@@ -1,0 +1,16 @@
+id = "part/hot-racing/TE1001W"
+brand = "brand/hot-racing"
+number = "TE1001W"
+name = "T6 Wide 12mm Wheel Hex TRA 2WD EHD"
+links = [
+  { site = "Hot Racing", url = "https://store.hot-racing.com/product-page/te1001w-t6-wide-12mm-wheel-hex-tra-2wd-ehd", kind = "maker" },
+]
+category = "drivetrain"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
+fits = [
+  { kit = "kit/traxxas/rustler-2wd", type = "replaces", source = "doc/hot-racing/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/traxxas/slash-2wd", type = "replaces", source = "doc/hot-racing/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/traxxas/stampede-2wd", type = "replaces", source = "doc/hot-racing/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+]

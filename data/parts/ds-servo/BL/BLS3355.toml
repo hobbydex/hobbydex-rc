@@ -1,0 +1,20 @@
+id = "part/ds-servo/BLS3355"
+brand = "brand/ds-servo"
+number = "BLS3355"
+name = "BLS3355 Brushless Metal"
+category = "servo"
+category_source = "curated"
+torque_kgcm = 61
+speed_s = 0.09
+voltage = 8.4
+motor = "brushless"
+performance = [
+  { voltage = 8.4, torque_kgcm = 61, speed_s = 0.09, source = "doc/ds-servo/robitronic-shop" },
+]
+links = [
+  { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-bls3355-ds018", kind = "dealer" },
+]
+
+[unstated]
+voltage-range = "doc/ds-servo/robitronic-shop"
+size = "doc/ds-servo/robitronic-shop"

@@ -10,3 +10,11 @@ key_fields = [
   { field = "connector", label = "Connector", from = "part" },
   { field = "length_mm", label = "Length", from = "part", unit = "mm" },
 ]
+# The spec of a part of the category (docs/schema.md "Spec fields"): the fields it is read for, each with its type and
+# unit. Fields without `cite` are stated by the maker's own page the part links; tools/validate.py checks the type of
+# an entry that gives bounds (min, max), and hobbydex-tools tools/data/linkers/spec_text.toml reads them from the
+# maker's spec text, which then leaves the notes.
+spec_fields = [
+  { field = "length_mm", label = "Length", type = "number", unit = "mm" },
+  { field = "weight_g", label = "Weight", type = "number", unit = "g" },
+]
