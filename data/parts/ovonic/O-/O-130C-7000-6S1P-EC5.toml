@@ -15,6 +15,8 @@ voltage = 22.2
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
 connector = "EC5"
-[unchecked]
-capacity = "https://www.ovonicshop.com/products/pre-saleovonic-130c-22-2v-7000mah-6s1p-lipo-battery-with-ec5-plug-for-edf-multirotors-arrma-1-8-car"
-c-rating = "https://www.ovonicshop.com/products/pre-saleovonic-130c-22-2v-7000mah-6s1p-lipo-battery-with-ec5-plug-for-edf-multirotors-arrma-1-8-car"
+equivalent_to = [
+  { spec = "spec/battery/lipo-6s-7000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 7000
+c_rating = 130
