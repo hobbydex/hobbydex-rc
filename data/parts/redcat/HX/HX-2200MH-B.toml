@@ -21,3 +21,8 @@ chemistry = "nimh"
 voltage = 7.2
 weight_g = 289
 connector = "4mm banana"
+capacity_mah = 2200
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-2200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 6

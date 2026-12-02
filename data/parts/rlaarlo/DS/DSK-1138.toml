@@ -7,6 +7,7 @@ seen_by_source = "https://web.archive.org/web/20261004051432/https://rlaarlo.com
 applies_to = "DSK Buggy"
 fits = [
   { kit = "kit/rlaarlo/dsk", type = "replaces", source = "doc/rlaarlo/store" },
+  { kit = "kit/rlaarlo/dsk", type = "replaces", replaces = "part/rlaarlo/DSK-1035", source = "doc/rlaarlo/store", notes = "Same part in another material (link_upgrades.py)" },
 ]
 links = [
   { site = "Rlaarlo", url = "https://rlaarlo.com/products/titanium-turnbuckle-m5-53mm-for-dsk-buggy" },
