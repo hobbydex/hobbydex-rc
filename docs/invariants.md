@@ -71,6 +71,14 @@ the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a
 (its `page`) and that dates nothing passes. The video dating of hobbydex-tools refuses such a title. The lines are
 `SMALL_LINES` in `tests/invariants/rules.py`.
 
+Vehicle models (`test_kits.py`, hard): `depicts-model-listing-text` fails a release or part whose `depicts.model`
+holds shop listing text instead of the real vehicle's model: a dealer's "serie <item number>", an item number, a
+percentage, a size in mm, a body material (ABS, hard plastic, Lexan), the RC platform or chassis code it is sold on
+(FCX24M, SCX24, MR-015MM-N), "licensed" or a trademark glued to the word ("CorvetteTM"). The vehicles linker of
+hobbydex-tools stops a model at the same words, and its make list (tools/vehicle_makes.toml `model_forms`) gives each
+model one spelling (Land Rover "Series II", "Defender 90"). The words are `DEPICTS_LISTING_TEXT` in
+`tests/invariants/rules.py`.
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.

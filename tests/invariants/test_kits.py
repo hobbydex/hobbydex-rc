@@ -1,7 +1,7 @@
 """Kits (platforms): names and releases (the data-only checks of the daily audit, under their audit names)."""
 import collections, glob, hashlib, json, os, re
 
-from rules import NEAR_DUP_KEPT, YEAR, near_dup_key, norm_name
+from rules import NEAR_DUP_KEPT, YEAR, depicts_listing_text, near_dup_key, norm_name
 
 
 def test_platform_year_name(ratchet, db):
@@ -98,6 +98,19 @@ def test_near_duplicate_model(ratchet, db):
     groups = {k: v for k, v in near.items() if k[1] and len(v) > 1 and k not in NEAR_DUP_KEPT}
     ratchet("near-duplicate-model", [(rid, f"{make}: " + " | ".join(sorted(s for sp in groups[(make, near_dup_key(model or ''))].values() for s in sp)))
                                      for rid, make, model in items if (make, near_dup_key(model or "")) in groups])
+
+
+def test_depicts_model_listing_text(hard, db):
+    """A depicts.model is the real vehicle's model, never shop listing text: no dealer "serie <number>", item number,
+    percentage, size in mm, body material, RC platform or chassis code, "licensed" or glued trademark
+    (rules.DEPICTS_LISTING_TEXT)."""
+    rows = []
+    for rid, model in db.execute("""SELECT id, json_extract(data, '$.depicts.model') FROM records
+            WHERE kind IN ('release', 'part') AND truthy(json_extract(data, '$.depicts.model'))"""):
+        bad = depicts_listing_text(model)
+        if bad:
+            rows.append((rid, f"depicts.model {model!r} holds listing text {bad}"))
+    hard(rows, name="depicts-model-listing-text")
 
 
 # the kind of vehicle of a category (hobbydex-tools tools/art/photos.py kind_group): "car" for every car, buggy,
