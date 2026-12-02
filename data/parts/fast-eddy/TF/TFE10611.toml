@@ -1,0 +1,21 @@
+id = "part/fast-eddy/TFE10611"
+brand = "brand/fast-eddy"
+number = "TFE10611"
+name = "Team Associated RC10L 8002 Sealed Bearing Kit"
+seen_by = "2026-11-29"
+seen_by_source = "https://www.fasteddybearings.com/products/team-associated-rc10l-8002-sealed-bearing-kit"
+includes = [
+  { spec = "spec/bearing/flanged-3.175x7.938x3.572", qty = 4, notes = "Metal" },
+  { spec = "spec/bearing/flanged-6.35x9.525x3.175", qty = 4, notes = "Metal" },
+]
+category = "bearing"
+category_source = "curated"
+seal = "rubber"
+fits = [
+  { kit = "kit/team-associated/rc10l", releases = ["release/team-associated/8002"], type = "direct", source = "doc/fast-eddy/store", notes = "Listed for the RC10L 8002" },
+]
+links = [
+  { site = "Fast Eddy Bearings", url = "https://www.fasteddybearings.com/products/team-associated-rc10l-8002-sealed-bearing-kit" },
+]
+pack_qty = 8
+pack_qty_basis = "includes"
