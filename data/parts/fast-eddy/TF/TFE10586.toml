@@ -1,0 +1,26 @@
+id = "part/fast-eddy/TFE10586"
+brand = "brand/fast-eddy"
+number = "TFE10586"
+name = "Kyosho Mini-Z 4x4 Jimny Sierra 32541 Ceramic Sealed Bearing Kit"
+seen_by = "2026-11-12"
+seen_by_source = "https://www.fasteddybearings.com/products/kyosho-mini-z-4x4-jimny-sierra-32541-ceramic-sealed-bearing-kit"
+includes = [
+  { spec = "spec/bearing/2x5x2.5", qty = 3, notes = "Metal Shielded" },
+  { spec = "spec/bearing/3x6x2.5", qty = 6 },
+  { spec = "spec/bearing/4x7x2.5", qty = 4 },
+  { spec = "spec/bearing/5x8x2.5", qty = 1 },
+  { spec = "spec/bearing/6x10x3", qty = 4 },
+]
+category = "bearing"
+category_source = "curated"
+material = "ceramic"
+seal = "rubber"
+applies_to = "Kyosho Mini-Z 4x4 Jimny Sierra 32541"
+links = [
+  { site = "Fast Eddy Bearings", url = "https://www.fasteddybearings.com/products/kyosho-mini-z-4x4-jimny-sierra-32541-ceramic-sealed-bearing-kit" },
+]
+pack_qty = 18
+pack_qty_basis = "includes"
+fits = [
+  { kit = "kit/kyosho/mini-z-4x4", type = "direct", source = "doc/fast-eddy/store", notes = "(link_car_kits.py)", releases = ["release/kyosho/32541g", "release/kyosho/32541y"] },
+]
