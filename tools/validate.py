@@ -1322,6 +1322,28 @@ def dimension_problems(path, kind, d, ids, http_hosts=frozenset()):
     return out
 
 
+def options_problems(opts):
+    """What is wrong with a part's `options` (docs/schema.md "options"): a non-empty list of tables, each with only a `name`
+    (printable text) and `choices` (two or more distinct printable texts)."""
+    def text_ok(x):
+        return isinstance(x, str) and x.strip() != "" and x.isprintable()
+    if not isinstance(opts, list) or not opts:
+        return ["options should be a non-empty list of { name, choices } tables"]
+    out = []
+    for i, o in enumerate(opts):
+        if not isinstance(o, dict) or set(o) != {"name", "choices"}:
+            out.append(f"options[{i}] should have exactly the keys name and choices")
+            continue
+        if not text_ok(o["name"]):
+            out.append(f"options[{i}].name should be printable text")
+        ch = o["choices"]
+        if not isinstance(ch, list) or len(ch) < 2 or not all(text_ok(c) for c in ch):
+            out.append(f"options[{i}].choices should be a list of two or more printable text strings")
+        elif len({c.strip().lower() for c in ch}) != len(ch):
+            out.append(f"options[{i}].choices repeats a choice")
+    return out
+
+
 def main():
     ENUMS["part.category"] = categories()
     errors, ids, docs = [], {}, []
@@ -2093,6 +2115,9 @@ def main():
             la = d["listed_as"]
             if not isinstance(la, list) or not la or not all(isinstance(x, str) and x.strip() and x.isprintable() for x in la):
                 errors.append(f"{path}: listed_as should be a non-empty list of printable text strings")
+    for path, kind, d in docs:   # options: a shop dropdown whose choices have no part number of their own (docs/schema.md "options")
+        if kind == "part" and "options" in d:
+            errors.extend(f"{path}: {p}" for p in options_problems(d["options"]))
     for path, kind, d in docs:
         if kind != "part" or "numbers" not in d:
             continue
