@@ -1,0 +1,24 @@
+id = "part/meus-racing/MEUS-01-KY1214"
+brand = "brand/meus-racing"
+number = "MEUS-01-KY1214"
+name = "540 Brushed Motor for 1/10 SCX10 I II III SCX10 Pro Capra 1.9 UTB TRX4 RC Crawlers (27T)"
+seen_by = "2025-10-20"
+seen_by_source = "https://www.meusracing.com/products/540-brushed-motor"
+category = "motor"
+motor_type = "brushed"
+category_source = "curated"
+applies_to = "SCX10, SCX10 Pro, Capra 1.9 UTB, TRX4"
+fits = [
+  { kit = "kit/axial/scx10", type = "direct", source = "doc/meus-racing/shop" },
+  { kit = "kit/axial/scx10-pro", type = "direct", source = "doc/meus-racing/shop" },
+  { kit = "kit/axial/capra", type = "direct", source = "doc/meus-racing/shop" },
+  { kit = "kit/traxxas/trx-4", type = "direct", source = "doc/meus-racing/shop" },
+]
+turns = 27
+links = [
+  { site = "MEUS Racing", url = "https://www.meusracing.com/products/540-brushed-motor?variant=44791675682953" },
+]
+equivalent_to = [
+  { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
+]
+range = "meus-racing/540-brushed-motor-for-1-10-scx10-i-ii-iii-scx10-pro-capra-1-9-utb-trx4-rc-crawlers"
