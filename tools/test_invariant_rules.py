@@ -8,6 +8,21 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import rules  # noqa: E402
 
 
+class DepictsListingText(unittest.TestCase):
+    """depicts-model-listing-text: listing words in a depicts model."""
+
+    def test_listing_words_are_found(self):
+        for model in ["serie 11043", "serie 11043RSYL", "Defender 100%", "Range Rover 285mm Custom Wide",
+                      "Range Rover ABS Hard Plastic", "D90 FCX24M", "Ranger SCX24 6.1", "Land Cruiser Prado UCX1802PRO",
+                      "Estima MR-015MM-N", "504 pick-up 313mm licensed", "CorvetteTM C7.R"]:
+            self.assertTrue(rules.depicts_listing_text(model), model)
+
+    def test_real_models_pass(self):
+        for model in ["Series IIA", "Defender 90", "Actros 3363 GigaSpace", "2002 Turbo", "Countach LP500S", "GT-One TS020",
+                      "Mustang Mach-E 1400", "Impreza WRC2008", "Skyline 2000GT-R", "TRX", "NSX", "C7.R"]:
+            self.assertEqual(rules.depicts_listing_text(model), [], model)
+
+
 class SpecDump(unittest.TestCase):
     """part-notes-spec-dump: the maker's spec text in notes, or a clause that only repeats a field."""
 
