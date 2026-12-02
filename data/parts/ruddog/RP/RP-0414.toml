@@ -17,3 +17,8 @@ connector = "XT90"
 balance_connector = "JST-XH"
 balance_connector_basis = "maker"
 weight_g = 596
+capacity_mah = 6500
+equivalent_to = [
+  { spec = "spec/battery/lipo-4s-6500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+c_rating = 50

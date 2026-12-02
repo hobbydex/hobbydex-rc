@@ -15,3 +15,8 @@ voltage = 15.2
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
 weight_g = 578
+capacity_mah = 6500
+equivalent_to = [
+  { spec = "spec/battery/lihv-4s-6500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+c_rating = 120

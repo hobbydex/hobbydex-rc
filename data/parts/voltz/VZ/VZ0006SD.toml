@@ -13,3 +13,6 @@ voltage = 4.8
 cells = 4
 dimensions_mm = [90, 46, 23]
 connector = "Deans"
+equivalent_to = [
+  { spec = "spec/battery/nimh-4s-4600mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]

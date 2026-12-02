@@ -11,7 +11,10 @@ chemistry = "lipo"
 cells = 2
 voltage = 7.4
 
+capacity_mah = 320
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-320mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
 [unchecked]
-capacity = "https://www.amainhobbies.com/orlandoo-hunter-2s-lipo-battery-w-ph2.0-connector-7.4v-320mah-olhls7403-b/p1552221"
 c-rating = "https://www.amainhobbies.com/orlandoo-hunter-2s-lipo-battery-w-ph2.0-connector-7.4v-320mah-olhls7403-b/p1552221"
 connector = "https://www.amainhobbies.com/orlandoo-hunter-2s-lipo-battery-w-ph2.0-connector-7.4v-320mah-olhls7403-b/p1552221"

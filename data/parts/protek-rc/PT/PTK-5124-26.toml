@@ -12,3 +12,9 @@ cells = 2
 voltage = 7.6
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
+capacity_mah = 4600
+equivalent_to = [
+  { spec = "spec/battery/lihv-2s-4600mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+c_rating = 150
+case = "shorty"

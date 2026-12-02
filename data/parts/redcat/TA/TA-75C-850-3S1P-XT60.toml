@@ -17,3 +17,8 @@ balance_connector = "JST-XH"
 balance_connector_basis = "convention"
 voltage = 11.1
 weight_g = 82
+capacity_mah = 850
+equivalent_to = [
+  { spec = "spec/battery/lipo-3s-850mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+c_rating = 75

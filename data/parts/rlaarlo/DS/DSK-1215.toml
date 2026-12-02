@@ -8,6 +8,8 @@ applies_to = "DSK Buggy and SLEVO"
 fits = [
   { kit = "kit/rlaarlo/dsk", type = "replaces", source = "doc/rlaarlo/store" },
   { kit = "kit/rlaarlo/slevo", type = "replaces", source = "doc/rlaarlo/store" },
+  { kit = "kit/rlaarlo/dsk", type = "replaces", replaces = "part/rlaarlo/DSK-1171", source = "doc/rlaarlo/store", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/rlaarlo/slevo", type = "replaces", replaces = "part/rlaarlo/DSK-1171", source = "doc/rlaarlo/store", notes = "Same part in another material (link_upgrades.py)" },
 ]
 links = [
   { site = "Rlaarlo", url = "https://rlaarlo.com/products/carbon-front-triangle-frame-brace-set-for-dsk-buggy" },
