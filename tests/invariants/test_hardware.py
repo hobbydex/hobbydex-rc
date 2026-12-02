@@ -2,7 +2,7 @@
 their audit names)."""
 import collections, json, re
 
-from rules import (BALANCE_NAME, BATTERY_ACCESSORY, BATTERY_ITSELF, ELEC_FIELDS, HW, MAT_WORDS, PLUG, count_unstated,
+from rules import (BALANCE_NAME, bearing_inch_id, BATTERY_ACCESSORY, BATTERY_ITSELF, ELEC_FIELDS, HW, MAT_WORDS, PLUG, count_unstated,
                    gear_pitch_as_count, kit_sum, servo_named, servo_plugs, sold_in_packs, spec_mismatches)
 
 
@@ -166,3 +166,18 @@ def test_electronics_field_rare(ratchet, db):
             if n and 20 * (w or 0) < n:
                 rows.append((f"{cat} {f}", f"{w or 0} of {n} parts ({100 * (w or 0) / n:.1f}%)"))
     ratchet("electronics-field-rare", rows, blocking=False)
+
+
+def test_bearing_inch_id(hard, db):
+    """An inch bearing spec (all three sizes 64ths of an inch, or an R-series designation) has the inch id that spells
+    its size (spec/bearing/5-16x1-2x5-32-in), and an inch id belongs to an inch bearing of exactly that size: the site
+    shows the inch size first and its address follows the id."""
+    bad = []
+    for (d,) in db.execute("SELECT data FROM records WHERE kind = 'spec' AND id LIKE 'spec/bearing/%'"):
+        s = json.loads(d)
+        want = bearing_inch_id(s)
+        if want and s["id"] != want:
+            bad.append((s["id"], f"an inch bearing: its id is {want}"))
+        elif not want and s["id"].endswith("-in"):
+            bad.append((s["id"], "an inch id on a bearing that is not an inch size"))
+    hard(bad, name="bearing-inch-id")

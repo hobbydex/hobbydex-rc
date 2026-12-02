@@ -430,5 +430,24 @@ class DimensionPlausible(unittest.TestCase):
         self.assertEqual(rules.dimension_problems({"wheelbase_mm": 2000}, None), [])
 
 
+class BearingInchIdTest(unittest.TestCase):
+    def test_fractions_within_the_data_rounding(self):
+        self.assertEqual(rules.inch_fraction(7.938), "5/16")
+        self.assertEqual(rules.inch_fraction(2.778), "7/64")
+        self.assertEqual(rules.inch_fraction(31.75), "1 1/4")
+        for mm in (3, 5, 7.93, 3.96, 13):
+            self.assertIsNone(rules.inch_fraction(mm), mm)
+
+    def test_inch_ids(self):
+        b = lambda **k: dict(dict(type="radial-ball"), **k)
+        self.assertEqual(rules.bearing_inch_id(b(bore_mm=7.938, outer_mm=12.7, width_mm=3.969)), "spec/bearing/5-16x1-2x5-32-in")
+        self.assertEqual(rules.bearing_inch_id(b(type="flanged", bore_mm=3.175, outer_mm=7.938, width_mm=2.778)),
+                         "spec/bearing/flanged-1-8x5-16x7-64-in")
+        self.assertEqual(rules.bearing_inch_id(b(bore_mm=4.762, outer_mm=12.7, width_mm=4.978, designation="R3")),
+                         "spec/bearing/3-16x1-2x0.196-in")
+        self.assertIsNone(rules.bearing_inch_id(b(bore_mm=6.35, outer_mm=9.525, width_mm=3)))   # part metric
+        self.assertIsNone(rules.bearing_inch_id(b(bore_mm=5, outer_mm=10, width_mm=4, designation="MR105")))
+
+
 if __name__ == "__main__":
     unittest.main()

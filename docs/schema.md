@@ -470,6 +470,14 @@ the spec; material, grade and finish live on the part, because that is what
 differs between a kit screw and its replacement.
 
 Bearings work the same way: the size is on the spec, the variant on the part.
+An inch bearing (all three sizes 64ths of an inch to the three decimals of the
+mm fields, 7.938 = 5/16, or an R-series designation such as R1810) has an id
+that spells its inch size, `spec/bearing/5-16x1-2x5-32-in` (`flanged-` and
+`thrust-` as for metric ones; R3's odd width as a decimal inch,
+`3-16x1-2x0.196-in`), and a name with the inch size first, "5/16 x 1/2 x 5/32
+in ball bearing (R1810)". The mm fields keep the exact conversion; the
+millimetre id is in `former_ids`. Part-metric sizes (6.35x9.525x3) stay
+metric. Invariant `bearing-inch-id` holds the ids to this rule.
 A ceramic 5x10x4 and a steel one link to the same spec and differ in
 `material`; `seal` is open | metal (shields, ZZ) | rubber (2RS) |
 rubber-metal, `lubricant` is oil | grease.

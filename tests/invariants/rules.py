@@ -850,3 +850,39 @@ def spec_dump_problem(notes, part):
 def has_maker_page(links):
     """A link of the part's own (no kind), or of kind maker or archive: the page the rest of the spec is on."""
     return any(isinstance(l, dict) and l.get("kind") in (None, "maker", "archive") for l in links or [])
+
+
+# Inch bearings (hobbydex-tools tools/bearing_sizes.py, the same rules): a bearing whose three sizes are 64ths of an
+# inch to the data's three decimals (7.938 = 5/16) or that carries an R-series designation is an inch bearing. Its id
+# spells the inch size (spec/bearing/5-16x1-2x5-32-in, flanged-..., thrust-...; R3's odd width as 0.196).
+INCH_TOL = 0.0011
+R_SERIES = re.compile(r"R\d+(?:-\d+)?")
+BEARING_PREFIX = {"thrust": "thrust-", "flanged": "flanged-", "radial-ball": ""}
+
+
+def inch_fraction(mm):
+    """'5/16' for 7.938 mm, '1 1/4' for 31.75, '1' for 25.4: the 64th of an inch within INCH_TOL, else None."""
+    if isinstance(mm, bool) or not isinstance(mm, (int, float)) or mm <= 0:
+        return None
+    n = round(mm / 25.4 * 64)
+    if n == 0 or abs(n * 25.4 / 64 - mm) > INCH_TOL:
+        return None
+    whole, rest = divmod(n, 64)
+    if rest == 0:
+        return str(whole)
+    g = 64
+    while rest % 2 == 0 and g > 1:
+        rest, g = rest // 2, g // 2
+    return f"{whole} {rest}/{g}" if whole else f"{rest}/{g}"
+
+
+def bearing_inch_id(spec):
+    """The id an inch bearing spec must have, or None for a metric (or part-metric) bearing."""
+    dims = [spec.get(k) for k in ("bore_mm", "outer_mm", "width_mm")]
+    f = [inch_fraction(v) for v in dims]
+    if not all(f):
+        if not (spec.get("designation") and R_SERIES.fullmatch(str(spec["designation"])) and all(isinstance(v, (int, float)) for v in dims)):
+            return None
+        f = [x or f"{v / 25.4:.3f}" for x, v in zip(f, dims)]
+    key = "x".join(s.replace(" ", "_").replace("/", "-") for s in f) + "-in"
+    return f"spec/bearing/{BEARING_PREFIX.get(spec.get('type'), '')}{key}"
