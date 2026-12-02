@@ -742,6 +742,14 @@ number = "STK-Bearing-Set"
 listed_as = ["STK-Bearing Set"]
 ```
 
+`options` (optional, a list of tables): the dropdowns of the maker's shop page whose choices have no part number of their own (owner decision 2026-12-02): the part is one record and its choices are listed, never split into invented parts. Each table has `name`, the dropdown's title as the maker writes it (an obvious typo fixed: "Wheel Face Deisgn" is "Wheel Face Design"), and `choices`, two or more choices verbatim, none twice. A choice that has its own SKU is a part of its own, not an option. validate.py checks the shape. Set by the Wix store descriptor of The Stainless RC (tools/sources/sites/thestainlessrc-com.toml, the page's product options).
+
+```toml
+id = "part/stainless-rc/SRC-WHL-1.9"
+number = "SRC-WHL-1.9"
+options = [{ name = "Wheel Face Design", choices = ["Circles", "Flower", "Ladies"] }]
+```
+
 `numbers`: the part's other numbers, when one part is printed or sold under
 more than one (Tamiya's 7-digit spare number, 8-digit SKU and X-number). One
 part is one record: it is keyed by the number the part is sold under, and a
