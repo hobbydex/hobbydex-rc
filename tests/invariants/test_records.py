@@ -1,7 +1,7 @@
 """Fields a record may not leave empty (NOT NULL), and the known gaps that may only shrink."""
 import json
 
-from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, walk_strings
+from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, brand_research_wording, walk_strings
 
 
 
@@ -130,3 +130,14 @@ def test_dimension_plausible(hard, db):
             scale = d.get("scale") or kit_scale.get(d.get("kit") if kind == "release" else rid)
         rows += [(rid, p) for p in dimension_problems(dims, scale)]
     hard(rows, name="dimension-plausible")
+
+
+def test_brand_notes_research_wording(ratchet, db):
+    """A brand's notes are its description on the site: what it makes, where it is based, its history; never how we
+    found that (the evidence goes in hobbydex-tools docs/brand-research.md)."""
+    rows = []
+    for rid, notes in db.execute("SELECT id, json_extract(data, '$.notes') FROM records WHERE kind = 'brand'"):
+        found = brand_research_wording(notes)
+        if found:
+            rows.append((rid, "research wording: " + ", ".join(repr(f) for f in found[:3])))
+    ratchet("brand-notes-research-wording", rows)
