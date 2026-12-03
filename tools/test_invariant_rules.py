@@ -491,5 +491,25 @@ class ServoNameFigure(unittest.TestCase):
         self.assertEqual(rules.servo_name_gaps(self.part(category="servo-horn")), [])
 
 
+class BrandResearchWording(unittest.TestCase):
+    """brand-notes-research-wording: how a fact was found, in a brand's description."""
+
+    def test_research_is_flagged(self):
+        for notes in ["Country is the best-supported value.", "Status dormant: the news found is from 2014-2017 only.",
+                      "No site of the maker's own was found.", "Records are from rcMart's listings (a Hong Kong dealer).",
+                      "Website: www.alpha-rc.com, named in RUDDOG's GPSR line.", "Based in Denver, Colorado (its site footer).",
+                      "Founded in 2013 (its About page).", "Country CN from the maker's address.", "A sister brand of brand/smj.",
+                      "Parts are keyed by the store's product handle.", "The site links the archived copy of its home page."]:
+            self.assertTrue(rules.brand_research_wording(notes), notes)
+
+    def test_descriptions_pass(self):
+        for notes in [None, "Based in Taichung, Taiwan. Not InTech Engine, the Italian maker of nitro engines.",
+                      "Micro crawler parts for 1/24 competition crawling. Prints no item numbers.",
+                      "1080RC (France) announced on 2026-03-31 that it had acquired the brand.",
+                      "Founded in 1994 in a workshop in Istanbul, Turkey; closed on 13 June 2016.",
+                      "It shares its site with T2M, a French RC company.", "Part numbers are the SKUs of WPL's own store."]:
+            self.assertEqual(rules.brand_research_wording(notes), [], notes)
+
+
 if __name__ == "__main__":
     unittest.main()

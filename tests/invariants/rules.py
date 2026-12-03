@@ -992,3 +992,24 @@ def depicts_slug_model(model):
     ("s13 silvia pandem v3"): the vehicles linker gives such a model the spelling its words have elsewhere."""
     model = model or ""
     return len(model.split()) > 1 and model == model.lower() and any(c.isalpha() for c in model)
+
+
+# brand-notes-research-wording: how a fact was found, in a brand's notes; the site shows them to visitors as the brand's
+# description (owner, 2026-12-03). The evidence goes in hobbydex-tools docs/brand-research.md.
+BRAND_RESEARCH = re.compile(r"""(?ix)
+    \bbest[ -](?:supported|guess)\b | \bstatus[ ](?:active|dormant|gone)\b | \b(?:country|website|official[ ]site):
+  | \bcountry[ ](?:is|from|not|none|stated|given)\b | \bno[ ]country\b | (?-i:\bCountry[ ][A-Z]{2}\b)
+  | \b(?:not|never|is|are)[ ]stated\b | \bstated[ ]by\b
+  | \b(?:read|checked|rechecked|seen|live|captures?|reported|found)\b[^.;]{0,30}\b20\d\d-\d\d
+  | \bread[ ](?:through|via|from)\b | \b(?:data|records?)[ ](?:is|are|comes?)[ ](?:read[ ])?from\b
+  | \bweb[ ]search | \bcrawl[ ]queue\b | \bcdx\b | \bsitemap | \brobots\.txt | \bcloudflare\b | \bgpsr\b | \bproduct[ -]safety\b
+  | \bwayback\b | \binternet[ ]archive\b | \barchived?[ ](?:cop|capture|hold|page) | \bno[ ]longer[ ]resolves\b | \bparked\b
+  | \bno[ ](?:official[ ]|maker[ ])?(?:web)?site\b | \bnot[ ]imported\b | \bimported:
+  | \bper[ ](?:its|the|their|retailers)\b | \b(?:about(?:[ ]us)?|contacts?|home|history)[ ]page\b | \b(?:site|shop|store)(?:'s)?[ ]footer\b
+  | \bproduct[ ]handle | \bsku[ ]prefix | \b(?:shopify|shopline|woocommerce|wix)\b
+  | \b(?:brand|company|doc|kit|part|release)/[a-z0-9]""")
+
+
+def brand_research_wording(notes):
+    """The research wording in a brand's notes, in the order it is said."""
+    return [m.group(0) for m in BRAND_RESEARCH.finditer(notes or "")]
