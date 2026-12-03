@@ -83,10 +83,16 @@ the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a
 Vehicle models (`test_kits.py`, hard): `depicts-model-listing-text` fails a release or part whose `depicts.model`
 holds shop listing text instead of the real vehicle's model: a dealer's "serie <item number>", an item number, a
 percentage, a size in mm, a body material (ABS, hard plastic, Lexan), the RC platform or chassis code it is sold on
-(FCX24M, SCX24, MR-015MM-N), "licensed" or a trademark glued to the word ("CorvetteTM"). The vehicles linker of
-hobbydex-tools stops a model at the same words, and its make list (tools/vehicle_makes.toml `model_forms`) gives each
-model one spelling (Land Rover "Series II", "Defender 90"). The words are `DEPICTS_LISTING_TEXT` in
-`tests/invariants/rules.py`.
+(FCX24M, SCX24, MR-015MM-N, Mini-Z), "licensed", a trademark glued to the word ("CorvetteTM"), a scale written with a
+space ("1 10"), a wheelbase ("wb 240"), "full metal", "bodyshell", "cab-only", "toy" or what follows a colon. The
+vehicles linker of hobbydex-tools stops a model at the same words and cuts a stated model at them on every run, and its
+make list (tools/vehicle_makes.toml `model_forms`) gives each model one spelling (Land Rover "Series II", "Defender 90",
+Nissan "Silvia S13", "Skyline GT-R R34"), also to the models records already state. The words are
+`DEPICTS_LISTING_TEXT` in `tests/invariants/rules.py`.
+
+Vehicle models (`test_kits.py`, hard): `depicts-model-slug` fails a release or part whose `depicts.model` has two or
+more words all in lower case, as a shop address writes them ("s13 silvia pandem v3"); the vehicles linker gives such
+words the spelling they have in other models ("Silvia S13 Pandem V3").
 
 ## Adding an invariant
 
