@@ -78,6 +78,7 @@ launched = "1993"                        # optional: when the brand launched, IS
 launched_source = "https://..."          # required with launched: the page URL or doc/ id that states it
 ended = "2016-06"                        # only for a gone brand: when it stopped
 ended_source = "https://..."             # required with ended
+continued_as = "brand/hb-racing"         # optional: the brand it was renamed to or continues as
 notes = "..."
 ```
 
@@ -96,6 +97,8 @@ notes = "..."
 A date we keep but doubt gets `<field>_doubt` next to it, a short reason (`launched_doubt = "uncited on Wikipedia"`, `released_doubt = "year from the catalogue edition"`): for `launched` and `ended` on a brand, `released`, `year` and `announced` on a release. The site marks such a date with "?" and shows the reason. Not for `seen_by`, which is a bound, not a claim.
 
 `launched` and `ended`: when the brand started and when it died, as ISO date strings at the precision the source gives ("2016", "2016-06", "2016-06-01"), each with `<field>_source` (the URL of the page, or the `doc/` id of the document, that states it). Never guessed from the oldest or newest product. `ended` goes with status `gone` and is required for it. Every release and part of a gone brand has status `discontinued`.
+
+`continued_as` (optional): the brand this one was renamed to or continues as (Hot Bodies: `brand/hb-racing`), set only when a source states it: another `brand/` id, and a chain of them never loops. Not for a new owner that keeps the name. The site links the two brand pages to each other.
 
 `owner`: the company that owns the brand, a `company/` id, set only when a
 page of the brand (about, imprint, footer, copyright line, "a division of")
