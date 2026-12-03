@@ -16,3 +16,8 @@ color = "red"
 equivalent_to = [
   { spec = "spec/o-ring/4.5x1.5", match = "functional" },
 ]
+applies_to = "MTC-2, MTC-2 FWD, MTX-7, MTX-7R"
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mtx7", type = "direct", source = "doc/mugen/eu-shop" },
+]

@@ -10,6 +10,9 @@ fits = [
   { kit = "kit/mugen/mbx7", type = "direct", source = "doc/mugen/rcteam-mbx7" },
   { kit = "kit/mugen/mbx7t", type = "direct", source = "doc/mugen/rcteam-mbx7t" },
   { kit = "kit/mugen/mgt7", type = "direct", source = "doc/mugen/rcteam-mgt7" },
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/msb1", type = "direct", source = "doc/mugen/eu-shop" },
 ]
 notes = "RC Team lists it as E2601a. Colour read from the maker's product photo."
 links = [
@@ -20,3 +23,4 @@ equivalent_to = [
 ]
 category = "bearing"
 color = "silver"
+applies_to = "MTC-2, MTC-2 FWD, MBX-8, MBX-8 ECO, MSB-1"

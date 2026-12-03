@@ -15,3 +15,7 @@ color = "silver"
 equivalent_to = [
   { spec = "spec/bearing/3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+applies_to = "MTC-2, MTC-2 FWD"
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "direct", source = "doc/mugen/eu-shop" },
+]

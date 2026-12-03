@@ -7,6 +7,7 @@ pack_qty = 2
 pack_qty_basis = "page"
 fits = [
   { kit = "kit/mugen/mtc3", type = "direct", source = "doc/mugen/mtc3-part-list" },
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 category = "shock"
 shock_part = "spring-cup"
@@ -16,3 +17,4 @@ name_source = "manufacturer"
 notes = "Revision letter of A2516: the parts lists print it small after the number"
 former_ids = ["part/mugen/A2516B"]
 numbers = ["A2516B"]
+applies_to = "MTC-2, MTC-2 FWD"

@@ -9,3 +9,9 @@ name_source = "manufacturer"
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/TURNBUCKLE-STEERING-SHORT/A2807a" },
 ]
+applies_to = "MTC-2, MTC-2 FWD, MRX-6X, MTX-7, MTX-7R"
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mtx7", type = "direct", source = "doc/mugen/eu-shop" },
+]

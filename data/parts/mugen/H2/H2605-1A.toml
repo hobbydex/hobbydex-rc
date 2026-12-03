@@ -13,3 +13,7 @@ color = "silver"
 equivalent_to = [
   { spec = "spec/bearing/12x18x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+applies_to = "MRX-6X"
+fits = [
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "direct", source = "doc/mugen/eu-shop" },
+]

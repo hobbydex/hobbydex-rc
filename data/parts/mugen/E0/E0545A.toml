@@ -11,4 +11,7 @@ links = [
 shock_part = "rod-end"
 fits = [
   { kit = "kit/mugen/mbx6", type = "replaces", source = "doc/mugen/asiatees" },
+  { kit = "kit/mugen/mbx8", releases = ["release/mugen/mbx8"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
+applies_to = "MBX-8, MBX-8 ECO"

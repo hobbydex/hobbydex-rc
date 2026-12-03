@@ -6,8 +6,10 @@ gtin = "4944925030277"
 fits = [
   { kit = "kit/mugen/mrx6", type = "direct", source = "doc/mugen/mrx6x-part-list", notes = "Also listed by doc/mugen/mrx6r-part-list; Also listed by doc/mugen/mrx6-part-list" },
   { kit = "kit/mugen/mtx6", type = "direct", source = "doc/mugen/mtx-6r-part-list" },
+  { kit = "kit/mugen/mtx7", releases = ["release/mugen/mtx7"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 category = "ball-end"
 links = [ { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/BALL-LINK-LONG-SHORT/T2804" } ]
 color = "black"
 notes = "Colour read from the maker's product photo."
+applies_to = "MRX-6X, MTX-7"

@@ -5,9 +5,11 @@ name = "MBX8 radio box kit"
 gtin = "4944925044243"
 fits = [
   { kit = "kit/mugen/mbx8", type = "direct", source = "doc/mugen/rcteam-mbx8" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 notes = "RC Team lists it as E2303a"
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/ACCU-BOX-X7/E2303a" },
 ]
 category = "chassis"
+applies_to = "MBX-8, MBX-8 ECO"

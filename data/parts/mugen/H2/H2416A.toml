@@ -10,3 +10,7 @@ name_source = "manufacturer"
 related = [
   { part = "part/mugen/H0466", relation = "replaces", notes = "link_part_refs" },
 ]
+applies_to = "MRX-6X"
+fits = [
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "direct", source = "doc/mugen/eu-shop" },
+]

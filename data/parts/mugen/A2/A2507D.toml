@@ -9,9 +9,11 @@ pack_qty_basis = "page"
 gtin = "4944925035852"
 fits = [
   { kit = "kit/mugen/mtc1", type = "direct", source = "doc/mugen/mtc1-part-list" },
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 category = "shock"
 shock_part = "piston"
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/SHOCK-PISTION-D-2/A2507D" },
 ]
+applies_to = "MTC-2"

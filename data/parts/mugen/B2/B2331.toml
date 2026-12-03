@@ -7,6 +7,8 @@ pack_qty_basis = "page"
 gtin = "4944925905315"
 fits = [
   { kit = "kit/mugen/msb1", type = "direct", source = "doc/mugen/msb1-part-list", notes = "Also listed by doc/mugen/msb1-option-parts-page" },
+  { kit = "kit/mugen/mbx8", releases = ["release/mugen/mbx8"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 category = "pin"
 equivalent_to = [
@@ -15,3 +17,4 @@ equivalent_to = [
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/PIN-F2.5-x-9.8/B2331" },
 ]
+applies_to = "MBX-8, MBX-8 ECO"

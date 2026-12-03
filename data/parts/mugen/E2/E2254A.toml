@@ -5,8 +5,10 @@ name = "Front/Rear Bevel Differential Gears 42T HTD"
 gtin = "4944925044168"
 fits = [
   { kit = "kit/mugen/mbx8", type = "direct", source = "doc/mugen/rcteam-mbx8" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/CONICAL-GEAR-42T/E2254a" },
 ]
 category = "differential"
+applies_to = "MBX-8, MBX-8 ECO"

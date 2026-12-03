@@ -8,3 +8,8 @@ name_source = "manufacturer"
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/WIDE-OFFSET-WHEEL-HUB-1MM/E0240a" },
 ]
+applies_to = "MBX-8, MBX-8 ECO"
+fits = [
+  { kit = "kit/mugen/mbx8", releases = ["release/mugen/mbx8"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
+]

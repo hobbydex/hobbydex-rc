@@ -7,6 +7,7 @@ pack_qty_basis = "page"
 gtin = "4944925042591"
 fits = [
   { kit = "kit/mugen/mbx8t", type = "direct", source = "doc/mugen/mbx8tr-part-list" },
+  { kit = "kit/mugen/mbx8", releases = ["release/mugen/e2027"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 category = "nut"
 links = [
@@ -14,3 +15,4 @@ links = [
 ]
 color = "black"
 notes = "Colour read from the maker's product photo."
+applies_to = "MBX-8R"

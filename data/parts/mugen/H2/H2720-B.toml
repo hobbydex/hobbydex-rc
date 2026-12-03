@@ -4,6 +4,7 @@ number = "H2720-B"
 name = "CLUTCH BELL"
 fits = [
   { kit = "kit/mugen/mrx7", type = "direct", source = "doc/mugen/mrx7-part-list" },
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 category = "gear"
 documents = ["doc/mugen/mrx7-part-list", "doc/mugen/mrx6x-part-list-ja"]
@@ -12,3 +13,4 @@ name_source = "manufacturer"
 notes = "Revision letter of H2720: the parts lists print it small after the number"
 former_ids = ["part/mugen/H2720B"]
 numbers = ["H2720B"]
+applies_to = "MRX-6X, MRX-7"

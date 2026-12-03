@@ -5,6 +5,8 @@ name = "CLUTCH SET"
 gtin = "4944925010743"
 fits = [
   { kit = "kit/mugen/mrx4", type = "direct", source = "doc/mugen/mrx-4r-part-list", notes = "Also listed by doc/mugen/mrx-4-part-list" },
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 category = "engine-fuel"
 links = [ { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/CLUTCH-SET-SYNTEC/H0771" } ]
+applies_to = "MRX-6X"
