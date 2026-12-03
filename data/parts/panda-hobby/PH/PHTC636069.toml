@@ -17,5 +17,6 @@ pack_qty = 4
 pack_qty_basis = "name"
 category = "bearing"
 
-[unstated]
-size = "https://web.archive.org/web/20230206123726/https://www.pandahobby.com/product-page/1801-tetra-x1-bearings-5x8x3mm-4"
+equivalent_to = [
+  { spec = "spec/bearing/5x8x3", match = "close", notes = "A plain bushing, 5x8x3; the ball bearing of that size replaces it" },
+]

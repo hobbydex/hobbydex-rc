@@ -2,6 +2,8 @@ id = "part/mugen/B3341"
 brand = "brand/mugen"
 number = "B3341"
 name = "Al. Flange Nut 4mm(LP)"
+pack_qty = 1
+pack_qty_basis = "page"
 gtin = "4944925922053"
 category = "nut"
 applies_to = "MSX-1"
@@ -10,4 +12,7 @@ fits = [
 ]
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/Al.-Flange-Nut-4mm-LP/B3341" },
+]
+equivalent_to = [
+  { spec = "spec/nut/m4-flanged", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
 ]

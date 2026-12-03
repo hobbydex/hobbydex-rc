@@ -2,6 +2,7 @@ id = "part/panda-hobby/PHT184033"
 brand = "brand/panda-hobby"
 number = "PHT184033"
 name = "1.3\" 60MM Sipe Tires Fit Tetra18 X1 6X6, K1 6X6, optional for Tetra 1/18 6x6"
+gtin = "195286008380"
 name_source = "manufacturer"
 status = "discontinued"
 category = "tire"
@@ -16,6 +17,11 @@ links = [
 pack_qty = 4
 pack_qty_basis = "name"
 
+fits = [
+  { kit = "kit/panda-hobby/tetra18-x1-6x6", type = "replaces", source = "doc/panda-hobby/shop", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+wheel_size = "1.3\""
+scale = "1/18"
+mounting = "unmounted"
 [unstated]
-size = "https://web.archive.org/web/20240714065423/https://pandahobby.com/products/1-3-60mm-sipe-tires-fit-tetra18-x1-6x6-k1-6x6-optional-for-tetra-1-18-6x6-4pcs"
 compound = "https://web.archive.org/web/20240714065423/https://pandahobby.com/products/1-3-60mm-sipe-tires-fit-tetra18-x1-6x6-k1-6x6-optional-for-tetra-1-18-6x6-4pcs"
