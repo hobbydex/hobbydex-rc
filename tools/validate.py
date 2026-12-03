@@ -1388,6 +1388,8 @@ def main():
     http_hosts = {urllib.parse.urlsplit(d["website"]).hostname for _, k, d in docs
                   if k == "brand" and str(d.get("website", "")).startswith("http://")}
     brand_site = {d.get("id"): urllib.parse.urlsplit(d["website"]).hostname for _, k, d in docs if k == "brand" and d.get("website")}
+    # an https URL, or an http page of such a brand's own site (a source the maker gives only over http)
+    maker_url = lambda u: isinstance(u, str) and (u.startswith("https://") or (u.startswith("http://") and urllib.parse.urlsplit(u).hostname in http_hosts))
     # stable ids: an id is never reused; a changed id stays as former_ids on its successor or in retired.toml
     claimed = {}
     for path, kind, d in docs:
@@ -1645,7 +1647,7 @@ def main():
         if kind in ("release", "part"):
             if "announced" in d and "announced_source" not in d:
                 errors.append(f"{path}: announced needs announced_source (the https URL the date comes from)")
-            if "announced_source" in d and ("announced" not in d or not str(d["announced_source"]).startswith("https://")):
+            if "announced_source" in d and ("announced" not in d or not maker_url(d["announced_source"])):
                 errors.append(f"{path}: announced_source needs announced and an https URL, got {d['announced_source']!r}")
             if kind == "part" and "announced" in d and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d["announced"])):
                 errors.append(f"{path}: announced {d['announced']!r} on a part should be YYYY-MM-DD")
@@ -1683,7 +1685,7 @@ def main():
                 elif "released" in d and an > str(d["released"]):
                     errors.append(f"{path}: announced {an} is after released {d['released']}")
             ans = d.get("announced_source")
-            if ans is not None and ("announced" not in d or not (isinstance(ans, str) and ans.startswith("https://"))):
+            if ans is not None and ("announced" not in d or not maker_url(ans)):
                 errors.append(f"{path}: announced_source is an https URL that comes with announced (the video or page that gives the day), got {ans!r}")
         if kind in ("release", "part"):
             this_year = datetime.date.today().year
