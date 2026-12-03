@@ -63,5 +63,27 @@ class LastCommitDates(unittest.TestCase):
         self.assertEqual(got, {"name": "Arm", "pack_qty": 2, "contains": [{"part": "part/b/1", "role": "kit"}]})
 
 
+class SiteExport(unittest.TestCase):
+    write = LastCommitDates.write
+
+    def test_provenance_stays_out_of_the_site_export(self):
+        import json
+        from unittest import mock
+        old = os.getcwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            os.chdir(tmp)
+            try:
+                self.write("data/parts/b/AA/AA1.toml", "id = 'part/b/AA1'\nnotes = 'Soft'\nprovenance = 'read from a sitemap'\n")
+                self.write("data/retired.toml", "")
+                with mock.patch.object(sys, "argv", ["export.py", "out.json"]):
+                    export.main()
+                with open("out.json") as f:
+                    part = json.load(f)["parts"][0]
+                self.assertEqual((part["notes"], part.get("provenance")), ("Soft", None))
+                self.assertEqual(export.build_document()["parts"][0]["provenance"], "read from a sitemap")
+            finally:
+                os.chdir(old)
+
+
 if __name__ == "__main__":
     unittest.main()

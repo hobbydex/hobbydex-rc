@@ -156,6 +156,9 @@ def build_document():
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "dist/hobbydex-rc.json"
     doc = build_document()
+    for kind in KINDS:   # the site publishes this file too: how a fact was found stays in the repo and the release files
+        for d in doc[kind]:
+            d.pop("provenance", None)
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))

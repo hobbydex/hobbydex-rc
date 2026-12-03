@@ -1872,7 +1872,8 @@ The site shows a small source note next to each sourced fact, labelled with the 
 
 - `notes` of a part, kit, standard or make are printed on the site: only what a visitor can use, a plain source or a
   warning ("verify before relying on exact wording") included. How a fact was found (a sitemap, an archived or cached
-  page, an OCR vote, a record id, an owner decision) goes in `provenance` (optional, text), which no page shows. The
+  page, an OCR vote, a record id, an owner decision) goes in `provenance` (optional, text), which the site's export leaves
+  out (the monthly release files keep it). The
   invariant `record-notes-research-wording` keeps the notes free of it.
 - Brand attribution of HUDY items inside XRAY lists is a heuristic in the
   importer (name starts with HUDY, or number in the 1xxxxx/2xxxxx HUDY ranges).

@@ -1026,7 +1026,7 @@ PROCESS = r"""
 RECORD_RESEARCH = re.compile(r"(?ix)" + PROCESS + r"""
   | \bmaker[ ]page[ ]on[ ]record\b | \bpartial[ ]record\b | \b(?:in|from)[ ](?:the|our)[ ]data\b(?![ ]table)
   | \b(?:read|checked|archived)\b[^.;]{0,30}\b20\d\d-\d\d | \barchived[ ]shop[ ]page[ ]of\b
-  | \b(?:colour|piece[ ]count)[ ](?:read[ ]from|as[ ]shown[ ]on)[ ]the[ ]maker's[ ]product[ ]photo\b | \bcontents[ ]not[ ]recorded\b
+  | \b(?:colour|piece[ ]count)[ ](?:read[ ]from|as[ ]shown[ ]on)[^.;]{0,30}[ ]product[ ]photo\b | \bcontents[ ]not[ ]recorded\b
   | \bocr[ ]engines?\b | \bengines[ ](?:dis)?agree | \btext[ ]layer\b | \bvector[ ]pdf\b
   | \btools/data\b | [a-z_]+\.py\b | \b(?:owner|coordinator)(?:'s)?[ ](?:decision|fact|correction|report)\b | \b(?:confirmed|given)[ ]by[ ]the[ ](?:user|owner)\b
   | (?-i:\b(?:brand|company|doc|kit|part|release|spec|standard)/[a-z0-9][\w-]*/?)""")
