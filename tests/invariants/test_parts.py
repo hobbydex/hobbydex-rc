@@ -2,8 +2,8 @@
 import collections, json, re
 
 from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
-                   scale_divisor, scaled_name_scales, small_line, stated_part_scales, spec_dump_problem, SPEC_RADIO_UNITS,
-                   tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
+                   scale_divisor, scaled_name_scales, servo_name_gaps, small_line, stated_part_scales, spec_dump_problem,
+                   SPEC_RADIO_UNITS, tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
 
 
 def test_name_unbalanced_bracket(ratchet, db):
@@ -360,3 +360,18 @@ def test_servo_case_oversize(hard):
         FROM records WHERE kind = 'part' AND json_extract(data, '$.category') = 'servo'
           AND EXISTS (SELECT 1 FROM json_each(json_extract(records.data, '$.dimensions_mm')) d WHERE d.value >= 90)""",
          "servo-case-oversize")
+
+
+def test_servo_name_figure_missing(hard, db):
+    """A servo whose name states its stall torque ("11kg", "21KG@7.4V") or rated voltage ("8.4v") has the figure:
+    torque_kgcm and voltage where the name's figure joins the part's headline (no torque, speed or voltage yet, or the
+    name states one the part has), and never the fact marked unstated (tests/invariants/rules.py servo_name_gaps). Fix:
+    hobbydex-tools fills them from the name on every part write and in the daily derive's name fields step; extend
+    its patterns and this rule together."""
+    rows = db.execute("""SELECT id, data FROM records WHERE kind = 'part' AND json_extract(data, '$.category') = 'servo'
+        AND json_extract(data, '$.name') REGEXP '(?i)\\d\\s?(kg|v)'""")
+    out = []
+    for pid, data in rows:
+        p = json.loads(data)
+        out += [(pid, f"{problem}: {p.get('name', '')}") for _, problem in servo_name_gaps(p)]
+    hard(out, name="servo-name-figure-missing")
