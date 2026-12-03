@@ -41,7 +41,7 @@ def art_of(entity_id):
 
 # Fields that record how a value was found, not what the record says: changes to them alone leave
 # `content_modified` as it was. Also every key ending in _source or _basis (name_source, pack_qty_basis).
-BOOKKEEPING = {"sources", "source", "listed_in", "basis", "former_ids", "seen_by", "seen_by_source", "reported_by", "ocr_names"}
+BOOKKEEPING = {"sources", "source", "listed_in", "basis", "former_ids", "seen_by", "seen_by_source", "reported_by", "ocr_names", "provenance"}
 
 def is_bookkeeping(key):
     return key in BOOKKEEPING or key.endswith("_source") or key.endswith("_basis")
