@@ -610,6 +610,34 @@ def check_website_archive(docs, errors):
             errors.append(f"{path}: website_note should be \"domain now <parked|for sale|reused|gone>, archived copy\" "
                           f"with website_archive, got {note!r}")
 
+def check_continued_as(docs, errors):
+    """A brand's continued_as: the brand it was renamed to or continues as, another one; no cycles (docs/schema.md "brand")."""
+    brands = {d.get("id") for _, kind, d in docs if kind == "brand"}
+    succ = {}
+    for path, kind, d in docs:
+        if kind != "brand" or "continued_as" not in d:
+            continue
+        v = d["continued_as"]
+        if not (isinstance(v, str) and v.startswith("brand/")):
+            errors.append(f"{path}: continued_as = {v!r} should be a brand id")
+        elif v == d.get("id"):
+            errors.append(f"{path}: continued_as is the brand itself")
+        elif v not in brands:
+            errors.append(f"{path}: continued_as -> {v} does not exist")
+        else:
+            succ[d["id"]] = v
+    looped = set()
+    for start in succ:
+        seen, cur = [], start
+        while cur in succ:
+            if cur in seen:
+                if cur not in looped:
+                    errors.append(f"brand continued_as cycle: {' -> '.join(seen[seen.index(cur):] + [cur])}")
+                    looped.update(seen)
+                break
+            seen.append(cur)
+            cur = succ[cur]
+
 def check_website_http_only(docs, errors):
     """`website_http_only` (docs/schema.md "brand") is true only, beside an http:// website: the maker's own site
     serves no https, so its pages may be the source of a required-fact marker."""
@@ -2163,6 +2191,7 @@ def main():
     check_depicts_basis(docs, errors)
     check_website_archive(docs, errors)
     check_website_http_only(docs, errors)
+    check_continued_as(docs, errors)
     check_dealer_links(docs, errors)
     check_connectors(docs, ids, errors)
     check_protocols(docs, ids, errors)

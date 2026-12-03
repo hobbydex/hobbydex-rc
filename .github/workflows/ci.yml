@@ -44,6 +44,8 @@ jobs:
         run: python3 -I tools/test_validate_safe_names.py
       - name: A brand's archived website is a dated capture of its own host
         run: python3 -I tools/test_validate_website_archive.py
+      - name: A brand's continued_as is another brand, without cycles
+        run: python3 -I tools/test_validate_continued_as.py
       - name: A part name of qualifiers only (a side, colour, hardness, size or set) is refused
         run: python3 -I tools/test_validate_qualifier_names.py
       - name: Part options (shop dropdowns without part numbers)
