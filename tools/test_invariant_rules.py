@@ -527,5 +527,16 @@ class RecordNotes(unittest.TestCase):
             self.assertEqual(rules.record_research_wording(notes), [], notes)
 
 
+class ScaleWithoutSlash(unittest.TestCase):
+    def test_a_lost_slash_is_found(self):
+        for name in ["Clear body set for 1 10 rc drift", "Turnbuckles for 1 24 1 28 rc car", "ESC for 1_10 Car", "Brushless 1 10th Scale ESC"]:
+            self.assertTrue(rules.SPACED_SCALE.search(name), name)
+
+    def test_other_numbers_pass(self):
+        for name in ["Clear body for 1/10 rc drift", "Adj offset 0 5 0 5 1 5 2 5", "1 9 inch tires for rc crawler", "BHC-1 1/14 2WD Buggy",
+                     "Inserts for 1 9 crawler tires", "HS-1 18th Crawler Body", "Gearbox Supplement 1 16 2025"]:
+            self.assertFalse(rules.SPACED_SCALE.search(name), name)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -739,6 +739,14 @@ def name_scales(text):
     return out
 
 
+# name-scale-without-slash: a scale whose slash an address or a file name dropped ("for 1 10 rc drift", "1_10 Car"). Only with
+# a vehicle word after it, so an offset ("0 5 1 5"), a size ("1 9 inch") or a quantity is never one. hobbydex-tools
+# tools/scale_class.py slashed() puts the slash back when a record is written.
+SPACED_SCALE = re.compile(
+    r"(?<![\w.,/-])1[ _](?:5|6|7|8|10|12|14|16|18|24|27|28|30|32|35|36|43)(?:th)? "
+    r"(?:scale|rc|car|crawler|buggy|truggy|truck|tractor|touring|drift|motorcycle)s?\b", re.I)
+
+
 def stated_part_scales(part):
     """The scales a part states: its scale, else its scales, else the one scale its name states."""
     if part.get("scale"):
