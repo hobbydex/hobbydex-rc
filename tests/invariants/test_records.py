@@ -1,7 +1,7 @@
 """Fields a record may not leave empty (NOT NULL), and the known gaps that may only shrink."""
 import json
 
-from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, brand_research_wording, record_research_wording, walk_strings
+from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, SPACED_SCALE, brand_research_wording, record_research_wording, walk_strings
 
 
 
@@ -159,3 +159,15 @@ def test_record_notes_research_wording(ratchet, db):
         if m:
             rows.append((rid, f"research wording in a {field} row's notes: {m.group(0)!r}"))
     ratchet("record-notes-research-wording", rows)
+
+
+def test_name_scale_without_slash(hard, db):
+    """A name or title writes a scale with its slash: "1/10 rc drift", never "1 10 rc drift" (a video's title is its maker's
+    own wording)."""
+    rows = []
+    for rid, text in db.execute("""SELECT id, COALESCE(json_extract(data, '$.name'), json_extract(data, '$.title')) FROM records
+            WHERE kind IN ('part', 'kit', 'release', 'doc') AND COALESCE(json_extract(data, '$.kind'), '') <> 'video'"""):
+        m = SPACED_SCALE.search(text or "")
+        if m:
+            rows.append((rid, f"a scale without its slash: {m.group(0)!r}"))
+    hard(rows, name="name-scale-without-slash")
