@@ -1,6 +1,10 @@
 id = "part/acer-racing/turtle-racing-clutch-ceramic-bearing-3-piece-kit"
 brand = "brand/acer-racing"
 name = "Turtle Racing Clutch Ceramic Bearing 3 piece kit"
+includes = [
+  { spec = "spec/bearing/15x32x9", qty = 2 },
+  { spec = "spec/bearing/12x24x6", qty = 1 },
+]
 category = "bearing"
 category_source = "curated"
 material = "ceramic"
@@ -8,3 +12,5 @@ applies_to = "HPI Baja with the Turtle Racing clutch"
 links = [
   { site = "Acer Racing", url = "https://www.acerracing.com/products/turtle-racing-clutch-ceramic-bearing-3-piece-kit" },
 ]
+pack_qty = 3
+pack_qty_basis = "includes"
