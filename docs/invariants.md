@@ -54,6 +54,15 @@ or more "Label: value" clauses or comma items) or a clause that only repeats one
 user can look up by going to the page of the manufacturer"). Transmitters, receivers and radio sets are left to
 hobbydex-tools tools/data/linkers/radio_specs.toml; the rules are in `tests/invariants/rules.py` (`spec_dump_problem`).
 
+Servo names (`test_parts.py`, hard): `servo-name-figure-missing` fails a servo whose name states its stall torque
+("11kg", "6.5kg-cm", "21KG@7.4V") or rated voltage ("8.4v") and that marks the fact `unstated`, or lacks the field
+where the name's figure joins its headline (no torque, speed or voltage yet, or the name states one of them as the part
+has it). A name with two torques or voltages counts only when "<kg>@<V>" pairs tie them (the pair at the highest
+voltage); a voltage range, a "kg" glued to a code and names that are no servo of their own (BEC, regulator, reverser,
+charger, pack, axle) state none; a name figure beside a headline at another voltage is left. hobbydex-tools fills the
+fields from the name on every part write and in the daily derive's name fields step; the rules are in
+`tests/invariants/rules.py` (`servo_name_figures`, `servo_name_gaps`).
+
 Fit scales (`test_parts.py`): `fits-small-line-to-large-kit` (hard) fails a fits row that puts a part of a small-scale
 line (Kyosho MZ/MD Mini-Z, DN dNaNo by number, or Mini-Z/dNaNo in the name of a part not made for any car) on a kit of
 1/18 or larger; `fits-part-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part states a scale

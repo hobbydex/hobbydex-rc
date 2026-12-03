@@ -464,5 +464,32 @@ class BearingInchIdTest(unittest.TestCase):
         self.assertIsNone(rules.bearing_inch_id(b(bore_mm=5, outer_mm=10, width_mm=4, designation="MR105")))
 
 
+class ServoNameFigure(unittest.TestCase):
+    """servo-name-figure-missing: the torque and voltage a servo's name states."""
+
+    def part(self, **kw):
+        return {"category": "servo", "name": "SRC 11kg 8.4v Servo", **kw}
+
+    def test_figures(self):
+        self.assertEqual(rules.servo_name_figures("SRC 11kg 8.4v Servo"), {"torque_kgcm": 11, "voltage": 8.4})
+        self.assertEqual(rules.servo_name_figures("HPI SF-10 SERVO(4.5kg-cm6.0V)"), {"torque_kgcm": 4.5, "voltage": 6})
+        self.assertEqual(rules.servo_name_figures("Servo (3.2kg@ 4.8v \u2013 4.1kg @6.0v)"), {"torque_kgcm": 4.1, "voltage": 6})
+        self.assertEqual(rules.servo_name_figures("SS602 Super Speed Low Profile Servo A10 V2"), {})
+        self.assertEqual(rules.servo_name_figures("8.4V Dual Servo E-Z BEC"), {})
+        self.assertEqual(rules.servo_name_figures("Servo Supports 8.4V/12.5KG 8.4V/8.5KG"), {})
+        self.assertEqual(rules.servo_name_figures("V4 Monster Truck Assembled Front Axle with 130kg Servos"), {})
+        self.assertEqual(rules.servo_name_figures("Servo 4.8-8.4V"), {})
+
+    def test_gaps(self):
+        self.assertEqual([f for f, _ in rules.servo_name_gaps(self.part())], ["torque_kgcm", "voltage"])
+        self.assertEqual(rules.servo_name_gaps(self.part(torque_kgcm=11, voltage=8.4)), [])
+        marked = self.part(torque_kgcm=11, voltage=8.4, unstated={"voltage": "https://x.example/p"})
+        self.assertEqual([f for f, _ in rules.servo_name_gaps(marked)], ["voltage"])
+        # a headline at another voltage: the name's torque is at an unknown voltage, not flagged
+        self.assertEqual(rules.servo_name_gaps(self.part(voltage=6, speed_s=0.12)), [])
+        self.assertEqual([f for f, _ in rules.servo_name_gaps(self.part(voltage=8.4))], ["torque_kgcm"])
+        self.assertEqual(rules.servo_name_gaps(self.part(category="servo-horn")), [])
+
+
 if __name__ == "__main__":
     unittest.main()

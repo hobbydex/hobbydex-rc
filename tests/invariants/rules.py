@@ -329,6 +329,86 @@ ELEC_FIELDS = {
 }
 
 
+# servo-name-figure-missing: a servo's stall torque ("11kg", "6.5kg-cm", "21KG@7.4V") and rated voltage ("8.4v") as
+# its name states them. A name that is no servo of its own (BEC, regulator, reverser, charger, pack) states none; a
+# voltage at the end of a range ("4.8-8.4V") is the voltage range; two torques or voltages count only when "<kg>@<V>"
+# pairs tie them together, and then the pair at the highest voltage; a "kg" glued to a code ("B-05kg") or with a
+# leading zero is no figure
+SERVO_NAME_NOT_SERVO = re.compile(r"(?i)\bbec\b|regulator|eliminator|revers|\bmodule\b|charger|\d\s?mah\b|tester|\bgyro\b|\baxles?\b")
+SERVO_NAME_KG = re.compile(r"(?i)(?<![\w.,])(?!0\d)(\d{1,3}(?:[.,]\d{1,2})?)\s?kgf?(?:\s?[-./]?\s?cm)?(?![a-z])")
+SERVO_NAME_V = re.compile(r"(?i)(?:(?<=cm)|(?<![\w.,]))(\d{1,2}(?:[.,]\d{1,2})?)\s?v(?:olts?)?(?![a-z\d])")
+SERVO_NAME_PAIR = re.compile(r"(?i)(?<![\w.,])(\d{1,3}(?:[.,]\d{1,2})?)\s?kgf?(?:\s?[-./]?\s?cm)?\s?@\s?(\d{1,2}(?:[.,]\d{1,2})?)\s?v(?![a-z])")
+SERVO_NAME_SEC = re.compile(r"(?i)(?<![\w.,])(\d?[.,]\d{1,3})\s?s(?:ec)?(?![a-z])")
+SERVO_NAME_RANGE_AFTER = re.compile(r"(?i)^\s?(?:-|~|\u2013|to)\s?\d{1,2}(?:[.,]\d{1,2})?\s?v")
+SERVO_NAME_RANGE_BEFORE = re.compile(r"(?i)\d\s?v?\s?(?:-|~|\u2013|to)\s?$")
+
+
+def _fl(s):
+    return float(s.replace(",", "."))
+
+
+def servo_name_figures(name):
+    """{torque_kgcm, voltage, speed_s} a servo's name states (each only when stated), {} when none can be told."""
+    if not name or SERVO_NAME_NOT_SERVO.search(name):
+        return {}
+    kg = {v for v in (_fl(m.group(1)) for m in SERVO_NAME_KG.finditer(name)) if 0.5 <= v <= 200}
+    volts = {_fl(m.group(1)) for m in SERVO_NAME_V.finditer(name)
+             if not SERVO_NAME_RANGE_AFTER.match(name[m.end():]) and not SERVO_NAME_RANGE_BEFORE.search(name[:m.start()])}
+    volts = {v for v in volts if 3 <= v <= 16}
+    if len(kg) > 1 or len(volts) > 1:
+        pairs = {}
+        for m in SERVO_NAME_PAIR.finditer(name):
+            t, v = _fl(m.group(1)), _fl(m.group(2))
+            if pairs.get(v, t) != t:
+                return {}
+            pairs[v] = t
+        if not pairs or set(pairs.values()) != kg or set(pairs) != volts:
+            return {}
+        kg, volts = {pairs[max(pairs)]}, {max(pairs)}
+    out = {}
+    if kg:
+        out["torque_kgcm"] = kg.pop()
+    if volts:
+        out["voltage"] = volts.pop()
+    secs = {v for v in (_fl(m.group(1)) for m in SERVO_NAME_SEC.finditer(name)) if 0.01 <= v <= 2}
+    if len(secs) == 1:
+        out["speed_s"] = secs.pop()
+    return out
+
+
+SERVO_NAME_FACTS = {"torque_kgcm": "torque", "voltage": "voltage"}
+
+
+def servo_name_gaps(p):
+    """[(field, problem)] of a servo whose name states its torque or voltage (servo_name_figures): the fact marked
+    unstated, or the field missing where the name's figure joins the part's headline (the part has no torque, speed
+    or voltage yet, or the name states one of them as the part has it) and no performance row at that voltage states
+    another torque. A name figure beside a headline at another voltage is left: it is not known at which voltage the
+    name's torque is."""
+    if p.get("category") != "servo":
+        return []
+    fig = servo_name_figures(p.get("name"))
+    out = []
+    unstated = p.get("unstated") if isinstance(p.get("unstated"), dict) else {}
+    for field, fact in SERVO_NAME_FACTS.items():
+        if field in fig and fact in unstated:
+            out.append((field, f"marks {fact} unstated, but the name states {fig[field]:g}"))
+    head = {k: p.get(k) for k in ("torque_kgcm", "voltage", "speed_s") if p.get(k) is not None}
+    tied = any(k in fig and float(v) == fig[k] for k, v in head.items())
+    if head and not tied:
+        return out
+    at = head.get("voltage", fig.get("voltage"))
+    rows = [r for r in p.get("performance") or [] if isinstance(r, dict)]
+    clash = "torque_kgcm" in fig and at is not None and any(
+        r.get("voltage") is not None and float(r["voltage"]) == float(at) and r.get("torque_kgcm") is not None
+        and float(r["torque_kgcm"]) != fig["torque_kgcm"] for r in rows)
+    if "torque_kgcm" in fig and "torque_kgcm" not in head and not clash and not any(f == "torque_kgcm" for f, _ in out):
+        out.append(("torque_kgcm", f"no torque, but the name states {fig['torque_kgcm']:g} kg-cm"))
+    if "voltage" in fig and "voltage" not in head and not clash and not any(f == "voltage" for f, _ in out):
+        out.append(("voltage", f"no voltage, but the name states {fig['voltage']:g} V"))
+    return out
+
+
 def servo_plugs(p):
     """The servo plugs a part is linked to (its connector specs and plug names): JR, Futaba or both."""
     eq = {str(e.get("spec", "")) for e in p.get("equivalent_to", []) if isinstance(e, dict)}
