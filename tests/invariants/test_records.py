@@ -143,7 +143,7 @@ def test_brand_notes_research_wording(ratchet, db):
     ratchet("brand-notes-research-wording", rows)
 
 
-def test_record_notes_research_wording(hard, db):
+def test_record_notes_research_wording(ratchet, db):
     """The notes of a part, kit, standard or make, and of a fits or includes row, are printed on the site: they never say
     how we found a fact (a sitemap, the crawl queue, the cache, a record id, an owner decision). That goes in the
     record's `provenance` (docs/schema.md "Conventions")."""
@@ -158,4 +158,4 @@ def test_record_notes_research_wording(hard, db):
         m = ROW_RESEARCH.search(notes)
         if m:
             rows.append((rid, f"research wording in a {field} row's notes: {m.group(0)!r}"))
-    hard(rows, name="record-notes-research-wording")
+    ratchet("record-notes-research-wording", rows)
