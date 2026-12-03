@@ -63,6 +63,9 @@ charger, pack, axle) state none; a name figure beside a headline at another volt
 fields from the name on every part write and in the daily derive's name fields step; the rules are in
 `tests/invariants/rules.py` (`servo_name_figures`, `servo_name_gaps`).
 
+Material grades (`test_parts.py`, hard): `material-grade-model-year` fails a part with `material_grade = "2024"`: 2024 alone in a
+name is a model year; the alloy is named with its temper (2024-T3).
+
 Fit scales (`test_parts.py`): `fits-small-line-to-large-kit` (hard) fails a fits row that puts a part of a small-scale
 line (Kyosho MZ/MD Mini-Z, DN dNaNo by number, or Mini-Z/dNaNo in the name of a part not made for any car) on a kit of
 1/18 or larger; `fits-part-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part states a scale

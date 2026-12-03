@@ -375,3 +375,10 @@ def test_servo_name_figure_missing(hard, db):
         p = json.loads(data)
         out += [(pid, f"{problem}: {p.get('name', '')}") for _, problem in servo_name_gaps(p)]
     hard(out, name="servo-name-figure-missing")
+
+
+def test_material_grade_model_year(hard):
+    """A model year in a name ("XRAY XB2 2024 Body") is no aluminium alloy: the grade is 2024 only where the name gives
+    the temper (2024-T3), which the grade then carries."""
+    hard("""SELECT id AS record, 'material_grade 2024 from ' || json_extract(data, '$.name') AS problem
+        FROM records WHERE kind = 'part' AND json_extract(data, '$.material_grade') = '2024'""", name="material-grade-model-year")
