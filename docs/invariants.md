@@ -94,6 +94,11 @@ Vehicle models (`test_kits.py`, hard): `depicts-model-slug` fails a release or p
 more words all in lower case, as a shop address writes them ("s13 silvia pandem v3"); the vehicles linker gives such
 words the spelling they have in other models ("Silvia S13 Pandem V3").
 
+Brand descriptions (`test_records.py`, blocking ratchet): `brand-notes-research-wording` fails a brand whose `notes`
+say how a fact was found ("best-supported value", "Country from ...", "no site was found", "read 2026-11-18", "its
+About page") instead of describing the brand; the site shows them to visitors (docs/schema.md "brand"). The words are
+`BRAND_RESEARCH` in `tests/invariants/rules.py`.
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.
