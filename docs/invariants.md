@@ -103,6 +103,9 @@ Printed notes (`test_records.py`, blocking ratchet): `record-notes-research-word
 or a fits or includes row whose notes, say how a fact was found (a sitemap, the crawl queue, the cache, a record id, an owner decision); that
 goes in `provenance`. The words are `RECORD_RESEARCH` and `ROW_RESEARCH` in `tests/invariants/rules.py`.
 
+Scales in names (`test_records.py`, hard): `name-scale-without-slash` fails a part, kit, release or document (no video) whose
+name or title has a scale without its slash before a vehicle word ("1 10 rc drift"). The pattern is `SPACED_SCALE` in `tests/invariants/rules.py`.
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.
