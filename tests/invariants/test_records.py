@@ -1,7 +1,7 @@
 """Fields a record may not leave empty (NOT NULL), and the known gaps that may only shrink."""
 import json
 
-from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, brand_research_wording, walk_strings
+from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, brand_research_wording, record_research_wording, walk_strings
 
 
 
@@ -141,3 +141,21 @@ def test_brand_notes_research_wording(ratchet, db):
         if found:
             rows.append((rid, "research wording: " + ", ".join(repr(f) for f in found[:3])))
     ratchet("brand-notes-research-wording", rows)
+
+
+def test_record_notes_research_wording(ratchet, db):
+    """The notes of a part, kit, standard or make, and of a fits or includes row, are printed on the site: they never say
+    how we found a fact (a sitemap, the crawl queue, the cache, a record id, an owner decision). That goes in the
+    record's `provenance` (docs/schema.md "Conventions")."""
+    rows = []
+    for rid, notes in db.execute("""SELECT id, json_extract(data, '$.notes') FROM records
+            WHERE kind IN ('part', 'kit', 'standard', 'make') AND json_extract(data, '$.notes') IS NOT NULL"""):
+        found = record_research_wording(notes)
+        if found:
+            rows.append((rid, "research wording in notes: " + ", ".join(repr(f) for f in found[:3])))
+    for rid, field, notes in db.execute("""SELECT owner, field, json_extract(row, '$.notes') FROM list_rows
+            WHERE field IN ('fits', 'includes') AND json_extract(row, '$.notes') IS NOT NULL"""):
+        m = ROW_RESEARCH.search(notes)
+        if m:
+            rows.append((rid, f"research wording in a {field} row's notes: {m.group(0)!r}"))
+    ratchet("record-notes-research-wording", rows)

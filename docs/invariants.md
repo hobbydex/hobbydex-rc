@@ -99,6 +99,10 @@ say how a fact was found ("best-supported value", "Country from ...", "no site w
 About page") instead of describing the brand; the site shows them to visitors (docs/schema.md "brand"). The words are
 `BRAND_RESEARCH` in `tests/invariants/rules.py`.
 
+Printed notes (`test_records.py`, blocking ratchet): `record-notes-research-wording` fails a part, kit, standard or make whose `notes`,
+or a fits or includes row whose notes, say how a fact was found (a sitemap, the crawl queue, the cache, a record id, an owner decision); that
+goes in `provenance`. The words are `RECORD_RESEARCH` and `ROW_RESEARCH` in `tests/invariants/rules.py`.
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.

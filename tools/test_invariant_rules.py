@@ -511,5 +511,21 @@ class BrandResearchWording(unittest.TestCase):
             self.assertEqual(rules.brand_research_wording(notes), [], notes)
 
 
+class RecordNotes(unittest.TestCase):
+    def test_research_wording_is_found(self):
+        for notes in ["Name read from the words of a shop's product address (its sitemap gives no title for it).",
+                      "Scale from the maker's list; the car has no page of the maker in the cache.", "Power from the cover (doc/kyosho/x-m)",
+                      "Merged from part/kyosho/MBO11 (owner decision 2026-11-06).", "Name read from a parts list; the OCR engines agree",
+                      "Colour read from the maker's product photo.", "Contents not recorded: the description lists no sizes."]:
+            self.assertTrue(rules.record_research_wording(notes), notes)
+
+    def test_visitor_notes_pass(self):
+        for notes in [None, "Name read by OCR from a scanned Amewi manual; verify before relying on exact wording",
+                      "Colour options: Burnt Blue, Stealth Black.", "The name may differ from the maker's.",
+                      "Body set MZC15 as listed in the data table of the parts list", "Soft tyre inserts for 1/10 RC crawlers",
+                      "Known from spare parts only (no car release yet): named by 3 parts, first part/a/1 (source doc/a/store)."]:
+            self.assertEqual(rules.record_research_wording(notes), [], notes)
+
+
 if __name__ == "__main__":
     unittest.main()
