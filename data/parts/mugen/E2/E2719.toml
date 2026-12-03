@@ -5,6 +5,7 @@ name = "CLUTCH BELL 13T(4-shoe)"
 gtin = "4944925042638"
 fits = [
   { kit = "kit/mugen/mbx8t", type = "direct", source = "doc/mugen/mbx8tr-part-list" },
+  { kit = "kit/mugen/mbx8", releases = ["release/mugen/e2027"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 category = "gear"
 links = [
@@ -12,3 +13,4 @@ links = [
 ]
 color = "silver"
 notes = "Colour read from the maker's product photo."
+applies_to = "MBX-8R"

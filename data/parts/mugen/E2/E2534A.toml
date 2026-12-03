@@ -9,3 +9,8 @@ links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/DAMPER-PISTON-F1.35-5H-X7R/E2534a" },
 ]
 shock_part = "piston"
+applies_to = "MBX-8, MBX-8 ECO"
+fits = [
+  { kit = "kit/mugen/mbx8", releases = ["release/mugen/mbx8"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
+]

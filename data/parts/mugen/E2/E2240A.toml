@@ -6,8 +6,10 @@ gtin = "4944925044113"
 fits = [
   { kit = "kit/mugen/mbx8", type = "direct", source = "doc/mugen/rcteam-mbx8" },
   { kit = "kit/mugen/mbx7", type = "direct", source = "doc/mugen/rcteam-mbx7" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/DIFF.-SHAFT-HT-DIFF./E2240a" },
 ]
 category = "differential"
+applies_to = "MBX-8, MBX-8 ECO"

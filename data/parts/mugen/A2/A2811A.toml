@@ -16,3 +16,9 @@ equivalent_to = [
 ]
 color = "silver"
 notes = "Colour read from the maker's product photo."
+applies_to = "MTC-2, MTC-2 FWD, MTX-7, MTX-7R, MSB-1"
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mtx7", type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/msb1", type = "direct", source = "doc/mugen/eu-shop" },
+]

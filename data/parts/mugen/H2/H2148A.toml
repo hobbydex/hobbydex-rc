@@ -7,3 +7,7 @@ notes = "Revision letter of H2148: the parts lists print it small after the numb
 category = "chassis"
 documents = ["doc/mugen/mrx6x-part-list-ja"]
 links = [ { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/LAGERBOCK-FUER-GETRIEBEWELLE-MRX-6-LINKS/H2148a" } ]
+applies_to = "MRX-6X"
+fits = [
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "direct", source = "doc/mugen/eu-shop" },
+]

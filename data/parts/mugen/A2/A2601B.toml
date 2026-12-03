@@ -12,3 +12,8 @@ equivalent_to = [
 ]
 links = [ { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/Kugellager-3x6x2.5/A2601b" } ]
 color = "silver"
+applies_to = "MTC-2, MTC-2 FWD, MSB-1"
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/msb1", type = "direct", source = "doc/mugen/eu-shop" },
+]

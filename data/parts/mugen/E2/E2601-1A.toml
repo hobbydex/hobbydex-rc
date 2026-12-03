@@ -13,3 +13,9 @@ color = "silver"
 equivalent_to = [
   { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+applies_to = "MTC-2, MTC-2 FWD, MBX-8, MBX-8 ECO"
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mbx8", releases = ["release/mugen/mbx8"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
+]

@@ -9,3 +9,7 @@ documents = ["doc/mugen/mtc2r-part-list-ja"]
 links = [ { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/Daempfer-Feder-7.0T/A2549" } ]
 name_source = "dealer"
 name_de = "Dämpfer Feder 7.0T"
+applies_to = "MTC-2R"
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2r"], type = "direct", source = "doc/mugen/eu-shop" },
+]

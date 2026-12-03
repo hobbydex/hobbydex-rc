@@ -8,6 +8,7 @@ pack_qty_basis = "name"
 fits = [
   { kit = "kit/mugen/mbx8", type = "direct", source = "doc/mugen/rcteam-mbx8" },
   { kit = "kit/mugen/mbx7", type = "direct", source = "doc/mugen/rcteam-mbx7" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 notes = "RC Team lists it as E2139a. Colour read from the maker's product photo."
 links = [
@@ -15,3 +16,4 @@ links = [
 ]
 category = "washer-shim"
 color = "black"
+applies_to = "MBX-8, MBX-8 ECO"

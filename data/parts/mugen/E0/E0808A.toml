@@ -5,9 +5,11 @@ name = "Titanium Link 35mm (x1) XB8"
 gtin = "4944925037856"
 fits = [
   { kit = "kit/mugen/mbx8", type = "direct", source = "doc/mugen/rcteam-mbx8" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/TITANIUM-TURN-BUCKLE-TIE-ROD-35MM/E0808a" },
 ]
 category = "suspension"
 material = "titanium"
+applies_to = "MBX-8, MBX-8 ECO"

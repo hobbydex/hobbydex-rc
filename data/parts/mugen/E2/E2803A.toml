@@ -6,3 +6,8 @@ gtin = "4944925044526"
 links = [ { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/LINKAGE-SET-SERVO-HORN-X7/E2803a" } ]
 category = "steering"
 name_source = "manufacturer"
+applies_to = "MBX-8, MBX-8 ECO"
+fits = [
+  { kit = "kit/mugen/mbx8", releases = ["release/mugen/mbx8"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mbx8-eco", releases = ["release/mugen/mbx8-eco"], type = "direct", source = "doc/mugen/eu-shop" },
+]

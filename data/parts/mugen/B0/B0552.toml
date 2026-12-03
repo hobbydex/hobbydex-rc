@@ -11,6 +11,7 @@ fits = [
   { kit = "kit/mugen/mrx6", type = "direct", source = "doc/mugen/mrx6r-part-list" },
   { kit = "kit/mugen/mtc3", type = "direct", source = "doc/mugen/mtc3-part-list", notes = "Also listed by doc/mugen/mtc3-option-parts-page; Also listed as replaces by doc/mugen/mtc3-option-parts-page; Also listed by doc/mugen/mtc3-part-list" },
   { kit = "kit/mugen/mrx7", type = "direct", source = "doc/mugen/mrx7-part-list", notes = "Also listed by doc/mugen/mrx7-option-parts-page; Also listed as replaces by doc/mugen/mrx7-option-parts-page; Also listed by doc/mugen/mrx7-part-list" },
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2r"], type = "direct", source = "doc/mugen/eu-shop" },
 ]
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/AL.-SERVO-HORN-23-SW-KO/B0552" },
@@ -18,3 +19,4 @@ links = [
 category = "steering"
 material = "aluminium"
 spline_teeth = 23
+applies_to = "MTC-2R"

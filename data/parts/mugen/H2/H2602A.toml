@@ -11,3 +11,7 @@ equivalent_to = [
   { spec = "spec/bearing/8x14x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
 links = [ { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/KUGELLAGER-8X14X4-MRX-5/H2602a" } ]
+applies_to = "MRX-6X"
+fits = [
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "direct", source = "doc/mugen/eu-shop" },
+]

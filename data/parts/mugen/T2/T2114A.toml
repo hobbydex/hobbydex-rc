@@ -9,3 +9,8 @@ name_source = "manufacturer"
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/ANTI-ROLL-BAR-STOPPER/T2114a" },
 ]
+applies_to = "MRX-6X, MTX-7, MTX-7R"
+fits = [
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/mtx7", type = "direct", source = "doc/mugen/eu-shop" },
+]
