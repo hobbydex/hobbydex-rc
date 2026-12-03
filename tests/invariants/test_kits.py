@@ -1,7 +1,7 @@
 """Kits (platforms): names and releases (the data-only checks of the daily audit, under their audit names)."""
 import collections, glob, hashlib, json, os, re
 
-from rules import NEAR_DUP_KEPT, YEAR, depicts_listing_text, near_dup_key, norm_name
+from rules import NEAR_DUP_KEPT, YEAR, depicts_listing_text, depicts_slug_model, near_dup_key, norm_name
 
 
 def test_platform_year_name(ratchet, db):
@@ -111,6 +111,18 @@ def test_depicts_model_listing_text(hard, db):
         if bad:
             rows.append((rid, f"depicts.model {model!r} holds listing text {bad}"))
     hard(rows, name="depicts-model-listing-text")
+
+
+def test_depicts_model_slug(hard, db):
+    """A depicts.model of two or more words is never written all in lower case, as a shop address gives it
+    ("s13 silvia pandem v3"): the vehicles linker gives its words the spelling they have in other models
+    ("Silvia S13 Pandem V3")."""
+    rows = []
+    for rid, model in db.execute("""SELECT id, json_extract(data, '$.depicts.model') FROM records
+            WHERE kind IN ('release', 'part') AND truthy(json_extract(data, '$.depicts.model'))"""):
+        if depicts_slug_model(model):
+            rows.append((rid, f"depicts.model {model!r} is written all in lower case"))
+    hard(rows, name="depicts-model-slug")
 
 
 # the kind of vehicle of a category (hobbydex-tools tools/art/photos.py kind_group): "car" for every car, buggy,

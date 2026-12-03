@@ -970,16 +970,25 @@ def bearing_inch_id(spec):
 
 # depicts-model-listing-text: words of a shop listing, never of a real vehicle's model: a dealer's "serie <item
 # number>", an item number (five or more digits), a percentage, a size in mm, a body material, the RC platform or
-# chassis code the car is sold on (FCX24M, SCX24, UCX1802PRO, TRX-4, Mini-Z MR-015MM-N), "licensed" and a trademark
-# written out on the word ("CorvetteTM"). The vehicles linker of hobbydex-tools stops a model at the same words
-# (tools/data/linkers/vehicles.toml, patterns.stop).
+# chassis code the car is sold on (FCX24M, SCX24, UCX1802PRO, TRX-4, Mini-Z MR-015MM-N), "licensed", a trademark
+# written out on the word ("CorvetteTM"), a scale written with a space ("1 10"), a wheelbase ("wb 240"), "full metal",
+# "bodyshell", "cab-only", "toy" and what follows a colon. The vehicles linker of hobbydex-tools stops a model at the
+# same words and cuts a stated model at them (tools/data/linkers/vehicles.toml, patterns.stop and patterns.listing).
 DEPICTS_LISTING_TEXT = re.compile(r"""(?ix)
     \bserie\s+\d | (?<![\w.])\d{5,}[a-z]*\b | % | \b\d+(?:\.\d+)?\s?mm\b
-  | \b(?:abs|hard\s+plastic|plastic|lexan|polycarbonate|resin)\b | \blicensed\b
-  | \b(?:fcx|scx|ucx|utb)\d+\w* | \btrx-?\d+\w* | \bm[a-z]-0\d{1,2}\w* | (?-i:[a-z]TM\b)
+  | \b(?:abs|hard\s+plastic|plastic|lexan|polycarbonate|resin|full\s+metal)\b | \blicensed\b
+  | \b(?:fcx|scx|ucx|utb)\d+\w* | \btrx-?\d+\w* | \bm[a-z]-0\d{1,2}\w* | \bmini-z\b | (?-i:[a-z]TM\b)
+  | \b1\s(?:5|6|8|10|12|14|16|18|24|28|32|43)\b | \bwb\s?\d{3}\b | \bbodyshell\b | \bcab-only\b | \btoy\b | :\s
 """)
 
 
 def depicts_listing_text(model):
     """The listing words in a depicts model (a list of the matches), or [] for a clean model."""
     return [m.group(0) for m in DEPICTS_LISTING_TEXT.finditer(model or "")]
+
+
+def depicts_slug_model(model):
+    """True for a depicts model of two or more words written all in lower case, a shop address's words
+    ("s13 silvia pandem v3"): the vehicles linker gives such a model the spelling its words have elsewhere."""
+    model = model or ""
+    return len(model.split()) > 1 and model == model.lower() and any(c.isalpha() for c in model)
