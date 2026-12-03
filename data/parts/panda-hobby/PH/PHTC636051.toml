@@ -18,5 +18,6 @@ pack_qty = 4
 pack_qty_basis = "name"
 category = "bearing"
 
-[unstated]
-size = "https://web.archive.org/web/20230606062456/https://www.pandahobby.com/product-page/1801-tetra-x1-ball-bearings-4x8x3mm-4"
+equivalent_to = [
+  { spec = "spec/bearing/4x8x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

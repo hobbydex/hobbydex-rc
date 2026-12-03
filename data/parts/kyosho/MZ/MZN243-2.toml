@@ -4,6 +4,9 @@ number = "MZN243-2"
 name = "Front body mount(Porsche 911 GT1)"
 released = "2026-11"
 gtin = "4548565528127"
-documents = ["doc/kyosho/rc-newitem-2026-11-parts"]
+documents = ["doc/kyosho/rc-newitem-2026-11-parts", "doc/kyosho/mzn243-2-product-page"]
 category = "body-accessory"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/mzn243-2.html" } ]
+fits = [
+  { kit = "kit/kyosho/mini-z-mr-04", releases = ["release/kyosho/32381ml"], type = "direct", source = "doc/kyosho/mzn243-2-product-page", notes = "Listed on the maker's Compatible Kits page" },
+]

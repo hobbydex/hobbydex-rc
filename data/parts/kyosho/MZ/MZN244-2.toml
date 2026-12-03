@@ -4,6 +4,9 @@ number = "MZN244-2"
 name = "Front body mount(Audi quattro Rally)"
 released = "2026-11"
 gtin = "4548565528134"
-documents = ["doc/kyosho/rc-newitem-2026-11-parts"]
+documents = ["doc/kyosho/rc-newitem-2026-11-parts", "doc/kyosho/mzn244-2-product-page"]
 category = "body-accessory"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/mzn244-2.html" } ]
+fits = [
+  { kit = "kit/kyosho/mini-z-ma-020", releases = ["release/kyosho/32662ac"], type = "direct", source = "doc/kyosho/mzn244-2-product-page", notes = "Listed on the maker's Compatible Kits page" },
+]

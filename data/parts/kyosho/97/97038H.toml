@@ -5,10 +5,13 @@ name = "5.8mm Ball End (L=12/Hard)"
 gtin = "4548565535156"
 pack_qty = 4
 released = "2026-11"
-documents = ["doc/kyosho/rc-newitem-2026-11-parts"]
+documents = ["doc/kyosho/rc-newitem-2026-11-parts", "doc/kyosho/97038h-product-page"]
 pack_qty_basis = "page"
 category = "ball-end"
 ball_mm = 5.8
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/97038h.html" } ]
 color = "black"
 notes = "Colour read from the maker's product photo."
+fits = [
+  { kit = "kit/kyosho/inferno-mp11", type = "direct", source = "doc/kyosho/97038h-product-page", notes = "Listed on the maker's Compatible Kits page" },
+]

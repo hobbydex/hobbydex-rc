@@ -10,7 +10,9 @@ links = [
 chemistry = "nimh"
 voltage = 6.0
 
-[unstated]
-cells = "http://www.fg-modellsport.com/category/RCZUB"
-capacity = "http://www.fg-modellsport.com/category/RCZUB"
-connector = "http://www.fg-modellsport.com/category/RCZUB"
+capacity_mah = 2000
+equivalent_to = [
+  { spec = "spec/battery/nimh-5s-2000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 5
+connector = "EC8"
