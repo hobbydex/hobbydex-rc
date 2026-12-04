@@ -1,0 +1,20 @@
+id = "part/jiabaile/M12"
+brand = "brand/jiabaile"
+number = "M12"
+name = "Bearings 5X9X3"
+name_source = "dealer"
+category = "bearing"
+fits = [
+  { kit = "kit/jiabaile/1004", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1001", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1002", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1003", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+]
+links = [
+  { site = "jiabaile.net", url = "https://www.jiabaile.net/products/jiabaile-1001-1002-1003-1004-parts-m12-bearings", kind = "dealer" },
+  { site = "jiabailerc.com", url = "https://www.jiabailerc.com/jiabaile-jbl-1001-parts/315-jiabaile-rc-car-spare-parts-m12-bearings-for-1001-1002-1003-1004.html", kind = "dealer" },
+]
+
+equivalent_to = [
+  { spec = "spec/bearing/5x9x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
