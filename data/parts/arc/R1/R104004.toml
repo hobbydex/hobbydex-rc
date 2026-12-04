@@ -2,6 +2,8 @@ id = "part/arc/R104004"
 brand = "brand/arc"
 number = "R104004"
 name = "O'ring 12x1.5"
+seen_by = "2019-07-19"
+seen_by_source = "https://web.archive.org/web/20190719053615/http://www.arc-rc.com.tw/image/image100px/R104004_100px.jpg"
 pack_qty = 2
 pack_qty_basis = "manual"
 name_source = "manual"
@@ -11,3 +13,6 @@ fits = [
 documents = ["doc/arc/r8-5-manual"]
 category = "o-ring-seal"
 category_source = "curated"
+equivalent_to = [
+  { spec = "spec/o-ring/12x1.5", match = "functional" },
+]
