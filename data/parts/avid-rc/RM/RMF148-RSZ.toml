@@ -3,8 +3,11 @@ brand = "brand/avid-rc"
 number = "RMF148-RSZ"
 name = "8x14x4 Serpent Revolution Flanged"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/278/8x14x4-Serpent-Revolution-Flanged" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/flanged-8x14x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

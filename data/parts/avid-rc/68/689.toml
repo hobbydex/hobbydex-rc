@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "689"
 name = "9x17x4 Open"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/727/9x17x4-Open" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/9x17x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "open"

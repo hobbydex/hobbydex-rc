@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "681XZZ"
 name = "1.5x4x2 Metal"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/402/15x4x2-Metal" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/1.5x4x2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"

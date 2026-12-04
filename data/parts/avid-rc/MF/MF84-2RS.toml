@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "MF84-2RS"
 name = "4x8x3 Flanged Rubber"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/70/4x8x3-Flanged-Rubber" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/flanged-4x8x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"

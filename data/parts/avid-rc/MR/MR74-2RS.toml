@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "MR74-2RS"
 name = "4x7x2.5 Rubber"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/572/4x7x25-Rubber" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/4x7x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"

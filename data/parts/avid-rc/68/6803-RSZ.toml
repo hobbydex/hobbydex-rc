@@ -3,8 +3,11 @@ brand = "brand/avid-rc"
 number = "6803-RSZ"
 name = "17x26x5 Revolution"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/1713/17x26x5-Revolution" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/17x26x5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

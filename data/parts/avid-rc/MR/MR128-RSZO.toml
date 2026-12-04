@@ -3,8 +3,11 @@ brand = "brand/avid-rc"
 number = "MR128-RSZO"
 name = "8x12x3.5 Revolution, Aura"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/2924/8x12x35-Revolution-Aura" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/8x12x3.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "MR137"
 name = "7x13x3 Open"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/715/7x13x3-Open" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/7x13x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "open"

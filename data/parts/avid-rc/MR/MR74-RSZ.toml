@@ -3,8 +3,11 @@ brand = "brand/avid-rc"
 number = "MR74-RSZ"
 name = "4x7x2.5 Revolution"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/573/4x7x25-Revolution" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/4x7x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

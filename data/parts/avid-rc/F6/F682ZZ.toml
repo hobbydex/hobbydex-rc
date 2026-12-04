@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "F682ZZ"
 name = "2x5x2.3 Flanged Metal"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/364/2x5x23-Flanged-Metal" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/flanged-2x5x2.3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"

@@ -3,8 +3,11 @@ brand = "brand/avid-rc"
 number = "MR84-RSZO"
 name = "4x8x3 Revolution, Aura"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/2915/4x8x3-Revolution-Aura" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/4x8x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

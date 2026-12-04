@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "MR148"
 name = "8x14x3.5 Open"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/720/8x14x35-Open" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/8x14x3.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "open"

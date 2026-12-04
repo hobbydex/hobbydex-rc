@@ -3,8 +3,11 @@ brand = "brand/avid-rc"
 number = "MR1016-RSZ/B4"
 name = "10x16x4 Revolution"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/147/10x16x4-Revolution" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/10x16x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

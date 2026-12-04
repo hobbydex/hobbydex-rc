@@ -3,7 +3,12 @@ brand = "brand/avid-rc"
 number = "695ZZ-CL"
 name = "5x13x4 Metal, Clutch"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/3178/5x13x4-Metal-Clutch" },
 ]
-category = "engine-fuel"
+equivalent_to = [
+  { spec = "spec/bearing/5x13x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"

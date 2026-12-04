@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "6801-2RS"
 name = "12x21x5 Rubber"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/168/12x21x5-Rubber" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/12x21x5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"

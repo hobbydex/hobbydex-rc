@@ -3,8 +3,12 @@ brand = "brand/avid-rc"
 number = "MR63ZZ-Oil"
 name = "3x6x2.5 Metal (Oiled)"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/229/3x6x25-Metal-Oiled" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"
