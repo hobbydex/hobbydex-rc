@@ -1,0 +1,25 @@
+id = "part/r1-wurks/030060"
+brand = "brand/r1-wurks"
+number = "030060"
+name = "4200mah 200C 7.4V 2S ULCG Shorty"
+seen_by = "2026-05-27"
+seen_by_source = "https://r1wurks.com/products/r1wurks-6000mah-150c-7-4v-2s-shorty-copy"
+name_source = "manufacturer"
+links = [
+  { site = "R1 Wurks", url = "https://r1wurks.com/products/r1wurks-6000mah-150c-7-4v-2s-shorty-copy", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-4200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 4200
+c_rating = 200
+case = "shorty"
+voltage = 7.4
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://r1wurks.com/products/r1wurks-6000mah-150c-7-4v-2s-shorty-copy"
