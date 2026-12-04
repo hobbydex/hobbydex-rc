@@ -1,0 +1,24 @@
+id = "part/fantom/FAN26292"
+brand = "brand/fantom"
+number = "FAN26292"
+name = "400mAh, 60C, 7.6v, 2S, MVS 2.0 MINI-MAX PRO LiHV"
+seen_by = "2026-06-23"
+seen_by_source = "https://fantomracing.com/products/400mah-60c-7-6v-2s-mvs-2-0-mini-max-pro-lihv"
+name_source = "manufacturer"
+links = [
+  { site = "Fantom Racing", url = "https://fantomracing.com/products/400mah-60c-7-6v-2s-mvs-2-0-mini-max-pro-lihv", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lihv-2s-400mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lihv"
+cells = 2
+capacity_mah = 400
+c_rating = 60
+voltage = 7.6
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://fantomracing.com/products/400mah-60c-7-6v-2s-mvs-2-0-mini-max-pro-lihv"
