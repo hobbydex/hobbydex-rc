@@ -1,0 +1,27 @@
+id = "part/jiabaile/E06"
+brand = "brand/jiabaile"
+number = "E06"
+name = "2S 5600mAh 60C 7.6V Battery"
+name_source = "dealer"
+category = "battery"
+fits = [
+  { kit = "kit/jiabaile/1004", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1001", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1002", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1003", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+]
+links = [
+  { site = "jiabaile.net", url = "https://www.jiabaile.net/products/jbl-jiabaile-1001-1002-1003-1004-rc-car-parts-2s-battery-e06-original-battery", kind = "dealer" },
+  { site = "jiabailerc.com", url = "https://www.jiabailerc.com/jiabaile-jbl-1001-parts/159-jiabaile-1001-parts-e06-5600mah-60c-76v-2s-battery.html", kind = "dealer" },
+]
+voltage = 7.6
+
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5600mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 5600
+c_rating = 60
+[unstated]
+connector = "https://www.jiabaile.net/products/jbl-jiabaile-1001-1002-1003-1004-rc-car-parts-2s-battery-e06-original-battery"
