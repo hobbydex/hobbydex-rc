@@ -16,3 +16,7 @@ ball_mm = 5.5
 material = "aluminium"
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+fits = [
+  { kit = "kit/iris/two", type = "replaces", replaces = "part/iris/IRIS-84020", source = "doc/iris/two-manual", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/iris/two-fwd", type = "replaces", replaces = "part/iris/IRIS-84020", source = "doc/iris/two-fwd-manual", notes = "Same part in another material (link_upgrades.py)" },
+]

@@ -14,5 +14,7 @@ links = [
 ]
 fits = [
   { kit = "kit/iris/one", type = "replaces", source = "doc/iris/store", notes = "The maker's own car named in the part title (link_car_kits.py)" },
+  { kit = "kit/iris/two", type = "replaces", replaces = "part/iris/IRIS-32001", source = "doc/iris/two-manual", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/iris/two-fwd", type = "replaces", replaces = "part/iris/IRIS-32001", source = "doc/iris/two-fwd-manual", notes = "Same part in another material (link_upgrades.py)" },
 ]
 material = "aluminium"
