@@ -1,0 +1,22 @@
+id = "part/calandra/CLN3718"
+brand = "brand/calandra"
+number = "CLN3718"
+numbers = ["3718"]
+name = "2s SHO LCG lipo pack, 7.4v, 2s, 6000mAh, 150c"
+links = [
+  { site = "Calandra Racing Concepts", url = "https://teamcrc.com/product/3718-2s-sho-lcg-lipo-pack-7-4v-2s-6000mah-150c/" },
+]
+category = "battery"
+
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-6000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 6000
+c_rating = 150
+voltage = 7.4
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+[unstated]
+connector = "https://teamcrc.com/product/3718-2s-sho-lcg-lipo-pack-7-4v-2s-6000mah-150c/"
