@@ -1,0 +1,25 @@
+id = "part/r1-wurks/030040"
+brand = "brand/r1-wurks"
+number = "030040"
+name = "4600mah 120c 7.6v 2S ULCG Shorty LiPo Battery, Silicon Graphene"
+seen_by = "2026-04-25"
+seen_by_source = "https://r1wurks.com/products/r1wurks-4600mah-120c-7-6v-2s-ulcg-shorty-lipo-battery-silicon-graphene"
+name_source = "manufacturer"
+links = [
+  { site = "R1 Wurks", url = "https://r1wurks.com/products/r1wurks-4600mah-120c-7-6v-2s-ulcg-shorty-lipo-battery-silicon-graphene", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-4600mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 4600
+c_rating = 120
+case = "shorty"
+voltage = 7.6
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://r1wurks.com/products/r1wurks-4600mah-120c-7-6v-2s-ulcg-shorty-lipo-battery-silicon-graphene"

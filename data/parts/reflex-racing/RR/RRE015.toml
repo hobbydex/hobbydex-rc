@@ -1,0 +1,23 @@
+id = "part/reflex-racing/RRE015"
+brand = "brand/reflex-racing"
+number = "RRE015"
+name = "400mah 7.6V LiHV Hardcase Battery Pack"
+name_source = "manufacturer"
+links = [
+  { site = "Reflex Racing", url = "https://www.reflexracing.net/RRE015-Reflex-Racing-400mah-76V-LiHV-Hardcase-Battery-Pack-_p_3320.html", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lihv-2s-400mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lihv"
+cells = 2
+capacity_mah = 400
+case = "hard"
+voltage = 7.6
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.reflexracing.net/RRE015-Reflex-Racing-400mah-76V-LiHV-Hardcase-Battery-Pack-_p_3320.html"
+connector = "https://www.reflexracing.net/RRE015-Reflex-Racing-400mah-76V-LiHV-Hardcase-Battery-Pack-_p_3320.html"
