@@ -1,0 +1,23 @@
+id = "part/radiolink/R12FL"
+brand = "brand/radiolink"
+number = "R12FL"
+name = "R12FL receiver with gyro and light control"
+category = "radio"
+category_source = "curated"
+radio_unit = "receiver"
+channels = 12
+protocol = "FHSS"
+weight_g = 16
+dimensions_mm = [36.6, 35, 14]
+outputs = ["PWM", "S.BUS", "CRSF"]
+operating_v = [3, 12]
+antenna_mm = 205
+links = [
+  { site = "RadioLink", url = "https://www.radiolink.com/en/r12fl", kind = "maker" },
+]
+protocols = ["spec/protocol/radiolink-fhss"]
+
+[sources]
+outputs = "https://www.radiolink.com/en/r12fl_specifications"
+operating_v = "https://www.radiolink.com/en/r12fl_specifications"
+antenna_mm = "https://www.radiolink.com/en/r12fl_specifications"
