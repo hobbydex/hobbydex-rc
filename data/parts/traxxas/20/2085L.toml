@@ -2,12 +2,15 @@ id = "part/traxxas/2085L"
 brand = "brand/traxxas"
 number = "2085L"
 name = "Servo, digital high-torque (ball bearing), waterproof"
+seen_by = "2026-02-01"
+seen_by_source = "https://web.archive.org/web/20260201000428/https://traxxas.com/media/productattach/C-77136-4/3/77136-4_parts.pdf"
 gtin = "020334001863"
 category = "servo"
 fits = [
   { kit = "kit/traxxas/maxx-slash", type = "replaces", source = "doc/traxxas/102076-4-parts-list" },
+  { kit = "kit/traxxas/x-monster", type = "direct", source = "doc/traxxas/77136-4-parts-list" },
 ]
 links = [
   { site = "Traxxas", url = "https://traxxas.com/2085l-maxx-high-torque-servo" },
 ]
-documents = ["doc/traxxas/102076-4-parts-list"]
+documents = ["doc/traxxas/102076-4-parts-list", "doc/traxxas/77136-4-parts-list"]
