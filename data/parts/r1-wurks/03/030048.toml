@@ -1,0 +1,24 @@
+id = "part/r1-wurks/030048"
+brand = "brand/r1-wurks"
+number = "030048"
+name = "6500mah 7.4v 200c 2s Graphene LCG Lipo"
+seen_by = "2026-05-27"
+seen_by_source = "https://r1wurks.com/products/6500mah-7-4v-200c-2s-lipo"
+name_source = "manufacturer"
+links = [
+  { site = "R1 Wurks", url = "https://r1wurks.com/products/6500mah-7-4v-200c-2s-lipo", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-6500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 6500
+c_rating = 200
+voltage = 7.4
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://r1wurks.com/products/6500mah-7-4v-200c-2s-lipo"

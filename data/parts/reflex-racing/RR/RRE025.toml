@@ -1,0 +1,22 @@
+id = "part/reflex-racing/RRE025"
+brand = "brand/reflex-racing"
+number = "RRE025"
+name = "True Spec 460mah 8.4V LiPo Battery Pack"
+name_source = "manufacturer"
+links = [
+  { site = "Reflex Racing", url = "https://www.reflexracing.net/rre025-reflex-racing-true-spec-460mah-84v-lipo-battery-pack.html", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-460mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 460
+voltage = 8.4
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.reflexracing.net/rre025-reflex-racing-true-spec-460mah-84v-lipo-battery-pack.html"
+connector = "https://www.reflexracing.net/rre025-reflex-racing-true-spec-460mah-84v-lipo-battery-pack.html"
