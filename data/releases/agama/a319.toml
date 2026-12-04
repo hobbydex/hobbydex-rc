@@ -3,8 +3,13 @@ kit = "kit/agama/a319"
 brand = "brand/agama"
 name = "A319"
 status = "released"
+seen_by = "2019"
+seen_by_source = "https://www.rcscrapyard.net/agama-a319.htm"
 documents = ["doc/agama/agama-a319-manual"]
 notes = "Known from its manual; the manual states no item number and prints no year"
+links = [
+  { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/agama-a319.htm", kind = "fan-site" },
+]
 contains = [
   { part = "part/agama/0001", role = "listed", source = "doc/agama/agama-a319-manual" },
   { part = "part/agama/0003", role = "listed", source = "doc/agama/agama-a319-manual" },

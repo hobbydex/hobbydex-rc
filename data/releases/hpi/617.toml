@@ -6,12 +6,15 @@ name = "MICRO RS4 DRIFT WITH MAZDA RX-7 FD3S BODY"
 kind = "rtr"
 sources = { kind = "https://www.hpiracing.com/instructions/617" }
 status = "discontinued"
-seen_by = "2013-08"
-seen_by_source = "https://web.archive.org/web/20130822080549/http://www.hpiracing.com:80/en/kit/617"
+seen_by = "2007"
+seen_by_source = "https://www.rcscrapyard.net/hpi-micro-rs4-drift.htm"
 documents = ["doc/hpi/617-kit-page", "doc/hpi/12600-micro-rs4-glb-m-v1", "doc/hpi/i12631-micro-rs4-drift-glb-u-v1-pdf"]
 category = "drift"
 depicts = { make = "Mazda", model = "RX-7 FD3S" }
 notes = "Release year unknown; HPI's pages state none"
+links = [
+  { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/hpi-micro-rs4-drift.htm", kind = "fan-site" },
+]
 contains = [
   { part = "part/hpi/1060", role = "kit", source = "doc/hpi/617-kit-page" },
   { part = "part/hpi/1071", role = "kit", source = "doc/hpi/617-kit-page" },

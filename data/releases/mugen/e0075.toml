@@ -7,8 +7,13 @@ kind = "kit"
 power = "nitro"
 power_source = "kit"
 status = "discontinued"
+seen_by = "2011"
+seen_by_source = "https://www.rcscrapyard.net/mugen-mbx6t-eco.htm"
 requires = ["kit/mugen/mbx6t"]
 documents = ["doc/mugen/e0075-manual-eu", "doc/mugen/e0075-part-list-eu"]
+links = [
+  { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/mugen-mbx6t-eco.htm", kind = "fan-site" },
+]
 contains = [
   { part = "part/mugen/B0406", role = "listed", source = "doc/mugen/e0075-manual-eu" },
   { part = "part/mugen/B0407", role = "listed", source = "doc/mugen/e0075-manual-eu" },
