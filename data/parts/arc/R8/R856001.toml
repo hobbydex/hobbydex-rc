@@ -1,0 +1,15 @@
+id = "part/arc/R856001"
+brand = "brand/arc"
+number = "R856001"
+name = "8x12x3.5 Flange Ball Bearing"
+pack_qty = 2
+pack_qty_basis = "manual"
+name_source = "manual"
+fits = [
+  { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+]
+documents = ["doc/arc/r8-5-manual"]
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/flanged-8x12x3.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

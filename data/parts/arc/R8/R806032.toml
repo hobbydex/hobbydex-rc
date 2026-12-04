@@ -1,0 +1,13 @@
+id = "part/arc/R806032"
+brand = "brand/arc"
+number = "R806032"
+name = "5x8x4 Thrust Ball Bearing"
+name_source = "manual"
+fits = [
+  { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+]
+documents = ["doc/arc/r8-5-manual"]
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/thrust-5x8x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -1,0 +1,15 @@
+id = "part/arc/R105101"
+brand = "brand/arc"
+number = "R105101"
+name = "2x5mm Cap Screw"
+pack_qty = 10
+pack_qty_basis = "manual"
+name_source = "manual"
+fits = [
+  { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+]
+documents = ["doc/arc/r8-5-manual"]
+category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m2x5-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
