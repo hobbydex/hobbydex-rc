@@ -1,0 +1,22 @@
+id = "part/calandra/CLN3739"
+brand = "brand/calandra"
+number = "CLN3739"
+numbers = ["3739"]
+name = "LCG 4s Lipo Pack – LiHV 6500 mAh 130c, 15.2v – Rocket Fuel LiHV"
+links = [
+  { site = "Calandra Racing Concepts", url = "https://teamcrc.com/product/3739-lcg-4s-lipo-pack-lihv-6500-mah-130c-15-2v-rocket-fuel-lihv/" },
+]
+category = "battery"
+
+equivalent_to = [
+  { spec = "spec/battery/lihv-4s-6500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lihv"
+cells = 4
+capacity_mah = 6500
+c_rating = 130
+voltage = 15.2
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+[unstated]
+connector = "https://teamcrc.com/product/3739-lcg-4s-lipo-pack-lihv-6500-mah-130c-15-2v-rocket-fuel-lihv/"
