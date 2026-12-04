@@ -11,3 +11,12 @@ gtin = "4548565532025"
 dimensions = { length_mm = 379, width_mm = 250, height_mm = 140, weight_g = 1600, source = "https://rc.kyosho.com/en/30626.html" }
 documents = ["doc/kyosho/30626-product-page", "doc/kyosho/youtube-6Cre2idOzso"]
 notes = "Kyosho lists the sale date as December 2026, coming soon"
+needs = [
+  { item = "radio", source = "doc/kyosho/30626-product-page" },
+  { item = "servo", source = "doc/kyosho/30626-product-page" },
+  { item = "esc", source = "doc/kyosho/30626-product-page" },
+  { item = "motor", source = "doc/kyosho/30626-product-page" },
+  { item = "battery", source = "doc/kyosho/30626-product-page" },
+  { item = "charger", source = "doc/kyosho/30626-product-page" },
+  { item = "paint", source = "doc/kyosho/30626-product-page" },
+]
