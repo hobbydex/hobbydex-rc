@@ -437,6 +437,7 @@ def kit_sum(p):
 BANNED_HOSTS = re.compile(r"https?://[^\s\"')]*(houseofrc|tamico)[^\s\"')]*", re.I)
 SCRAP_IMG = re.compile(r"https?://[^\s\"')]*rcscrapyard[^\s\"')]*\.(jpe?g|png|gif|webp)", re.I)
 TAMICO_OWNER_DOCS = "data/documents/xtra-speed/tamico-"
+OWN_WEBSITE = {"brand/tamico": "https://www.tamico.de"}   # the one record a banned host is the website of (owner, 2026-12-04)
 # local-path: a path on someone's computer or in the tools cache in place of a source's address
 LOCAL_PATH = re.compile(r"(^|[\s\"'(=])(/home/|/Users/|/tmp/|file://|[A-Za-z]:\\|work/manuals/|cache/)")
 
@@ -1047,3 +1048,8 @@ def record_research_wording(notes):
 
 
 ROW_RESEARCH = re.compile(r"(?ix)" + PROCESS)   # fits and includes rows: the linkers' ids and markers stay, the site hides them
+
+
+def without_own_website(rid, d):
+    """Record d of id rid without its website field when that is the address OWN_WEBSITE allows it, else d as it is."""
+    return {k: v for k, v in d.items() if not (k == "website" and rid in OWN_WEBSITE and v == OWN_WEBSITE[rid])}

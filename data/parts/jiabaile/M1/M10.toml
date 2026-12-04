@@ -1,0 +1,20 @@
+id = "part/jiabaile/M10"
+brand = "brand/jiabaile"
+number = "M10"
+name = "Bearing 8X14X4"
+name_source = "dealer"
+category = "bearing"
+fits = [
+  { kit = "kit/jiabaile/1004", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1001", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1002", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+  { kit = "kit/jiabaile/1003", type = "direct", source = "doc/jiabaile/jiabaile-net-listings" },
+]
+links = [
+  { site = "jiabaile.net", url = "https://www.jiabaile.net/products/jiabaile-1001-1002-1003-1004-parts-m10-bearing", kind = "dealer" },
+  { site = "jiabailerc.com", url = "https://www.jiabailerc.com/jiabaile-jbl-1001-parts/313-jiabaile-rc-car-spare-parts-m10-8x14x4-bearings-for-1001-1002-1003-1004.html", kind = "dealer" },
+]
+
+equivalent_to = [
+  { spec = "spec/bearing/8x14x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

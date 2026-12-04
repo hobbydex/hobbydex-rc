@@ -1,7 +1,7 @@
 """Fields a record may not leave empty (NOT NULL), and the known gaps that may only shrink."""
 import json
 
-from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, SPACED_SCALE, brand_research_wording, record_research_wording, walk_strings
+from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, SPACED_SCALE, brand_research_wording, record_research_wording, walk_strings, without_own_website
 
 
 
@@ -75,11 +75,12 @@ def test_reference_lists_resolve(hard):
 
 def test_banned_host(hard, db):
     """No record links House of RC or Tamico, or an rcscrapyard image address. A tamico.de dealer link is allowed for
-    a Tamiya spare with no maker page, and Xtra Speed's Tamico listing documents keep their address (no maker page)."""
+    a Tamiya spare with no maker page, and Xtra Speed's Tamico listing documents keep their address (no maker page).
+    Tamico's own brand record has tamico.de as its website (owner, 2026-12-04), in that field only."""
     rows = []
     for rid, path, data in db.execute("""SELECT id, path, data FROM records
             WHERE data LIKE '%houseofrc%' OR data LIKE '%tamico%' OR data LIKE '%rcscrapyard%'"""):
-        d = json.loads(data)
+        d = without_own_website(rid, json.loads(data))
         links = [l for l in d.get("links", []) if not (isinstance(l, dict) and set(l) == {"site", "url", "kind"}
                                                         and l["site"] == "tamico.de" and l["kind"] == "dealer")]
         text = "\n".join(walk_strings({**d, "links": links} if isinstance(d.get("links"), list) else d))
@@ -88,6 +89,15 @@ def test_banned_host(hard, db):
         if SCRAP_IMG.search(text):
             rows.append((rid or path, "links the image " + SCRAP_IMG.search(text).group(0)))
     hard(rows, name="banned-host")
+
+
+def test_banned_host_own_website():
+    """tamico.de passes as the website of brand/tamico, and nowhere else."""
+    site = {"website": "https://www.tamico.de"}
+    assert without_own_website("brand/tamico", site) == {}
+    for rid, d in (("brand/fanrc", site), ("brand/tamico", {"owner_source": "https://www.tamico.de/about"}),
+                   ("brand/tamico", {"website": "https://www.houseofrc.com"})):
+        assert BANNED_HOSTS.search("\n".join(walk_strings(without_own_website(rid, d))))
 
 
 def test_tamico_doc_reference(ratchet):
