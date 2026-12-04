@@ -3,8 +3,11 @@ brand = "brand/avid-rc"
 number = "GE4UK"
 name = "4x12x5 Spherical"
 name_source = "manufacturer"
+category = "bearing"
+category_source = "curated"
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/1865/4x12x5-Spherical" },
 ]
-category = "misc"
-category_source = "fallback"
+equivalent_to = [
+  { spec = "spec/bearing/4x12x5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
