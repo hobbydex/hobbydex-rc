@@ -1,0 +1,19 @@
+id = "part/hobbyplus/HBP101048"
+brand = "brand/hobbyplus"
+number = "HBP101048"
+name = "18T 32p Pinion Gear"
+fits = [
+  { kit = "kit/hobbyplus/rx410", type = "direct", source = "doc/hobbyplus/rx410-parts" },
+]
+links = [
+  { site = "Hobby Plus RC", url = "https://hbplusrc.com/products/hbp-18t-32p-pinion-gear" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/32dp-18t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+teeth = 18
+pitch_dp = 32
+
+[unchecked]
+bore = "https://hbplusrc.com/products/hbp-18t-32p-pinion-gear"

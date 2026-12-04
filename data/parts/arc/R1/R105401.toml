@@ -1,0 +1,15 @@
+id = "part/arc/R105401"
+brand = "brand/arc"
+number = "R105401"
+name = "3x3mm Set Screw"
+pack_qty = 10
+pack_qty_basis = "manual"
+name_source = "manual"
+fits = [
+  { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+]
+documents = ["doc/arc/r8-5-manual"]
+category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m3x3-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

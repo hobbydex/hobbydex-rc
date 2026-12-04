@@ -1,0 +1,15 @@
+id = "part/arc/R106101"
+brand = "brand/arc"
+number = "R106101"
+name = "2x9.8mm Pin"
+pack_qty = 10
+pack_qty_basis = "manual"
+name_source = "manual"
+fits = [
+  { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+]
+documents = ["doc/arc/r8-5-manual"]
+category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/2x9.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
