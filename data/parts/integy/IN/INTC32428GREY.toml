@@ -4,7 +4,7 @@ number = "INTC32428GREY"
 name = "Billet Machined LED Light Bar Housing Set for Losi 1/5 Desert Buggy XL-E & DBXL-E 2.0"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-machined-led-light-bar-housing-set-for-losi-1-5-desert-buggy-xl-e-and-dbxl-e-2.0/INTC32428GREY.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/losi-1-5-desert-buggy-xl-e-c32428grey" },
 ]
 gtin = "917890452621"
 category = "light"
@@ -13,4 +13,7 @@ material = "aluminium"
 color = "gray"
 fits = [
   { kit = "kit/losi/dbxl-e", type = "direct", source = "doc/integy/horizon-pages", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/losi/dbxl-e", type = "replaces", replaces = "part/losi/LOS250019", source = "doc/integy/store" },
 ]
+numbers = ["C32428GREY"]
+applies_to = "1/5 Desert Buggy XL-E & DBXL-E 2.0"
