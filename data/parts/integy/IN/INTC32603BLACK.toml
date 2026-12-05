@@ -4,8 +4,16 @@ number = "INTC32603BLACK"
 name = "Alloy Machined Rear Hub Carriers w/ 6 Bearings for ARRMA 1/8 Kraton & Outcast"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-alloy-machined-rear-hub-carriers-w--6-bearings-for-arrma-1-8-kraton-and-outcast/INTC32603BLACK.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c32603black" },
 ]
 category = "suspension"
 color = "black"
 material = "aluminium"
+numbers = ["C32603BLACK"]
+gtin = "917890446866"
+applies_to = "Arrma 1/8 Kraton & Outcast AR330404"
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2", "release/arrma/ara106053", "release/arrma/ara8608v5t1", "release/arrma/ara8608v5t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2", "release/arrma/ara8611v5t1", "release/arrma/ara8611v5t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", source = "doc/integy/store" },
+]
