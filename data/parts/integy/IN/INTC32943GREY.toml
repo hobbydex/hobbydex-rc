@@ -4,8 +4,16 @@ number = "INTC32943GREY"
 name = "Billet Machined Front Bumper Support Brace for ARRMA 1/7 Limitless All-Road"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-machined-front-bumper-support-brace-for-arrma-1-7-limitless-all-road/INTC32943GREY.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-7-limitless-all-road-speed-bash-c32943grey" },
 ]
 category = "chassis"
 scale = "1/7"
 material = "aluminium"
+numbers = ["C32943GREY"]
+gtin = "917890453512"
+applies_to = "Arrma 1/7 Limitless All-Road ARA320521"
+fits = [
+  { kit = "kit/arrma/felony", type = "replaces", replaces = "part/arrma/ARA320521", source = "doc/integy/store" },
+  { kit = "kit/arrma/infraction", type = "replaces", replaces = "part/arrma/ARA320521", source = "doc/integy/store" },
+  { kit = "kit/arrma/limitless", type = "replaces", replaces = "part/arrma/ARA320521", source = "doc/integy/store" },
+]

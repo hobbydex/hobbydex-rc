@@ -4,7 +4,7 @@ number = "INTC33253GREY"
 name = "Billet Machined Center Tower 1-Top Brace for ARRMA 1/5 Kraton 8S w/ARA320481"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-machined-center-tower-1-top-brace-for-arrma-1-5-kraton-8s-w-ara320481/INTC33253GREY.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-5-kraton-8s-blx-c33253grey" },
 ]
 category = "chassis"
 scale = "1/5"
@@ -12,4 +12,8 @@ material = "aluminium"
 color = "gray"
 fits = [
   { kit = "kit/arrma/kraton-8s", type = "replaces", source = "doc/integy/horizon-pages", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/arrma/kraton-8s", releases = ["release/arrma/ara110002t1", "release/arrma/ara110002t2"], type = "replaces", replaces = "part/arrma/ARA320481", source = "doc/integy/store" },
 ]
+numbers = ["C33253GREY"]
+gtin = "917890459903"
+applies_to = "Arrma 1/5 Kraton 8S w/ ARA320481"
