@@ -16,8 +16,7 @@ wheel_size = "1.0\""
 beadlock = true
 universal = true
 universal_basis = "size"
-[unchecked]
-offset = "https://www.batrazzi.com/products/batrazzi-1.0-rogue-beadlock-wheels-black-2pcs-"
-
-[unstated]
-hex = "https://www.batrazzi.com/products/batrazzi-1.0-rogue-beadlock-wheels-black-2pcs-"
+offset_mm = -0.5
+equivalent_to = [
+  { spec = "spec/wheel-hex/7mm", match = "exact", notes = "Hex size from the product page" },
+]
