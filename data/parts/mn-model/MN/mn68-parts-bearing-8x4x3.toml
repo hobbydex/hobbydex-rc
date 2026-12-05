@@ -7,5 +7,6 @@ links = [
   { site = "MN Model", url = "https://www.mnmodelrc.com/home/104-mn-model-mn68-parts-bearing-8x4x3.html", kind = "maker" },
 ]
 
-[unstated]
-size = "https://www.mnmodelrc.com/home/104-mn-model-mn68-parts-bearing-8x4x3.html"
+equivalent_to = [
+  { spec = "spec/bearing/4x8x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

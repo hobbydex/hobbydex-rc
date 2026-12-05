@@ -1,11 +1,19 @@
 id = "part/rcprinter/mr105-bearings-5x10x4mm-2rs"
 brand = "brand/rcprinter"
 name = "MR105 bearings 5x10x4mm 2RS"
+seen_by = "2024-01-11"
+seen_by_source = "https://web.archive.org/web/20240111223628/https://rcprinter.com/products/mr105-bearings-5x10x4mm-2rs"
 name_source = "manufacturer"
 category = "bearing"
 links = [
   { site = "RC Printer", url = "https://rcprinter.com/products/mr105-bearings-5x10x4mm-2rs" },
 ]
 
-[unstated]
-size = "https://rcprinter.com/products/mr105-bearings-5x10x4mm-2rs"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"
+material = "steel"
+
+[sources]
+material = "https://rcprinter.com/products/mr105-bearings-5x10x4mm-2rs"

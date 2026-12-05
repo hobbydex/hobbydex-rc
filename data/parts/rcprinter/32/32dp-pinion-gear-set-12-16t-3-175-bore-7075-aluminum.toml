@@ -1,8 +1,21 @@
 id = "part/rcprinter/32dp-pinion-gear-set-12-16t-3-175-bore-7075-aluminum"
 brand = "brand/rcprinter"
 name = "32DP Pinion Gear Set - 12-16T - 3.175 bore 7075 Aluminum"
+seen_by = "2022-05-29"
+seen_by_source = "https://web.archive.org/web/20220529011907/https://rcprinter.com/products/32dp-pinion-gear-set-12-16t-3-175-bore-7075-aluminum"
 name_source = "manufacturer"
 category = "pinion"
 links = [
   { site = "RC Printer", url = "https://rcprinter.com/products/32dp-pinion-gear-set-12-16t-3-175-bore-7075-aluminum" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+material = "aluminium"
+material_grade = "7075"
+includes = [
+  { spec = "spec/pinion/32dp-12t", qty = 1, notes = "Pitch and teeth parsed from the manufacturer's description" },
+  { spec = "spec/pinion/32dp-13t", qty = 1, notes = "Pitch and teeth parsed from the manufacturer's description" },
+  { spec = "spec/pinion/32dp-14t", qty = 1, notes = "Pitch and teeth parsed from the manufacturer's description" },
+  { spec = "spec/pinion/32dp-15t", qty = 1, notes = "Pitch and teeth parsed from the manufacturer's description" },
+  { spec = "spec/pinion/32dp-16t", qty = 1, notes = "Pitch and teeth parsed from the manufacturer's description" },
 ]

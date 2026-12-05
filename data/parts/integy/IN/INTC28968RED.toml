@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC28968RED"
 numbers = ["C28968RED"]
 name = "Machined 8mm Bore 1.5 MOD 15T Pinion Gear for Losi 1/5 Desert Buggy XL-E & 2.0, Red"
+seen_by = "2021-11-22"
+seen_by_source = "https://web.archive.org/web/20211122131541/https://www.integy.com/product-images/C28968RED_80w.jpg"
 gtin = "917890361688"
 applies_to = "Losi 1/5 Desert Buggy XL-E & 2.0"
 fits = [
@@ -17,5 +19,7 @@ teeth = 15
 module = 1.5
 range = "integy/intc28968-colours"
 
-[unchecked]
-bore = "https://integy.com/products/losi-1-5-desert-buggy-xl-e-c28968red"
+equivalent_to = [
+  { spec = "spec/pinion/mod1.5-15t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 8

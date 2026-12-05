@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC24283"
 numbers = ["C24283"]
 name = "Billet Machined Hard Anodized Aluminum 64 Pitch Pinion 38 Teeth for 0.125 Shaft"
+seen_by = "2021-11-29"
+seen_by_source = "https://web.archive.org/web/20211129032936/https://www.integy.com/product-images/C24283_80w.jpg"
 material = "aluminium"
 applies_to = "0.125 Shaft"
 links = [
@@ -12,5 +14,8 @@ category = "pinion"
 teeth = 38
 pitch_dp = 64
 
+equivalent_to = [
+  { spec = "spec/pinion/64dp-38t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
 [unchecked]
 bore = "https://integy.com/products/64-pitch-pinion-gears-for-rc-cars-trucks-c24283"
