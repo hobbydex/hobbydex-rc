@@ -1,0 +1,21 @@
+id = "part/integy/INTT5010SILVER"
+brand = "brand/integy"
+number = "INTT5010SILVER"
+numbers = ["T5010SILVER"]
+name = "Billet Machined Alloy 12mm Hex Wheel Hub (4) for HPI Savage XS Flux, Silver"
+gtin = "917890107705"
+material = "aluminium"
+applies_to = "HPI Savage XS Flux"
+fits = [
+  { kit = "kit/hpi/savage-xs", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the HPI Savage XS Flux (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/hpi-savage-xs-flux-t5010silver" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "drivetrain"
+color = "silver"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]

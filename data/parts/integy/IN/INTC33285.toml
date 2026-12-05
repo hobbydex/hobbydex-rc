@@ -4,7 +4,7 @@ number = "INTC33285"
 name = "Billet Machined 57T Spur Gear for ARRMA 1/10 Vorteks 4X4 3S BLX"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-machined-57t-spur-gear-for-arrma-1-10-vorteks-4x4-3s-blx/INTC33285.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-10-vorteks-4x4-3s-blx-c33285" },
 ]
 gtin = "917890461210"
 category = "spur-gear"
@@ -12,5 +12,12 @@ scale = "1/10"
 material = "aluminium"
 fits = [
   { kit = "kit/arrma/vorteks", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the ARRMA 1/10 Vorteks 4X4 3S BLX (link_car_kits.py)" },
+  { kit = "kit/arrma/big-rock", releases = ["release/arrma/ara102711", "release/arrma/ara102723", "release/arrma/ara4312v3"], type = "replaces", replaces = "part/arrma/ARA310947", source = "doc/integy/store" },
+  { kit = "kit/arrma/granite", releases = ["release/arrma/ara102666", "release/arrma/ara102720t1", "release/arrma/ara102720t2", "release/arrma/ara4302v3t1", "release/arrma/ara4302v3t2"], type = "replaces", replaces = "part/arrma/ARA310947", source = "doc/integy/store" },
+  { kit = "kit/arrma/senton", releases = ["release/arrma/ara102668", "release/arrma/ara102721t1", "release/arrma/ara102721t2", "release/arrma/ara4303v3t1", "release/arrma/ara4303v3t2"], type = "replaces", replaces = "part/arrma/ARA310947", source = "doc/integy/store" },
+  { kit = "kit/arrma/vorteks", releases = ["release/arrma/ara4305v3t1", "release/arrma/ara4305v3t2", "release/arrma/ara4305v3t3"], type = "replaces", replaces = "part/arrma/ARA310947", source = "doc/integy/store" },
+  { kit = "kit/arrma/typhon-3s", cross_scale = true, releases = ["release/arrma/ara102696", "release/arrma/ara102722", "release/arrma/ara4306v3"], type = "replaces", replaces = "part/arrma/ARA310947", source = "doc/integy/store" },
 ]
 teeth = 57
+numbers = ["C33285"]
+applies_to = "Arrma 1/10 Vorteks 4X4 3S BLX ARA310947"

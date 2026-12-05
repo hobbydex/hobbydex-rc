@@ -1,0 +1,21 @@
+id = "part/integy/INTC33368"
+brand = "brand/integy"
+number = "INTC33368"
+numbers = ["C33368"]
+name = "Billet Machined Mod1 23T Pinion Gear, 5mm Bore/Shaft for Traxxas XRT 6481X"
+gtin = "917890466116"
+applies_to = "Traxxas XRT 6481X"
+fits = [
+  { kit = "kit/traxxas/maxx", releases = ["release/traxxas/89086-4"], type = "replaces", replaces = "part/traxxas/6481X", source = "doc/integy/store" },
+  { kit = "kit/traxxas/xrt", type = "replaces", replaces = "part/traxxas/6481X", source = "doc/integy/store" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/trx-xrt-c33368" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-23t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
+teeth = 23
+module = 1

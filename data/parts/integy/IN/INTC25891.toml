@@ -1,0 +1,20 @@
+id = "part/integy/INTC25891"
+brand = "brand/integy"
+number = "INTC25891"
+numbers = ["C25891"]
+name = "Billet Machined 2mm Bore 48P 17T Pinion Gear for Traxxas LaTrax Rally 1/18 Scale"
+gtin = "917890216308"
+applies_to = "Traxxas LaTrax Rally 1/18 Scale"
+fits = [
+  { kit = "kit/traxxas/latrax-rally", releases = ["release/traxxas/75054-1"], source = "doc/integy/store" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/trx-1-18-latrax-rally-c25891" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-17t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 2
+teeth = 17
+pitch_dp = 48

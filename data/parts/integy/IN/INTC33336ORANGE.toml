@@ -1,0 +1,23 @@
+id = "part/integy/INTC33336ORANGE"
+brand = "brand/integy"
+number = "INTC33336ORANGE"
+numbers = ["C33336ORANGE"]
+name = "3.17mm Bore 0.8 Steel 32 Pitch Pinion 13T for 1/10 Stampede 4X4, Slash 4X4, Orange"
+gtin = "917890464754"
+material = "steel"
+applies_to = "1/10 Stampede 4X4, Slash 4X4"
+fits = [
+  { kit = "kit/traxxas/stampede-4x4", releases = ["release/traxxas/67054", "release/traxxas/67054-1", "release/traxxas/67086", "release/traxxas/67086-1", "release/traxxas/67086-3", "release/traxxas/67086-4"], type = "replaces", replaces = "part/traxxas/3943", source = "doc/integy/store" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/trx-1-10-slash-4x4-2023-non-lcg-c33336orange" },
+]
+category = "pinion"
+color = "orange"
+equivalent_to = [
+  { spec = "spec/pinion/32dp-13t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 3.17
+teeth = 13
+pitch_dp = 32
+range = "integy/intc33336-colours"

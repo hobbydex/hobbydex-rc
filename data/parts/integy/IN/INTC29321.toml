@@ -4,8 +4,13 @@ number = "INTC29321"
 name = "87T Spur Gear: 1/10 Enduro Sendero"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-87t-spur-gear-1-10-enduro-sendero/INTC29321.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/enduro-sendero-trailwalker-c29321" },
 ]
 gtin = "917890369875"
 category = "spur-gear"
 teeth = 87
+numbers = ["C29321"]
+applies_to = "Element RC 1/10 Scale Enduro Sendero"
+fits = [
+  { kit = "kit/element-rc/enduro", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Element RC 1/10 Scale Enduro Sendero (link_car_kits.py)" },
+]

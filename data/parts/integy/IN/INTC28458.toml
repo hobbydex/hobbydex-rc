@@ -1,0 +1,19 @@
+id = "part/integy/INTC28458"
+brand = "brand/integy"
+number = "INTC28458"
+numbers = ["C28458"]
+name = "Machined 5mm Bore Mod1 10T Pinion Gear for Redcat TR-MT10E 1/10 Brushless Truck"
+applies_to = "Redcat TR-MT10E 1/10 Brushless Truck"
+fits = [
+  { kit = "kit/redcat/tr-mt10e", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Redcat TR-MT10E 1/10 Brushless Truck (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/redcat-tr-mt10e-c28458" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-10t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
+teeth = 10
+module = 1
