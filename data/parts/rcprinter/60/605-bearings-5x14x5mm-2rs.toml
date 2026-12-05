@@ -7,5 +7,13 @@ links = [
   { site = "RC Printer", url = "https://rcprinter.com/products/605-bearings-5x14x5mm-2rs" },
 ]
 
-[unstated]
-size = "https://rcprinter.com/products/605-bearings-5x14x5mm-2rs"
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/bearing/5x14x5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"
+material = "steel"
+
+[sources]
+material = "https://rcprinter.com/products/605-bearings-5x14x5mm-2rs"

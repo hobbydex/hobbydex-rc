@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC28809"
 name = "50T Spur Gear"
 status = "discontinued"
+seen_by = "2021-08-25"
+seen_by_source = "https://web.archive.org/web/20210825195221/https://www.integy.com/product-images/C28809_80w.jpg"
 links = [
   { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28809" },
 ]
@@ -20,3 +22,7 @@ fits = [
   { kit = "kit/arrma/fireteam", cross_scale = true, type = "replaces", replaces = "part/arrma/ARAC9310", source = "doc/integy/store" },
   { kit = "kit/arrma/mojave-6s", cross_scale = true, releases = ["release/arrma/ara106058t1", "release/arrma/ara106058t2", "release/arrma/ara7604v2t1", "release/arrma/ara7604v2t2"], type = "replaces", replaces = "part/arrma/ARAC9310", source = "doc/integy/store" },
 ]
+material = "steel"
+
+[sources]
+material = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28809"

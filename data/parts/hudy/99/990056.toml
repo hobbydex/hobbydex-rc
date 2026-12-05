@@ -6,3 +6,9 @@ pack_qty = 2
 pack_qty_basis = "manual"
 documents = ["doc/xray/x4-2027-part-list"]
 category = "ball-end"
+equivalent_to = [
+  { spec = "spec/ball-end/4.9mm-stud", match = "functional" },
+]
+material = "titanium"
+ball_mm = 4.9
+ball_type = "stud"

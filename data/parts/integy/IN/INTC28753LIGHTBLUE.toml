@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC28753LIGHTBLUE"
 numbers = ["C28753LIGHTBLUE"]
 name = "Machined 0.125 Bore 20T Pinion Gear for Tamiya 1/10 TA07 PRO & M-07 (0.6 MOD)"
+seen_by = "2020-09-08"
+seen_by_source = "https://web.archive.org/web/20200908002316/https://www.integy.com/product-images/C28753LIGHTBLUE_80w.jpg"
 applies_to = "Tamiya 1/10 TA07 PRO & M-07 (0.6 MOD)"
 fits = [
   { kit = "kit/tamiya/ta07", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Tamiya 1/10 TA07 PRO & M-07 (0.6 MOD) (link_car_kits.py)" },
@@ -14,5 +16,8 @@ category = "pinion"
 teeth = 20
 module = 0.6
 
+equivalent_to = [
+  { spec = "spec/pinion/mod0.6-20t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
 [unchecked]
 bore = "https://integy.com/products/tamiya-ta07-c28753lightblue"

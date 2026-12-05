@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC28969BLUE"
 numbers = ["C28969BLUE"]
 name = "Machined 8mm Bore 1.5 MOD 17T Pinion Gear for Losi 1/5 Desert Buggy XL-E & 2.0, Blue"
+seen_by = "2021-11-18"
+seen_by_source = "https://web.archive.org/web/20211118212608/https://www.integy.com/product-images/C28969BLUE_80w.jpg"
 gtin = "917890361718"
 applies_to = "Losi 1/5 Desert Buggy XL-E & 2.0"
 fits = [
@@ -17,5 +19,7 @@ teeth = 17
 module = 1.5
 range = "integy/intc28969-colours"
 
-[unchecked]
-bore = "https://integy.com/products/losi-1-5-desert-buggy-xl-e-c28969blue"
+equivalent_to = [
+  { spec = "spec/pinion/mod1.5-17t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 8
