@@ -1,0 +1,21 @@
+id = "part/integy/INTC28057GUN"
+brand = "brand/integy"
+number = "INTC28057GUN"
+numbers = ["C28057GUN"]
+name = "12mm Hex Wheel (4) Hub 7mm Thick for Axial 1/10 Wraith 2.2 & RR10 Bomber 4WD"
+applies_to = "Axial 1/10 Wraith 2.2 & RR10 Bomber 4WD"
+fits = [
+  { kit = "kit/axial/wraith", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial 1/10 Wraith 2.2 & RR10 Bomber 4WD (link_car_kits.py)" },
+  { kit = "kit/axial/bomber", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial 1/10 Wraith 2.2 & RR10 Bomber 4WD (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/axial-wraith-2-2-ridgecrest-c28057gun" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "wheel"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
+scale = "1/10"
+range = "integy/intc28057-colours"

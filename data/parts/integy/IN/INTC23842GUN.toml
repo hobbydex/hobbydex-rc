@@ -1,0 +1,26 @@
+id = "part/integy/INTC23842GUN"
+brand = "brand/integy"
+number = "INTC23842GUN"
+numbers = ["C23842GUN"]
+name = "Alloy 5 Spoke Beadlock Wheel(4) for Axial Wraith 2.2 w/ 12mm Hex AX8137 AX12015"
+gtin = "917890109310"
+material = "aluminium"
+applies_to = "Axial Wraith 2.2 w/ 12mm Hex AX8137 AX12015"
+fits = [
+  { kit = "kit/axial/wraith", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial Wraith 2.2 w/ 12mm Hex AX8137 AX12015 (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/axial-wraith-2-2-ridgecrest-c23842gun" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "wheel"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
+beadlock = true
+range = "integy/intc23842-colours"
+
+[unchecked]
+size = "https://integy.com/products/axial-wraith-2-2-ridgecrest-c23842gun"
+offset = "https://integy.com/products/axial-wraith-2-2-ridgecrest-c23842gun"
