@@ -18,8 +18,7 @@ beadlock = true
 universal = true
 universal_basis = "size"
 range = "batrazzi/btz1175-colours"
-[unchecked]
-offset = "https://www.batrazzi.com/products/batrazzi-aluminum-1.0-arachna-beadlock-wheels"
-
-[unstated]
-hex = "https://www.batrazzi.com/products/batrazzi-aluminum-1.0-arachna-beadlock-wheels"
+offset_mm = -0.5
+equivalent_to = [
+  { spec = "spec/wheel-hex/7mm", match = "exact", notes = "Hex size from the product page" },
+]

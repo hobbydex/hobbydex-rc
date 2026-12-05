@@ -17,3 +17,6 @@ fits = [
   { kit = "kit/ecx/circuit", type = "direct", source = "doc/ecx/horizon-part-pages" },
   { kit = "kit/ecx/torment-2wd", type = "direct", source = "doc/ecx/horizon-part-pages" },
 ]
+equivalent_to = [
+  { spec = "spec/pinion/48dp-19t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

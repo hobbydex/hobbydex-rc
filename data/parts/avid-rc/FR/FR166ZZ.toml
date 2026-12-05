@@ -9,5 +9,7 @@ links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/88/316-x-38-x-18-Flanged-Metal" },
 ]
 
-[unchecked]
-size = "https://www.avidrc.com/product/p/88/316-x-38-x-18-Flanged-Metal"
+equivalent_to = [
+  { spec = "spec/bearing/flanged-3-16x3-8x1-8-in", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"
