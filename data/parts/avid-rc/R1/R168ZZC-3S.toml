@@ -10,5 +10,8 @@ links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/1361/14-x-38-x-18-Ceramic-Metal-Aura" },
 ]
 
-[unchecked]
-size = "https://www.avidrc.com/product/p/1361/14-x-38-x-18-Ceramic-Metal-Aura"
+equivalent_to = [
+  { spec = "spec/bearing/1-4x3-8x1-8-in", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+material = "ceramic"
+seal = "metal"

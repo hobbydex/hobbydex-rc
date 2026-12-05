@@ -7,8 +7,9 @@ seen_by_source = "https://web.archive.org/web/20180304000542/https://store.rc4wd
 links = [
   { site = "RC4WD", url = "https://store.rc4wd.com/RC4WD-12mm-Hex-Wheel-Widener-Set-7mm_p_5770.html" },
 ]
+material = "aluminium"
 category = "wheel"
 equivalent_to = [
-  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name", source = "doc/rc4wd/store" },
 ]
 offset_mm = 7
