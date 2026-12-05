@@ -1,0 +1,25 @@
+id = "part/integy/INTC23102BLUE"
+brand = "brand/integy"
+number = "INTC23102BLUE"
+numbers = ["C23102BLUE"]
+name = "17mm Hex Wheel (4) Hub +12mm Offset for Traxxas 1/10 T-Maxx, Summit & Revo, Blue"
+gtin = "917890074519"
+applies_to = "Traxxas 1/10 T-Maxx, Summit & Revo"
+fits = [
+  { kit = "kit/traxxas/t-maxx", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas 1/10 T-Maxx (link_car_kits.py)" },
+  { kit = "kit/traxxas/summit", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Summit & Revo (link_car_kits.py)" },
+  { kit = "kit/traxxas/revo", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Summit & Revo (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/trx-t-maxx-3-3-4908-e-maxx-16-8-3905-c23102blue" },
+]
+category = "wheel"
+color = "blue"
+pack_qty = 4
+pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the name" },
+]
+scale = "1/10"
+offset_mm = 12
+range = "integy/intc23102-colours"
