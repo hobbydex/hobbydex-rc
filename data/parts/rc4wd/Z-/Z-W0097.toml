@@ -10,8 +10,10 @@ wheel_size = "1.9\""
 beadlock = true
 material = "aluminium"
 
+width_mm = 61
+offset_mm = -14.7
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", source = "doc/rc4wd/store", notes = "Hex size from the product page" },
+]
 universal = true
 universal_basis = "size"
-[unchecked]
-hex = "https://store.rc4wd.com/rc4wd-hazard-19-aluminum-beadlock-wheels.html"
-offset = "https://store.rc4wd.com/rc4wd-hazard-19-aluminum-beadlock-wheels.html"
