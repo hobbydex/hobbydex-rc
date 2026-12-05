@@ -2,9 +2,9 @@ id = "part/onisiki/ONI7342"
 brand = "brand/onisiki"
 number = "ONI7342"
 name = "NUE 4000mAh 2S 7.6V 130C HV 4mm LCG Shorty Lipo Battery"
+seen_by = "2026-12-01"
+seen_by_source = "https://www.onisiki.com/onisiki-nue-4000mah-2s-7-6v-130c-hv-4mm-lcg-shorty-lipo-battery-oni7342-00120336"
 category = "battery"
-capacity_mah = 4000
-c_rating = 130
 links = [
   { site = "Onisiki", url = "https://www.onisiki.com/onisiki-nue-4000mah-2s-7-6v-130c-hv-4mm-lcg-shorty-lipo-battery-oni7342-00120336" },
 ]
@@ -12,5 +12,14 @@ chemistry = "lipo"
 cells = 2
 voltage = 7.6
 
+equivalent_to = [
+  { spec = "spec/battery/lihv-2s-4000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 4000
+c_rating = 130
+case = "shorty"
+weight_g = 10
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unstated]
 connector = "https://www.onisiki.com/onisiki-nue-4000mah-2s-7-6v-130c-hv-4mm-lcg-shorty-lipo-battery-oni7342-00120336"
