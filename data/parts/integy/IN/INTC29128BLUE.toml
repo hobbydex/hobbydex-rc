@@ -4,9 +4,14 @@ number = "INTC29128BLUE"
 name = "Front Bumper Mount, Blue: 1/10 Enduro Sendero, Trailwalker"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-front-bumper-mount-blue-1-10-enduro-sendero-trailwalker/INTC29128BLUE.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/enduro-sendero-trailwalker-c29128blue" },
 ]
 gtin = "917890366287"
 category = "chassis"
 color = "blue"
 range = "integy/intc29128-colours"
+numbers = ["C29128BLUE"]
+applies_to = "Element RC 1/10 Scale Enduro Sendero"
+fits = [
+  { kit = "kit/element-rc/enduro", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Element RC 1/10 Scale Enduro Sendero (link_car_kits.py)" },
+]

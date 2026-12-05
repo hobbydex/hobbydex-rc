@@ -4,7 +4,15 @@ number = "INTC28812SILVER"
 name = "Front Chassis Brace: Kraton, Notorious, Outcast, Talion 6S BLX"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-front-chassis-brace-kraton-notorious-outcast-talion-6s-blx/INTC28812SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28812silver" },
 ]
 gtin = "917890355052"
 category = "chassis"
+numbers = ["C28812SILVER"]
+applies_to = "Arrma 1/8 Kraton 6S BLX AR320446"
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/typhon", releases = ["release/arrma/ara106046"], source = "doc/integy/store" },
+]

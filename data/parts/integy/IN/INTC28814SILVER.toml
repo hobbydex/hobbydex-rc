@@ -4,11 +4,13 @@ number = "INTC28814SILVER"
 name = "Front Bumper"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-front-bumper-arrma-kraton-6s-blx/INTC28814SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28814silver" },
 ]
 applies_to = "ARRMA Kraton 6S BLX"
 fits = [
   { kit = "kit/arrma/kraton", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the ARRMA Kraton 6S BLX (link_car_kits.py)" },
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
 ]
 gtin = "917890355175"
 category = "bumper-guard"
+numbers = ["C28814SILVER"]

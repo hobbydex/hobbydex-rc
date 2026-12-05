@@ -4,8 +4,19 @@ number = "INTC28820SILVER"
 name = "Adjust Battery Mounting Plate with Straps"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-adjust-battery-mounting-plate-with-straps-arrma-6s-blx-trucks-tlr-typhon/INTC28820SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28820silver" },
 ]
 applies_to = "ARRMA 6S BLX Trucks, TLR Typhon"
 gtin = "917890355571"
 category = "chassis"
+numbers = ["C28820SILVER"]
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/talion-6s-1-8", releases = ["release/arrma/ara106048"], source = "doc/integy/store" },
+  { kit = "kit/arrma/typhon", releases = ["release/arrma/ara106046"], source = "doc/integy/store" },
+  { kit = "kit/arrma/big-rock-6s", cross_scale = true, source = "doc/integy/store" },
+  { kit = "kit/arrma/mojave-6s", cross_scale = true, releases = ["release/arrma/ara106058t1", "release/arrma/ara106058t2", "release/arrma/ara7204", "release/arrma/ara7604v2t1", "release/arrma/ara7604v2t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/fireteam", cross_scale = true, source = "doc/integy/store" },
+]
