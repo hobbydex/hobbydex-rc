@@ -12,7 +12,12 @@ chemistry = "lipo"
 cells = 4
 voltage = 14.8
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-4s-4600mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 4600
+c_rating = 55
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-capacity = "https://60years.associatedelectrics.com/reedy-lipo-4600mah-14-8v-55c/"
-c-rating = "https://60years.associatedelectrics.com/reedy-lipo-4600mah-14-8v-55c/"
 connector = "https://60years.associatedelectrics.com/reedy-lipo-4600mah-14-8v-55c/"
