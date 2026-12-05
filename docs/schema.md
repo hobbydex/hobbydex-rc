@@ -1860,7 +1860,7 @@ the same file.
 
 ## sources
 
-`sources` (optional, on a kit, release or part): an inline table of the page each fact came from, when that page is not the record's main source: a fan site such as TamiyaBase, or a download page whose title gives a name. Keys are the record's own field names (`name`, `category`, `kind`, `kit`, `scale`, `drive` ...), each present on the record; values are https URLs. Dates are not keys: `released`, `announced`, `year`, `model_year`, `seen_by` and the brand's dates keep their own `*_source` fields. Set a key only for a value the page gave; the notes say where the rest came from.
+`sources` (optional, on a kit, release or part): an inline table of the page each fact came from, when that page is not the record's main source: a fan site such as TamiyaBase, or a download page whose title gives a name. Keys are the record's own field names (`name`, `category`, `kind`, `kit`, `scale`, `drive` ...), each present on the record; values are https URLs. Dates are not keys: `released`, `announced`, `year`, `model_year`, `seen_by` and the brand's dates keep their own `*_source` fields. Set a key only for a value the page gave; the notes say where the rest came from. `material` is set with a material only the maker's page states (its name does not), also when that page is the record's own link, so a stated material is told from a default (invariant bearing-default-material); the site prints no source that is the part's own page.
 
 ```toml
 sources = { name = "https://www.tamiyabase.com/downloads/download-categories/download/32-46xxx-quick-drive-qd-series-pdf/88122-manual-46015", kind = "https://www.tamiyabase.com/tamiya-models/46015" }

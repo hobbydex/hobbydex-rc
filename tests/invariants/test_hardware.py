@@ -134,18 +134,20 @@ def test_battery_accessory_name(ratchet, db):
 
 def test_bearing_default_material(ratchet, db):
     """A brand's bearings carry a material only where a source states it: when most of a brand's bearings (10 or
-    more) carry one material that at most 5% of their names say, it is a default, not a source."""
+    more) carry one material that at most 5% of them state (in the name, or by the page in sources.material), it is a
+    default, not a source."""
     per = collections.defaultdict(list)
-    for brand, name, material in db.execute("""SELECT json_extract(data, '$.brand'), json_extract(data, '$.name'),
-            json_extract(data, '$.material') FROM records WHERE kind = 'part' AND json_extract(data, '$.category') = 'bearing'"""):
-        per[brand].append((name if isinstance(name, str) else "", material))
+    for brand, name, material, cited in db.execute("""SELECT json_extract(data, '$.brand'), json_extract(data, '$.name'),
+            json_extract(data, '$.material'), json_extract(data, '$.sources.material') IS NOT NULL
+            FROM records WHERE kind = 'part' AND json_extract(data, '$.category') = 'bearing'"""):
+        per[brand].append((name if isinstance(name, str) else "", material, bool(cited)))
     brands = {i for (i,) in db.execute("SELECT id FROM records WHERE kind = 'brand'")}
     rows = []
     for b, ps in per.items():
         for m, word in MAT_WORDS.items():
-            with_m = [n for n, mat in ps if mat == m]
+            with_m = [(n, cited) for n, mat, cited in ps if mat == m]
             if len(with_m) >= 10 and 2 * len(with_m) >= len(ps) and b in brands \
-                    and 20 * sum(1 for n in with_m if re.search(word, n, re.I)) <= len(with_m):
+                    and 20 * sum(1 for n, cited in with_m if cited or re.search(word, n, re.I)) <= len(with_m):
                 rows.append((b, f"{len(with_m)} of {len(ps)} bearings {m}, no name says so"))
                 break
     ratchet("bearing-default-material", rows)
