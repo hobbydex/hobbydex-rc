@@ -1025,7 +1025,7 @@ def brand_research_wording(notes):
 
 
 # record-notes-research-wording: how a fact was found, in the notes the site prints on the pages of parts, kits,
-# standards and makes (owner, 2026-12-03). It goes in the record's `provenance`, which no page shows; the writer of
+# releases, standards and makes (owner, 2026-12-03). It goes in the record's `provenance`, which no page shows; the writer of
 # hobbydex-tools moves it there (tools/provenance.py). A plain source ("Name from the maker's manual") and a warning
 # ("verify before relying on exact wording") stay in the notes.
 PROCESS = r"""
@@ -1037,13 +1037,16 @@ RECORD_RESEARCH = re.compile(r"(?ix)" + PROCESS + r"""
   | \b(?:read|checked|archived)\b[^.;]{0,30}\b20\d\d-\d\d | \barchived[ ]shop[ ]page[ ]of\b
   | \b(?:colour|piece[ ]count)[ ](?:read[ ]from|as[ ]shown[ ]on)[^.;]{0,30}[ ]product[ ]photo\b | \bcontents[ ]not[ ]recorded\b
   | \bocr[ ]engines?\b | \bengines[ ](?:dis)?agree | \btext[ ]layer\b | \bvector[ ]pdf\b
+  | \bwhen[ ]read\b | \bread[ ]20\d\d | \bas[ ]archived[ ]on\b | \bcaptur(?:e|ed)\b | \bstore[ ](?:title|skus?): | \brc[ ]?scrapyard\b
+  | \bproducts\.json\b | \bstd\.csv\b | \bpublished_at\b | \bper[ ]brand[ ]record\b | \bnot[ ]re-checked\b | \b(?:page|pages)[ ]we[ ]hold\b
+  | \bowner's[ ]list\b | \bas[ ]the[ ]owner[ ]gave\b
   | \btools/data\b | [a-z_]+\.py\b | \b(?:owner|coordinator)(?:'s)?[ ](?:decision|fact|correction|report)\b | \b(?:confirmed|given)[ ]by[ ]the[ ](?:user|owner)\b
   | (?-i:\b(?:brand|company|doc|kit|part|release|spec|standard)/[a-z0-9][\w-]*/?)""")
 KNOWN_FROM_PARTS = re.compile(r"Known from spare parts only.*", re.S)   # the platform page shows a label instead
 
 
 def record_research_wording(notes):
-    """The research wording in a part's, kit's, standard's or make's notes, in the order it is said."""
+    """The research wording in a part's, kit's, release's, standard's or make's notes, in the order it is said."""
     return [m.group(0) for m in RECORD_RESEARCH.finditer(KNOWN_FROM_PARTS.sub("", notes or ""))]
 
 
