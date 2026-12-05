@@ -5,8 +5,15 @@ numbers = ["T5028RED"]
 name = "Red Billet Machined Shock Upgrade Set for HPI Savage XS Flux 1/12 Scale"
 gtin = "917890192404"
 applies_to = "HPI Savage XS Flux 1/12 Scale"
+fits = [
+  { kit = "kit/hpi/savage-xs", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the HPI Savage XS Flux 1/12 Scale (link_car_kits.py)" },
+]
 links = [
   { site = "Integy", url = "https://integy.com/products/hpi-savage-xs-flux-t5028red" },
 ]
 category = "shock"
 color = "red"
+shock_part = "complete"
+
+[unchecked]
+length = "https://integy.com/products/hpi-savage-xs-flux-t5028red"

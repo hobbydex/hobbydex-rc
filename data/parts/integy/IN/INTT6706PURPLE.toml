@@ -4,9 +4,15 @@ number = "INTT6706PURPLE"
 numbers = ["T6706PURPLE"]
 name = "Front Sled Ski Attachment Set for HPI Savage Flux, Savage-X & Savage XL(for RWD), Purple"
 applies_to = "HPI Savage Flux, Savage-X & Savage XL(for RWD)"
+fits = [
+  { kit = "kit/hpi/savage-flux", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the HPI Savage Flux (link_car_kits.py)" },
+  { kit = "kit/hpi/savage-x", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Savage-X & Savage XL(for RWD) (link_car_kits.py)" },
+  { kit = "kit/hpi/savage-xl", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Savage-X & Savage XL(for RWD) (link_car_kits.py)" },
+]
 links = [
   { site = "Integy", url = "https://integy.com/products/hpi-savage-x-25-21-ss-4-6-t6706purple" },
 ]
 category = "misc"
 category_source = "curated"
 color = "purple"
+range = "integy/intt6706-colours"

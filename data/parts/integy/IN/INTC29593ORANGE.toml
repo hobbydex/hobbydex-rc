@@ -6,9 +6,13 @@ name = "Alloy Metal Exo-Skeleton Body Roll Cage Kit for Traxxas 1/10 Rustler 4X4
 gtin = "917890375272"
 material = "aluminium"
 applies_to = "Traxxas 1/10 Rustler 4X4 6718"
+fits = [
+  { kit = "kit/traxxas/rustler-4x4", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas 1/10 Rustler 4X4 6718 (link_car_kits.py)" },
+]
 links = [
   { site = "Integy", url = "https://integy.com/products/trx-1-10-rustler-4x4-2023-c29593orange" },
 ]
 category = "bumper-guard"
 category_source = "curated"
 color = "orange"
+range = "integy/intc29593-colours"
