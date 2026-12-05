@@ -9,5 +9,7 @@ links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/759/516-x-12-x-532-Metal" },
 ]
 
-[unchecked]
-size = "https://www.avidrc.com/product/p/759/516-x-12-x-532-Metal"
+equivalent_to = [
+  { spec = "spec/bearing/5-16x1-2x5-32-in", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"
