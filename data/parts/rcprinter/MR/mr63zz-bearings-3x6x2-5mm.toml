@@ -1,11 +1,18 @@
 id = "part/rcprinter/mr63zz-bearings-3x6x2-5mm"
 brand = "brand/rcprinter"
 name = "MR63ZZ bearings 3x6x2.5mm"
+seen_by = "2025-04-23"
+seen_by_source = "https://web.archive.org/web/20250423134156/https://rcprinter.com/products/mr63zz-bearings-3x6x2-5mm"
 name_source = "manufacturer"
 category = "bearing"
 links = [
   { site = "RC Printer", url = "https://rcprinter.com/products/mr63zz-bearings-3x6x2-5mm" },
 ]
 
-[unstated]
-size = "https://rcprinter.com/products/mr63zz-bearings-3x6x2-5mm"
+equivalent_to = [
+  { spec = "spec/bearing/3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+material = "stainless"
+
+[sources]
+material = "https://rcprinter.com/products/mr63zz-bearings-3x6x2-5mm"

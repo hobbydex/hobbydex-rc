@@ -1,13 +1,19 @@
 id = "part/rcprinter/48dp-pinion-gear-27t-3-175-bore-aluminum"
 brand = "brand/rcprinter"
 name = "48DP Pinion Gear - 27T - 3.175 bore - Aluminum"
+seen_by = "2023-06-01"
+seen_by_source = "https://web.archive.org/web/20230601022834/https://rcprinter.com/products/48dp-pinion-gear-27t-3-175-bore-aluminum"
 name_source = "manufacturer"
 category = "pinion"
 links = [
   { site = "RC Printer", url = "https://rcprinter.com/products/48dp-pinion-gear-27t-3-175-bore-aluminum" },
 ]
 
+teeth = 27
+pitch_dp = 48
+material = "aluminium"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-27t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
 [unstated]
-teeth = "https://rcprinter.com/products/48dp-pinion-gear-27t-3-175-bore-aluminum"
-pitch = "https://rcprinter.com/products/48dp-pinion-gear-27t-3-175-bore-aluminum"
 bore = "https://rcprinter.com/products/48dp-pinion-gear-27t-3-175-bore-aluminum"

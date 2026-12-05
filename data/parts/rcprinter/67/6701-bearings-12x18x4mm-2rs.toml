@@ -1,11 +1,21 @@
 id = "part/rcprinter/6701-bearings-12x18x4mm-2rs"
 brand = "brand/rcprinter"
 name = "6701 bearings 12x18x4mm 2RS"
+seen_by = "2024-01-11"
+seen_by_source = "https://web.archive.org/web/20240111223656/https://rcprinter.com/products/6701-bearings-12x18x4mm-2rs"
 name_source = "manufacturer"
 category = "bearing"
 links = [
   { site = "RC Printer", url = "https://rcprinter.com/products/6701-bearings-12x18x4mm-2rs" },
 ]
 
-[unstated]
-size = "https://rcprinter.com/products/6701-bearings-12x18x4mm-2rs"
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/bearing/12x18x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"
+material = "steel"
+
+[sources]
+material = "https://rcprinter.com/products/6701-bearings-12x18x4mm-2rs"

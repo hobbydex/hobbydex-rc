@@ -1,11 +1,19 @@
 id = "part/rcprinter/608-bearings-8x22x7mm-2rs"
 brand = "brand/rcprinter"
 name = "608 bearings 8x22x7mm 2RS"
+seen_by = "2024-01-11"
+seen_by_source = "https://web.archive.org/web/20240111223702/https://rcprinter.com/products/608-bearings-8x22x7mm-2rs"
 name_source = "manufacturer"
 category = "bearing"
 links = [
   { site = "RC Printer", url = "https://rcprinter.com/products/608-bearings-8x22x7mm-2rs" },
 ]
 
-[unstated]
-size = "https://rcprinter.com/products/608-bearings-8x22x7mm-2rs"
+equivalent_to = [
+  { spec = "spec/bearing/8x22x7", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"
+material = "steel"
+
+[sources]
+material = "https://rcprinter.com/products/608-bearings-8x22x7mm-2rs"
