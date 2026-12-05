@@ -8,9 +8,16 @@ links = [
   { site = "LRP", url = "https://www.lrp.cc/en/product/79835/" },
   { site = "LRP", url = "https://www.lrp.cc/de/produkt/79835/" },
 ]
-notes = "Chemistry or capacity not stated; Discontinued: in LRP's archive ('Auslaufartikel')"
+notes = "Discontinued: in LRP's archive ('Auslaufartikel')"
 chemistry = "lipo"
 cells = 2
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5400mah", match = "functional", notes = "Chemistry, cells and capacity from LRP's name and specifications; check size and plug" },
+]
+capacity_mah = 5400
+c_rating = 30
+case = "hard"
+dimensions_mm = [139, 47, 25.1]
 documents = ["doc/lrp/79835-de-manual"]
 status = "discontinued"
 seen_by = "2011"
