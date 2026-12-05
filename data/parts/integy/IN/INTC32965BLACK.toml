@@ -3,8 +3,10 @@ brand = "brand/integy"
 number = "INTC32965BLACK"
 name = "Billet Machined Shock Cap Protectors for ARRMA 1/8 Kraton 6S BLX"
 status = "discontinued"
+seen_by = "2026-10-12"
+seen_by_source = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c32965black"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-machined-shock-cap-protectors-for-arrma-1-8-kraton-6s-blx/INTC32965BLACK.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c32965black" },
 ]
 gtin = "917890454984"
 category = "shock"
@@ -12,5 +14,18 @@ scale = "1/8"
 material = "aluminium"
 fits = [
   { kit = "kit/arrma/kraton", type = "direct", source = "doc/integy/horizon-pages", notes = "Listed for the ARRMA 1/8 Kraton 6S BLX (link_car_kits.py)" },
+  { kit = "kit/arrma/felony", cross_scale = true, type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/infraction", cross_scale = true, type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/limitless", cross_scale = true, type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/mojave-6s", cross_scale = true, releases = ["release/arrma/ara106058t1", "release/arrma/ara106058t2", "release/arrma/ara7204", "release/arrma/ara7604v2t1", "release/arrma/ara7604v2t2"], type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2", "release/arrma/ara106053", "release/arrma/ara8608v5t1", "release/arrma/ara8608v5t2"], type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2", "release/arrma/ara8611v5t1", "release/arrma/ara8611v5t2"], type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/talion-6s-1-8", type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/typhon", type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/big-rock-6s", cross_scale = true, type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
+  { kit = "kit/arrma/fireteam", cross_scale = true, type = "replaces", replaces = "part/arrma/ARAC8965", source = "doc/integy/store" },
 ]
 shock_part = "cap"
+numbers = ["C32965BLACK"]
+applies_to = "Arrma 1/8 Kraton 6S AR330492"

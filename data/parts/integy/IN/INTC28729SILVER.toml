@@ -4,8 +4,15 @@ number = "INTC28729SILVER"
 name = "Alloy Suspension Kit: Kraton, Talion, Outcast, Notorious 6S BLX"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-alloy-suspension-kit-kraton-talion-outcast-notorious-6s-blx/INTC28729SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28729silver" },
 ]
 gtin = "917890351894"
 category = "suspension"
 material = "aluminium"
+numbers = ["C28729SILVER"]
+applies_to = "Arrma 1/8 Kraton 6S BLX"
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2"], source = "doc/integy/store" },
+]

@@ -4,13 +4,18 @@ number = "INTC32444BLACK"
 name = "Billet Mach R U Suspension Linkages"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-mach-r-u-suspension-linkages-arrma-kraton-6s-blx-v5/INTC32444BLACK.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c32444black" },
 ]
 applies_to = "ARRMA Kraton 6S BLX V5"
 fits = [
   { kit = "kit/arrma/kraton", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the ARRMA Kraton 6S BLX V5 (link_car_kits.py)" },
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2", "release/arrma/ara8608v5t1", "release/arrma/ara8608v5t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2", "release/arrma/ara8611v5t1", "release/arrma/ara8611v5t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2", "release/arrma/ara106060"], source = "doc/integy/store" },
+  { kit = "kit/arrma/talion-6s-1-8", releases = ["release/arrma/ara106048"], source = "doc/integy/store" },
 ]
 gtin = "917890441854"
 category = "suspension"
 scale = "1/8"
 material = "aluminium"
+numbers = ["C32444BLACK"]
