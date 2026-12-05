@@ -154,12 +154,13 @@ def test_brand_notes_research_wording(ratchet, db):
 
 
 def test_record_notes_research_wording(ratchet, db):
-    """The notes of a part, kit, standard or make, and of a fits or includes row, are printed on the site: they never say
-    how we found a fact (a sitemap, the crawl queue, the cache, a record id, an owner decision). That goes in the
-    record's `provenance` (docs/schema.md "Conventions")."""
+    """The notes of a part, kit, release, standard or make, and of a fits or includes row, are printed on the site: they
+    never say how, where or when we found a fact (a sitemap, the crawl queue, the cache, an archive capture, a store's
+    listing title, the day a page was read, a record id, an owner decision). That goes in the record's `provenance`
+    (docs/schema.md "Conventions")."""
     rows = []
     for rid, notes in db.execute("""SELECT id, json_extract(data, '$.notes') FROM records
-            WHERE kind IN ('part', 'kit', 'standard', 'make') AND json_extract(data, '$.notes') IS NOT NULL"""):
+            WHERE kind IN ('part', 'kit', 'release', 'standard', 'make') AND json_extract(data, '$.notes') IS NOT NULL"""):
         found = record_research_wording(notes)
         if found:
             rows.append((rid, "research wording in notes: " + ", ".join(repr(f) for f in found[:3])))
