@@ -1,0 +1,20 @@
+id = "part/integy/INTC32950BLUE"
+brand = "brand/integy"
+number = "INTC32950BLUE"
+numbers = ["C32950BLUE"]
+name = "Billet Machined 17mm Hex Wheel Adapters for Traxxas 1/8 Scale Sledge 4WD 8654, Blue"
+gtin = "917890453987"
+applies_to = "Traxxas 1/8 Scale Sledge 4WD 8654"
+fits = [
+  { kit = "kit/traxxas/sledge", releases = ["release/traxxas/95076-4"], type = "replaces", source = "doc/integy/store" },
+  { kit = "kit/traxxas/e-revo", cross_scale = true, releases = ["release/traxxas/86086-4"], type = "replaces", source = "doc/integy/store" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/trx-1-8-sledge-c32950blue" },
+]
+category = "drivetrain"
+color = "blue"
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the name" },
+]
+range = "integy/intc32950-colours"

@@ -4,16 +4,18 @@ number = "INTT8573"
 name = "Steel 0.8 Spur Gear 50T"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-steel-0.8-spur-gear-50t-traxxas-stampede-slash-rustler-4x4/INTT8573.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/trx-1-10-slash-4x4-2023-non-lcg-t8573" },
 ]
 applies_to = "Traxxas Stampede, Slash, Rustler 4X4"
 fits = [
   { kit = "kit/traxxas/stampede-2wd", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas Stampede (link_car_kits.py)" },
   { kit = "kit/traxxas/slash-2wd", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Slash (link_car_kits.py)" },
   { kit = "kit/traxxas/rustler-4x4", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Rustler 4X4 (link_car_kits.py)" },
+  { kit = "kit/traxxas/stampede-4x4", releases = ["release/traxxas/67054", "release/traxxas/67054-1", "release/traxxas/67086", "release/traxxas/67086-1", "release/traxxas/67086-3", "release/traxxas/67086-4"], type = "replaces", replaces = "part/traxxas/6842", source = "doc/integy/store" },
 ]
 gtin = "917890142010"
 category = "spur-gear"
 material = "steel"
 teeth = 50
 module = 0.8
+numbers = ["T8573"]

@@ -4,12 +4,14 @@ number = "INTC25900"
 name = "Spur Gear 50T"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-spur-gear-50t-traxxas-latrax-rally/INTC25900.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/trx-1-18-latrax-rally-c25900" },
 ]
 applies_to = "Traxxas LaTrax Rally"
 fits = [
   { kit = "kit/traxxas/latrax-rally", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas LaTrax Rally (link_car_kits.py)" },
+  { kit = "kit/traxxas/latrax-rally", releases = ["release/traxxas/75054-1"], source = "doc/integy/store" },
 ]
 gtin = "917890215547"
 category = "spur-gear"
 teeth = 50
+numbers = ["C25900"]

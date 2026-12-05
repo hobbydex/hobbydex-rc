@@ -1,0 +1,21 @@
+id = "part/integy/INTC29979"
+brand = "brand/integy"
+number = "INTC29979"
+numbers = ["C29979"]
+name = "Machined 0.125 Bore 48P 18T Pinion Gear for Element RC 1/10 Scale Enduro Sendero"
+applies_to = "Element RC 1/10 Scale Enduro Sendero"
+fits = [
+  { kit = "kit/element-rc/enduro", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Element RC 1/10 Scale Enduro Sendero (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/enduro-sendero-trailwalker-c29979" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-18t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+teeth = 18
+pitch_dp = 48
+
+[unchecked]
+bore = "https://integy.com/products/enduro-sendero-trailwalker-c29979"

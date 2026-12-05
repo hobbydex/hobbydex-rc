@@ -1,0 +1,19 @@
+id = "part/integy/INTC34350"
+brand = "brand/integy"
+number = "INTC34350"
+numbers = ["C34350"]
+name = "Steel 12mm Hex Hubs (4) 6.5mm for Tamiya TT-02"
+material = "steel"
+applies_to = "Tamiya TT-02"
+fits = [
+  { kit = "kit/tamiya/tt-02", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Tamiya TT-02 (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/tamiya-tt-02-c34350" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "drivetrain"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]

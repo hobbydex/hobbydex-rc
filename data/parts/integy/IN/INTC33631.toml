@@ -1,0 +1,19 @@
+id = "part/integy/INTC33631"
+brand = "brand/integy"
+number = "INTC33631"
+numbers = ["C33631"]
+name = "Billet Machined 5mm Bore Mod1 17T Pinion Gear for Losi 1/10 Lasernut U4 4WD RTR"
+applies_to = "Losi 1/10 Lasernut U4 4WD RTR"
+fits = [
+  { kit = "kit/losi/lasernut", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Losi 1/10 Lasernut U4 4WD RTR (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/losi-1-10-lasernut-u4-4wd-brushless-rtr-c33631" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-17t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
+teeth = 17
+module = 1

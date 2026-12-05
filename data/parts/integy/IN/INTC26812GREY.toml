@@ -1,0 +1,21 @@
+id = "part/integy/INTC26812GREY"
+brand = "brand/integy"
+number = "INTC26812GREY"
+numbers = ["C26812GREY"]
+name = "Billet Machined Alloy 17mm Hex Wheel Hub (4) for HPI Savage XS Flux, Grey"
+material = "aluminium"
+applies_to = "HPI Savage XS Flux"
+fits = [
+  { kit = "kit/hpi/savage-xs", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the HPI Savage XS Flux (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/hpi-savage-xs-flux-c26812grey" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "drivetrain"
+color = "gray"
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the name" },
+]
+range = "integy/intc26812-colours"

@@ -1,0 +1,21 @@
+id = "part/integy/INTC26830"
+brand = "brand/integy"
+number = "INTC26830"
+numbers = ["C26830"]
+name = "Billet Machined 0.125 Bore 48P 31T Pinion Gear for HPI 1/10 Jumpshot MT, SC & ST"
+applies_to = "HPI 1/10 Jumpshot MT, SC & ST"
+fits = [
+  { kit = "kit/hpi/jumpshot-mt", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the HPI 1/10 Jumpshot MT (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/hpi-jumpshot-mt-sc-st-v1-only-c26830" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-31t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+teeth = 31
+pitch_dp = 48
+
+[unchecked]
+bore = "https://integy.com/products/hpi-jumpshot-mt-sc-st-v1-only-c26830"
