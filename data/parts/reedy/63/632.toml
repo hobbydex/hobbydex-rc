@@ -12,7 +12,12 @@ chemistry = "lipo"
 cells = 3
 voltage = 11.1
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-3s-1350mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 1350
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-capacity = "https://60years.associatedelectrics.com/tx-lipo-battery-1350-mah-11-1v/"
 c-rating = "https://60years.associatedelectrics.com/tx-lipo-battery-1350-mah-11-1v/"
 connector = "https://60years.associatedelectrics.com/tx-lipo-battery-1350-mah-11-1v/"

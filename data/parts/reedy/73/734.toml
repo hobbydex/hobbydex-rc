@@ -10,8 +10,13 @@ links = [
 ]
 voltage = 7.4
 
-[unchecked]
-chemistry = "https://60years.associatedelectrics.com/wolfpack-lipo7-4v-6500mah-25c-with-t-plug/"
-cells = "https://60years.associatedelectrics.com/wolfpack-lipo7-4v-6500mah-25c-with-t-plug/"
-capacity = "https://60years.associatedelectrics.com/wolfpack-lipo7-4v-6500mah-25c-with-t-plug/"
-connector = "https://60years.associatedelectrics.com/wolfpack-lipo7-4v-6500mah-25c-with-t-plug/"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-6500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 6500
+c_rating = 25
+connector = "Deans"
+balance_connector = "JST-XH"
+balance_connector_basis = "maker"

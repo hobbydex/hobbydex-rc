@@ -12,7 +12,12 @@ chemistry = "life"
 cells = 2
 voltage = 6.6
 
+equivalent_to = [
+  { spec = "spec/battery/life-2s-1700mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 1700
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-capacity = "https://60years.associatedelectrics.com/reedy-1700mah-6-6v-life-receiver-battery/"
 c-rating = "https://60years.associatedelectrics.com/reedy-1700mah-6-6v-life-receiver-battery/"
 connector = "https://60years.associatedelectrics.com/reedy-1700mah-6-6v-life-receiver-battery/"

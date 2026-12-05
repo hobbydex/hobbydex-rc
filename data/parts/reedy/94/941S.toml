@@ -2,9 +2,14 @@ id = "part/reedy/941S"
 brand = "brand/reedy"
 number = "941S"
 name = "Sonic 540 Mach 2 17.5 Stator"
+seen_by = "2019-08-23"
+seen_by_source = "https://web.archive.org/web/20190823052548/https://www.associatedelectrics.com/teamassociated/parts/details/941S-ASC941S-sonic_540_mach_2_17_5_stator/"
 name_source = "manufacturer"
 gtin = "784695991231"
 category = "motor"
 links = [
   { site = "Reedy", url = "https://60years.associatedelectrics.com/sonic-540-mach-2-17-5-stator/" },
+]
+equivalent_to = [
+  { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
 ]

@@ -12,7 +12,12 @@ chemistry = "lipo"
 cells = 4
 voltage = 15.2
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-4s-6400mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 6400
+c_rating = 115
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-capacity = "https://60years.associatedelectrics.com/zappers-sg3-lipo-6400mah-115c-15-2v-stick/"
-c-rating = "https://60years.associatedelectrics.com/zappers-sg3-lipo-6400mah-115c-15-2v-stick/"
 connector = "https://60years.associatedelectrics.com/zappers-sg3-lipo-6400mah-115c-15-2v-stick/"

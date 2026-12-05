@@ -10,8 +10,14 @@ links = [
 ]
 voltage = 15.2
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-4s-6400mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 4
+capacity_mah = 6400
+c_rating = 70
+balance_connector = "JST-XH"
+balance_connector_basis = "maker"
 [unchecked]
-chemistry = "https://60years.associatedelectrics.com/reedy-zappers-6400mah-70c-15-2v-4s/"
-cells = "https://60years.associatedelectrics.com/reedy-zappers-6400mah-70c-15-2v-4s/"
-capacity = "https://60years.associatedelectrics.com/reedy-zappers-6400mah-70c-15-2v-4s/"
 connector = "https://60years.associatedelectrics.com/reedy-zappers-6400mah-70c-15-2v-4s/"

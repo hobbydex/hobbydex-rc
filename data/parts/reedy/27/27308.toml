@@ -2,6 +2,8 @@ id = "part/reedy/27308"
 brand = "brand/reedy"
 number = "27308"
 name = "Zappers LiPo 5400mAh 70C 7.4V Shorty"
+seen_by = "2019-08-20"
+seen_by_source = "https://web.archive.org/web/20190820050844/https://www.associatedelectrics.com/reedy/parts/details/795-ASC795-reedy_low_profile_caged_bullets_5x14_mm_qty_10/"
 name_source = "manufacturer"
 gtin = "784695273085"
 category = "battery"
@@ -12,7 +14,13 @@ chemistry = "lipo"
 cells = 2
 voltage = 7.4
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5400mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 5400
+c_rating = 70
+case = "shorty"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-capacity = "https://60years.associatedelectrics.com/reedy-zappers-lipo-5400mah-70c-7-4v-shorty/"
-c-rating = "https://60years.associatedelectrics.com/reedy-zappers-lipo-5400mah-70c-7-4v-shorty/"
 connector = "https://60years.associatedelectrics.com/reedy-zappers-lipo-5400mah-70c-7-4v-shorty/"

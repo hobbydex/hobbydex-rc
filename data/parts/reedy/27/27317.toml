@@ -2,6 +2,8 @@ id = "part/reedy/27317"
 brand = "brand/reedy"
 number = "27317"
 name = "WolfPack HV-LiPo 5100mAh 50C 7.6V LP Stick"
+seen_by = "2019-07-16"
+seen_by_source = "https://web.archive.org/web/20190716201957/https://www.associatedelectrics.com/reedy/parts/batteries/"
 name_source = "manufacturer"
 gtin = "784695273177"
 category = "battery"
@@ -12,7 +14,12 @@ chemistry = "lihv"
 cells = 2
 voltage = 7.6
 
+equivalent_to = [
+  { spec = "spec/battery/lihv-2s-5100mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 5100
+c_rating = 50
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-capacity = "https://60years.associatedelectrics.com/wolfpack-hv-lipo-5100mah-50c-7-6v-lp-stick/"
-c-rating = "https://60years.associatedelectrics.com/wolfpack-hv-lipo-5100mah-50c-7-6v-lp-stick/"
 connector = "https://60years.associatedelectrics.com/wolfpack-hv-lipo-5100mah-50c-7-6v-lp-stick/"

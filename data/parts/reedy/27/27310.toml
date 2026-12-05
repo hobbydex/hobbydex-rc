@@ -2,6 +2,8 @@ id = "part/reedy/27310"
 brand = "brand/reedy"
 number = "27310"
 name = "Zappers LiPo 3600mAh 100C 7.6V LP Shorty"
+seen_by = "2019-08-20"
+seen_by_source = "https://web.archive.org/web/20190820050844/https://www.associatedelectrics.com/reedy/parts/details/795-ASC795-reedy_low_profile_caged_bullets_5x14_mm_qty_10/"
 name_source = "manufacturer"
 gtin = "784695273108"
 category = "battery"
@@ -12,7 +14,13 @@ chemistry = "lipo"
 cells = 2
 voltage = 7.6
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-3600mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 3600
+c_rating = 100
+case = "shorty"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unchecked]
-capacity = "https://60years.associatedelectrics.com/reedy-zappers-lipo-3600mah-100c-7-6v-lp-shorty/"
-c-rating = "https://60years.associatedelectrics.com/reedy-zappers-lipo-3600mah-100c-7-6v-lp-shorty/"
 connector = "https://60years.associatedelectrics.com/reedy-zappers-lipo-3600mah-100c-7-6v-lp-shorty/"
