@@ -9,5 +9,8 @@ links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/827/532-x-516-x-18-Ceramic-Metal" },
 ]
 
-[unchecked]
-size = "https://www.avidrc.com/product/p/827/532-x-516-x-18-Ceramic-Metal"
+equivalent_to = [
+  { spec = "spec/bearing/5-32x5-16x1-8-in", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+material = "ceramic"
+seal = "metal"

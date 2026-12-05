@@ -1,0 +1,19 @@
+id = "part/integy/INTC32950SILVER"
+brand = "brand/integy"
+number = "INTC32950SILVER"
+numbers = ["C32950SILVER"]
+name = "Billet Machined 17mm Hex Wheel Adapters for Traxxas 1/8 Sledge 4WD 8654, Silver"
+gtin = "917890454038"
+applies_to = "Traxxas 1/8 Sledge 4WD 8654"
+fits = [
+  { kit = "kit/traxxas/sledge", releases = ["release/traxxas/95076-4"], type = "replaces", source = "doc/integy/store" },
+  { kit = "kit/traxxas/e-revo", cross_scale = true, releases = ["release/traxxas/86086-4"], type = "replaces", source = "doc/integy/store" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/trx-1-8-sledge-c32950silver" },
+]
+category = "drivetrain"
+color = "silver"
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the name" },
+]

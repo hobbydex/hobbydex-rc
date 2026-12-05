@@ -4,12 +4,14 @@ number = "INTC28198"
 name = "Billet Machined HD 39T Spur Gear"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-machined-hd-39t-spur-gear-traxxas-trx-4/INTC28198.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/trx-1-10-trx-4-scale-and-trail-crawler-c28198" },
 ]
 applies_to = "Traxxas TRX-4"
 fits = [
   { kit = "kit/traxxas/trx-4", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas TRX-4 (link_car_kits.py)" },
+  { kit = "kit/traxxas/trx-4", releases = ["release/traxxas/82056-4"], type = "replaces", replaces = "part/traxxas/8052", source = "doc/integy/store" },
 ]
 gtin = "917890306306"
 category = "spur-gear"
 teeth = 39
+numbers = ["C28198"]

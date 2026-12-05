@@ -4,14 +4,16 @@ number = "INTC27078"
 name = "Billet Machined Spur Gear, Steel, 50T"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-machined-spur-gear-steel-50t-traxxas-x-maxx/INTC27078.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/trx-x-maxx-4x4-c27078" },
 ]
 applies_to = "Traxxas X-Maxx"
 fits = [
   { kit = "kit/traxxas/x-maxx", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas X-Maxx (link_car_kits.py)" },
+  { kit = "kit/traxxas/x-maxx", releases = ["release/traxxas/77076-4"], type = "replaces", replaces = "part/traxxas/6448", source = "doc/integy/store" },
 ]
 gtin = "917890274315"
 category = "spur-gear"
 scale = "1/6"
 material = "steel"
 teeth = 50
+numbers = ["C27078"]

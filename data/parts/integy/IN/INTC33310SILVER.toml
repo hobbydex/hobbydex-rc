@@ -4,7 +4,15 @@ number = "INTC33310SILVER"
 name = "Billet Machined Rear Body Mount Frame for ARRMA 1/7 Limitless, Infraction & Felony"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-billet-machined-rear-body-mount-frame-for-arrma-1-7-limitless-infraction-and-felony/INTC33310SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-7-limitless-all-road-speed-bash-c33310silver" },
 ]
 category = "body-accessory"
 color = "silver"
+numbers = ["C33310SILVER"]
+gtin = "917890462545"
+applies_to = "Arrma 1/7 Limitless Infraction Felony ARA320516"
+fits = [
+  { kit = "kit/arrma/felony", type = "replaces", replaces = "part/arrma/ARA320516", source = "doc/integy/store" },
+  { kit = "kit/arrma/infraction", type = "replaces", replaces = "part/arrma/ARA320516", source = "doc/integy/store" },
+  { kit = "kit/arrma/limitless", type = "replaces", replaces = "part/arrma/ARA320516", source = "doc/integy/store" },
+]

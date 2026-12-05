@@ -4,13 +4,15 @@ number = "INTC32441BLACK"
 name = "Machined CF Chassis Brace Set"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-machined-cf-chassis-brace-set-arrma-kraton-8s-blx/INTC32441BLACK.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-5-kraton-8s-blx-c32441black" },
 ]
 applies_to = "ARRMA Kraton 8S BLX"
 fits = [
   { kit = "kit/arrma/kraton-8s", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the ARRMA Kraton 8S BLX (link_car_kits.py)" },
+  { kit = "kit/arrma/kraton-8s", releases = ["release/arrma/ara110002t1", "release/arrma/ara110002t2"], type = "replaces", source = "doc/integy/store" },
 ]
 gtin = "917890441656"
 category = "chassis"
 scale = "1/5"
 material = "carbon"
+numbers = ["C32441BLACK"]

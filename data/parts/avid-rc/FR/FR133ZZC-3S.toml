@@ -10,5 +10,8 @@ links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/2796/332-x-316-x-332-Flanged-Ceramic-Metal-Aura" },
 ]
 
-[unchecked]
-size = "https://www.avidrc.com/product/p/2796/332-x-316-x-332-Flanged-Ceramic-Metal-Aura"
+equivalent_to = [
+  { spec = "spec/bearing/flanged-3-32x3-16x3-32-in", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+material = "ceramic"
+seal = "metal"

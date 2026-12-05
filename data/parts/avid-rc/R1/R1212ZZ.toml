@@ -9,5 +9,7 @@ links = [
   { site = "Avid RC", url = "https://www.avidrc.com/product/p/3/12-x-34-x-532-Metal-Shield" },
 ]
 
-[unchecked]
-size = "https://www.avidrc.com/product/p/3/12-x-34-x-532-Metal-Shield"
+equivalent_to = [
+  { spec = "spec/bearing/1-2x3-4x5-32-in", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"

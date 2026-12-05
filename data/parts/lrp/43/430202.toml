@@ -11,9 +11,16 @@ links = [
   { site = "LRP", url = "https://www.lrp.cc/en/product/430202/" },
   { site = "LRP", url = "https://www.lrp.cc/de/produkt/430202/" },
 ]
-notes = "Chemistry or capacity not stated; Discontinued: in LRP's archive ('Auslaufartikel')"
+notes = "Discontinued: in LRP's archive ('Auslaufartikel')"
 documents = ["doc/lrp/430202-de-manual"]
 chemistry = "lipo"
 cells = 1
 voltage = 3.7
+equivalent_to = [
+  { spec = "spec/battery/lipo-1s-6900mah", match = "functional", notes = "Chemistry, cells and capacity from LRP's name and specifications; check size and plug" },
+]
+capacity_mah = 6900
+c_rating = 100
+case = "hard"
+dimensions_mm = [93, 47, 18.5]
 connector = "4mm bullet"

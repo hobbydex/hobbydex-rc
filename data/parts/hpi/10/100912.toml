@@ -25,3 +25,7 @@ teeth = 13
 color = "black"
 provenance = "Colour read from the maker's product photo"
 module = 1
+equivalent_to = [
+  { spec = "spec/pinion/mod1-13t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5

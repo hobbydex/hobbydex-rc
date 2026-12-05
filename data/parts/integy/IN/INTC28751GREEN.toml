@@ -1,0 +1,26 @@
+id = "part/integy/INTC28751GREEN"
+brand = "brand/integy"
+number = "INTC28751GREEN"
+numbers = ["C28751GREEN"]
+name = "Machined 5mm Bore 18T Pinion Gear for Arrma 1/8 Kraton 6S BLX (MOD1) ARA310965, Green"
+gtin = "917890353027"
+applies_to = "Arrma 1/8 Kraton 6S BLX (MOD1) ARA310965"
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/talion-6s-1-8", releases = ["release/arrma/ara106048"], source = "doc/integy/store" },
+  { kit = "kit/arrma/typhon", releases = ["release/arrma/ara106046"], source = "doc/integy/store" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28751green" },
+]
+category = "pinion"
+color = "green"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-18t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
+teeth = 18
+module = 1
+range = "integy/intc28751-colours"

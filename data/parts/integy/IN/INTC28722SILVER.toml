@@ -4,7 +4,13 @@ number = "INTC28722SILVER"
 name = "Short Rear Chassis Brace: Kraton, Notorious, Outcast, Talion 6S BLX"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-short-rear-chassis-brace-kraton-notorious-outcast-talion-6s-blx/INTC28722SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-notorious-6s-blx-c28722silver" },
 ]
 gtin = "917890351467"
 category = "chassis"
+numbers = ["C28722SILVER"]
+applies_to = "Arrma 1/8 Notorious, Outcast 6S BLX AR320446"
+fits = [
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2"], source = "doc/integy/store" },
+]

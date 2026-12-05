@@ -13,6 +13,9 @@ links = [
   { site = "HPI Racing", url = "https://www.hpiracing.com/en/part/3150" },
 ]
 color = "white"
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the product page" },
+]
 fits = [
   { kit = "kit/hpi/hellfire", type = "direct", source = "doc/hpi/part-pages" },
   { kit = "kit/hpi/savage", type = "direct", source = "doc/hpi/part-pages" },

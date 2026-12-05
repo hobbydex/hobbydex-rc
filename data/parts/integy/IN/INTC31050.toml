@@ -1,0 +1,21 @@
+id = "part/integy/INTC31050"
+brand = "brand/integy"
+number = "INTC31050"
+numbers = ["C31050"]
+name = "12mm Hex Wheel (4) Hub Brass 10mm Thick for Axial SCX-10, Wraith & CC01 Crawler"
+material = "brass"
+applies_to = "Axial SCX-10, Wraith & CC01 Crawler"
+fits = [
+  { kit = "kit/axial/scx10", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial SCX-10 (link_car_kits.py)" },
+  { kit = "kit/axial/wraith", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Wraith & CC01 Crawler (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/axial-wraith-2-2-ridgecrest-c31050" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "wheel"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
+vehicle = "crawler"

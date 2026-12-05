@@ -4,9 +4,14 @@ number = "INTC29126BLACK"
 name = "Center Gearbox Housing, Black: 1/10 Enduro Sendero"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-center-gearbox-housing-black-1-10-enduro-sendero/INTC29126BLACK.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/enduro-sendero-trailwalker-c29126black" },
 ]
 gtin = "917890366157"
 category = "gear"
 color = "black"
 range = "integy/intc29126-colours"
+numbers = ["C29126BLACK"]
+applies_to = "Element RC 1/10 Scale Enduro Sendero"
+fits = [
+  { kit = "kit/element-rc/enduro", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Element RC 1/10 Scale Enduro Sendero (link_car_kits.py)" },
+]
