@@ -4,11 +4,16 @@ number = "INTC28666SILVER"
 name = "Servo Mount: Kraton, Mojave, Notorious, Outcast, Talion 6S BLX, TLR Typhon"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-servo-mount-kraton-mojave-notorious-outcast-talion-6s-blx-tlr-typhon/INTC28666SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28666silver" },
 ]
 gtin = "917890348726"
 category = "chassis"
 fits = [
   { kit = "kit/arrma/mojave", type = "replaces", source = "doc/integy/horizon-pages", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
   { kit = "kit/arrma/talion-6s-1-8", type = "replaces", source = "doc/integy/horizon-pages", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/arrma/big-rock-6s", source = "doc/integy/store" },
+  { kit = "kit/arrma/mojave-6s", releases = ["release/arrma/ara106058t1", "release/arrma/ara106058t2", "release/arrma/ara7204", "release/arrma/ara7604v2t1", "release/arrma/ara7604v2t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/fireteam", source = "doc/integy/store" },
 ]
+numbers = ["C28666SILVER"]
+applies_to = "Arrma Kraton 6S BLX Brushless Truggy AR320430"

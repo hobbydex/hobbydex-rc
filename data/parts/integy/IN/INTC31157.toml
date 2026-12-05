@@ -1,0 +1,21 @@
+id = "part/integy/INTC31157"
+brand = "brand/integy"
+number = "INTC31157"
+numbers = ["C31157"]
+name = "Machined Brass 16g Pinion Gear 5mm Bore 32P 17T for Axial 1/10 RBX10 Ryft 4WD"
+material = "brass"
+applies_to = "Axial 1/10 RBX10 Ryft 4WD"
+fits = [
+  { kit = "kit/axial/rbx10", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial 1/10 RBX10 Ryft 4WD (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/axial-rbx10-ryft-4wd-rock-bouncer-c31157" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/32dp-17t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
+teeth = 17
+pitch_dp = 32
+weight_g = 16

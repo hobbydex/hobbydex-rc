@@ -1,0 +1,20 @@
+id = "part/integy/INTC28435"
+brand = "brand/integy"
+number = "INTC28435"
+numbers = ["C28435"]
+name = "Machined Steel 3.17mm Bore 32P 18T Pinion Gear for Traxxas TRX-4 & Slash 4X4"
+material = "steel"
+applies_to = "Traxxas TRX-4 & Slash 4X4"
+fits = [
+  { kit = "kit/traxxas/trx-4", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas TRX-4 & Slash 4X4 (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/trx-1-10-trx-4-scale-and-trail-crawler-c28435" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/32dp-18t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 3.17
+teeth = 18
+pitch_dp = 32

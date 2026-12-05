@@ -4,7 +4,14 @@ number = "INTC28735SILVER"
 name = "Rear Hub Carriers: Kraton, Talion, Outcast, Notorious 6S BLX"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-rear-hub-carriers-kraton-talion-outcast-notorious-6s-blx/INTC28735SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28735silver" },
 ]
 gtin = "917890352259"
 category = "suspension"
+numbers = ["C28735SILVER"]
+applies_to = "Arrma Kraton 6S BLX (1/8 Scale) AR330404"
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2"], source = "doc/integy/store" },
+]

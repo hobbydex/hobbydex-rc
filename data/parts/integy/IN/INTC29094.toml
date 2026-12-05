@@ -4,10 +4,13 @@ number = "INTC29094"
 name = "Center Differential Spur Gear 46T DBXL-E"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-center-differential-spur-gear-46t-dbxl-e/INTC29094.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/losi-1-5-desert-buggy-xl-e-c29094" },
 ]
 gtin = "917890365594"
 category = "differential"
 fits = [
   { kit = "kit/losi/dbxl-e", type = "replaces", source = "doc/integy/horizon-pages", notes = "The dealer title or fit list names the DBXL-E" },
+  { kit = "kit/losi/dbxl-e", releases = ["release/losi/los05012t1", "release/losi/los05012t2", "release/losi/los05020t1", "release/losi/los05020t2"], source = "doc/integy/store" },
 ]
+numbers = ["C29094"]
+applies_to = "Losi 1/5 Desert Buggy XL-E & 2.0"

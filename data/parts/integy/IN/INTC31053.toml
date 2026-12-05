@@ -1,0 +1,20 @@
+id = "part/integy/INTC31053"
+brand = "brand/integy"
+number = "INTC31053"
+numbers = ["C31053"]
+name = "12mm Hex Wheel (4) Hub Brass 17mm Thick for Axial SCX-10, D90 & D110 Crawler"
+material = "brass"
+applies_to = "Axial SCX-10, D90 & D110 Crawler"
+fits = [
+  { kit = "kit/axial/scx10", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial SCX-10 (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/type-d90-d110-d130-roller-4wd-1-10-rc-off-road-scale-crawler-artr-c31053" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "wheel"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
+vehicle = "crawler"

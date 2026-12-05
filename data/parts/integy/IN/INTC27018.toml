@@ -1,0 +1,18 @@
+id = "part/integy/INTC27018"
+brand = "brand/integy"
+number = "INTC27018"
+numbers = ["C27018"]
+name = "V2 Metal Sealed Ball Bearing 5x11x4mm for Axial 1/10 SCX-10 Scale Crawler"
+applies_to = "Axial 1/10 SCX-10 Scale Crawler"
+fits = [
+  { kit = "kit/axial/scx10", type = "direct", source = "doc/integy/horizon-pages", notes = "Listed for the Axial 1/10 SCX-10 Scale Crawler (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/axial-scx-10-c27018" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/thrust-5x11x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

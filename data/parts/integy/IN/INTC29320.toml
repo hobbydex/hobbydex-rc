@@ -4,7 +4,12 @@ number = "INTC29320"
 name = "Rear Drive Shafts: 1/10 Enduro Sendero"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-rear-drive-shafts-1-10-enduro-sendero/INTC29320.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/enduro-sendero-trailwalker-c29320" },
 ]
 gtin = "917890369868"
 category = "drivetrain"
+numbers = ["C29320"]
+applies_to = "Element RC 1/10 Scale Enduro Sendero"
+fits = [
+  { kit = "kit/element-rc/enduro", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Element RC 1/10 Scale Enduro Sendero (link_car_kits.py)" },
+]

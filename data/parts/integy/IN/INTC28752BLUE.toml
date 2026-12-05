@@ -1,0 +1,26 @@
+id = "part/integy/INTC28752BLUE"
+brand = "brand/integy"
+number = "INTC28752BLUE"
+numbers = ["C28752BLUE"]
+name = "Machined 5mm Bore 19T Pinion Gear for Arrma 1/8 Kraton 6S BLX (MOD1) ARA310966, Blue"
+gtin = "917890353072"
+applies_to = "Arrma 1/8 Kraton 6S BLX (MOD1) ARA310966"
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/talion-6s-1-8", releases = ["release/arrma/ara106048"], source = "doc/integy/store" },
+  { kit = "kit/arrma/typhon", releases = ["release/arrma/ara106046"], source = "doc/integy/store" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28752blue" },
+]
+category = "pinion"
+color = "blue"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-19t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
+teeth = 19
+module = 1
+range = "integy/intc28752-colours"

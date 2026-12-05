@@ -4,8 +4,18 @@ number = "INTC28725SILVER"
 name = "Rear-Front Suspension Hanger"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-rear-front-suspension-hanger-arrma-6s-blx-vehicles/INTC28725SILVER.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c28725silver" },
 ]
 applies_to = "ARRMA 6S BLX Vehicles"
 gtin = "917890351641"
 category = "suspension"
+numbers = ["C28725SILVER"]
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/talion-6s-1-8", releases = ["release/arrma/ara106048"], source = "doc/integy/store" },
+  { kit = "kit/arrma/typhon", releases = ["release/arrma/ara106046"], source = "doc/integy/store" },
+  { kit = "kit/arrma/infraction", cross_scale = true, releases = ["release/arrma/ara109001"], source = "doc/integy/store" },
+  { kit = "kit/arrma/limitless", cross_scale = true, releases = ["release/arrma/ara109011"], source = "doc/integy/store" },
+]

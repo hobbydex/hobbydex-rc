@@ -1,0 +1,19 @@
+id = "part/integy/INTC26822"
+brand = "brand/integy"
+number = "INTC26822"
+numbers = ["C26822"]
+name = "Billet Machined 5mm Bore Mod1 16T Pinion Gear for Traxxas X-Maxx 4X4 6489"
+applies_to = "Traxxas X-Maxx 4X4 6489"
+fits = [
+  { kit = "kit/traxxas/x-maxx", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas X-Maxx 4X4 6489 (link_car_kits.py)" },
+]
+links = [
+  { site = "Integy", url = "https://integy.com/products/trx-x-maxx-4x4-c26822" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-16t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
+teeth = 16
+module = 1

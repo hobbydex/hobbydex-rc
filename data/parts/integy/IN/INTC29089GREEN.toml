@@ -4,7 +4,7 @@ number = "INTC29089GREEN"
 name = "Shock Set, Green"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-shock-set-green-arrma-1-8-6s-blx/INTC29089GREEN.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-8-kraton-6s-blx-c29089green" },
 ]
 applies_to = "ARRMA 1/8 6S BLX"
 gtin = "917890365365"
@@ -12,3 +12,10 @@ category = "shock"
 color = "green"
 range = "integy/intc29089-colours"
 shock_part = "complete"
+numbers = ["C29089GREEN"]
+fits = [
+  { kit = "kit/arrma/kraton", releases = ["release/arrma/ara106040t1", "release/arrma/ara106040t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/notorious", releases = ["release/arrma/ara106044t1", "release/arrma/ara106044t2"], source = "doc/integy/store" },
+  { kit = "kit/arrma/outcast", releases = ["release/arrma/ara106042t1", "release/arrma/ara106042t2", "release/arrma/ara106060"], source = "doc/integy/store" },
+  { kit = "kit/arrma/fireteam", cross_scale = true, source = "doc/integy/store" },
+]
