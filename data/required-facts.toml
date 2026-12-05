@@ -36,7 +36,7 @@ facts = [
 ]
 
 [motor]
-exclude_name = '(?i)\b(rotor|rotors|end ?bell|endbell|armature|brush|brushes|springs?|mount|mounts|plate|heat ?sink|fan|bearings?|sensor ?(wire|cable|board|harness)|caps?|cover|screws?|holder|stator|magnet|bushing|spacer|blades?|oil|pump|weights?|clamp|boot|tool)\b'
+exclude_name = '(?i)\b(rotor|rotors|end ?bell|endbell|armature|brush|brushes|springs?|mount|mounts|plate|heat ?sink|fan|bearings?|sensor ?(wire|cable|board|harness|pcb)|pcb|solder ?tabs?|isolator|rebuild ?kit|caps?|cover|screws?|holder|stator|magnet|bushing|spacer|blades?|oil|pump|weights?|clamp|boot|tool)\b'
 marks = ["kv", "turns"]
 facts = [
   { fact = "type", label = "Brushed or brushless", any = ["motor_type"] },

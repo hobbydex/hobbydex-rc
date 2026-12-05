@@ -11,7 +11,7 @@ links = [
   { site = "LRP", url = "https://www.lrp.cc/en/product/430206/" },
   { site = "LRP", url = "https://www.lrp.cc/de/produkt/430206/" },
 ]
-notes = "Chemistry or capacity not stated; Discontinued: in LRP's archive ('Auslaufartikel')"
+notes = "Discontinued: in LRP's archive ('Auslaufartikel')"
 documents = ["doc/lrp/430206-de-manual"]
 fits = [
   { kit = "kit/lrp/s8-rebel-bxe", type = "direct", source = "doc/lrp/130306-product-page" },
@@ -19,4 +19,11 @@ fits = [
 chemistry = "lipo"
 cells = 2
 voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5700mah", match = "functional", notes = "Chemistry, cells and capacity from LRP's name and specifications; check size and plug" },
+]
+capacity_mah = 5700
+c_rating = 80
+case = "hard"
+dimensions_mm = [139, 47, 25]
 connector = "4mm bullet"
