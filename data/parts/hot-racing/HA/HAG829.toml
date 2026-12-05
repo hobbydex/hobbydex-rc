@@ -11,3 +11,7 @@ pitch_dp = 48
 material = "aluminium"
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-29t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 3.17

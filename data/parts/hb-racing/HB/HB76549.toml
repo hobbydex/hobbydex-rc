@@ -13,3 +13,6 @@ fits = [
   { kit = "kit/hb-racing/cyclone", type = "replaces", source = "doc/hb-racing/hotbodiesonline-part-pages" },
   { kit = "kit/hb-racing/cyclone-tc", type = "replaces", source = "doc/hb-racing/hotbodiesonline-part-pages" },
 ]
+equivalent_to = [
+  { spec = "spec/pinion/64dp-49t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

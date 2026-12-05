@@ -17,8 +17,7 @@ wheel_size = "1.9\""
 beadlock = true
 universal = true
 universal_basis = "size"
-[unchecked]
-offset = "https://www.batrazzi.com/products/-batrazzi-aluminum-1.9-stellar-beadlock-wheels-2pcs"
-
-[unstated]
-hex = "https://www.batrazzi.com/products/-batrazzi-aluminum-1.9-stellar-beadlock-wheels-2pcs"
+offset_mm = -1.25
+equivalent_to = [
+  { spec = "spec/wheel-hex/7mm", match = "exact", notes = "Hex size from the product page" },
+]
