@@ -1,0 +1,23 @@
+id = "part/excelerate-rc/XCE-4036"
+brand = "brand/excelerate-rc"
+number = "XCE-4036"
+name = "ION 2S 250C Drag Race LiPO Soft Case (7.4V/6500mAh)"
+name_source = "manufacturer"
+links = [
+  { site = "eXcelerate RC", url = "https://exceleraterc.com/ion-2s-250c-drag-race-lipo-soft-case-7-4v-6500mah/", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-6500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 6500
+c_rating = 250
+voltage = 7.4
+weight_g = 333
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://exceleraterc.com/ion-2s-250c-drag-race-lipo-soft-case-7-4v-6500mah/"
