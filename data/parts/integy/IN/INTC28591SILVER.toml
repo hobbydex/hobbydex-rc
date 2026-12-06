@@ -5,9 +5,13 @@ numbers = ["C28591SILVER"]
 name = "T3 Snowmobile & Sandmobile Front Conversion for Axial Wraith 2.2 Rock Racer, Silver"
 gtin = "917890345251"
 applies_to = "Axial Wraith 2.2 Rock Racer"
+fits = [
+  { kit = "kit/axial/wraith", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial Wraith 2.2 Rock Racer (link_car_kits.py)" },
+]
 links = [
   { site = "Integy", url = "https://integy.com/products/axial-wraith-2-2-ridgecrest-c28591silver" },
 ]
 category = "misc"
 category_source = "curated"
 color = "silver"
+range = "integy/intc28591-colours"

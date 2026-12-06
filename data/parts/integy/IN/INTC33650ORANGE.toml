@@ -5,9 +5,13 @@ numbers = ["C33650ORANGE"]
 name = "Billet Machined Crash Structure Radiator for Losi 1/4 Promoto-MX Motorcycle, Orange"
 gtin = "917890473053"
 applies_to = "Losi 1/4 Promoto-MX Motorcycle"
+fits = [
+  { kit = "kit/losi/promoto-mx", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Losi 1/4 Promoto-MX Motorcycle (link_car_kits.py)" },
+]
 links = [
   { site = "Integy", url = "https://integy.com/products/losi-1-4-promoto-mx-motorcycle-rtr-c33650orange" },
 ]
 category = "bumper-guard"
 category_source = "curated"
 color = "orange"
+range = "integy/intc33650-colours"
