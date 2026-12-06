@@ -1,8 +1,16 @@
 id = "part/traxxas/3943"
 brand = "brand/traxxas"
 number = "3943"
-name = "3943"
-notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
+name = "Gear, 13-T pinion (32-p) (mach. steel)/ set screw"
+notes = "Named on Traxxas's own part page"
+provenance = "Named on Traxxas's own part page (archived copy)"
+links = [
+  { site = "Traxxas", url = "https://web.archive.org/web/20150405061158/https://traxxas.com/products/parts/3943", kind = "archive" },
+]
 documents = ["doc/traxxas/67086-4-exploded-transmission-assembly", "doc/traxxas/68077-24-exploded-transmission-assembly", "doc/traxxas/68077-3-exploded-transmission-assembly"]
-category = "misc"
-category_source = "fallback"
+category = "pinion"
+name_source = "manufacturer"
+material = "steel"
+equivalent_to = [
+  { spec = "spec/pinion/32dp-13t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
