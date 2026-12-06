@@ -1,0 +1,23 @@
+id = "part/excelerate-rc/XCE-4030"
+brand = "brand/excelerate-rc"
+number = "XCE-4030"
+name = "ION 2S 200C Drag Race LiPO (7.4V/8000mAh)"
+name_source = "manufacturer"
+links = [
+  { site = "eXcelerate RC", url = "https://exceleraterc.com/ion-2s-200c-drag-race-lipo-7-4v-8000mah-w-qs8/", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-8000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 8000
+c_rating = 200
+voltage = 7.4
+weight_g = 445
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://exceleraterc.com/ion-2s-200c-drag-race-lipo-7-4v-8000mah-w-qs8/"
