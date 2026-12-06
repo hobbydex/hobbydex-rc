@@ -1,0 +1,23 @@
+id = "part/team-aj/AB-ZP40"
+brand = "brand/team-aj"
+number = "AB-ZP40"
+name = "Z-POWER Li-poバッテリー【7.4V 4000mAh 100C 1Sサイズ】"
+name_ja = "Z-POWER Li-poバッテリー【7.4V 4000mAh 100C 1Sサイズ】"
+name_source = "manufacturer"
+category = "battery"
+gtin = "4560161856381"
+links = [
+  { site = "Team AJ", url = "http://www.teamaj.jp/index.php?main_page=product_info&products_id=4391" },
+]
+voltage = 7.4
+
+notes = "English translated by Hobbydex from the maker's Japanese name (name_ja)"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-4000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 4000
+c_rating = 100
+[unstated]
+connector = "http://www.teamaj.jp/index.php?main_page=product_info&products_id=4391"
