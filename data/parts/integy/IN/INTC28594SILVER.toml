@@ -5,9 +5,13 @@ numbers = ["C28594SILVER"]
 name = "T3 Snowmobile & Sandmobile Rear Conversion for Axial 1/10 SCX-10 Scale Crawler, Silver"
 gtin = "917890345428"
 applies_to = "Axial 1/10 SCX-10 Scale Crawler"
+fits = [
+  { kit = "kit/axial/scx10", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial 1/10 SCX-10 Scale Crawler (link_car_kits.py)" },
+]
 links = [
   { site = "Integy", url = "https://integy.com/products/axial-scx-10-c28594silver" },
 ]
 category = "misc"
 category_source = "curated"
 color = "silver"
+range = "integy/intc28594-colours"

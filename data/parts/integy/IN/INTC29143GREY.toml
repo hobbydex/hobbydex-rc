@@ -5,9 +5,13 @@ numbers = ["C29143GREY"]
 name = "Snowmobile & Sandmobile (2) for Traxxas 1/10 Maxx, REQUIRE C29145/C29146, Grey"
 gtin = "917890367338"
 applies_to = "Traxxas 1/10 Maxx, REQUIRE C29145/C29146"
+fits = [
+  { kit = "kit/traxxas/maxx", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas 1/10 Maxx (link_car_kits.py)" },
+]
 links = [
   { site = "Integy", url = "https://integy.com/products/trx-maxx-4s-c29143grey" },
 ]
 category = "misc"
 category_source = "curated"
 color = "gray"
+range = "integy/intc29143-colours"
