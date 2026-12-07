@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-8203"
 brand = "brand/gfrp"
 number = "GFR-8203"
 name = "2024 Apollo Front Servo Mount"
+gtin = "0721214265848"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-apollo-front-servo-mount/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/apollo", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Apollo (link_car_kits.py)" },
+]

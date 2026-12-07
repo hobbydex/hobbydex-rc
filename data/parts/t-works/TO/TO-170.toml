@@ -2,6 +2,8 @@ id = "part/t-works/TO-170"
 brand = "brand/t-works"
 number = "TO-170"
 name = "7075 Hard Coated Alum. Ball Set (For Xray XB8) 18pcs"
+seen_by = "2019-08-20"
+seen_by_source = "https://web.archive.org/web/20190820164601/https://www.rc-tworks.com/products/to-170"
 pack_qty = 18
 pack_qty_basis = "name"
 name_source = "manufacturer"
@@ -11,3 +13,6 @@ links = [
 category = "ball-end"
 material = "aluminium"
 material_grade = "7075"
+fits = [
+  { kit = "kit/xray/xb8", type = "direct", source = "doc/t-works/store", notes = "Listed for the Xray XB8 (link_car_kits.py)" },
+]

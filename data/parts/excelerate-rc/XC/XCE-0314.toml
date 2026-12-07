@@ -2,6 +2,9 @@ id = "part/excelerate-rc/XCE-0314"
 brand = "brand/excelerate-rc"
 number = "XCE-0314"
 name = "10*15*4 Bearings (2)"
+seen_by = "2024-12-05"
+seen_by_source = "https://web.archive.org/web/20241205065826/https://exceleraterc.com/10-15-4-bearings-2/"
+gtin = "785366960860"
 name_source = "manufacturer"
 links = [
   { site = "eXcelerate RC", url = "https://exceleraterc.com/10-15-4-bearings-2/", kind = "maker" },
@@ -12,3 +15,9 @@ category = "bearing"
 equivalent_to = [
   { spec = "spec/bearing/10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+material = "steel"
+
+[sources]
+material = "https://exceleraterc.com/10-15-4-bearings-2/"

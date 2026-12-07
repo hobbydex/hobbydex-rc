@@ -2,6 +2,8 @@ id = "part/t-works/TE-105"
 brand = "brand/t-works"
 number = "TE-105"
 name = "Brass Battery Post (For Xray XB4)"
+seen_by = "2019-11-15"
+seen_by_source = "https://web.archive.org/web/20191115155033/https://www.rc-tworks.com/products/te-105"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/te-105", kind = "maker" },
@@ -10,3 +12,6 @@ pack_qty = 2
 pack_qty_basis = "name"
 category = "chassis"
 material = "brass"
+fits = [
+  { kit = "kit/xray/xb4", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Xray XB4 (link_car_kits.py)" },
+]

@@ -2,8 +2,12 @@ id = "part/inov8/IN8-10203"
 brand = "brand/inov8"
 number = "IN8-10203"
 name = "SlimX 2.0mm Fiberglass Topdeck Type 1 for Awesomatix A800RR"
+gtin = "5390893417050"
 name_source = "manufacturer"
 links = [
   { site = "INOV8", url = "https://www.inov8rc.com/product-page/inov8-slimx-2-0mm-fiberglass-topdeck-type-1-for-awesomatix-a800rr", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/awesomatix/a800rr", type = "replaces", source = "doc/inov8/store", notes = "Listed for the Awesomatix A800RR (link_car_kits.py)" },
+]

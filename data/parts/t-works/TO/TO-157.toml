@@ -2,6 +2,8 @@ id = "part/t-works/TO-157"
 brand = "brand/t-works"
 number = "TO-157"
 name = "7075 Hard Coated Ball Universal 5.8 with BACKSTOP (For XRAY XB4 / XB2C'17/XB2C 2018 / XB4'18)"
+seen_by = "2019-07-16"
+seen_by_source = "https://web.archive.org/web/20190716162154/https://www.rc-tworks.com/products/to-157"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/to-157", kind = "maker" },
@@ -12,3 +14,8 @@ category = "ball-end"
 ball_mm = 5.8
 material = "aluminium"
 material_grade = "7075"
+fits = [
+  { kit = "kit/xray/xb4", type = "direct", source = "doc/t-works/store", notes = "Listed for the XRAY XB4 (link_car_kits.py)" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"

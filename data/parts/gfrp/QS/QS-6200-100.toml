@@ -2,15 +2,20 @@ id = "part/gfrp/QS-6200-100"
 brand = "brand/gfrp"
 number = "QS-6200-100"
 name = "Quasi Speed Low Profile Servo"
+gtin = "0721214266494"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/quasi-speed-low-profile-servo/", kind = "maker" },
 ]
 category = "servo"
 
+performance = [
+  { voltage = 6, speed_s = 0.13, source = "doc/gfrp/store" },
+  { voltage = 7.4, speed_s = 0.108, source = "doc/gfrp/store" },
+]
+voltage = 7.4
+speed_s = 0.108
 [unchecked]
 torque = "https://teamgfrp.com/quasi-speed-low-profile-servo/"
-speed = "https://teamgfrp.com/quasi-speed-low-profile-servo/"
-voltage = "https://teamgfrp.com/quasi-speed-low-profile-servo/"
 voltage-range = "https://teamgfrp.com/quasi-speed-low-profile-servo/"
 size = "https://teamgfrp.com/quasi-speed-low-profile-servo/"

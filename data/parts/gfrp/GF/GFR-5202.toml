@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-5202"
 brand = "brand/gfrp"
 number = "GFR-5202"
 name = "2024 Challenger Steering Arms"
+gtin = "0721214267460"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-challenger-steering-arms/", kind = "maker" },
 ]
 category = "steering"
+fits = [
+  { kit = "kit/gfrp/challenger", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Challenger (link_car_kits.py)" },
+]

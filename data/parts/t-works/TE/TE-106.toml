@@ -2,6 +2,8 @@ id = "part/t-works/TE-106"
 brand = "brand/t-works"
 number = "TE-106"
 name = "7075-T6 Battery post (For Team Losi 22-4)"
+seen_by = "2019-07-16"
+seen_by_source = "https://web.archive.org/web/20190716172202/https://www.rc-tworks.com/products/te-106"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/te-106", kind = "maker" },
@@ -9,3 +11,6 @@ links = [
 category = "chassis"
 material = "aluminium"
 material_grade = "7075-T6"
+fits = [
+  { kit = "kit/tlr/22-4", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Team Losi 22-4 (link_car_kits.py)" },
+]

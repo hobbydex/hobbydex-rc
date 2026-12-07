@@ -2,6 +2,8 @@ id = "part/t-works/TE-029"
 brand = "brand/t-works"
 number = "TE-029"
 name = "Hard Coated Alum. Steering Post (For Tamiya FF03)"
+seen_by = "2020-09-21"
+seen_by_source = "https://web.archive.org/web/20200921123218/https://www.rc-tworks.com/products/te-029-hard-coated-alum-steering-post-2pcs-for-tamiya-ff03"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/te-029-hard-coated-alum-steering-post-2pcs-for-tamiya-ff03", kind = "maker" },
@@ -10,3 +12,6 @@ pack_qty = 2
 pack_qty_basis = "name"
 category = "steering"
 material = "aluminium"
+fits = [
+  { kit = "kit/tamiya/ff-03", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Tamiya FF03 (link_car_kits.py)" },
+]

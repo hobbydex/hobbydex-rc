@@ -2,6 +2,8 @@ id = "part/t-works/TE-TC01-M"
 brand = "brand/t-works"
 number = "TE-TC01-M"
 name = "Clip 12mm Wheel Adapter +1mm (For Tamiya TC-01)"
+seen_by = "2020-11-29"
+seen_by_source = "https://web.archive.org/web/20201129042903/https://www.rc-tworks.com/collections/option-parts/products/te-tc01-m-clip-12mm-wheel-adapter-for-tamiya-tc-01-4pcs"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/te-tc01-m-1-clip-12mm-wheel-adapter-1mm-for-tamiya-tc-01-2pcs", kind = "maker" },
@@ -11,3 +13,6 @@ pack_qty = 2
 pack_qty_basis = "name"
 category = "wheel"
 vehicle = "touring"
+fits = [
+  { kit = "kit/tamiya/tc-01", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Tamiya TC-01 (link_car_kits.py)" },
+]

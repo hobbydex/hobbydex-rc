@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1557"
 brand = "brand/gfrp"
 number = "GFR-1557"
 name = "2025 Havoc Rear Shock Tower"
+gtin = "0721214269037"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2025-havoc-rear-shock-tower/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/havoc", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2025 Havoc (link_car_kits.py)" },
+]

@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1726"
 brand = "brand/gfrp"
 number = "GFR-1726"
 name = "2026 HBS Front Bumper Mount"
+gtin = "0721214271122"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2026-hbs-front-bumper-mount/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/hbs", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2026 HBS (link_car_kits.py)" },
+]

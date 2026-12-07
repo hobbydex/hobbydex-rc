@@ -2,6 +2,8 @@ id = "part/excelerate-rc/XCE-0307"
 brand = "brand/excelerate-rc"
 number = "XCE-0307"
 name = "5*10*4 Bearings (2)"
+seen_by = "2025-11-16"
+seen_by_source = "https://web.archive.org/web/20251116210948/https://exceleraterc.com/5-10-4-bearings-2-ffag/"
 name_source = "manufacturer"
 links = [
   { site = "eXcelerate RC", url = "https://exceleraterc.com/5-10-4-bearings-2-ffag/", kind = "maker" },
@@ -12,3 +14,9 @@ category = "bearing"
 equivalent_to = [
   { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+material = "steel"
+
+[sources]
+material = "https://exceleraterc.com/5-10-4-bearings-2-ffag/"

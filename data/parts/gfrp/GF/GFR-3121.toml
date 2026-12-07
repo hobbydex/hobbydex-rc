@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-3121"
 brand = "brand/gfrp"
 number = "GFR-3121"
 name = "2024 Prodigy Rear Camber Mount"
+gtin = "0721214267361"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-prodigy-rear-camber-mount/", kind = "maker" },
 ]
 category = "suspension"
+fits = [
+  { kit = "kit/gfrp/prodigy", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Prodigy (link_car_kits.py)" },
+]

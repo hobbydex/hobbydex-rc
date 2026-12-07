@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1510"
 brand = "brand/gfrp"
 number = "GFR-1510"
 name = "2024 Assailant Chassis Plate"
+gtin = "0721214265640"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-assailant-chassis-plate/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/assailant", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Assailant Chassis (link_car_kits.py)" },
+]

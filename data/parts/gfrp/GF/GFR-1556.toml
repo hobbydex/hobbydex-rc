@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1556"
 brand = "brand/gfrp"
 number = "GFR-1556"
 name = "2025 Havoc Chassis Plate"
+gtin = "0721214269136"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2025-havoc-chassis-plate/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/havoc", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2025 Havoc Chassis (link_car_kits.py)" },
+]

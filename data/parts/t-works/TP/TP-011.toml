@@ -2,6 +2,8 @@ id = "part/t-works/TP-011"
 brand = "brand/t-works"
 number = "TP-011"
 name = "64 Titanium 4.9mm Ball End set (For Xray XB4)"
+seen_by = "2020-09-20"
+seen_by_source = "https://web.archive.org/web/20200920203042/https://www.rc-tworks.com/products/tp-011-64-titanium-4-9mm-ball-end-set-for-xray-xb4"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/tp-011-64-titanium-4-9mm-ball-end-set-for-xray-xb4", kind = "maker" },
@@ -9,3 +11,6 @@ links = [
 category = "ball-end"
 ball_mm = 4.9
 material = "titanium"
+fits = [
+  { kit = "kit/xray/xb4", type = "direct", source = "doc/t-works/store", notes = "Listed for the Xray XB4 (link_car_kits.py)" },
+]

@@ -2,9 +2,13 @@ id = "part/gfrp/GFR-8110"
 brand = "brand/gfrp"
 number = "GFR-8110"
 name = "Apollo Brass Rear Hubs"
+gtin = "0721214261116"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/apollo-brass-rear-hubs/", kind = "maker" },
 ]
 category = "suspension"
 material = "brass"
+fits = [
+  { kit = "kit/gfrp/apollo", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Apollo (link_car_kits.py)" },
+]

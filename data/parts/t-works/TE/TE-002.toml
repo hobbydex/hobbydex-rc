@@ -2,6 +2,8 @@ id = "part/t-works/TE-002"
 brand = "brand/t-works"
 number = "TE-002"
 name = "Aluminum Spring Retainer for Team Associated RC12R5"
+seen_by = "2019-07-16"
+seen_by_source = "https://web.archive.org/web/20190716162149/https://www.rc-tworks.com/products/te-002"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/te-002", kind = "maker" },
@@ -9,3 +11,6 @@ links = [
 category = "shock"
 shock_part = "spring-cup"
 material = "aluminium"
+fits = [
+  { kit = "kit/team-associated/rc12r5", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Team Associated RC12R5 (link_car_kits.py)" },
+]

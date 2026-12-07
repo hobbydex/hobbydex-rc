@@ -2,9 +2,15 @@ id = "part/team-associated/42407"
 brand = "brand/team-associated"
 number = "42407"
 name = "ENDURO RC10TT BODY POSTS, NATURAL"
+seen_by = "2025-08-04"
+seen_by_source = "https://web.archive.org/web/20250804091038/https://60years.associatedelectrics.com/enduro-body-posts-natural/"
+gtin = "784695424074"
 numbers = ["AS42407"]
 documents = ["doc/team-associated/cml-distribution-spares"]
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/enduro-body-posts-natural/" },
 ]
 category = "body-accessory"
+fits = [
+  { kit = "kit/team-associated/rc10-trail-truck", releases = ["release/team-associated/40137", "release/team-associated/40138"], type = "replaces", source = "doc/team-associated/40137-rc10tt-manual-07-15-2025", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

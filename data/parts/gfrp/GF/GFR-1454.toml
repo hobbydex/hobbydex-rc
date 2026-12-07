@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1454"
 brand = "brand/gfrp"
 number = "GFR-1454"
 name = "2024 Assault Front Bumper Mount"
+gtin = "0721214265510"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-assault-front-bumper-mount/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/assault", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Assault (link_car_kits.py)" },
+]

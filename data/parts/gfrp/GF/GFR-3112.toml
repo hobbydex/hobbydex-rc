@@ -2,9 +2,13 @@ id = "part/gfrp/GFR-3112"
 brand = "brand/gfrp"
 number = "GFR-3112"
 name = "2024 Prodigy Carbon Bumper Mount"
+gtin = "0721214267330"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-prodigy-carbon-bumper-mount/", kind = "maker" },
 ]
 category = "chassis"
 material = "carbon"
+fits = [
+  { kit = "kit/gfrp/prodigy", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Prodigy (link_car_kits.py)" },
+]

@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1324"
 brand = "brand/gfrp"
 number = "GFR-1324"
 name = "2022 Havoc DD Body Mount Extension"
+gtin = "0721214260010"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2022-havoc-dd-body-mount-extension/", kind = "maker" },
 ]
 category = "body-accessory"
+fits = [
+  { kit = "kit/gfrp/havoc", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2022 Havoc DD (link_car_kits.py)" },
+]

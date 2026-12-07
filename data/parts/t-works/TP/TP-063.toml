@@ -2,6 +2,8 @@ id = "part/t-works/TP-063"
 brand = "brand/t-works"
 number = "TP-063"
 name = "64 Titanium Ball End set For Xray X1 2017"
+pack_qty = 64
+pack_qty_basis = "page"
 seen_by = "2016-11-26"
 seen_by_source = "https://www.rc-tworks.com/products/tp-063-64-titanium-ball-end-set-for-xray-x1-2017"
 name_source = "manufacturer"
@@ -10,3 +12,6 @@ links = [
 ]
 category = "ball-end"
 material = "titanium"
+fits = [
+  { kit = "kit/xray/x1", type = "direct", source = "doc/t-works/store", notes = "Listed for the Xray X1 2017 (link_car_kits.py)" },
+]

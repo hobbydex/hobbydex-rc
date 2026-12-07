@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-8117"
 brand = "brand/gfrp"
 number = "GFR-8117"
 name = "Apollo Rear Body Mount"
+gtin = "0721214261147"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/apollo-rear-body-mount/", kind = "maker" },
 ]
 category = "body-accessory"
+fits = [
+  { kit = "kit/gfrp/apollo", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Apollo (link_car_kits.py)" },
+]

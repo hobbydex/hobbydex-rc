@@ -2,9 +2,15 @@ id = "part/gfrp/GFR-8120"
 brand = "brand/gfrp"
 number = "GFR-8120"
 name = "Apollo Brass Transmission Riser"
+gtin = "0721214260676"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/apollo-brass-transmission-riser/", kind = "maker" },
 ]
 category = "gear"
 material = "brass"
+fits = [
+  { kit = "kit/gfrp/apollo", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Apollo (link_car_kits.py)" },
+]
+color = "gold"
+provenance = "Colour read from the maker's product photo"

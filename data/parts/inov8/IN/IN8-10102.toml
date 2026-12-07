@@ -2,9 +2,13 @@ id = "part/inov8/IN8-10102"
 brand = "brand/inov8"
 number = "IN8-10102"
 name = "SlimX 1.6mm Carbon Topdeck for Mugen MTC3"
+gtin = "5390893417562"
 name_source = "manufacturer"
 links = [
   { site = "INOV8", url = "https://www.inov8rc.com/product-page/slimx-1-6mm-carbon-topdeck-for-mugen-mtc3", kind = "maker" },
 ]
 category = "chassis"
 material = "carbon"
+fits = [
+  { kit = "kit/mugen/mtc3", type = "replaces", source = "doc/inov8/store", notes = "Listed for the Mugen MTC3 (link_car_kits.py)" },
+]

@@ -2,8 +2,12 @@ id = "part/gfrp/57-1001"
 brand = "brand/gfrp"
 number = "57-1001"
 name = "Prodigy Front Bulkhead"
+gtin = "0721214255443"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/prodigy-front-bulkhead/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/prodigy", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Prodigy (link_car_kits.py)" },
+]

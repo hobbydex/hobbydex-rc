@@ -2,9 +2,13 @@ id = "part/inov8/IN8-10202"
 brand = "brand/inov8"
 number = "IN8-10202"
 name = "SlimX 1.6mm Carbon Topdeck Type 1 for Awesomatix A800RR"
+gtin = "5390893417067"
 name_source = "manufacturer"
 links = [
   { site = "INOV8", url = "https://www.inov8rc.com/product-page/inov8-slimx-1-6mm-carbon-topdeck-type-1-for-awesomatix-a800rr", kind = "maker" },
 ]
 category = "chassis"
 material = "carbon"
+fits = [
+  { kit = "kit/awesomatix/a800rr", type = "replaces", source = "doc/inov8/store", notes = "Listed for the Awesomatix A800RR (link_car_kits.py)" },
+]

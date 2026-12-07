@@ -2,9 +2,13 @@ id = "part/inov8/IN8-10104"
 brand = "brand/inov8"
 number = "IN8-10104"
 name = "GeoX Carbon Bumper Mount for Mugen MTC3"
+gtin = "5390893417517"
 name_source = "manufacturer"
 links = [
   { site = "INOV8", url = "https://www.inov8rc.com/product-page/inov8-geox-carbon-bumper-mount-for-mugen-mtc3", kind = "maker" },
 ]
 category = "chassis"
 material = "carbon"
+fits = [
+  { kit = "kit/mugen/mtc3", type = "replaces", source = "doc/inov8/store", notes = "Listed for the Mugen MTC3 (link_car_kits.py)" },
+]

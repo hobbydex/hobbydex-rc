@@ -2,8 +2,12 @@ id = "part/gfrp/57-5002"
 brand = "brand/gfrp"
 number = "57-5002"
 name = "Prodigy Rear Shock Tower"
+gtin = "721214254620"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/prodigy-rear-shock-tower/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/prodigy", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Prodigy (link_car_kits.py)" },
+]

@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1419"
 brand = "brand/gfrp"
 number = "GFR-1419"
 name = "2025 GFR1 Chassis Plate"
+gtin = "0721214269099"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2025-gfr1-chassis-plate/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/gfr1", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2025 GFR1 Chassis (link_car_kits.py)" },
+]
