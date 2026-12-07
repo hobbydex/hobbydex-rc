@@ -63,7 +63,8 @@ def history():
     """({path: UTC date of the last commit touching it}, {toml path: UTC date of the last commit that
     changed its content}) for data/ and art/, from one pass over the history, newest first, or None
     without usable history. A pure rename (R100) hands the old path's earlier commits to the new
-    path; a rename with edits is a change dated at that commit. Content dates compare each commit's
+    path; a rename with edits is a change dated at that commit; a removal is a change too, so an
+    art file traced and later taken out dates its record at the removal, not at the tracing. Content dates compare each commit's
     old and new blob of a file (git cat-file) until the first one whose content_of differs."""
     git = ["git", "-c", "core.quotepath=off"]
     try:
@@ -103,7 +104,7 @@ def history():
                 alias[paths[0]] = path
                 if status == "R100":
                     continue
-            elif status[0] in "AMT":
+            elif status[0] in "AMTD":   # a removed art file changes the page too (its outline goes)
                 path = canon(paths[0])
             else:
                 continue

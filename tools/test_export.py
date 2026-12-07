@@ -35,6 +35,23 @@ class LastCommitDates(unittest.TestCase):
         self.assertEqual(got["data/parts/b/AB/AA1.toml"], "2026-01-01")   # a pure move is no change
         self.assertEqual(got["data/parts/b/BB/BB1.toml"], "2026-02-01")
 
+    def test_a_removed_art_file_dates_its_record_at_the_removal(self):
+        old = os.getcwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            os.chdir(tmp)
+            try:
+                self.git("init", "-q")
+                self.write("data/parts/b/AA/AA1.toml", "id = 'part/b/AA1'\nbrand = 'brand/b'\ncategory = 'body'\n")
+                self.write("data/retired.toml", "")
+                self.git("add", "-A"); self.git("commit", "-qm", "a", when="2026-01-01T12:00:00+00:00")
+                self.write("art/parts/b/AA1.svg", "<svg xmlns='http://www.w3.org/2000/svg'><path d='M0 0h1'/></svg>")
+                self.git("add", "-A"); self.git("commit", "-qm", "art", when="2026-02-01T12:00:00+00:00")
+                self.git("rm", "-q", "art/parts/b/AA1.svg"); self.git("commit", "-qm", "no art", when="2026-03-01T12:00:00+00:00")
+                part = export.build_document()["parts"][0]
+            finally:
+                os.chdir(old)
+        self.assertEqual((part.get("art"), part["modified"], part.get("content_modified")), (None, "2026-03-01", None))
+
     def test_content_dates_skip_bookkeeping(self):
         old = os.getcwd()
         with tempfile.TemporaryDirectory() as tmp:
