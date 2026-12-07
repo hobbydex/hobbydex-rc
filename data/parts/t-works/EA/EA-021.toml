@@ -1,0 +1,24 @@
+id = "part/t-works/EA-021"
+brand = "brand/t-works"
+number = "EA-021"
+name = "High Discharge 5000 mah Lipo Battery 7.4V 65C"
+seen_by = "2015-07-09"
+seen_by_source = "https://www.rc-tworks.com/products/ea-021-high-discharge-5000-mah-lipo-battery-7-4v-65c"
+name_source = "manufacturer"
+links = [
+  { site = "T-Work's", url = "https://www.rc-tworks.com/products/ea-021-high-discharge-5000-mah-lipo-battery-7-4v-65c", kind = "maker" },
+]
+category = "battery"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+chemistry = "lipo"
+cells = 2
+capacity_mah = 5000
+c_rating = 65
+voltage = 7.4
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://www.rc-tworks.com/products/ea-021-high-discharge-5000-mah-lipo-battery-7-4v-65c"
