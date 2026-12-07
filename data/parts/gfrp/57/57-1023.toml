@@ -2,9 +2,13 @@ id = "part/gfrp/57-1023"
 brand = "brand/gfrp"
 number = "57-1023"
 name = "Prodigy Aluminum Rear Bulkhead"
+gtin = "721214255047"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/prodigy-aluminum-rear-bulkhead/", kind = "maker" },
 ]
 category = "chassis"
 material = "aluminium"
+fits = [
+  { kit = "kit/gfrp/prodigy", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Prodigy (link_car_kits.py)" },
+]

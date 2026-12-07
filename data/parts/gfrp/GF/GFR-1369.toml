@@ -2,9 +2,13 @@ id = "part/gfrp/GFR-1369"
 brand = "brand/gfrp"
 number = "GFR-1369"
 name = "2023 Apollo Carbon Motor Plate"
+gtin = "0721214259335"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2023-apollo-carbon-motor-plate/", kind = "maker" },
 ]
 category = "chassis"
 material = "carbon"
+fits = [
+  { kit = "kit/gfrp/apollo", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2023 Apollo (link_car_kits.py)" },
+]

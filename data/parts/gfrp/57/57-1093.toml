@@ -2,9 +2,13 @@ id = "part/gfrp/57-1093"
 brand = "brand/gfrp"
 number = "57-1093"
 name = "Prodigy Aluminum D Plate"
+gtin = "0721214255467"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/prodigy-aluminum-d-plate/", kind = "maker" },
 ]
 category = "chassis"
 material = "aluminium"
+fits = [
+  { kit = "kit/gfrp/prodigy", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Prodigy (link_car_kits.py)" },
+]

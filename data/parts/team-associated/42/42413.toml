@@ -2,9 +2,13 @@ id = "part/team-associated/42413"
 brand = "brand/team-associated"
 number = "42413"
 name = "ENDURO RC10TT PORTAL DIFF COVER/LINK MOUNT"
+gtin = "784695424135"
 numbers = ["AS42413"]
 documents = ["doc/team-associated/cml-distribution-spares"]
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/enduro-portal-diff-cover-and-lower-4-link-mount-natural/" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/team-associated/rc10-trail-truck", releases = ["release/team-associated/40137"], type = "replaces", source = "doc/team-associated/40137-rc10tt-manual-07-15-2025", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-3010"
 brand = "brand/gfrp"
 number = "GFR-3010"
 name = "Weapon Midget Body Kit"
+gtin = "0721214251605"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/weapon-midget-body-kit/", kind = "maker" },
 ]
 category = "body"
+fits = [
+  { kit = "kit/gfrp/weapon", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Weapon Midget (link_car_kits.py)" },
+]

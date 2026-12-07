@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-8202"
 brand = "brand/gfrp"
 number = "GFR-8202"
 name = "2024 Apollo Front Bumper"
+gtin = "0721214265831"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-apollo-front-bumper/", kind = "maker" },
 ]
 category = "bumper-guard"
+fits = [
+  { kit = "kit/gfrp/apollo", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Apollo (link_car_kits.py)" },
+]

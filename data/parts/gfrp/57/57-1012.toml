@@ -2,8 +2,12 @@ id = "part/gfrp/57-1012"
 brand = "brand/gfrp"
 number = "57-1012"
 name = "Prodigy Front Axles"
+gtin = "0721214254484"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/prodigy-front-axles/", kind = "maker" },
 ]
 category = "drivetrain"
+fits = [
+  { kit = "kit/gfrp/prodigy", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Prodigy (link_car_kits.py)" },
+]

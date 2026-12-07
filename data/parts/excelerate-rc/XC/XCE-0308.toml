@@ -2,6 +2,9 @@ id = "part/excelerate-rc/XCE-0308"
 brand = "brand/excelerate-rc"
 number = "XCE-0308"
 name = "5*11*4 Bearings (2)"
+seen_by = "2025-11-16"
+seen_by_source = "https://web.archive.org/web/20251116213603/https://exceleraterc.com/5-11-4-bearings-2-2za6/"
+gtin = "785366962352"
 name_source = "manufacturer"
 links = [
   { site = "eXcelerate RC", url = "https://exceleraterc.com/5-11-4-bearings-2-2za6/", kind = "maker" },
@@ -12,3 +15,9 @@ category = "bearing"
 equivalent_to = [
   { spec = "spec/bearing/5x11x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+material = "steel"
+
+[sources]
+material = "https://exceleraterc.com/5-11-4-bearings-2-2za6/"

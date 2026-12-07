@@ -2,9 +2,13 @@ id = "part/inov8/IN8-10501"
 brand = "brand/inov8"
 number = "IN8-10501"
 name = "GeoX Carbon Bumper Mount for Schumacher Mi9"
+gtin = "5390893417470"
 name_source = "manufacturer"
 links = [
   { site = "INOV8", url = "https://www.inov8rc.com/product-page/inov8-geox-carbon-bumper-mount-for-schumacher-mi9", kind = "maker" },
 ]
 category = "chassis"
 material = "carbon"
+fits = [
+  { kit = "kit/schumacher/mi9", type = "replaces", source = "doc/inov8/store", notes = "Listed for the Schumacher Mi9 (link_car_kits.py)" },
+]

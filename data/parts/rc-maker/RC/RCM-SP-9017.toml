@@ -2,6 +2,8 @@ id = "part/rc-maker/RCM-SP-9017"
 brand = "brand/rc-maker"
 number = "RCM-SP-9017"
 name = "M3 x 5mm Button Head Screws (10)"
+seen_by = "2025-01-22"
+seen_by_source = "https://web.archive.org/web/20250122050845/https://www.rcmaker.com.au/products/9017-m3-x-5mm-button-head-10"
 name_source = "manufacturer"
 links = [
   { site = "RC Maker", url = "https://www.rcmaker.com.au/products/9017-m3-x-5mm-button-head-10", kind = "maker" },
@@ -12,3 +14,9 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x5-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+material = "steel"
+
+[sources]
+material = "https://www.rcmaker.com.au/products/9017-m3-x-5mm-button-head-10"

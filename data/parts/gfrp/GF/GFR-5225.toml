@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-5225"
 brand = "brand/gfrp"
 number = "GFR-5225"
 name = "2024 Challenger Chassis Plate"
+gtin = "0721214268016"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-challenger-chassis-plate/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/challenger", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Challenger Chassis (link_car_kits.py)" },
+]

@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-5209"
 brand = "brand/gfrp"
 number = "GFR-5209"
 name = "2024 Challenger Rear Axle"
+gtin = "0721214267545"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-challenger-rear-axle/", kind = "maker" },
 ]
 category = "drivetrain"
+fits = [
+  { kit = "kit/gfrp/challenger", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Challenger (link_car_kits.py)" },
+]

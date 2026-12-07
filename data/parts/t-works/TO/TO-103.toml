@@ -2,6 +2,8 @@ id = "part/t-works/TO-103"
 brand = "brand/t-works"
 number = "TO-103"
 name = "7075 Hard Coated Alum. Ball Set (For Mugen MRX-5) 24pcs"
+seen_by = "2019-11-18"
+seen_by_source = "https://web.archive.org/web/20191118142545/https://www.rc-tworks.com/products/to-103"
 pack_qty = 24
 pack_qty_basis = "name"
 name_source = "manufacturer"
@@ -11,3 +13,6 @@ links = [
 category = "ball-end"
 material = "aluminium"
 material_grade = "7075"
+fits = [
+  { kit = "kit/mugen/mrx5", type = "direct", source = "doc/t-works/store", notes = "Listed for the Mugen MRX-5 (link_car_kits.py)" },
+]

@@ -2,6 +2,8 @@ id = "part/rc-maker/RCM-SP-9027"
 brand = "brand/rc-maker"
 number = "RCM-SP-9027"
 name = "M3 x 3mm Grub Screws (10)"
+seen_by = "2024-09-17"
+seen_by_source = "https://web.archive.org/web/20240917012114/https://www.rcmaker.com.au/products/9027-m3-x-3mm-grub-screw-10"
 name_source = "manufacturer"
 links = [
   { site = "RC Maker", url = "https://www.rcmaker.com.au/products/9027-m3-x-3mm-grub-screw-10", kind = "maker" },
@@ -12,3 +14,9 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x3-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+color = "black"
+provenance = "Colour read from the maker's product photo"
+material = "steel"
+
+[sources]
+material = "https://www.rcmaker.com.au/products/9027-m3-x-3mm-grub-screw-10"

@@ -2,6 +2,8 @@ id = "part/t-works/TO-167"
 brand = "brand/t-works"
 number = "TO-167"
 name = "POM Shock Shaft Liners (For Xray XB4) each 12pcs."
+seen_by = "2019-11-22"
+seen_by_source = "https://web.archive.org/web/20191122181819/https://www.rc-tworks.com/products/to-167"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/to-167", kind = "maker" },
@@ -9,3 +11,6 @@ links = [
 category = "shock"
 shock_part = "shaft"
 material = "plastic"
+fits = [
+  { kit = "kit/xray/xb4", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Xray XB4 (link_car_kits.py)" },
+]

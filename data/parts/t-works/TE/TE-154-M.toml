@@ -2,6 +2,8 @@ id = "part/t-works/TE-154-M"
 brand = "brand/t-works"
 number = "TE-154-M"
 name = "7075-T6 Hard Coated Alum. Drive Axle (For Mugen MTC1)"
+seen_by = "2020-09-18"
+seen_by_source = "https://web.archive.org/web/20200918140710/https://www.rc-tworks.com/products/te-154-m-7075-t6-hard-coated-alum-drive-axle-for-mugen-mtc1-2pcs"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/te-154-m-7075-t6-hard-coated-alum-drive-axle-for-mugen-mtc1-2pcs", kind = "maker" },
@@ -11,3 +13,6 @@ pack_qty_basis = "name"
 category = "drivetrain"
 material = "aluminium"
 material_grade = "7075-T6"
+fits = [
+  { kit = "kit/mugen/mtc1", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Mugen MTC1 (link_car_kits.py)" },
+]

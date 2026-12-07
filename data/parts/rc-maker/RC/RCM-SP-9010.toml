@@ -2,6 +2,8 @@ id = "part/rc-maker/RCM-SP-9010"
 brand = "brand/rc-maker"
 number = "RCM-SP-9010"
 name = "M2 x 6mm Cap Head Screws (5)"
+seen_by = "2024-10-16"
+seen_by_source = "https://web.archive.org/web/20241016021621/https://www.rcmaker.com.au/products/9010-m2-x-6mm-cap-head-5"
 name_source = "manufacturer"
 links = [
   { site = "RC Maker", url = "https://www.rcmaker.com.au/products/9010-m2-x-6mm-cap-head-5", kind = "maker" },
@@ -12,3 +14,9 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m2x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+material = "steel"
+
+[sources]
+material = "https://www.rcmaker.com.au/products/9010-m2-x-6mm-cap-head-5"

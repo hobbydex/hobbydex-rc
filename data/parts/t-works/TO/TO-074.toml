@@ -2,9 +2,14 @@ id = "part/t-works/TO-074"
 brand = "brand/t-works"
 number = "TO-074"
 name = "Hard Coated Aluminium Servo Saver Shaft (For MBX-6)"
+seen_by = "2019-11-18"
+seen_by_source = "https://web.archive.org/web/20191118092350/https://www.rc-tworks.com/products/to-074"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/to-074", kind = "maker" },
 ]
 category = "steering"
 material = "aluminium"
+fits = [
+  { kit = "kit/mugen/mbx6", type = "replaces", source = "doc/t-works/store", notes = "Listed for the MBX-6 (link_car_kits.py)" },
+]

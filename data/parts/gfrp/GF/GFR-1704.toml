@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1704"
 brand = "brand/gfrp"
 number = "GFR-1704"
 name = "2027 Mistress Chassis"
+gtin = "0721214271283"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2027-mistress-chassis/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/mistress", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2027 Mistress Chassis (link_car_kits.py)" },
+]

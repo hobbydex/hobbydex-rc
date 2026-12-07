@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1322"
 brand = "brand/gfrp"
 number = "GFR-1322"
 name = "2022 Havoc Rear Shock Tower"
+gtin = "0721214260034"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2022-havoc-rear-shock-tower/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/havoc", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2022 Havoc (link_car_kits.py)" },
+]

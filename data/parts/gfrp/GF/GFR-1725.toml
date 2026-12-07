@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1725"
 brand = "brand/gfrp"
 number = "GFR-1725"
 name = "2026 HBS Chassis Plate"
+gtin = "0721214271115"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2026-hbs-chassis-plate/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/hbs", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2026 HBS Chassis (link_car_kits.py)" },
+]

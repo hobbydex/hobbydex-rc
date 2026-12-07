@@ -2,8 +2,8 @@ id = "part/t-works/TE-140"
 brand = "brand/t-works"
 number = "TE-140"
 name = "Spring Steel 5.8mm Ball with Backstop (For Kyosho Optima)"
-seen_by = "2021-07-16"
-seen_by_source = "https://www.rc-tworks.com/products/te-140-spring-steel-5-8mm-ball-with-backstop-for-kyosho-optima-4pcs"
+seen_by = "2021-01-25"
+seen_by_source = "https://web.archive.org/web/20210125082453/https://www.rc-tworks.com/products/te-140-spring-steel-5-8mm-ball-with-backstop-for-kyosho-optima-4pcs"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/te-140-spring-steel-5-8mm-ball-with-backstop-for-kyosho-optima-4pcs", kind = "maker" },
@@ -13,3 +13,6 @@ pack_qty_basis = "name"
 category = "ball-end"
 ball_mm = 5.8
 material = "steel"
+fits = [
+  { kit = "kit/kyosho/optima", type = "direct", source = "doc/t-works/store", notes = "Listed for the Kyosho Optima (link_car_kits.py)" },
+]

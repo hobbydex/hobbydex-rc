@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-8105"
 brand = "brand/gfrp"
 number = "GFR-8105"
 name = "Apollo Servo Saver"
+gtin = "0721214260690"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/apollo-servo-saver/", kind = "maker" },
 ]
 category = "steering"
+fits = [
+  { kit = "kit/gfrp/apollo", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Apollo (link_car_kits.py)" },
+]

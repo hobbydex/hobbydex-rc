@@ -2,6 +2,8 @@ id = "part/t-works/TO-080"
 brand = "brand/t-works"
 number = "TO-080"
 name = "CNC Machined 1.3mmX6Tapered Shock Pistons 15mm(For Team Durango DNX408)"
+seen_by = "2021-05-05"
+seen_by_source = "https://web.archive.org/web/20210505215340/https://www.rc-tworks.com/products/to-080"
 name_source = "manufacturer"
 links = [
   { site = "T-Work's", url = "https://www.rc-tworks.com/products/to-080", kind = "maker" },
@@ -9,3 +11,6 @@ links = [
 category = "shock"
 shock_part = "piston"
 bore_mm = 15
+fits = [
+  { kit = "kit/team-durango/dnx408", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Team Durango DNX408 (link_car_kits.py)" },
+]

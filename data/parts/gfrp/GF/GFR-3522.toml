@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-3522"
 brand = "brand/gfrp"
 number = "GFR-3522"
 name = "Arrow RS Rear Shock Tower"
+gtin = "721214269921"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/arrow-rs-rear-shock-tower/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/arrow-rs", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP Arrow RS (link_car_kits.py)" },
+]

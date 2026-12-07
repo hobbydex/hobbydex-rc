@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-3105"
 brand = "brand/gfrp"
 number = "GFR-3105"
 name = "2024 Prodigy Chassis"
+gtin = "0721214267262"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2024-prodigy-chassis/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/prodigy", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2024 Prodigy Chassis (link_car_kits.py)" },
+]

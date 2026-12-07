@@ -2,8 +2,12 @@ id = "part/gfrp/GFR-1302"
 brand = "brand/gfrp"
 number = "GFR-1302"
 name = "2021 Assault Rear Shock Tower"
+gtin = "0721214261864"
 name_source = "manufacturer"
 links = [
   { site = "Team GFRP", url = "https://teamgfrp.com/2021-assault-rear-shock-tower/", kind = "maker" },
 ]
 category = "chassis"
+fits = [
+  { kit = "kit/gfrp/assault", type = "replaces", source = "doc/gfrp/store", notes = "Listed for the Team GFRP 2021 Assault (link_car_kits.py)" },
+]
