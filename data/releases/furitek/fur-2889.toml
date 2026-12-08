@@ -14,4 +14,8 @@ links = [
 ]
 livery = "Nebula Edition"
 range = "furitek/krawl-buggy-30-4ws-fullrange-comp-artr-colours"
-documents = ["doc/furitek/fur-2889-product-page"]
+documents = ["doc/furitek/fur-2889-product-page", "doc/furitek/manual-krawl-buggy-30-4ws-artr-web"]
+needs = [
+  { item = "battery", source = "doc/furitek/fur-2889-product-page" },
+  { item = "charger", source = "doc/furitek/fur-2889-product-page" },
+]
