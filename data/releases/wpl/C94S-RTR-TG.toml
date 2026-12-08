@@ -5,8 +5,18 @@ number = "C94S-RTR-TG"
 name = "C94S - RTR - UAZ-469"
 kind = "rtr"
 status = "released"
+depicts = { make = "UAZ", model = "469" }
+notes = "Release year unknown; C94S in WPL's store"
+provenance = "C94S in WPL's store (read 2026-12-07)"
 seen_by = "2026-12-07"
 seen_by_source = "https://www.wpl-rc.com/products/c94s-rtr-uaz-469"
+contains = [
+  { part = "part/wpl/OP-11043-AG", role = "listed", source = "doc/wpl/store" },
+  { part = "part/wpl/OP-11043-W", role = "listed", source = "doc/wpl/store" },
+  { part = "part/wpl/OP-11048", role = "option", source = "doc/wpl/store" },
+  { part = "part/wpl/OP-11052", role = "option", source = "doc/wpl/store" },
+]
+documents = ["doc/wpl/C94S-RTR-TG-page"]
 links = [
   { site = "WPL", url = "https://www.wpl-rc.com/products/c94s-rtr-uaz-469" },
 ]
