@@ -10,6 +10,9 @@ frequency_band = "2.4GHz"
 battery = ["AA", "LiPo"]
 operating_v = [4, 9]
 range_m = 300
+compatible_receivers = [
+  { part = "part/flysky/FS-R11P", note = "Receivers with ANT Protocol" },
+]
 links = [
   { site = "FlySky", url = "https://www.flysky-cn.com/g7pdescription-2" },
 ]
@@ -25,3 +28,4 @@ frequency_band = "https://www.flysky-cn.com/g7pdescription-2"
 battery = "https://www.flysky-cn.com/g7pdescription-2"
 operating_v = "https://www.flysky-cn.com/g7pdescription-2"
 range_m = "https://www.flysky-cn.com/g7pdescription-2"
+compatible_receivers = "https://www.flysky-cn.com/g7pdescription-2"
