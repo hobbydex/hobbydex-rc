@@ -22,9 +22,10 @@ equivalent_to = [
   { spec = "spec/servo/standard-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
 ]
 material = "steel"
-links = [{ site = "Savox", url = "https://savox-servo.com/en/product/SB-2295SG/savox-servo-sb-2295sg-digital-high-voltage-brushless-motor-steel-gear" }]
+links = [{ site = "Savox", url = "https://www.teamsavox.com/product/sb-2295sg/" }]
 performance = [
-  { voltage = 6, torque_kgcm = 24, speed_s = 0.07, source = "doc/savox/product-pages-savox-servo-com" },
-  { voltage = 7.4, torque_kgcm = 32, speed_s = 0.06, source = "doc/savox/product-pages-savox-servo-com" },
-  { voltage = 8.4, torque_kgcm = 40, speed_s = 0.05, source = "doc/savox/product-pages-savox-servo-com" },
+  { voltage = 6, torque_kgcm = 24, speed_s = 0.07, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 7.4, torque_kgcm = 32, speed_s = 0.06, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 8.4, torque_kgcm = 40, speed_s = 0.05, source = "doc/savox/product-pages-teamsavox-com" },
 ]
+frequency_hz = [50, 360]

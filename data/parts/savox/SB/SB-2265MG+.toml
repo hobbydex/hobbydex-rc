@@ -1,0 +1,29 @@
+id = "part/savox/SB-2265MG+"
+brand = "brand/savox"
+number = "SB-2265MG+"
+name = "SB-2265MG+"
+category = "servo"
+category_source = "curated"
+dimensions_mm = [40.8, 20.2, 25.6]
+weight_g = 50
+voltage_range = "6.0V-8.4V"
+gear_material = "metal"
+motor = "brushless"
+connector = "JR"
+bearings = 2
+bearing_kind = "ball"
+frequency_hz = [50, 360]
+torque_kgcm = 17
+speed_s = 0.07
+voltage = 8.4
+performance = [
+  { voltage = 6, torque_kgcm = 10, speed_s = 0.1, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 7.4, torque_kgcm = 13, speed_s = 0.08, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 8.4, torque_kgcm = 17, speed_s = 0.07, source = "doc/savox/product-pages-teamsavox-com" },
+]
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
+]
+links = [
+  { site = "Savox", url = "https://www.teamsavox.com/product/sb-2265mgp/" },
+]

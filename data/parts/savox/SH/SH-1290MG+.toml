@@ -21,8 +21,9 @@ connector = "JR"
 equivalent_to = [
   { spec = "spec/servo/standard-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
 ]
-links = [ { site = "Savox", url = "https://savox-servo.com/en/product/SH-1290MGplus/savox-servo-sh-1290mg-digital-coreless-motor-metal-gear" } ]
+links = [{ site = "Savox", url = "https://www.teamsavox.com/product/sh-1290mgp/" }]
 performance = [
-  { voltage = 4.8, torque_kgcm = 4, speed_s = 0.06, source = "doc/savox/product-pages-savox-servo-com" },
-  { voltage = 6, torque_kgcm = 5, speed_s = 0.05, source = "doc/savox/product-pages-savox-servo-com" },
+  { voltage = 4.8, torque_kgcm = 4, speed_s = 0.06, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 6, torque_kgcm = 5, speed_s = 0.05, source = "doc/savox/product-pages-teamsavox-com" },
 ]
+frequency_hz = [50, 360]

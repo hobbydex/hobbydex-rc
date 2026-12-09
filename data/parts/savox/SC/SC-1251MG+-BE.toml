@@ -1,0 +1,29 @@
+id = "part/savox/SC-1251MG+-BE"
+brand = "brand/savox"
+number = "SC-1251MG+-BE"
+listed_as = ["SC-1251MG+ BE"]
+name = "SC-1251MG+ BE"
+category = "servo"
+category_source = "curated"
+dimensions_mm = [40.8, 20.2, 25.6]
+weight_g = 44.5
+voltage_range = "4.8V-6.0V"
+gear_material = "metal"
+motor = "coreless"
+connector = "JR"
+bearings = 2
+bearing_kind = "ball"
+frequency_hz = [50, 360]
+torque_kgcm = 9
+speed_s = 0.09
+voltage = 6
+performance = [
+  { voltage = 4.8, torque_kgcm = 7, speed_s = 0.1, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 6, torque_kgcm = 9, speed_s = 0.09, source = "doc/savox/product-pages-teamsavox-com" },
+]
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
+]
+links = [
+  { site = "Savox", url = "https://www.teamsavox.com/product/sc-1251mgp-be/" },
+]

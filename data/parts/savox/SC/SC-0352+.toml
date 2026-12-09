@@ -21,8 +21,9 @@ connector = "JR"
 equivalent_to = [
   { spec = "spec/servo/standard-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
 ]
-links = [ { site = "Savox", url = "https://savox-servo.com/en/product/SC-0352plus/savox-servo-sc-0352-digital-dc-motor" } ]
+links = [{ site = "Savox", url = "https://www.teamsavox.com/product/sc-0352p/" }]
 performance = [
-  { voltage = 4.8, torque_kgcm = 4.2, speed_s = 0.14, source = "doc/savox/product-pages-savox-servo-com" },
-  { voltage = 6, torque_kgcm = 6.5, speed_s = 0.11, source = "doc/savox/product-pages-savox-servo-com" },
+  { voltage = 4.8, torque_kgcm = 4.2, speed_s = 0.14, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 6, torque_kgcm = 6.5, speed_s = 0.11, source = "doc/savox/product-pages-teamsavox-com" },
 ]
+frequency_hz = [50, 360]

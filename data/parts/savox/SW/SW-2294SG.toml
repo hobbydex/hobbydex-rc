@@ -16,10 +16,14 @@ equivalent_to = [
   { spec = "spec/servo/standard-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
 ]
 material = "steel"
-links = [{ site = "Savox", url = "https://savox-servo.com/en/product/SW-2294SG/savox-servo-sw-2294sg-digital-brushless-motor-waterproof-steel-gear" }]
+links = [{ site = "Savox", url = "https://www.teamsavox.com/product/sw-2294sg/" }]
 performance = [
-  { voltage = 16.8, torque_kgcm = 75, speed_s = 0.11, source = "doc/savox/product-pages-savox-servo-com" },
+  { voltage = 16.8, torque_kgcm = 75, speed_s = 0.11, source = "doc/savox/product-pages-teamsavox-com" },
 ]
 voltage = 16.8
 torque_kgcm = 75
 speed_s = 0.11
+bearings = 3
+bearing_kind = "ball"
+frequency_hz = [50, 360]
+waterproof = true
