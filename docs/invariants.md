@@ -110,6 +110,11 @@ goes in `provenance`. The words are `RECORD_RESEARCH` and `ROW_RESEARCH` in `tes
 Scales in names (`test_records.py`, hard): `name-scale-without-slash` fails a part, kit, release or document (no video) whose
 name or title has a scale without its slash before a vehicle word ("1 10 rc drift"). The pattern is `SPACED_SCALE` in `tests/invariants/rules.py`.
 
+First-seen days (`test_records.py`, hard): `first-seen-maker-page` fails a `first_seen` that is not a day up to today, sits on a
+record other than a release or part, or whose `seen_by` of the same day cites anything but one of the record's own maker
+pages (a link without kind or a `sources` page; never a dealer link, an archive capture or a video); a `seen_by` after it,
+or none without a stated date, fails too (docs/schema.md "first_seen").
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.
