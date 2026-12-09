@@ -20,9 +20,13 @@ equivalent_to = [
   { spec = "spec/servo/standard-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
 ]
 material = "steel"
-links = [ { site = "Savox", url = "https://savox-servo.com/en/product/SW-1210SGplus/savox-servo-sw-1210sg-digital-coreless-motor-waterproof-steel-gear" } ]
+links = [{ site = "Savox", url = "https://www.teamsavox.com/product/sw-1210sgp/" }]
 performance = [
-  { voltage = 6, torque_kgcm = 20, speed_s = 0.15, source = "doc/savox/product-pages-savox-servo-com" },
-  { voltage = 7.4, torque_kgcm = 32, speed_s = 0.13, source = "doc/savox/product-pages-savox-servo-com" },
-  { voltage = 8.4, torque_kgcm = 37, speed_s = 0.12, source = "doc/savox/product-pages-savox-servo-com" },
+  { voltage = 6, torque_kgcm = 20, speed_s = 0.15, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 7.4, torque_kgcm = 32, speed_s = 0.13, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 8.4, torque_kgcm = 37, speed_s = 0.12, source = "doc/savox/product-pages-teamsavox-com" },
 ]
+bearings = 2
+bearing_kind = "ball"
+frequency_hz = [50, 360]
+waterproof = true

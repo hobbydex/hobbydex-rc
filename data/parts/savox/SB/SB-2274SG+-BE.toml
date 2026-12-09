@@ -1,0 +1,30 @@
+id = "part/savox/SB-2274SG+-BE"
+brand = "brand/savox"
+number = "SB-2274SG+-BE"
+listed_as = ["SB-2274SG+ BE"]
+name = "SB-2274SG+ BE"
+category = "servo"
+category_source = "curated"
+dimensions_mm = [40.3, 20.2, 38.7]
+weight_g = 69
+voltage_range = "6.0V-8.4V"
+gear_material = "steel"
+motor = "brushless"
+connector = "JR"
+bearings = 2
+bearing_kind = "ball"
+frequency_hz = [50, 360]
+torque_kgcm = 30
+speed_s = 0.07
+voltage = 8.4
+performance = [
+  { voltage = 6, torque_kgcm = 20, speed_s = 0.105, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 7.4, torque_kgcm = 25, speed_s = 0.08, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 8.4, torque_kgcm = 30, speed_s = 0.07, source = "doc/savox/product-pages-teamsavox-com" },
+]
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
+]
+links = [
+  { site = "Savox", url = "https://www.teamsavox.com/product/sb-2274sgp-be/" },
+]

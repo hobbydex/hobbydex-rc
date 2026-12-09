@@ -7,7 +7,7 @@ seen_by_source = "https://web.archive.org/web/20220819090205/https://www.savox-s
 category = "servo"
 category_source = "curated"
 gtin = "4710006994109"
-dimensions_mm = [30, 10, 30]
+dimensions_mm = [30, 10]
 weight_g = 27
 torque_kgcm = 10
 voltage = 8.4
@@ -19,4 +19,7 @@ connector = "JR"
 equivalent_to = [
   { spec = "spec/servo/wing-21t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
 ]
-links = [{ site = "Savox", url = "https://savox-servo.com/en/product/SG-1212MG/savox-servo-sg-1212mg-digital-high-voltage-coreless-motor-metal-gear" }]
+links = [{ site = "Savox", url = "https://www.teamsavox.com/product/sg-1212mg/" }]
+bearings = 2
+bearing_kind = "ball"
+frequency_hz = [50, 360]

@@ -20,8 +20,11 @@ equivalent_to = [
   { spec = "spec/servo/standard-25t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
 ]
 material = "titanium"
-links = [ { site = "Savox", url = "https://savox-servo.com/en/product/SA-1256TGplus/savox-servo-sa-1256tg-digital-coreless-motor-titanium-gear" } ]
+links = [{ site = "Savox", url = "https://www.teamsavox.com/product/sa-1256tgp/" }]
 performance = [
-  { voltage = 4.8, torque_kgcm = 16, speed_s = 0.18, source = "doc/savox/product-pages-savox-servo-com" },
-  { voltage = 6, torque_kgcm = 20, speed_s = 0.15, source = "doc/savox/product-pages-savox-servo-com" },
+  { voltage = 4.8, torque_kgcm = 16, speed_s = 0.18, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 6, torque_kgcm = 20, speed_s = 0.15, source = "doc/savox/product-pages-teamsavox-com" },
 ]
+bearings = 2
+bearing_kind = "ball"
+frequency_hz = [50, 360]

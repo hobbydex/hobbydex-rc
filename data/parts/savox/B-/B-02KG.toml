@@ -1,0 +1,28 @@
+id = "part/savox/B-02KG"
+brand = "brand/savox"
+number = "B-02KG"
+name = "B-02KG"
+category = "servo"
+category_source = "curated"
+dimensions_mm = [22.8, 12, 25.4]
+weight_g = 11
+voltage_range = "4.8V-6.0V"
+gear_material = "composite"
+motor = "cored"
+connector = "JR"
+bearings = 1
+dead_band_us = 20
+frequency_hz = 50
+torque_kgcm = 2.6
+speed_s = 0.16
+voltage = 6
+performance = [
+  { voltage = 4.8, torque_kgcm = 2.2, speed_s = 0.21, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 6, torque_kgcm = 2.6, speed_s = 0.16, source = "doc/savox/product-pages-teamsavox-com" },
+]
+equivalent_to = [
+  { spec = "spec/servo/micro-21t", match = "functional", notes = "Size class and spline from Savox's specifications; check the case size and mounting holes" },
+]
+links = [
+  { site = "Savox", url = "https://www.teamsavox.com/product/b-02kg/" },
+]
