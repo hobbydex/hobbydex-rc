@@ -382,6 +382,8 @@ A capture of any page that shows the item (its number is on the page, a listing 
 
 A manual's date is an on-sale bound, not a release year (decisions.md, 2026-10-20). A copyright year gives `seen_by` at year precision, a print month (Traxxas R00 code, Horizon "Created MM/YY") at month precision, and the release's `notes` say where it came from ("on sale by: the manual's copyright line (c) 2023"). The earliest bound wins: an earlier Wayback capture or shop date replaces a later `seen_by`, never the reverse. A release with `announced` keeps the announced date and gets no `seen_by`.
 
+`first_seen` (optional, `YYYY-MM-DD`, a release or part): the day the record was first seen on its maker's own site as a new product, the day the maker page it was made from was first fetched. It is written only on a record that a source run adds after that source's initial run is complete (never on the run that first reads a site, never on a stored record, never from a dealer, shop, fan or archive page), together with `seen_by` (the same day) and `seen_by_source` (that maker page, one of its links without kind or a `sources` page), and only when the record has no `released`, `year`, `announced` or earlier `seen_by` (decisions, 2026-12-09). It marks that bound as a first sighting on the maker's site, not an archive or shop bound: the site's Latest list counts it as a date like a maker news post's day. It stays when an earlier bound later replaces `seen_by` (then `seen_by` is before it) or a stated date replaces the bound. The hard invariant `first-seen-maker-page` holds it to these rules.
+
 ## part
 
 A branded, numbered product. `number` is exactly as the manufacturer prints it,
@@ -433,6 +435,8 @@ was first fetched (from 2026-10-27 on; `seen_by_source` is that page). Days on
 which a shop published, or we first fetched, dozens of parts at once (a
 migration or a first sweep) are not used. The site's Latest list shows it as
 "seen by".
+A part new to a source run after the source's initial run also gets
+`first_seen`, as for a release; the Latest list counts that day.
 
 `category`: what kind of part it is, one of the categories in `data/categories` (see category below): `ball-end`, `battery`, `bearing`, `body`, `body-accessory`, `bumper-guard`, `charger`, `chassis`, `clip`, `cooling`, `decal`, `differential`, `drivetrain`, `electronics`, `engine-fuel`, `esc`, `gear`, `glue`, `hardware-set`, `light`, `manual`, `merchandise`, `misc`, `motor`, `nut`, `o-ring-seal`, `oil-grease`, `paint`, `parts-tree`, `pin`, `pinion`, `radio`, `rod-end`, `scale-accessory`, `screw`, `servo`, `shock`, `shock-spring`, `spur-gear`, `steering`, `suspension`, `tire`, `tool`, `turnbuckle`, `washer-shim`, `wheel`, `wing`, `wire`. It is derived
 from the name by a classifier and recomputed when the rules improve; set

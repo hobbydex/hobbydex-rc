@@ -1,5 +1,5 @@
 """Fields a record may not leave empty (NOT NULL), and the known gaps that may only shrink."""
-import json
+import datetime, json, re
 
 from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, SPACED_SCALE, brand_research_wording, record_research_wording, walk_strings, without_own_website
 
@@ -182,3 +182,31 @@ def test_name_scale_without_slash(hard, db):
         if m:
             rows.append((rid, f"a scale without its slash: {m.group(0)!r}"))
     hard(rows, name="name-scale-without-slash")
+
+
+def test_first_seen_maker_page(hard, db):
+    """first_seen (a release or part first seen on its maker's site, docs/schema.md) is a day not in the future; the
+    seen_by it came with is that day from one of the record's own maker pages (a link without kind or a sources page;
+    never a dealer, archive or video page), or an earlier bound that replaced it, or gone for a stated date."""
+    today = datetime.date.today().isoformat()
+    rows = []
+    for rid, kind, data in db.execute("""SELECT id, kind, data FROM records
+            WHERE json_type(data, '$.first_seen') IS NOT NULL"""):
+        d = json.loads(data)
+        fs, sb, ss = d.get("first_seen"), d.get("seen_by"), d.get("seen_by_source")
+        if kind not in ("release", "part"):
+            rows.append((rid, f"first_seen on a {kind}: only a release or part has one"))
+        elif not (isinstance(fs, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", fs) and fs <= today):
+            rows.append((rid, f"first_seen {fs!r} is not a day up to today"))
+        elif sb is None:
+            if not any(k in d for k in ("released", "year", "announced")):
+                rows.append((rid, "first_seen with no seen_by and no stated date"))
+        elif str(sb) == fs:
+            own = {l.get("url") for l in d.get("links") or [] if isinstance(l, dict) and "kind" not in l}
+            own |= set((d.get("sources") or {}).values()) if isinstance(d.get("sources"), dict) else set()
+            if not (isinstance(ss, str) and ss.startswith("https://") and ss in own
+                    and not re.match(r"https://(web\.archive\.org|www\.youtube\.com|youtu\.be)/", ss)):
+                rows.append((rid, f"first_seen {fs} from {ss!r}, not one of its own maker pages"))
+        elif str(sb)[:len(fs)] > fs[:len(str(sb))]:
+            rows.append((rid, f"seen_by {sb} after first_seen {fs}"))
+    hard(rows, name="first-seen-maker-page")
