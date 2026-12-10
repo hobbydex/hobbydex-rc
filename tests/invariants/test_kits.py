@@ -1,7 +1,7 @@
 """Kits (platforms): names and releases (the data-only checks of the daily audit, under their audit names)."""
 import collections, glob, hashlib, json, os, re
 
-from rules import NEAR_DUP_KEPT, YEAR, depicts_listing_text, depicts_slug_model, near_dup_key, norm_name
+from rules import NEAR_DUP_KEPT, YEAR, depicts_listing_text, kit_model_code, model_numbers, depicts_slug_model, near_dup_key, norm_name
 
 
 def test_platform_year_name(ratchet, db):
@@ -159,3 +159,28 @@ def test_outline_shared_across_kinds(hard, db):
             for eid, k in members:
                 rows.append((eid, f"outline shared with {len(members) - 1} others, kinds {', '.join(sorted(kinds))}; this is a {k}"))
     hard(rows, name="outline-shared-across-kinds")
+
+
+def test_kit_model_number_twin(ratchet, db):
+    """A brand that names a kit by its model number (kit/heng-long/3818) has no second kit whose name prints that number
+    at the same scale: put the second kit's releases under the numbered kit and retire it (former_ids)."""
+    kits = collections.defaultdict(dict)
+    for kid, brand, name, scale in db.execute("""SELECT id, json_extract(data, '$.brand'), json_extract(data, '$.name'),
+            json_extract(data, '$.scale') FROM records WHERE kind = 'kit'"""):
+        kits[brand][kid] = (name, scale)
+    rows = []
+    for brand, ks in kits.items():
+        coded = collections.defaultdict(list)
+        for kid in ks:
+            if code := kit_model_code(kid):
+                coded[re.match(r"\d+", code).group(0)].append(kid)
+        if not coded:
+            continue
+        for kid, (name, scale) in ks.items():
+            if kit_model_code(kid):
+                continue
+            twins = sorted(o for n in model_numbers(name) for o in coded.get(n, [])
+                           if not (scale and ks[o][1] and scale != ks[o][1]))
+            if twins:
+                rows.append((kid, f"prints the model number of {', '.join(twins)}"))
+    ratchet("kit-model-number-twin", rows)
