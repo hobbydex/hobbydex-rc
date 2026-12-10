@@ -8,6 +8,19 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import rules  # noqa: E402
 
 
+class KitModelNumber(unittest.TestCase):
+    """kit-model-number-twin: kits named by a model number and the numbers a name prints."""
+
+    def test_kit_ids_that_are_model_numbers(self):
+        for kid, code in (("kit/heng-long/3818", "3818"), ("kit/heng-long/3888A", "3888A"), ("kit/heng-long/3818-1-6", "3818-1-6"),
+                          ("kit/wltoys/10428-b2", "10428-b2"), ("kit/heng-long/tank-german-tiger-i-3818", None), ("kit/arrma/kraton", None)):
+            self.assertEqual(rules.kit_model_code(kid), code, kid)
+
+    def test_numbers_a_name_prints(self):
+        self.assertEqual(rules.model_numbers("1/16 RC Tank German King Tiger 3888A - BB, 3000mAh"), {"3888"})
+        self.assertEqual(rules.model_numbers("HL-3818-1-Pro, TH17244-UK, 2.4G 7.0"), {"3818"})
+
+
 class DepictsListingText(unittest.TestCase):
     """depicts-model-listing-text: listing words in a depicts model."""
 

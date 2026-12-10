@@ -111,6 +111,23 @@ def same_product_record(a, b):
     return bool(sa and sb and sa.lower().rstrip("/") == sb.lower().rstrip("/"))
 
 
+# kit-model-number-twin: a brand that names a kit by its model number (kit/heng-long/3818, 3888A, 3818-1-6, kit/wltoys/10428-b)
+# holds no second kit whose name prints that number at the same scale ("Tank German Tiger I 3818" beside kit/heng-long/3818).
+KIT_CODE = re.compile(r"\d{4,5}[a-z]?(?:-(?:\d{1,2}|[a-z]\d?))*", re.I)
+MODEL_NUMBER = re.compile(r"(?<![\w.])(\d{4,5})(?=[A-Za-z]?(?![\w.]))")   # 3818, 3888A, 3818-1; not 3000mAh
+
+
+def kit_model_code(kit_id):
+    """The model number a kit's id is (kit/heng-long/3888A -> 3888A), or None."""
+    tail = str(kit_id).rsplit("/", 1)[-1]
+    return tail if KIT_CODE.fullmatch(tail) else None
+
+
+def model_numbers(name):
+    """The four- or five-digit model numbers a name prints ("Tiger I 3818 Pro" -> {"3818"}, "3888A" -> {"3888"})."""
+    return set(MODEL_NUMBER.findall(str(name or "")))
+
+
 # tamiya-*-no-link: a Tamiya record links its maker's page: the Tamiya product link (no kind), a kind maker link, or a
 # kind archive capture of a tamiya.com or tamiyausa.com page. Dealer and fan-site links never count.
 TAMIYA_CAPTURE = re.compile(r"^https?://web\.archive\.org/web/\d{14}\w*/https?://(?:www\.)?tamiya(?:usa)?\.com(?::\d+)?/")

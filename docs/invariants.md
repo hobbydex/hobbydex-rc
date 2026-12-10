@@ -97,6 +97,11 @@ Vehicle models (`test_kits.py`, hard): `depicts-model-slug` fails a release or p
 more words all in lower case, as a shop address writes them ("s13 silvia pandem v3"); the vehicles linker gives such
 words the spelling they have in other models ("Silvia S13 Pandem V3").
 
+Model-number kits (`test_kits.py`, blocking ratchet): `kit-model-number-twin` fails a kit whose name prints the model
+number of a kit of its brand that is named by it (kit/heng-long/3818, 3888A, 3818-1-6), at the same scale or with a scale
+missing ("Tank German Tiger I 3818" beside kit/heng-long/3818). The new-cars importer of hobbydex-tools puts a release whose
+title prints such a number under that kit. The rules are `kit_model_code` and `model_numbers` in `tests/invariants/rules.py`.
+
 Brand descriptions (`test_records.py`, blocking ratchet): `brand-notes-research-wording` fails a brand whose `notes`
 say how a fact was found ("best-supported value", "Country from ...", "no site was found", "read 2026-11-18", "its
 About page") instead of describing the brand; the site shows them to visitors (docs/schema.md "brand"). The words are
