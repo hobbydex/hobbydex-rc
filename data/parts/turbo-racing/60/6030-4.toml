@@ -9,9 +9,13 @@ links = [
   { site = "Turbo Racing", url = "https://www.turboracing.net/claprod_view.aspx?nid=28&typeid=80&id=254" },
 ]
 
-[unchecked]
-torque = "https://www.turboracing.net/claprod_view.aspx?nid=28&typeid=80&id=254"
-speed = "https://www.turboracing.net/claprod_view.aspx?nid=28&typeid=80&id=254"
-voltage = "https://www.turboracing.net/claprod_view.aspx?nid=28&typeid=80&id=254"
+speed_s = 0.18
+torque_kgcm = 29.7
+voltage = 6
+dimensions_mm = [63, 32, 55]
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", notes = "Size class from the case size; Turbo Racing states no spline; check the mounting holes" },
+]
+
+[unstated]
 voltage-range = "https://www.turboracing.net/claprod_view.aspx?nid=28&typeid=80&id=254"
-size = "https://www.turboracing.net/claprod_view.aspx?nid=28&typeid=80&id=254"
