@@ -24,3 +24,8 @@ equivalent_to = [
 material = "steel"
 links = [{ site = "Savox", url = "https://www.teamsavox.com/product/sb-2292sg/" }]
 frequency_hz = [50, 360]
+performance = [
+  { voltage = 6, torque_kgcm = 27, speed_s = 0.085, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 7.4, torque_kgcm = 36, speed_s = 0.07, source = "doc/savox/product-pages-teamsavox-com" },
+  { voltage = 8.4, torque_kgcm = 50, speed_s = 0.055, source = "doc/savox/product-pages-teamsavox-com" },
+]
