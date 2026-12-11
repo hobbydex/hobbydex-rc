@@ -1,0 +1,18 @@
+id = "part/ofna/40823"
+brand = "brand/ofna"
+number = "40823"
+name = "ARM PIN 3x25.8mm JL10e"
+name_source = "manual"
+status = "discontinued"
+seen_by = "2010-10-11"
+seen_by_source = "https://web.archive.org/web/20101011101057/http://ofna.com:80/carousel/Assets/PR_34976.pdf"
+fits = [
+  { kit = "kit/ofna/jammin-scrt10", type = "direct", source = "doc/ofna/parts-list-34976" },
+  { kit = "kit/ofna/jammin-scrt10-nitro", type = "direct", source = "doc/ofna/parts-list-34977" },
+  { kit = "kit/ofna/nexx-10sc", type = "direct", source = "doc/ofna/parts-list-34980" },
+]
+documents = ["doc/ofna/parts-list-34976", "doc/ofna/parts-list-34977", "doc/ofna/parts-list-34980"]
+category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/3x25.8", match = "close", notes = "Hinge or pivot pin: may have E-clip grooves or a threaded end; check the part" },
+]

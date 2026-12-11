@@ -1,0 +1,18 @@
+id = "part/ofna/41361"
+brand = "brand/ofna"
+number = "41361"
+name = "Ball Bearing 8x14mm X3"
+name_source = "manual"
+status = "discontinued"
+seen_by = "2012-05-06"
+seen_by_source = "https://web.archive.org/web/20120506124740/http://www.ofna.com/carousel/Assets/PR_34930.pdf"
+fits = [
+  { kit = "kit/ofna/x3-sabre", type = "direct", source = "doc/ofna/parts-list-34930" },
+]
+documents = ["doc/ofna/parts-list-34930"]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/8x14x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
