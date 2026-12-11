@@ -1,0 +1,19 @@
+id = "part/kawada/PNC33"
+brand = "brand/kawada"
+number = "PNC33"
+name = "Steel Pinion Gear 64P 33T"
+name_source = "manufacturer"
+gtin = "4946649030113"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNC33" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/64dp-33t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+material = "steel"
+teeth = 33
+pitch_dp = 64
+
+[unchecked]
+bore = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNC33"

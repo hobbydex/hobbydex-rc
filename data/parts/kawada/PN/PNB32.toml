@@ -1,0 +1,19 @@
+id = "part/kawada/PNB32"
+brand = "brand/kawada"
+number = "PNB32"
+name = "Super Duralumin Pinion Gear 64P 32T"
+name_source = "manufacturer"
+gtin = "4946649045247"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNB32" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/64dp-32t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+material = "aluminium"
+teeth = 32
+pitch_dp = 64
+
+[unchecked]
+bore = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNB32"

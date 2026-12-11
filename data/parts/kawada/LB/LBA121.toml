@@ -1,0 +1,21 @@
+id = "part/kawada/LBA121"
+brand = "brand/kawada"
+number = "LBA121"
+name = "Li-Po Battery 6200mAh-80C(7.4V)"
+name_source = "manufacturer"
+gtin = "4946649032759"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA121" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-6200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 6200
+c_rating = 80
+
+[unchecked]
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA121"

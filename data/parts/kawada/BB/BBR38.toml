@@ -1,0 +1,18 @@
+id = "part/kawada/BBR38"
+brand = "brand/kawada"
+number = "BBR38"
+name = "R-Spec Ball Bearing 3X8 :"
+name_source = "manufacturer"
+gtin = "4946649033824"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=BBR38" },
+]
+fits = [
+  { kit = "kit/kawada/m300fx", type = "direct", source = "doc/kawada/product-list" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/3x8x4", match = "close", notes = "Width not stated in the name; 4 mm is the standard width of a 3x8 bearing (693)" },
+]

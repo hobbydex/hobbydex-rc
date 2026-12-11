@@ -3,6 +3,12 @@ brand = "brand/kawada"
 number = "B29S"
 name = "Direct Servo Saver Lock"
 category = "steering"
+name_source = "manufacturer"
+gtin = "4946649016575"
 links = [
-  { site = "rcMart", url = "https://www.rcmart.com/kawada-direct-servo-saver-with-lock-b29s-00033928", kind = "dealer" },
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=B29S" },
+]
+fits = [
+  { kit = "kit/kawada/m300rsx", type = "direct", source = "doc/kawada/product-list" },
+  { kit = "kit/kawada/sv-10-sigma", type = "direct", source = "doc/kawada/product-list" },
 ]

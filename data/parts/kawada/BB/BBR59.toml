@@ -1,0 +1,18 @@
+id = "part/kawada/BBR59"
+brand = "brand/kawada"
+number = "BBR59"
+name = "R-Spec Ball Bearing 5X9 :"
+name_source = "manufacturer"
+gtin = "4946649033855"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=BBR59" },
+]
+fits = [
+  { kit = "kit/kawada/sv-10-sigma", type = "direct", source = "doc/kawada/product-list" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/5x9x3", match = "close", notes = "Width not stated in the name; 3 mm is the standard width of a 5x9 bearing (MR95)" },
+]
