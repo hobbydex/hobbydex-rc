@@ -1,0 +1,22 @@
+id = "part/kawada/DN901A"
+brand = "brand/kawada"
+number = "DN901A"
+name = "Shock Cace for DN100A :"
+name_source = "manufacturer"
+gtin = "4946649016247"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=DN901A" },
+]
+fits = [
+  { kit = "kit/kawada/sv-10-sigma", type = "direct", source = "doc/kawada/product-list" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
+category = "shock"
+shock_part = "complete"
+related = [
+  { part = "part/kawada/DN100A", relation = "for", notes = "link_part_refs" },
+]
+
+[unchecked]
+length = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=DN901A"

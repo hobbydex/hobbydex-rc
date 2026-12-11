@@ -1,0 +1,19 @@
+id = "part/kawada/PNC528"
+brand = "brand/kawada"
+number = "PNC528"
+name = "Steel Pinion Gear 48P 28T"
+name_source = "manufacturer"
+gtin = "4946649028721"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNC528" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-28t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+material = "steel"
+teeth = 28
+pitch_dp = 48
+
+[unchecked]
+bore = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNC528"

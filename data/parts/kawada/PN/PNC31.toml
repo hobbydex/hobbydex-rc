@@ -1,0 +1,19 @@
+id = "part/kawada/PNC31"
+brand = "brand/kawada"
+number = "PNC31"
+name = "Steel Pinion Gear 64P 31T"
+name_source = "manufacturer"
+gtin = "4946649030090"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNC31" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/64dp-31t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+material = "steel"
+teeth = 31
+pitch_dp = 64
+
+[unchecked]
+bore = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNC31"
