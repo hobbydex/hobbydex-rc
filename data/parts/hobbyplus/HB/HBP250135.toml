@@ -1,0 +1,22 @@
+id = "part/hobbyplus/HBP250135"
+brand = "brand/hobbyplus"
+number = "HBP250135"
+name = "Battery, 7.4v 350mah LiPo, Speck"
+name_source = "manufacturer"
+links = [
+  { site = "HobbyPlus", url = "https://hbplusrc.com/products/battery-7-4v-350mah-lipo-speck" },
+]
+category = "battery"
+chemistry = "lipo"
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-350mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 2
+capacity_mah = 350
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://hbplusrc.com/products/battery-7-4v-350mah-lipo-speck"
+connector = "https://hbplusrc.com/products/battery-7-4v-350mah-lipo-speck"

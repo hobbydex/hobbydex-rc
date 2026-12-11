@@ -1,0 +1,24 @@
+id = "part/hobbyplus/HBP240491"
+brand = "brand/hobbyplus"
+number = "HBP240491"
+name = "11.1V 3S 360MAH 20C Lipo Battery"
+seen_by = "2025-02-17"
+seen_by_source = "https://hbplusrc.com/products/11-1v-3s-360mah-20c-lipo-battery"
+name_source = "manufacturer"
+links = [
+  { site = "HobbyPlus", url = "https://hbplusrc.com/products/11-1v-3s-360mah-20c-lipo-battery" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 3
+voltage = 11.1
+equivalent_to = [
+  { spec = "spec/battery/lipo-3s-360mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 360
+c_rating = 20
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://hbplusrc.com/products/11-1v-3s-360mah-20c-lipo-battery"
