@@ -1,0 +1,18 @@
+id = "part/ofna/39097"
+brand = "brand/ofna"
+number = "39097"
+name = "Pinion 27T 48P Stock JL10 Drft"
+name_source = "manual"
+status = "discontinued"
+seen_by = "2010-11-17"
+seen_by_source = "https://web.archive.org/web/20101117180435/http://ofna.com:80/carousel/Assets/PR_34722.pdf"
+fits = [
+  { kit = "kit/ofna/jl10e-drift", type = "direct", source = "doc/ofna/parts-list-34722" },
+]
+documents = ["doc/ofna/parts-list-34722"]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-27t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+teeth = 27
+pitch_dp = 48

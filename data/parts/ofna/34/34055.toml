@@ -1,0 +1,18 @@
+id = "part/ofna/34055"
+brand = "brand/ofna"
+number = "34055"
+name = "Pins, Lower Rear Arms 3x42.6mm"
+name_source = "manual"
+status = "discontinued"
+seen_by = "2010-10-11"
+seen_by_source = "https://web.archive.org/web/20101011100651/http://ofna.com:80/carousel/Assets/PR_34306.pdf"
+fits = [
+  { kit = "kit/ofna/ultra-lx2e", type = "direct", source = "doc/ofna/parts-list-34301" },
+  { kit = "kit/ofna/ultra-gtp-2-electric", type = "direct", source = "doc/ofna/parts-list-34306" },
+  { kit = "kit/ofna/ultra-gtp-2", type = "direct", source = "doc/ofna/parts-list-34317" },
+]
+documents = ["doc/ofna/parts-list-34301", "doc/ofna/parts-list-34306", "doc/ofna/parts-list-34317"]
+category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/3x42.6", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
