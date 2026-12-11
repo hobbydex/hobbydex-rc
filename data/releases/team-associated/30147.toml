@@ -1,0 +1,22 @@
+id = "release/team-associated/30147"
+kit = "kit/team-associated/rc10-4x4-rally"
+brand = "brand/team-associated"
+number = "30147"
+name = "RC10 4x4 Rally Team Car Kit"
+kind = "kit"
+status = "released"
+announced = "2025-09-16"
+announced_source = "https://www.youtube.com/watch?v=pSDD32xMEyc"
+gtin = "784695301474"
+links = [
+  { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc10-4x4-rally-team-car-kit/" },
+]
+documents = ["doc/team-associated/30147-page", "doc/team-associated/30147-rc10-4x4-rally-team-car-manual"]
+needs = [
+  { item = "motor", source = "doc/team-associated/30147-page" },
+  { item = "battery", source = "doc/team-associated/30147-page" },
+  { item = "esc", source = "doc/team-associated/30147-page" },
+  { item = "servo", source = "doc/team-associated/30147-page" },
+  { item = "radio", source = "doc/team-associated/30147-page", note = "Radio and Receiver" },
+  { item = "charger", source = "doc/team-associated/30147-page" },
+]
