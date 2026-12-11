@@ -1,0 +1,21 @@
+id = "part/kawada/LBB01"
+brand = "brand/kawada"
+number = "LBB01"
+name = "Li-Po FOR GUN 7.4V 1200mAh"
+name_source = "manufacturer"
+gtin = "4946649046169"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBB01" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-1200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 1200
+
+[unchecked]
+c-rating = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBB01"
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBB01"
