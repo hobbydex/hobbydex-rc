@@ -11,8 +11,11 @@ links = [
 category = "servo"
 torque_kgcm = 20
 
+dimensions_mm = [41, 20, 40]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "close", notes = "Size class from the case size in the name (41x20x40 mm); spline not stated" },
+]
 [unchecked]
 speed = "https://integy.com/products/servos-digital-servos-for-rc-cars-boats-planes-helicopters-c27422"
 voltage = "https://integy.com/products/servos-digital-servos-for-rc-cars-boats-planes-helicopters-c27422"
 voltage-range = "https://integy.com/products/servos-digital-servos-for-rc-cars-boats-planes-helicopters-c27422"
-size = "https://integy.com/products/servos-digital-servos-for-rc-cars-boats-planes-helicopters-c27422"
