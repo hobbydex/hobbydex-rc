@@ -12,8 +12,11 @@ links = [
 category = "servo"
 voltage = 6
 
+dimensions_mm = [76, 29, 45]
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "close", notes = "Size class from the case size in the name (76x29x45 mm); spline not stated" },
+]
 [unchecked]
 torque = "https://integy.com/products/hpi-baja-5b-5t-5sc-c23918"
 speed = "https://integy.com/products/hpi-baja-5b-5t-5sc-c23918"
 voltage-range = "https://integy.com/products/hpi-baja-5b-5t-5sc-c23918"
-size = "https://integy.com/products/hpi-baja-5b-5t-5sc-c23918"
