@@ -2,6 +2,8 @@ id = "part/de-racing/DER-DS4-AB"
 brand = "brand/de-racing"
 number = "DER-DS4-AB"
 name = "Speedway SC Wheels for Associated SC10 / SC5M / +3mm / 29mm BKSP / BLACK"
+seen_by = "2019-10-08"
+seen_by_source = "https://web.archive.org/web/20191008175113/http://www.deracing.net/store/image/cache/catalog/20171121/der-ds4-ab-s-200x200.jpg"
 name_source = "manufacturer"
 offset_mm = 3.0
 links = [
@@ -14,6 +16,9 @@ vehicle = "short-course"
 color = "black"
 range = "de-racing/der-ds4-speedway-sc-wheels-for-associated-sc10-sc5m-3mm-a62b-colours"
 
+fits = [
+  { kit = "kit/team-associated/sc10", type = "replaces", source = "doc/de-racing/maker-store", notes = "Listed for the Associated SC10 (link_car_kits.py)" },
+]
 [unchecked]
 size = "https://www.deracing.net/store/index.php?route=product/product&product_id=599"
 hex = "https://www.deracing.net/store/index.php?route=product/product&product_id=599"
