@@ -1,0 +1,23 @@
+id = "part/kawada/LBA080"
+brand = "brand/kawada"
+number = "LBA080"
+name = "Short Size LI-PO Battery 7.4V 4200mAh"
+name_source = "manufacturer"
+gtin = "4946649030038"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA080" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-4200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 4200
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA080"
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA080"

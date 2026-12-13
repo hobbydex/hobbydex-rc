@@ -1,0 +1,19 @@
+id = "part/kawada/PNC25"
+brand = "brand/kawada"
+number = "PNC25"
+name = "Steel Pinion Gear 64P 25T"
+name_source = "manufacturer"
+gtin = "4946649028059"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNC25" },
+]
+category = "pinion"
+equivalent_to = [
+  { spec = "spec/pinion/64dp-25t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+material = "steel"
+teeth = 25
+pitch_dp = 64
+
+[unchecked]
+bore = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNC25"
