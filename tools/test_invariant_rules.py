@@ -322,6 +322,16 @@ class EditionsNotGrouped(unittest.TestCase):
             b = rel("x/2", "X-101", "Titan U4 Nebula Edition ARTR")
             self.assertIsNone(rules.edition_pair(a, b), word)
 
+    def test_colours_without_item_numbers(self):
+        a = rel("mato/gray", None, "German Tiger I 1220 BB metal, Gray", seen_by="2026-12-09")
+        b = rel("mato/yellow", None, "German Tiger I 1220 BB metal, Yellow", seen_by="2026-12-09")
+        self.assertEqual(rules.edition_pair(a, b), ("colour", "gray", "yellow"))
+        self.assertEqual(rules.market_bucket(a, b), "together")
+        # a release with a number and one without never pair; nor two without a colour clause
+        self.assertIsNone(rules.edition_pair(dict(a, number="1220"), b))
+        self.assertIsNone(rules.edition_pair(a, rel("mato/m", None, "German Tiger I 1220 BB metal, Metallic Color")))
+        self.assertIsNone(rules.edition_pair(rel("x/a", None, "Tank300 V2 IFS"), rel("x/b", None, "Tank300 HS IFS")))
+
     def test_colour_clause(self):
         a = rel("maverick/150870", "150870", "Microbe Flux 1/24th Buggy - Blue", seen_by="2026-10")
         b = rel("maverick/150871", "150871", "Microbe Flux 1/24th Buggy - Yellow", seen_by="2026-10")
