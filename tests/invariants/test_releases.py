@@ -239,9 +239,10 @@ def test_release_suffix_twin(hard, db):
     hard(rows, name="release-suffix-twin")
 
 
-def edition_pairs(db):
+def edition_pairs(db, unnumbered=False):
     """(a, b, why, bucket) of every pair of releases of one brand, kit, kind and scale that read as editions of one
-    range by name and item number (rules.edition_pair), with how they came to market (rules.market_bucket)."""
+    range by name and item number (rules.edition_pair), with how they came to market (rules.market_bucket). With
+    unnumbered, releases with no item number too (colour pairs of two such releases)."""
     groups = collections.defaultdict(list)
     for rid, d in db.execute("""SELECT id, json_object('name', json_extract(data, '$.name'),
             'number', json_extract(data, '$.number'), 'range', json_extract(data, '$.range'),
@@ -251,7 +252,8 @@ def edition_pairs(db):
             'related', json_extract(data, '$.related'), 'key', json_array(json_extract(data, '$.brand'),
               json_extract(data, '$.kit'), json_extract(data, '$.kind'), coalesce(json_extract(data, '$.scale'), '')))
             FROM records WHERE kind = 'release' AND truthy(json_extract(data, '$.kit'))
-              AND truthy(json_extract(data, '$.number')) AND json_type(data, '$.name') = 'text'"""):
+              AND (? OR truthy(json_extract(data, '$.number'))) AND json_type(data, '$.name') = 'text'""",
+            (int(unnumbered),)):
         d = json.loads(d)
         d["id"] = rid
         for f in ("depicts", "related"):
@@ -271,12 +273,12 @@ def edition_pairs(db):
 
 def test_release_editions_not_grouped(ratchet, db):
     """Colour, livery and named editions of one kit that came to market together share a `range`: releases of one
-    brand, kit, kind and scale whose names differ only in a colour clause, an "<X> Edition" or a race-number livery,
-    with close item numbers and dates (month precision) at most 90 days apart (365 for race-number liveries). Run hobbydex-tools
+    brand, kit, kind and scale whose names differ only in a colour clause (also two with no item number), an "<X>
+    Edition" or a race-number livery, with close item numbers and dates (month precision) at most 90 days apart (365 for race-number liveries). Run hobbydex-tools
     link_release_ranges.py for the brand, or give the pair one range. Re-releases (a reissue word, a rerelease-of or
     supersedes link) never count; pairs far apart in time are a person's call, not this check's."""
     found = collections.defaultdict(list)
-    for a, b, why, bucket in edition_pairs(db):
+    for a, b, why, bucket in edition_pairs(db, unnumbered=True):
         if bucket == "together" and not (a.get("range") and a.get("range") == b.get("range")):
             found[a["id"]].append(f"{why[0]} {why[1]!r} of {b['id']} ({why[2]!r})")
             found[b["id"]].append(f"{why[0]} {why[2]!r} of {a['id']} ({why[1]!r})")

@@ -674,11 +674,15 @@ def market_bucket(a, b, days=MARKET_DAYS):
 def edition_pair(a, b):
     """Why two releases of one brand, kit, kind and scale read as editions of one range by name and item number
     ("colour", "edition" or "livery" with the two texts), or None. a and b are dicts with name, number and
-    depicts. Whether they came to market together is market_bucket's."""
-    if not a.get("number") or not b.get("number") or str(a["number"]).strip() == str(b["number"]).strip():
-        return None
+    depicts. Whether they came to market together is market_bucket's. Two releases with no item number read only
+    as colours ("German Tiger I 1220 BB metal, Gray" / "..., Yellow"); one with a number and one without never pair."""
     da, db = a.get("depicts") or {}, b.get("depicts") or {}
     if any(da.get(f) and db.get(f) and str(da[f]).lower() != str(db[f]).lower() for f in ("make", "model")):
+        return None
+    if not a.get("number") and not b.get("number"):
+        c = colour_diff(a["name"], b["name"])
+        return ("colour",) + c if c else None
+    if not a.get("number") or not b.get("number") or str(a["number"]).strip() == str(b["number"]).strip():
         return None
     e = edition_diff(a["name"], b["name"])
     if e:
