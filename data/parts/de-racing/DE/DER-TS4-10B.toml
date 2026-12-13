@@ -2,6 +2,8 @@ id = "part/de-racing/DER-TS4-10B"
 brand = "brand/de-racing"
 number = "DER-TS4-10B"
 name = "Trinidad SC Wheels for TLR TEN-SCTE - 22SCT/Tekno SCT410/BLACK"
+seen_by = "2025-08-15"
+seen_by_source = "https://web.archive.org/web/20250815204907/https://www.deracing.net/store/image/cache/catalog/20180710/der-ts4-10b-200x200.jpg"
 name_source = "manufacturer"
 links = [
   { site = "DE Racing", url = "https://www.deracing.net/store/index.php?route=product/product&product_id=640", kind = "maker" },
@@ -12,6 +14,9 @@ category = "wheel"
 color = "black"
 vehicle = "short-course"
 
+fits = [
+  { kit = "kit/tlr/ten-scte", type = "replaces", source = "doc/de-racing/maker-store", notes = "Listed for the TLR TEN-SCTE (link_car_kits.py)" },
+]
 [unchecked]
 size = "https://www.deracing.net/store/index.php?route=product/product&product_id=640"
 hex = "https://www.deracing.net/store/index.php?route=product/product&product_id=640"

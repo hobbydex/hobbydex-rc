@@ -2,6 +2,8 @@ id = "part/de-racing/DER-BB4-LRB"
 brand = "brand/de-racing"
 number = "DER-BB4-LRB"
 name = "Borrego Wheels for Associated B4.2 - B6 - B64 / TLR 22 - 4.0 / Rear / BLACK"
+seen_by = "2025-10-23"
+seen_by_source = "https://web.archive.org/web/20251023142818/https://www.deracing.net/store/image/cache/catalog/20171123/der-bb4-lrb-200x200.jpg"
 name_source = "manufacturer"
 links = [
   { site = "DE Racing", url = "https://www.deracing.net/store/index.php?route=product/product&product_id=611", kind = "maker" },
@@ -12,6 +14,9 @@ category = "wheel"
 color = "black"
 position = "rear"
 
+fits = [
+  { kit = "kit/tlr/22", type = "replaces", source = "doc/de-racing/maker-store", notes = "Listed for the TLR 22 - 4.0 (link_car_kits.py)" },
+]
 [unchecked]
 size = "https://www.deracing.net/store/index.php?route=product/product&product_id=611"
 hex = "https://www.deracing.net/store/index.php?route=product/product&product_id=611"

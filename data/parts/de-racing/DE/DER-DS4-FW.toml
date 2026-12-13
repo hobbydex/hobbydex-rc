@@ -2,6 +2,8 @@ id = "part/de-racing/DER-DS4-FW"
 brand = "brand/de-racing"
 number = "DER-DS4-FW"
 name = "Speedway SC Wheels for Traxxas Slash Front / 19mm BKSP / WHITE"
+seen_by = "2019-10-19"
+seen_by_source = "https://web.archive.org/web/20191019125429/http://www.deracing.net/store/image/cache/catalog/20171121/der-ds4-fw-s-200x200.jpg"
 name_source = "manufacturer"
 links = [
   { site = "DE Racing", url = "https://www.deracing.net/store/index.php?route=product/product&product_id=605", kind = "maker" },
@@ -14,6 +16,9 @@ position = "front"
 color = "white"
 range = "de-racing/der-ds4-speedway-sc-wheels-for-traxxas-slash-front-19mm-79c1-colours"
 
+fits = [
+  { kit = "kit/traxxas/slash-2wd", type = "replaces", source = "doc/de-racing/maker-store", notes = "Listed for the Traxxas Slash (link_car_kits.py)" },
+]
 [unchecked]
 size = "https://www.deracing.net/store/index.php?route=product/product&product_id=605"
 hex = "https://www.deracing.net/store/index.php?route=product/product&product_id=605"

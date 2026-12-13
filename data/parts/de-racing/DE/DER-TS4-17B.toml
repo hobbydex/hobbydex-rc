@@ -2,6 +2,8 @@ id = "part/de-racing/DER-TS4-17B"
 brand = "brand/de-racing"
 number = "DER-TS4-17B"
 name = "Trinidad SC Wheel for Associated SC8 - DB8 / 17mm Hex / BLACK"
+seen_by = "2025-08-15"
+seen_by_source = "https://web.archive.org/web/20250815205256/https://www.deracing.net/store/image/cache/catalog/20180710/der-ts4-17b-200x200.jpg"
 name_source = "manufacturer"
 links = [
   { site = "DE Racing", url = "https://www.deracing.net/store/index.php?route=product/product&product_id=641", kind = "maker" },
@@ -15,6 +17,9 @@ equivalent_to = [
 ]
 vehicle = "short-course"
 
+fits = [
+  { kit = "kit/team-associated/sc8", type = "replaces", source = "doc/de-racing/maker-store", notes = "Listed for the Associated SC8 (link_car_kits.py)" },
+]
 [unchecked]
 size = "https://www.deracing.net/store/index.php?route=product/product&product_id=641"
 offset = "https://www.deracing.net/store/index.php?route=product/product&product_id=641"

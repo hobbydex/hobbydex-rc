@@ -2,8 +2,15 @@ id = "part/de-racing/DER-310-L"
 brand = "brand/de-racing"
 number = "DER-310-L"
 name = "XD Rear Skid Plates for TLR 810 / TEN-T / TEN-SCTE"
+seen_by = "2013-05-28"
+seen_by_source = "https://web.archive.org/web/20130528115912/http://www.deracing.net/store/image/cache/data/der-310-l-38x38.jpg"
 name_source = "manufacturer"
 links = [
   { site = "DE Racing", url = "https://www.deracing.net/store/index.php?route=product/product&product_id=84", kind = "maker" },
 ]
 category = "bumper-guard"
+fits = [
+  { kit = "kit/losi/810", type = "replaces", source = "doc/de-racing/maker-store", notes = "Listed for the TLR 810 (link_car_kits.py)" },
+  { kit = "kit/losi/ten-t", type = "replaces", source = "doc/de-racing/maker-store", notes = "Listed for the TEN-T (link_car_kits.py)" },
+  { kit = "kit/tlr/ten-scte", type = "replaces", source = "doc/de-racing/maker-store", notes = "Listed for the TEN-SCTE (link_car_kits.py)" },
+]
