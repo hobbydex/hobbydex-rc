@@ -1,0 +1,16 @@
+id = "part/kawada/KB099"
+brand = "brand/kawada"
+number = "KB099"
+name = "Ball Bearing 10X15X4"
+name_source = "manufacturer"
+gtin = "4946649024648"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KB099" },
+]
+fits = [
+  { kit = "kit/kawada/b2x", type = "direct", source = "doc/kawada/product-list" },
+]
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

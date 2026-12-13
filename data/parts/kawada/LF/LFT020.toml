@@ -1,0 +1,25 @@
+id = "part/kawada/LFT020"
+brand = "brand/kawada"
+number = "LFT020"
+name = "Life 9.9V 2100mAh for 3PK Transmitter"
+name_source = "manufacturer"
+gtin = "4946649024938"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT020" },
+]
+pack_qty = 3
+pack_qty_basis = "name"
+category = "battery"
+chemistry = "life"
+cells = 3
+voltage = 9.9
+equivalent_to = [
+  { spec = "spec/battery/life-3s-2100mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 2100
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT020"
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT020"

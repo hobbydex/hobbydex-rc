@@ -1,0 +1,16 @@
+id = "part/kawada/SYC100e"
+brand = "brand/kawada"
+number = "SYC100e"
+name = "5X10 Open Ball Bearing"
+name_source = "manufacturer"
+gtin = "4946649023672"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=SYC100e" },
+]
+fits = [
+  { kit = "kit/kawada/sv-10-sigma", type = "direct", source = "doc/kawada/product-list" },
+]
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "close", notes = "Width not stated in the name; 4 mm is the standard width of a 5x10 bearing (MR105)" },
+]

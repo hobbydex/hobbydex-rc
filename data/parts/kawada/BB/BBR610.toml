@@ -1,0 +1,18 @@
+id = "part/kawada/BBR610"
+brand = "brand/kawada"
+number = "BBR610"
+name = "R-Spec Ball Bearing 6X10 :"
+name_source = "manufacturer"
+gtin = "4946649033886"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=BBR610" },
+]
+fits = [
+  { kit = "kit/kawada/m500gt", type = "direct", source = "doc/kawada/product-list" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/6x10x3", match = "close", notes = "Width not stated in the name; 3 mm is the standard width of a 6x10 bearing (MR106)" },
+]

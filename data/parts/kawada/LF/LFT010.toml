@@ -1,0 +1,23 @@
+id = "part/kawada/LFT010"
+brand = "brand/kawada"
+number = "LFT010"
+name = "Life 9.9V 2100mAh for KO Transmitter"
+name_source = "manufacturer"
+gtin = "4946649024921"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT010" },
+]
+category = "battery"
+chemistry = "life"
+cells = 3
+voltage = 9.9
+equivalent_to = [
+  { spec = "spec/battery/life-3s-2100mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 2100
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT010"
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT010"

@@ -1,0 +1,23 @@
+id = "part/kawada/LFA031"
+brand = "brand/kawada"
+number = "LFA031"
+name = "Permax LiFe Battery 6.6V 4000mAh"
+name_source = "manufacturer"
+gtin = "4946649028936"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFA031" },
+]
+category = "battery"
+chemistry = "life"
+cells = 2
+voltage = 6.6
+equivalent_to = [
+  { spec = "spec/battery/life-2s-4000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 4000
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFA031"
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFA031"

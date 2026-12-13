@@ -1,0 +1,16 @@
+id = "part/kawada/KB080"
+brand = "brand/kawada"
+number = "KB080"
+name = "Ball Bearing 3X6X2.5"
+name_source = "manufacturer"
+gtin = "4946649024501"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KB080" },
+]
+fits = [
+  { kit = "kit/kawada/b2x", type = "direct", source = "doc/kawada/product-list" },
+]
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

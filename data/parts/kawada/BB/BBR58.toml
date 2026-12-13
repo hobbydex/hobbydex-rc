@@ -1,0 +1,18 @@
+id = "part/kawada/BBR58"
+brand = "brand/kawada"
+number = "BBR58"
+name = "R-Spec Ball Bearing 5X8 :"
+name_source = "manufacturer"
+gtin = "4946649033848"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=BBR58" },
+]
+fits = [
+  { kit = "kit/kawada/m500gt", type = "direct", source = "doc/kawada/product-list" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/5x8x2.5", match = "close", notes = "Width not stated in the name; 2.5 mm is the standard width of a 5x8 bearing (MR85)" },
+]
