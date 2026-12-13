@@ -1,0 +1,23 @@
+id = "part/kawada/LBA060"
+brand = "brand/kawada"
+number = "LBA060"
+name = "Li-Po Battery 7.4V 200mAh for Receiver"
+name_source = "manufacturer"
+gtin = "4946649026666"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA060" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 200
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA060"
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA060"

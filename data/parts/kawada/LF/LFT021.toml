@@ -1,0 +1,25 @@
+id = "part/kawada/LFT021"
+brand = "brand/kawada"
+number = "LFT021"
+name = "Life 6.6V 2100mAh for 4PK Transmitter"
+name_source = "manufacturer"
+gtin = "4946649024945"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT021" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "battery"
+chemistry = "life"
+cells = 2
+voltage = 6.6
+equivalent_to = [
+  { spec = "spec/battery/life-2s-2100mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 2100
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT021"
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LFT021"

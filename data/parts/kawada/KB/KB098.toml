@@ -1,0 +1,16 @@
+id = "part/kawada/KB098"
+brand = "brand/kawada"
+number = "KB098"
+name = "Ball Bearing 5X8X2.5"
+name_source = "manufacturer"
+gtin = "4946649024631"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KB098" },
+]
+fits = [
+  { kit = "kit/kawada/b2x", type = "direct", source = "doc/kawada/product-list" },
+]
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/5x8x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

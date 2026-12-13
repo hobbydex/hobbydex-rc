@@ -1,0 +1,23 @@
+id = "part/kawada/LBA084"
+brand = "brand/kawada"
+number = "LBA084"
+name = "Short Size Li-Po 7.4V 4000mAh-90C"
+name_source = "manufacturer"
+gtin = "4946649037464"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA084" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-4000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 4000
+c_rating = 90
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LBA084"

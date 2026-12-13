@@ -1,0 +1,16 @@
+id = "part/kawada/KF21"
+brand = "brand/kawada"
+number = "KF21"
+name = "M2.5X6 CAP Screw"
+name_source = "manufacturer"
+gtin = "4946649034791"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KF21" },
+]
+fits = [
+  { kit = "kit/kawada/f500", type = "direct", source = "doc/kawada/product-list" },
+]
+category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m2.5x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

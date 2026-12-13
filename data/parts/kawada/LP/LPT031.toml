@@ -1,0 +1,23 @@
+id = "part/kawada/LPT031"
+brand = "brand/kawada"
+number = "LPT031"
+name = "Lipo 7.4V 2600mAh for M12"
+name_source = "manufacturer"
+gtin = "4946649031288"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LPT031" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-2600mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 2600
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LPT031"
+connector = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=LPT031"
