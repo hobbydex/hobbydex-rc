@@ -117,7 +117,9 @@ name or title has a scale without its slash before a vehicle word ("1 10 rc drif
 
 First-seen days (`test_records.py`, hard): `first-seen-maker-page` fails a `first_seen` that is not a day up to today, sits on a
 record other than a release or part, or whose `seen_by` of the same day cites anything but one of the record's own maker
-pages (a link without kind or a `sources` page; never a dealer link, an archive capture or a video); a `seen_by` after it,
+pages (a link without kind or a `sources` page; never a dealer link, an archive capture or a video) or a sitemap file on the
+host of one of them; an earlier `seen_by` may cite anything (the maker sitemap's lastmod day of a page new in it, or a bound
+that replaced the first one); a `seen_by` after it,
 or none without a stated date, fails too (docs/schema.md "first_seen").
 
 ## Adding an invariant
