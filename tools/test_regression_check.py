@@ -208,6 +208,7 @@ class Removals(unittest.TestCase):
 
     def test_a_letter_model_name_is_not_the_number(self):
         self.assertFalse(rc.is_number_name("A3", "FS-A3"))
+        self.assertFalse(rc.is_number_name("Wing", 1234))
         self.assertTrue(rc.is_number_name("300085", "SK-300085"))
         self.assertTrue(rc.is_number_name("SK-300085", "SK-300085"))
 

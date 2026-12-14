@@ -193,7 +193,7 @@ def is_number_name(name, number):
     prefix ("300085" for SK-300085). A name with letters ("A3" for FS-A3) is a model name, not the number."""
     if not isinstance(name, str) or not number:
         return False
-    m = re.fullmatch(r"[A-Za-z]+-(\d+(?:-\d+)?)", number)
+    m = isinstance(number, str) and re.fullmatch(r"[A-Za-z]+-(\d+(?:-\d+)?)", number)
     return name == number or bool(m and name == m.group(1))
 
 
