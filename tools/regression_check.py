@@ -433,8 +433,9 @@ class Check:
                 if k in FREE_TEXT and isinstance(ov, str) and isinstance(nv, str):
                     self.event(kind, rid, k, "changed", ov, nv, True, "stated text changed")
                     continue
-                if k == "seen_by" and isinstance(ov, str) and isinstance(nv, str) and (nv < ov or bound_end(nv) < bound_end(ov)):
-                    # (a year refined to a month of that year is an earlier bound too)
+                if k == "seen_by" and isinstance(ov, str) and isinstance(nv, str) and (nv < ov or bound_end(nv) < bound_end(ov)
+                                                                                     or (len(ov) == 7 and len(nv) == 10 and nv.startswith(ov + "-"))):
+                    # (a year refined to a month of that year is an earlier bound too, and a month refined to a day of it)
                     # seen_by is the first day the maker had the item on its pages: an earlier capture lowers it (user,
                     # 2026-10-28: "any time we go to archive.org we should adjust all first seen dates"); never a loss
                     self.event(kind, rid, k, "changed", ov, nv, False, "seen_by lowered: an earlier first sighting")
