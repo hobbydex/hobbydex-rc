@@ -15,7 +15,7 @@ when a source stated it:
   maker, distributor, owner, includes, photos); any field with a <field>_source beside it or a
   key in `sources`; equivalent_to rows that carry a source;
 - a free-text value changed (name, notes, description, also the notes of a fit or link row) is a regression
-  whatever its source, unless the old value was an importer placeholder (the number as name, or a note that is only
+  whatever its source, unless the old value was an importer placeholder (the number as name, or its digits without the letter prefix, or a note that is only
   "Named by its number only: ..." read-failure clauses), a note whose new text keeps the whole old text and adds to
   it, a note that loses only its read-failure clauses and keeps every other clause, or a name that stays in the
   record (former_names, the same name in canonical form with its pack count kept). "Shown by number only in the
@@ -188,13 +188,22 @@ def is_read_failed(clause):
     return clause.startswith(READ_FAILED_NOTES)
 
 
+def is_number_name(name, number):
+    """True when `name` is only the part's number: the number itself, or its digits without the maker's letter
+    prefix ("300085" for SK-300085). A name with letters ("A3" for FS-A3) is a model name, not the number."""
+    if not isinstance(name, str) or not number:
+        return False
+    m = isinstance(number, str) and re.fullmatch(r"[A-Za-z]+-(\d+(?:-\d+)?)", number)
+    return name == number or bool(m and name == m.group(1))
+
+
 def is_placeholder(field, val, rec):
     """An importer's stand-in for a missing name or note: the part's number as its name, or a note that is only read
     failure clauses (READ_FAILED_NOTES). A placeholder may be replaced by any stated value."""
     if not isinstance(val, str):
         return False
     if field == "name":
-        return val == rec.get("number")
+        return is_number_name(val, rec.get("number"))
     if field in ("notes", "note"):
         return all(is_read_failed(c) for c in clauses(val))
     return False
@@ -433,8 +442,9 @@ class Check:
                 if k in FREE_TEXT and isinstance(ov, str) and isinstance(nv, str):
                     self.event(kind, rid, k, "changed", ov, nv, True, "stated text changed")
                     continue
-                if k == "seen_by" and isinstance(ov, str) and isinstance(nv, str) and (nv < ov or bound_end(nv) < bound_end(ov)):
-                    # (a year refined to a month of that year is an earlier bound too)
+                if k == "seen_by" and isinstance(ov, str) and isinstance(nv, str) and (nv < ov or bound_end(nv) < bound_end(ov)
+                                                                                     or (len(ov) == 7 and len(nv) == 10 and nv.startswith(ov + "-"))):
+                    # (a year refined to a month of that year is an earlier bound too, and a month refined to a day of it)
                     # seen_by is the first day the maker had the item on its pages: an earlier capture lowers it (user,
                     # 2026-10-28: "any time we go to archive.org we should adjust all first seen dates"); never a loss
                     self.event(kind, rid, k, "changed", ov, nv, False, "seen_by lowered: an earlier first sighting")
@@ -705,9 +715,9 @@ NAME_WITHOUT_SOURCE = ("part named by its number now has a real name but no name
 def gained_name_without_source(o, n):
     """A part stored with its number as the name (or none) that now has another name and no name_source."""
     num = n.get("number")
-    if not num or n.get("name") in (None, num) or n.get("name_source"):
+    if not num or n.get("name") is None or is_number_name(n.get("name"), num) or n.get("name_source"):
         return False
-    return o.get("name") in (None, o.get("number"), num)
+    return o.get("name") is None or is_number_name(o.get("name"), o.get("number")) or is_number_name(o.get("name"), num)
 
 
 def has_provenance(rec):

@@ -33,7 +33,8 @@ class SeenBy(unittest.TestCase):
         return [e for e in ck.events if e["field"] == "seen_by"]
 
     def test_earlier_first_sighting_is_not_a_regression(self):
-        for old, new in (("2023-03", "2023-02"), ("2019-07-07", "2019-05"), ("2026-10", "2022-04-18"), ("2022", "2022-03")):
+        for old, new in (("2023-03", "2023-02"), ("2019-07-07", "2019-05"), ("2026-10", "2022-04-18"), ("2022", "2022-03"),
+                         ("2026-12", "2026-12-02"), ("2026-12", "2026-12-31")):
             ev = self.events(old, new)
             self.assertEqual([e["regression"] for e in ev], [False], (old, new))
 
@@ -198,6 +199,19 @@ class Removals(unittest.TestCase):
         self.assertEqual(self.regs(self.check(base, head)), [("name", rc.NAME_WITHOUT_SOURCE)])
         head = self.part('number = "P1"\nname_source = "manufacturer"\n')
         self.assertEqual(self.regs(self.check(base, head)), [])
+
+    def test_number_digits_name_to_real_name_needs_a_name_source(self):
+        base = {k: v.replace('name = "Wing Mount"', 'name = "300085"') for k, v in self.part('number = "SK-300085"\n').items()}
+        head = self.part('number = "SK-300085"\n')
+        self.assertEqual(self.regs(self.check(base, head)), [("name", rc.NAME_WITHOUT_SOURCE)])
+        head = self.part('number = "SK-300085"\nname_source = "manufacturer"\n')
+        self.assertEqual(self.regs(self.check(base, head)), [])
+
+    def test_a_letter_model_name_is_not_the_number(self):
+        self.assertFalse(rc.is_number_name("A3", "FS-A3"))
+        self.assertFalse(rc.is_number_name("Wing", 1234))
+        self.assertTrue(rc.is_number_name("300085", "SK-300085"))
+        self.assertTrue(rc.is_number_name("SK-300085", "SK-300085"))
 
     def test_removed_maker_link_is_a_regression(self):
         base = self.part('links = [ { url = "%s" } ]\n' % self.MAKER)
