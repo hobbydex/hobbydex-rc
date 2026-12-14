@@ -199,6 +199,18 @@ class Removals(unittest.TestCase):
         head = self.part('number = "P1"\nname_source = "manufacturer"\n')
         self.assertEqual(self.regs(self.check(base, head)), [])
 
+    def test_number_digits_name_to_real_name_needs_a_name_source(self):
+        base = {k: v.replace('name = "Wing Mount"', 'name = "300085"') for k, v in self.part('number = "SK-300085"\n').items()}
+        head = self.part('number = "SK-300085"\n')
+        self.assertEqual(self.regs(self.check(base, head)), [("name", rc.NAME_WITHOUT_SOURCE)])
+        head = self.part('number = "SK-300085"\nname_source = "manufacturer"\n')
+        self.assertEqual(self.regs(self.check(base, head)), [])
+
+    def test_a_letter_model_name_is_not_the_number(self):
+        self.assertFalse(rc.is_number_name("A3", "FS-A3"))
+        self.assertTrue(rc.is_number_name("300085", "SK-300085"))
+        self.assertTrue(rc.is_number_name("SK-300085", "SK-300085"))
+
     def test_removed_maker_link_is_a_regression(self):
         base = self.part('links = [ { url = "%s" } ]\n' % self.MAKER)
         head = self.part('links = []\n')
