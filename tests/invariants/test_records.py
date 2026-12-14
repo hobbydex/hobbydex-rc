@@ -187,7 +187,8 @@ def test_name_scale_without_slash(hard, db):
 def test_first_seen_maker_page(hard, db):
     """first_seen (a release or part first seen on its maker's site, docs/schema.md) is a day not in the future; the
     seen_by it came with is that day from one of the record's own maker pages (a link without kind or a sources page;
-    never a dealer, archive or video page), or an earlier bound that replaced it, or gone for a stated date."""
+    never a dealer, archive or video page) or from a sitemap file on the host of one of them, or an earlier bound (the
+    maker sitemap's lastmod day of a page new in it, or a bound that replaced it), or gone for a stated date."""
     today = datetime.date.today().isoformat()
     rows = []
     for rid, kind, data in db.execute("""SELECT id, kind, data FROM records
@@ -204,7 +205,10 @@ def test_first_seen_maker_page(hard, db):
         elif str(sb) == fs:
             own = {l.get("url") for l in d.get("links") or [] if isinstance(l, dict) and "kind" not in l}
             own |= set((d.get("sources") or {}).values()) if isinstance(d.get("sources"), dict) else set()
-            if not (isinstance(ss, str) and ss.startswith("https://") and ss in own
+            hosts = {re.sub(r"^www\.", "", u.split("/")[2].lower()) for u in own if isinstance(u, str) and u.startswith("https://")}
+            m = re.fullmatch(r"https://(?:www\.)?([^/]+)/[^?#]*\.xml(?:\.gz)?", ss, re.I) if isinstance(ss, str) else None
+            sitemap = bool(m) and m.group(1).lower() in hosts   # the maker's own sitemap, on the host of its pages
+            if not (isinstance(ss, str) and ss.startswith("https://") and (ss in own or sitemap)
                     and not re.match(r"https://(web\.archive\.org|www\.youtube\.com|youtu\.be)/", ss)):
                 rows.append((rid, f"first_seen {fs} from {ss!r}, not one of its own maker pages"))
         elif str(sb)[:len(fs)] > fs[:len(str(sb))]:
