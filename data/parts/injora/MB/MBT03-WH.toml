@@ -9,6 +9,10 @@ applies_to = "Losi Micro B"
 fits = [
   { kit = "kit/losi/micro-b", type = "replaces", source = "doc/injora/store" },
 ]
+equivalent_to = [
+  { spec = "spec/wheel-hex/7mm", match = "exact", source = "doc/injora/store", notes = "Hex size from the product page" },
+]
+compound = "B1"
 links = [
   { site = "Injora", url = "https://www.injora.com/products/injora-unglued-pin-buggy-tires-wheels-for-1-24-losi-micro-b?variant=48323260088578" },
 ]

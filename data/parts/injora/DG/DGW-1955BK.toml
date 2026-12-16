@@ -5,6 +5,9 @@ name = "1.9\" Turbine Aluminum -10mm Offset Wheels for 1/10 RC Crawlers (W1955) 
 material = "aluminium"
 scale = "1/10"
 offset_mm = -10
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", source = "doc/injora/store", notes = "Hex size from the product page" },
+]
 links = [
   { site = "Injora", url = "https://www.injora.com/products/injora-turbine-1-9-aluminum-beadlock-wheels-offset-10mm-for-1-10-rc-crawler-4-w1955?variant=48257938882818" },
 ]
