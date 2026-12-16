@@ -9,6 +9,10 @@ applies_to = "Losi Micro-T"
 fits = [
   { kit = "kit/losi/micro-t-1-28", type = "replaces", source = "doc/injora/store" },
 ]
+equivalent_to = [
+  { spec = "spec/wheel-hex/7mm", match = "exact", source = "doc/injora/store", notes = "Hex size from the product page" },
+]
+compound = "B1"
 links = [
   { site = "Injora", url = "https://www.injora.com/products/injora-unglued-pin-buggy-tires-wheels-for-1-28-losi-micro-t?variant=48323260186882" },
 ]
