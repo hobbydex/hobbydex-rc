@@ -5,6 +5,7 @@ name = "52mm Big Bore Oil Shocks for 1/24 Axial AX24"
 seen_by = "2025-01-22"
 seen_by_source = "https://web.archive.org/web/20250122213617/https://www.injora.com/products/injora-52mm-big-bore-shock-absorber-oil-damper-for-1-24-rc-crawler-axial-ax24"
 scale = "1/24"
+applies_to = "SCX24"
 links = [
   { site = "Injora", url = "https://www.injora.com/products/injora-52mm-big-bore-shock-absorber-oil-damper-for-1-24-rc-crawler-axial-ax24" },
 ]
@@ -13,4 +14,5 @@ shock_part = "complete"
 length_mm = 52
 fits = [
   { kit = "kit/axial/ax24", type = "replaces", source = "doc/injora/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/axial/scx24", type = "replaces", source = "doc/injora/store" },
 ]
