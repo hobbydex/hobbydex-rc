@@ -2,7 +2,12 @@ id = "part/team-associated/31994"
 brand = "brand/team-associated"
 number = "31994"
 name = "Shock Tower"
+seen_by = "2026-12-17"
+seen_by_source = "https://60years.associatedelectrics.com/rc10-4x4-rally-shock-tower-natural-apex/"
 gtin = "784695319943"
 documents = ["doc/team-associated/30147-rc10-4x4-rally-team-car-manual"]
 category = "chassis"
-links = [ { site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31994" } ]
+links = [{ site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31994" }, { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc10-4x4-rally-shock-tower-natural-apex/" }]
+fits = [
+  { kit = "kit/team-associated/rc10-4x4-rally", type = "direct", source = "doc/team-associated/store" },
+]

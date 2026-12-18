@@ -2,9 +2,14 @@ id = "part/team-associated/31990"
 brand = "brand/team-associated"
 number = "31990"
 name = "RC10 shock cap Blue"
+seen_by = "2026-12-17"
+seen_by_source = "https://60years.associatedelectrics.com/rc10-aluminum-shock-caps-blue/"
 gtin = "784695319905"
 documents = ["doc/team-associated/30147-rc10-4x4-rally-team-car-manual"]
 category = "shock"
 color = "blue"
 shock_part = "cap"
-links = [ { site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31990" } ]
+links = [{ site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31990" }, { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc10-aluminum-shock-caps-blue/" }]
+fits = [
+  { kit = "kit/team-associated/rc10-4x4-rally", type = "direct", source = "doc/team-associated/store" },
+]
