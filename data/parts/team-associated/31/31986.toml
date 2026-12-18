@@ -2,7 +2,12 @@ id = "part/team-associated/31986"
 brand = "brand/team-associated"
 number = "31986"
 name = "Steering Block"
+seen_by = "2026-12-17"
+seen_by_source = "https://60years.associatedelectrics.com/rc10-4x4-rally-steering-and-caster-blocks-gray-apex/"
 gtin = "784695319868"
 documents = ["doc/team-associated/30147-rc10-4x4-rally-team-car-manual"]
 category = "steering"
-links = [ { site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31986" } ]
+links = [{ site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31986" }, { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc10-4x4-rally-steering-and-caster-blocks-gray-apex/" }]
+fits = [
+  { kit = "kit/team-associated/rc10-4x4-rally", type = "direct", source = "doc/team-associated/store" },
+]

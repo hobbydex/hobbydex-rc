@@ -2,7 +2,12 @@ id = "part/team-associated/31992"
 brand = "brand/team-associated"
 number = "31992"
 name = "3.5x24mm Turnbuckle"
+seen_by = "2026-12-17"
+seen_by_source = "https://60years.associatedelectrics.com/rc10-4x4-rally-steel-turnbuckle-set-3x24mm/"
 gtin = "784695319929"
 documents = ["doc/team-associated/30147-rc10-4x4-rally-team-car-manual"]
 category = "turnbuckle"
-links = [ { site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31992" } ]
+links = [{ site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31992" }, { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc10-4x4-rally-steel-turnbuckle-set-3x24mm/" }]
+fits = [
+  { kit = "kit/team-associated/rc10-4x4-rally", type = "direct", source = "doc/team-associated/store" },
+]

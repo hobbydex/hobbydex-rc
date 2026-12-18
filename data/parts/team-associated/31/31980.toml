@@ -2,7 +2,12 @@ id = "part/team-associated/31980"
 brand = "brand/team-associated"
 number = "31980"
 name = "Top Plate Rear"
+seen_by = "2026-12-17"
+seen_by_source = "https://60years.associatedelectrics.com/apex-2-center-gearbox-case-and-top-plates-gray/"
 gtin = "784695319806"
 documents = ["doc/team-associated/30147-rc10-4x4-rally-team-car-manual"]
 category = "chassis"
-links = [ { site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31980" } ]
+links = [{ site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31980" }, { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/apex-2-center-gearbox-case-and-top-plates-gray/" }]
+fits = [
+  { kit = "kit/team-associated/rc10-4x4-rally", type = "direct", source = "doc/team-associated/store" },
+]
