@@ -2,7 +2,12 @@ id = "part/team-associated/31981"
 brand = "brand/team-associated"
 number = "31981"
 name = "Diff Case"
+seen_by = "2026-12-17"
+seen_by_source = "https://60years.associatedelectrics.com/rc10-4x4-rally-center-outdrives-front-and-rear-diff-pumpkins/"
 gtin = "784695319813"
 documents = ["doc/team-associated/30147-rc10-4x4-rally-team-car-manual"]
 category = "differential"
-links = [ { site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31981" } ]
+links = [{ site = "Team Associated", url = "https://www.teamassociated.com/parts/details/31981" }, { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc10-4x4-rally-center-outdrives-front-and-rear-diff-pumpkins/" }]
+fits = [
+  { kit = "kit/team-associated/rc10-4x4-rally", type = "direct", source = "doc/team-associated/store" },
+]
