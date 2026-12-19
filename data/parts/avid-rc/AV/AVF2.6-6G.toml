@@ -12,5 +12,6 @@ category = "bearing"
 
 color = "silver"
 provenance = "Colour read from the maker's product photo"
-[unchecked]
-size = "https://www.avidrc.com/product/p/777/Kyosho-Yokomo-Xray-Diff-Thrust-Bearing"
+equivalent_to = [
+  { spec = "spec/bearing/thrust-2.6x6x3", match = "functional", notes = "Size from the manufacturer's product page" },
+]
