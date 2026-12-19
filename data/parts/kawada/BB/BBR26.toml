@@ -13,5 +13,6 @@ pack_qty = 2
 pack_qty_basis = "name"
 category = "bearing"
 
-[unchecked]
-size = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=BBR26"
+equivalent_to = [
+  { spec = "spec/bearing/2x6x2.5", match = "exact", notes = "Size from the product page" },
+]
