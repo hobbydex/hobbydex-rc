@@ -14,7 +14,7 @@ outputs = ["PPM", "S.BUS"]
 telemetry = ["model-voltage"]
 operating_v = [3, 6]
 range_m = 1100
-compatible_transmitters = [{ part = "part/radiolink/RC8X" }, { part = "part/radiolink/RC6GS-V3" }, { part = "part/radiolink/RC4GS-V3" }, { part = "part/radiolink/RC6GS-V2" }, { part = "part/radiolink/RC4GS-V2" }, { part = "part/radiolink/RC6GS" }, { part = "part/radiolink/RC4GS" }, { name = "T16D" }, { name = "T12D" }, { name = "T8FB", note = "BT" }, { name = "T8FB", note = "OTG" }, { name = "T8S", note = "BT" }, { name = "T8S", note = "OTG" }]
+compatible_transmitters = [{ part = "part/radiolink/RC8X" }, { part = "part/radiolink/RC6GS-V3" }, { part = "part/radiolink/RC4GS-V3" }, { part = "part/radiolink/RC6GS-V2" }, { part = "part/radiolink/RC4GS-V2" }, { part = "part/radiolink/RC6GS" }, { part = "part/radiolink/RC4GS" }, { name = "T16D" }, { name = "T12D" }, { name = "T8S", note = "OTG" }, { part = "part/radiolink/T8FB-BT" }, { part = "part/radiolink/T8FB-OTG" }, { part = "part/radiolink/T8S-BT" }, { name = "T8FB" }]
 antenna_mm = 90
 documents = ["doc/radiolink/r8xm", "doc/radiolink/r8xm-specifications", "doc/radiolink/r8xm-manual", "doc/radiolink/receivers-compatible-with-transmitters"]
 links = [ { site = "RadioLink", url = "https://www.radiolink.com/r8xm" } ]
