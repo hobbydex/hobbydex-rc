@@ -4,12 +4,13 @@ number = "TPM540A105"
 name = "Z3R-S 10.5T Stock Spec 540"
 name_source = "manufacturer"
 gtin = "4946649031851"
+turns = 10.5
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TPM540A105" },
 ]
 category = "motor"
 
-[unchecked]
-type = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TPM540A105"
-winding = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TPM540A105"
-can = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TPM540A105"
+equivalent_to = [
+  { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
+]
+range = "kawada/z3r-s-stock-spec-540"
