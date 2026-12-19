@@ -11,7 +11,7 @@ Its stages (`read git tree`, `read data`, `compute gone ids`) are spans under
 the caller's TRACEPARENT when HOBBYDEX_TOOLS names a hobbydex-tools checkout
 (its tools/otel.py sends them); otherwise nothing is recorded.
 """
-import importlib.util, os, re, secrets, subprocess, sys, time, tomllib
+import importlib, importlib.util, os, re, secrets, subprocess, sys, time, tomllib
 sys.path.insert(0, os.path.dirname(__file__))
 from layout import DIRS
 
@@ -55,6 +55,25 @@ def stage_spans(environ=None):
     record.otel = otel   # the module that sends them (tests read what it was given)
     return record
 
+def tools_module(name, environ=None):
+    """The hobbydex-tools module `name` (joblog, otel) from the checkout HOBBYDEX_TOOLS names, imported with its tools/
+    folder appended to sys.path (our modules come first); None without HOBBYDEX_TOOLS or the file there."""
+    e = os.environ if environ is None else environ
+    tools = os.path.join(e.get("HOBBYDEX_TOOLS") or "", "tools")
+    if not e.get("HOBBYDEX_TOOLS") or not os.path.isfile(os.path.join(tools, f"{name}.py")):
+        return None
+    if tools not in sys.path:
+        sys.path.append(tools)
+    return importlib.import_module(name)
+
+def done(**counts):
+    """Counts for the end line of the step unit this run is (hobbydex-step-*: a unit that runs this program alone),
+    through the tools' joblog.done (HOBBYDEX_TOOLS): what it did in numbers. Nothing without the tools checkout, and
+    nothing in another unit (a run inside its caller's unit leaves the caller's end line to the caller)."""
+    joblog = tools_module("joblog")
+    if joblog is not None and (joblog.own_unit() or "").startswith("hobbydex-step-"):
+        joblog.done(**counts)
+
 def main(base):
     stage = stage_spans()
     out = subprocess.run(["git", "ls-tree", "-r", "--name-only", base, "--", "data/"], capture_output=True, text=True, check=True).stdout
@@ -86,6 +105,7 @@ def main(base):
     for i in gone:
         print(f"{i}: removed since {base}; add it to former_ids of its successor or to data/retired.toml")
     print(f"{len(before)} ids at {base}, {len(now)} now, {len(gone)} gone without a trace")
+    done(ids_before=len(before), ids_now=len(now), gone=len(gone))
     sys.exit(1 if gone else 0)
 
 if __name__ == "__main__":
