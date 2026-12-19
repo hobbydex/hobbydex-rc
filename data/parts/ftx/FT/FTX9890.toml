@@ -4,13 +4,14 @@ number = "FTX9890"
 name = "Hobbywing Wp-1060-RTR 60amp Speed Control"
 seen_by = "2023-01-01"
 seen_by_source = "https://web.archive.org/web/20230101065815/https://ftx-rc.com/ftx-spares-parts/rc-texan-spares"
-notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+notes = "Name from FTX's spare-parts listing on ftx-rc.com. Brushed: it is Hobbywing's QuicRun WP 1060 Brushed."
 name_source = "manufacturer"
 links = [
   { site = "FTX", url = "https://ftx-rc.com/ftx-spares-parts/rc-texan-spares/ftx-hobbywing-wp-rtr-amp-speed-control" },
 ]
 category = "esc"
-motor_type = "brushless"
+motor_type = "brushed"
+sources = { motor_type = "https://www.hobbywing.com/en/products/quicrun-wp-1060-brushed55" }
 rebrand_of = [
   { part = "part/hobbywing/30120200", notes = "The name gives Hobbywing's model code \"Wp-1060\" (QuicRun WP 1060 Brushed); firmware, plug or packaging may differ (link_rebrands.py)" },
 ]

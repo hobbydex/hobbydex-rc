@@ -2,10 +2,11 @@ id = "part/ftx/FTX10940"
 brand = "brand/ftx"
 number = "FTX10940"
 name = "Trooper Trans/Receiver/2-in-1 60a ESC"
-notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+notes = "Name from FTX's spare-parts listing on ftx-rc.com. Brushed: FTX's Trooper page gives the 2-in-1 receiver and 60A speed control with a 35T 550 brushed motor; the Trooper manual's cover reads \"brushed electric motor powered\"."
 name_source = "manufacturer"
 links = [
   { site = "FTX", url = "https://ftx-rc.com/ftx-spares-parts/ftx-trooper-spares/ftx-trooper-trans-receiver-esc" },
 ]
 category = "esc"
-motor_type = "brushless"
+motor_type = "brushed"
+sources = { motor_type = "https://ftx-rc.com/ftx-outback-trooper-4x4-rtr-1-10-trail-crawler-grey" }
