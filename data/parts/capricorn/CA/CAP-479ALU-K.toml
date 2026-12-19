@@ -10,5 +10,9 @@ category = "bearing"
 
 color = "silver"
 provenance = "Colour read from the maker's product photo"
-[unchecked]
-size = "https://capricornrc.com/en/home/2129-ball-bearing-pairs-6x13x5.html"
+includes = [
+  { spec = "spec/bearing/5x10x3", qty = 2 },
+  { spec = "spec/bearing/5x10x4", qty = 1 },
+]
+pack_qty = 3
+pack_qty_basis = "includes"
