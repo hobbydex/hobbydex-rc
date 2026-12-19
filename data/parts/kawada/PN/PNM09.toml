@@ -14,5 +14,8 @@ teeth = 9
 material = "aluminium"
 
 module = 0.5
+equivalent_to = [
+  { spec = "spec/pinion/mod0.5-9t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
 [unstated]
 bore = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=PNM09"
