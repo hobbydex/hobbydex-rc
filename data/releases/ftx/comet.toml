@@ -4,8 +4,13 @@ brand = "brand/ftx"
 name = "Comet"
 kind = "rtr"
 status = "discontinued"
+announced = "2018-08-08"
+announced_source = "https://www.bigsquidrc.com/ftx-announces-4-new-comet-series-rtrs/"
+links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/ftx-announces-4-new-comet-series-rtrs/", kind = "press" },
+]
 documents = ["doc/ftx/cml-comet-manual"]
-notes = "Release year unknown (the archive's documents are later scans). Part numbers and names read by OCR from scanned FTX documents"
+notes = "Part numbers and names read by OCR from scanned FTX documents"
 contains = [
   { part = "part/ftx/FTX9000", role = "kit", source = "doc/ftx/cml-comet-manual" },
   { part = "part/ftx/FTX9001", role = "kit", source = "doc/ftx/cml-comet-manual" },
