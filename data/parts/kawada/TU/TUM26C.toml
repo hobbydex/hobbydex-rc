@@ -11,7 +11,10 @@ links = [
 ]
 category = "wheel"
 
-[unchecked]
+
+offset_mm = 0
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]
+[unstated]
 size = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TUM26C"
-hex = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TUM26C"
-offset = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TUM26C"

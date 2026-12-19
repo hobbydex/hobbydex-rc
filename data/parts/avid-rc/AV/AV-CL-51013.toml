@@ -12,5 +12,9 @@ category = "bearing"
 
 color = "silver"
 provenance = "Colour read from the maker's product photo"
-[unchecked]
-size = "https://www.avidrc.com/product/p/3219/Clutch-Bearing-Set-5x10x4-5x13x4-Metal"
+includes = [
+  { spec = "spec/bearing/5x10x4", qty = 1 },
+  { spec = "spec/bearing/5x13x4", qty = 1 },
+]
+pack_qty = 2
+pack_qty_basis = "includes"

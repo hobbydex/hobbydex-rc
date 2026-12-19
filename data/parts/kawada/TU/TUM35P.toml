@@ -17,7 +17,9 @@ universal = true
 universal_basis = "size"
 name_source = "manufacturer"
 gtin = "4946649022101"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]
 [unstated]
 size = "https://www.rcmart.com/sitemap2.xml"
-hex = "https://www.rcmart.com/sitemap2.xml"
 offset = "https://www.rcmart.com/sitemap2.xml"
