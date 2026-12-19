@@ -8,10 +8,13 @@ kind = "rtr"
 power = "brushless"
 power_source = "part/ftx/FTX9526"
 status = "discontinued"
-seen_by = "2023-01"
-seen_by_source = "https://web.archive.org/web/20230101071805/https://ftx-rc.com/ftx-spares-parts/ftx-dr8-spares"
+announced = "2020-01-08"
+announced_source = "https://www.redrc.net/2020/01/ftx-dr8-1-8th-desert-racer-rtr-buggy/"
+links = [
+  { site = "Red RC", url = "https://www.redrc.net/2020/01/ftx-dr8-1-8th-desert-racer-rtr-buggy/", kind = "press" },
+]
 documents = ["doc/ftx/cml-dr8-manual"]
-notes = "Release year unknown (the archive's documents are later scans). Part numbers and names read by OCR from scanned FTX documents"
+notes = "Part numbers and names read by OCR from scanned FTX documents"
 contains = [
   { part = "part/ftx/FTX6526", role = "kit", source = "doc/ftx/cml-dr8-manual" },
   { part = "part/ftx/FTX6527", role = "kit", source = "doc/ftx/cml-dr8-manual" },
