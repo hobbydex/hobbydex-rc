@@ -1,0 +1,38 @@
+id = "part/radiolink/T8FB-BT"
+brand = "brand/radiolink"
+number = "T8FB-BT"
+name = "T8FB(BT) radio"
+category = "radio"
+category_source = "curated"
+radio_unit = "set"
+protocol = "FHSS"
+channels = 8
+weight_g = 470
+dimensions_mm = [173, 102, 206]
+includes = [
+  { part = "part/radiolink/R8EF", qty = 1, source = "doc/radiolink/t8fb-bt-specifications" },
+]
+outputs = ["PWM", "S.BUS", "PPM"]
+operating_v = [4.8, 18]
+compatible_receivers = [
+  { part = "part/radiolink/R8EF", note = "Standard" },
+  { part = "part/radiolink/R16F" },
+  { part = "part/radiolink/R16SM" },
+  { part = "part/radiolink/R12F" },
+  { part = "part/radiolink/R8FM" },
+  { name = "R8SM" },
+  { part = "part/radiolink/R8XM" },
+  { part = "part/radiolink/R8FG" },
+  { part = "part/radiolink/R8FGH" },
+  { part = "part/radiolink/R7FG" },
+  { part = "part/radiolink/R6FG" },
+  { part = "part/radiolink/R6F" },
+  { part = "part/radiolink/R4FGM" },
+  { part = "part/radiolink/R12FL" },
+]
+documents = ["doc/radiolink/t8fb-bt", "doc/radiolink/t8fb-bt-specifications", "doc/radiolink/t8fb-bt-manual"]
+
+[sources]
+outputs = "https://www.radiolink.com/t8fb_bt_specification"
+operating_v = "https://www.radiolink.com/t8fb_bt_specification"
+compatible_receivers = "https://www.radiolink.com/t8fb_bt_specification"

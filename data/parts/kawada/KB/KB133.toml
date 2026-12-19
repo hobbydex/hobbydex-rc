@@ -13,7 +13,10 @@ fits = [
 category = "wheel"
 position = "rear"
 
-[unchecked]
+
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]
+[unstated]
 size = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KB133"
-hex = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KB133"
 offset = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KB133"
