@@ -3,13 +3,14 @@ brand = "brand/ftx"
 number = "FTX8802"
 name = "Mauler High Torque 540 20t Motor"
 turns = 20
-notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+notes = "Name from FTX's spare-parts listing on ftx-rc.com. Brushed: FTX's Mauler 2.0 page gives a brushed RC540 motor, and the Mauler 2.0 manual (cover: \"4WD brushed electric motor powered\") lists FTX8802 as its High Torque 540 motor."
 name_source = "manufacturer"
 links = [
   { site = "FTX", url = "https://ftx-rc.com/ftx-spares-parts/ftx-mauler-high-torque-540-20t-motor" },
 ]
 category = "motor"
-motor_type = "brushless"
+motor_type = "brushed"
+sources = { motor_type = "https://ftx-rc.com/ftx-mauler-rock-crawler-ready-to-run-red" }
 equivalent_to = [
   { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
 ]
