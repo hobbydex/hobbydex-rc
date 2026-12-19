@@ -1,13 +1,17 @@
 id = "release/hb-racing/d413"
 kit = "kit/hb-racing/d413"
 brand = "brand/hb-racing"
+number = "112723"
 name = "D413"
 kind = "kit"
 status = "released"
-seen_by = "2023-03-23"
-seen_by_source = "https://web.archive.org/web/20230323140326/https://hbracing.com/var/files/drive/hbracingblog/D413/instruction_manual.pdf"
+seen_by = "2018-08"
+seen_by_source = "https://web.archive.org/web/20180823150130/https://hbracing.com/en/hb-racing-d413-1-10-4wd-off-road-buggy-en/"
 documents = ["doc/hb-racing/d413-instruction-manual", "doc/hb-racing/d413-exploded-view"]
 notes = "Release year unknown: the manual states none"
+links = [
+  { site = "hbracing.com (Internet Archive)", url = "https://web.archive.org/web/20180823150130/https://hbracing.com/en/hb-racing-d413-1-10-4wd-off-road-buggy-en/", kind = "archive" },
+]
 contains = [
   { part = "part/hb-racing/HB100559", role = "kit", source = "doc/hb-racing/d413-instruction-manual" },
   { part = "part/hb-racing/HB100864", role = "kit", source = "doc/hb-racing/d413-instruction-manual" },
