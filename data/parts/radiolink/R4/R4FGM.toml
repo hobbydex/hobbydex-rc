@@ -13,7 +13,7 @@ weight_g = 3
 outputs = ["PWM"]
 gyro = true
 range_m = 400
-compatible_transmitters = [{ part = "part/radiolink/RC8X" }, { part = "part/radiolink/RC6GS-V3" }, { part = "part/radiolink/RC4GS-V3" }, { part = "part/radiolink/RC6GS-V2" }, { part = "part/radiolink/RC4GS-V2" }, { part = "part/radiolink/RC6GS" }, { part = "part/radiolink/RC4GS" }, { name = "T16D" }, { name = "T12D" }, { name = "T8FB", note = "BT" }, { name = "T8FB", note = "OTG" }, { name = "T8S", note = "BT" }, { name = "T8S", note = "OTG" }, { part = "part/radiolink/RC8P" }]
+compatible_transmitters = [{ part = "part/radiolink/RC8X" }, { part = "part/radiolink/RC6GS-V3" }, { part = "part/radiolink/RC4GS-V3" }, { part = "part/radiolink/RC6GS-V2" }, { part = "part/radiolink/RC4GS-V2" }, { part = "part/radiolink/RC6GS" }, { part = "part/radiolink/RC4GS" }, { name = "T16D" }, { name = "T12D" }, { name = "T8S", note = "OTG" }, { part = "part/radiolink/RC8P" }, { part = "part/radiolink/T8FB-BT" }, { part = "part/radiolink/T8FB-OTG" }, { part = "part/radiolink/T8S-BT" }]
 antenna_mm = 90
 documents = ["doc/radiolink/r4fgm", "doc/radiolink/r4fgm-specifications", "doc/radiolink/r4fgm-manual", "doc/radiolink/receivers-compatible-with-transmitters"]
 links = [ { site = "RadioLink", url = "https://www.radiolink.com/r4fgm" } ]
