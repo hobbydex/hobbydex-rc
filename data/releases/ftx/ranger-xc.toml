@@ -3,11 +3,17 @@ kit = "kit/ftx/ranger-xc"
 brand = "brand/ftx"
 name = "Ranger Xc"
 kind = "rtr"
-power = "brushless"
-power_source = "part/ftx/FTX9467"
+power = "brushed"
+power_source = "curated"
+sources = { power = "https://www.cmldistribution.co.uk/manuals?brand=FTX" }
 status = "discontinued"
+announced = "2020-11-04"
+announced_source = "https://www.bigsquidrc.com/ftx-rc-1-16-outback-ranger-xc-rtr/"
+links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/ftx-rc-1-16-outback-ranger-xc-rtr/", kind = "press" },
+]
 documents = ["doc/ftx/cml-ranger-xc-manual"]
-notes = "Release year unknown (the archive's documents are later scans). Part numbers and names read by OCR from scanned FTX documents"
+notes = "Part numbers and names read by OCR from scanned FTX documents. Brushed: the manual's trouble shooting guide gives \"Motor dirty or brushes worn\"."
 contains = [
   { part = "part/ftx/FTX8200", role = "kit", source = "doc/ftx/cml-ranger-xc-manual" },
   { part = "part/ftx/FTX8207", role = "kit", source = "doc/ftx/cml-ranger-xc-manual" },
