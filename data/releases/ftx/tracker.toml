@@ -3,11 +3,17 @@ kit = "kit/ftx/tracker"
 brand = "brand/ftx"
 name = "Tracker"
 kind = "rtr"
-power = "brushless"
-power_source = "part/ftx/FTX9890"
+power = "brushed"
+power_source = "curated"
+sources = { power = "https://www.hobbywing.com/en/products/quicrun-wp-1060-brushed55" }
 status = "discontinued"
+announced = "2022-06-21"
+announced_source = "https://www.bigsquidrc.com/ftx-rc-1-10-outback-tracker-rtr-trail-crawler/"
+links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/ftx-rc-1-10-outback-tracker-rtr-trail-crawler/", kind = "press" },
+]
 documents = ["doc/ftx/cml-tracker-manual"]
-notes = "Release year unknown (the archive's documents are later scans). Part numbers and names read by OCR from scanned FTX documents"
+notes = "Part numbers and names read by OCR from scanned FTX documents. Brushed: its speed control (FTX9890) is Hobbywing's QuicRun WP 1060 Brushed."
 contains = [
   { part = "part/ftx/FTX0286", role = "kit", source = "doc/ftx/cml-tracker-manual" },
   { part = "part/ftx/FTX0331", role = "kit", source = "doc/ftx/cml-tracker-manual" },

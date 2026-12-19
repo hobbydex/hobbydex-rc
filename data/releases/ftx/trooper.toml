@@ -3,11 +3,17 @@ kit = "kit/ftx/trooper"
 brand = "brand/ftx"
 name = "Trooper"
 kind = "rtr"
-power = "brushless"
-power_source = "part/ftx/FTX10470"
+power = "brushed"
+power_source = "curated"
+sources = { power = "https://www.cmldistribution.co.uk/manuals?brand=FTX" }
 status = "discontinued"
+announced = "2024-06-11"
+announced_source = "https://www.bigsquidrc.com/ftx-rc-1-10-trooper-rtr-trail-truck/"
+links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/ftx-rc-1-10-trooper-rtr-trail-truck/", kind = "press" },
+]
 documents = ["doc/ftx/cml-trooper-manual"]
-notes = "Release year unknown (the archive's documents are later scans). Part numbers and names read by OCR from scanned FTX documents"
+notes = "Part numbers and names read by OCR from scanned FTX documents. Brushed: the manual's cover reads \"1:10th scale brushed electric motor powered off road vehicle\"."
 contains = [
   { part = "part/ftx/FTX10250", role = "kit", source = "doc/ftx/cml-trooper-manual" },
   { part = "part/ftx/FTX10267", role = "kit", source = "doc/ftx/cml-trooper-manual" },
