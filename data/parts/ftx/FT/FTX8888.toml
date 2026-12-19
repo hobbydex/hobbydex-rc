@@ -5,12 +5,13 @@ name = "Outback Mini 3.0 ESC/RX Unit Nimh/lipo"
 seen_by = "2023-01-01"
 seen_by_source = "https://web.archive.org/web/20230101065927/https://ftx-rc.com/ftx-spares-parts/ftx-mini-outback-3-0-spares"
 name_source = "manufacturer"
-notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+notes = "Name from FTX's spare-parts listing on ftx-rc.com. Brushed: FTX's Outback Mini 3.0 page lists this unit with the Outback Mini 050 High Power Brushed Motor."
 links = [
   { site = "FTX", url = "https://ftx-rc.com/ftx-spares-parts/ftx-mini-outback-3-0-spares/ftx-outback-mini-esc-rx-unit-nimh-lipo" },
 ]
 category = "esc"
-motor_type = "brushless"
+motor_type = "brushed"
+sources = { motor_type = "https://ftx-rc.com/ftx-outback-mini-3-0-ranger-1-24-ready-to-run-dark-red" }
 fits = [
   { kit = "kit/ftx/outback-mini-3", type = "direct", notes = "Named by the maker's spares listing page on ftx-rc.com (import_ftx.py --link-fits)" },
 ]

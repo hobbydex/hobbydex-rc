@@ -5,10 +5,11 @@ name = "Motor (RC550 – 17T)"
 seen_by = "2026-03-10"
 seen_by_source = "https://web.archive.org/web/20260310110352/https://ftx-rc.com/image/cache/data/FTX9213/FTX9213-280x280.jpg"
 turns = 17
-notes = "Name read from a scanned FTX parts list"
+notes = "Name read from a scanned FTX parts list. Brushed: FTX's Outback Hi-Rock page gives a \"550 brushed 17 Turn motor\" and lists the Outback Hi-Rock 17T RC550 Motor among its parts."
 provenance = "the OCR engines agree"
 category = "motor"
-motor_type = "brushless"
+motor_type = "brushed"
+sources = { motor_type = "https://ftx-rc.com/ftx-outback-hi-rock-4x4-rtr-1-10-trail-crawler" }
 documents = ["doc/ftx/cml-outback-hi-rock-manual", "doc/ftx/cml-texan-manual", "doc/ftx/cml-tracker-manual"]
 name_source = "manufacturer"
 links = [

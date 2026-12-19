@@ -5,12 +5,13 @@ name = "Ravine Speed Control/Receiver Unit"
 seen_by = "2025-08-29"
 seen_by_source = "https://web.archive.org/web/20250829204834/https://ftx-rc.com/image/cache/data/FTX8958-280x280.jpg"
 name_source = "manufacturer"
-notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+notes = "Name from FTX's spare-parts listing on ftx-rc.com. Brushed: the Ravine manual's cover reads \"AWD/AWS brushed electric motor powered\"."
 links = [
   { site = "FTX", url = "https://ftx-rc.com/ftx-spares-parts/ftx-ravine-speed-control-receiver-unit" },
 ]
 category = "esc"
-motor_type = "brushless"
+motor_type = "brushed"
+sources = { motor_type = "https://ftx-rc.com/ftx-ravine-1-10-rtr-m-o-a--rock-buggy-crawler-rtr" }
 fits = [
   { kit = "kit/ftx/ravine", type = "direct", notes = "Named by the maker's spares listing page on ftx-rc.com (import_ftx.py --link-fits)" },
 ]
