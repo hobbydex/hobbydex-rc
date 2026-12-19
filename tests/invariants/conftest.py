@@ -42,8 +42,35 @@ def pytest_configure(config):
     t0 = time.monotonic()
     d = tempfile.mkdtemp(prefix="hobbydex-invariants-", dir=snapshot_dir())
     config.invariants_db = os.path.join(d, "snapshot.sqlite")
-    n = snapshot.build_tree(config.invariants_db)
+    otel = _otel()
+    if otel is None:
+        n = snapshot.build_tree(config.invariants_db)
+    else:
+        with otel.io("read", "data", path="data") as sp:
+            n = snapshot.build_tree(config.invariants_db,
+                                    each=lambda chunks: otel.tallied(chunks, "read", "record files", every=1))
+            sp.set(files=n)
     config.invariants_load = (n, time.monotonic() - t0)
+
+
+def _otel():
+    """The tools' otel module (tools/check_ids.py tools_module: HOBBYDEX_TOOLS) when the run nests under a caller's span
+    (TRACEPARENT: a refresh's or the derive's invariants step) or is a unit's run (INVOCATION_ID), else None. With it
+    the run's stages are spans: `read data` (the snapshot, its chunks summed as `read record files (batch)`) and the
+    invariants' queries summed as `query invariants (batch)`."""
+    if not (os.environ.get("TRACEPARENT") or os.environ.get("INVOCATION_ID")):
+        return None
+    from check_ids import tools_module
+    return tools_module("otel")
+
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_call(item):
+    otel = _otel() if not hasattr(item.config, "workerinput") else None
+    t0 = time.time()
+    yield
+    if otel is not None:
+        otel.tally("query", "invariants", t0)
 
 
 def snapshot_dir():
@@ -81,6 +108,9 @@ def pytest_sessionfinish(session, exitstatus):
         write_audit_json(session.config.getoption("--audit-json"))
     took = time.monotonic() - _state["t0"]
     tr = session.config.pluginmanager.get_plugin("terminalreporter")
+    if tr:   # the counts of the step unit's end line (tools/check_ids.py done)
+        from check_ids import done
+        done(**{k: len(tr.stats.get(k, [])) for k in ("passed", "failed", "skipped", "error")})
     if tr:
         tr.write_line(f"invariants: the run took {took:.0f} s (budget: warn over {WARN_S} s, fail over {FAIL_S} s)")
     if took > FAIL_S:

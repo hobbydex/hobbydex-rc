@@ -865,6 +865,8 @@ def main():
                       f, indent=1, ensure_ascii=True)
     if args.markdown:
         write_markdown(ck, args.markdown, base, head, text)
+    from check_ids import done   # the counts of the unit's end line (the tools' joblog, HOBBYDEX_TOOLS)
+    done(regressions=len(regs), changes=len(ck.events), expected=int(expected is not None))
     sys.exit(EXIT_REGRESSIONS if regs and expected is None else 0)
 
 
