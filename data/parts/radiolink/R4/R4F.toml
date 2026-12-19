@@ -16,7 +16,7 @@ notes = "Discontinued: RadioLink lists it under receivers that stop production."
 outputs = ["PWM"]
 operating_v = [4.8, 10]
 range_m = 400
-compatible_transmitters = [{ part = "part/radiolink/RC4GS" }, { part = "part/radiolink/RC4G" }, { part = "part/radiolink/RC3S" }, { part = "part/radiolink/RC8X" }, { part = "part/radiolink/RC6GS-V3" }, { part = "part/radiolink/RC4GS-V3" }, { part = "part/radiolink/RC6GS-V2" }, { part = "part/radiolink/RC4GS-V2" }, { part = "part/radiolink/RC6GS" }, { name = "T8FB", note = "BT" }, { name = "T8S", note = "BT" }, { name = "T8FB", note = "OTG" }, { name = "T8S", note = "OTG" }, { name = "T16D" }, { name = "T12D" }]
+compatible_transmitters = [{ part = "part/radiolink/RC4GS" }, { part = "part/radiolink/RC4G" }, { part = "part/radiolink/RC3S" }, { part = "part/radiolink/RC8X" }, { part = "part/radiolink/RC6GS-V3" }, { part = "part/radiolink/RC4GS-V3" }, { part = "part/radiolink/RC6GS-V2" }, { part = "part/radiolink/RC4GS-V2" }, { part = "part/radiolink/RC6GS" }, { name = "T8S", note = "OTG" }, { name = "T16D" }, { name = "T12D" }, { part = "part/radiolink/T8FB-BT" }, { part = "part/radiolink/T8S-BT" }, { part = "part/radiolink/T8FB-OTG" }]
 antenna_mm = 205
 documents = ["doc/radiolink/r4f", "doc/radiolink/receivers-compatible-with-transmitters"]
 protocols = ["spec/protocol/radiolink-fhss"]
