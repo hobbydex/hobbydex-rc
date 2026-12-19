@@ -151,15 +151,17 @@ def build(path, rows_iter):
     db.close()
 
 
-def build_tree(path, root=RC, workers=WORKERS):
-    """The snapshot of every record file of the checkout at root; returns the number of files."""
+def build_tree(path, root=RC, workers=WORKERS, each=None):
+    """The snapshot of every record file of the checkout at root; returns the number of files. each: a wrapper of the
+    parsed chunks as they are stored (conftest.py: each chunk a summed span of the run's `read data`)."""
     rels = record_files(root)
     chunks = [(root, rels[i:i + CHUNK]) for i in range(0, len(rels), CHUNK)]
+    wrap = each or (lambda it: it)
     if workers > 1:
         with concurrent.futures.ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("fork")) as pool:
-            build(path, pool.map(_parse_chunk, chunks))
+            build(path, wrap(pool.map(_parse_chunk, chunks)))
     else:
-        build(path, map(_parse_chunk, chunks))
+        build(path, wrap(map(_parse_chunk, chunks)))
     return len(rels)
 
 
