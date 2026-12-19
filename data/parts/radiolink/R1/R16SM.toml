@@ -1,0 +1,33 @@
+id = "part/radiolink/R16SM"
+brand = "brand/radiolink"
+number = "R16SM"
+name = "R16SM receiver"
+category = "radio"
+category_source = "curated"
+radio_unit = "receiver"
+protocol = "FHSS"
+channels = 16
+weight_g = 1.5
+dimensions_mm = [22, 11.3, 6]
+outputs = ["S.BUS", "CRSF"]
+operating_v = [3, 12]
+compatible_transmitters = [
+  { name = "T16D" },
+  { name = "T12D" },
+  { name = "T8FB" },
+  { name = "T8S" },
+  { part = "part/radiolink/RC8P" },
+  { part = "part/radiolink/RC8X" },
+  { part = "part/radiolink/RC6GS-V3" },
+  { part = "part/radiolink/RC4GS-V3" },
+  { part = "part/radiolink/RC6GS-V2" },
+  { part = "part/radiolink/RC4GS-V2" },
+  { part = "part/radiolink/RC6GS" },
+  { part = "part/radiolink/RC4GS" },
+]
+documents = ["doc/radiolink/r16sm", "doc/radiolink/r16sm-specifications", "doc/radiolink/r16sm-manual"]
+
+[sources]
+outputs = "https://www.radiolink.com/r16sm_specifications"
+operating_v = "https://www.radiolink.com/r16sm_specifications"
+compatible_transmitters = "https://www.radiolink.com/r16sm_specifications"

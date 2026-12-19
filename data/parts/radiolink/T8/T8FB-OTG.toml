@@ -1,0 +1,27 @@
+id = "part/radiolink/T8FB-OTG"
+brand = "brand/radiolink"
+number = "T8FB-OTG"
+name = "T8FB(OTG) radio"
+category = "radio"
+category_source = "curated"
+radio_unit = "set"
+protocol = "FHSS"
+includes = [
+  { part = "part/radiolink/R8EF", qty = 1, source = "doc/radiolink/t8fb-specifications" },
+]
+notes = "Discontinued: the R16SM page lists the OTG T8FB under out of production transmitters."
+compatible_receivers = [
+  { part = "part/radiolink/R8EF", note = "Std" },
+  { part = "part/radiolink/R8FM" },
+  { name = "R8SM" },
+  { part = "part/radiolink/R8F" },
+  { part = "part/radiolink/R7FG" },
+  { part = "part/radiolink/R6FG" },
+  { part = "part/radiolink/R6F" },
+  { part = "part/radiolink/R4FGM" },
+  { part = "part/radiolink/R4F" },
+]
+documents = ["doc/radiolink/t8fb", "doc/radiolink/t8fb-specifications"]
+
+[sources]
+compatible_receivers = "https://www.radiolink.com/t8fb_specification"
