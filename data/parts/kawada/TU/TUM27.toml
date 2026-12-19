@@ -12,9 +12,9 @@ links = [
 category = "wheel"
 
 range = "kawada/tum27-colours"
-[unchecked]
-offset = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TUM27"
-
+offset_mm = 0
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]
 [unstated]
-hex = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TUM27"
 size = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TUM27"
