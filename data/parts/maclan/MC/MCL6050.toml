@@ -10,3 +10,8 @@ links = [
   { site = "Maclan Racing", url = "https://maclanracingshop.com/maclan-racing-graphene-v4-ss-stock-spec-3-7v-1s-shorty-7600-mah/" },
   { site = "Big Squid RC", url = "https://www.bigsquidrc.com/maclan-racing-announces-v4-ss-lipo-packs/", kind = "press" },
 ]
+c_rating = 200
+case = "shorty"
+equivalent_to = [
+  { spec = "spec/battery/lipo-1s-7600mah", match = "functional", source = "doc/maclan/product-pages", notes = "Chemistry, cells and capacity from the product name; check size and plug" },
+]
