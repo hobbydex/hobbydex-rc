@@ -4,13 +4,14 @@ number = "FTX10470"
 name = "Centaur Motor-550/6235"
 seen_by = "2026-02-07"
 seen_by_source = "https://web.archive.org/web/20260207130648/https://ftx-rc.com/image/cache/data/FTX10470/FTX10470-280x280.jpg"
-notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+notes = "Name from FTX's spare-parts listing on ftx-rc.com. Brushed: FTX's Centaur page gives a 35T 550 brushed motor, and the Centaur and Trooper manuals list FTX10470 as their motor."
 name_source = "manufacturer"
 links = [
   { site = "FTX", url = "https://ftx-rc.com/ftx-spares-parts/ftx-centaur-spares/ftx-centaur-motor" },
 ]
 category = "motor"
-motor_type = "brushless"
+motor_type = "brushed"
+sources = { motor_type = "https://ftx-rc.com/ftx-outback-centaur-rtr-trail-crawler-blue" }
 equivalent_to = [
   { spec = "spec/motor/brushed-550-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
 ]
