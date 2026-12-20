@@ -6,7 +6,7 @@ status = "discontinued"
 seen_by = "2015-01-28"
 seen_by_source = "https://web.archive.org/web/20150128084024/http://www.horizonhobby.com:80/screw--m3--flat-head--binder-head-%2810%29-ecx235004"
 pack_qty = 10
-pack_qty_basis = "page"
+pack_qty_basis = "includes"
 links = [
   { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/ecx-screw-m3-flat-head-binder-head-10/ECX235004.html" },
 ]
@@ -18,3 +18,7 @@ fits = [
 ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
+includes = [
+  { spec = "spec/screw/m3x8-countersunk-phillips", qty = 5, notes = "Size, head and count from the maker's page (Included: Phillips Screw, FH, M3x8mm (5))" },
+  { spec = "spec/screw/m3x10-countersunk-phillips", qty = 5, notes = "Size, head and count from the maker's page (Included: Phillips Screw, FH, M3x10mm (5))" },
+]
