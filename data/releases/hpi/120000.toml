@@ -10,11 +10,11 @@ dimensions = { length_mm = 110, width_mm = 75, height_mm = 44, source = "https:/
 documents = ["doc/hpi/120000-kit-page", "doc/hpi/114078-q32-glb-m-v2", "doc/hpi/120005-q32-trophy-truggy-suppliment"]
 notes = "Release year unknown; HPI's pages state none"
 contains = [
-  { part = "part/hpi/114282", role = "kit", source = "doc/hpi/120000-kit-page" },
-  { part = "part/hpi/114288", role = "kit", source = "doc/hpi/120000-kit-page" },
+  { part = "part/hpi/114282", role = "kit", source = "doc/hpi/120000-kit-page", listed_in = "doc/hpi/114078-q32-glb-m-v2" },
+  { part = "part/hpi/114288", role = "kit", source = "doc/hpi/120000-kit-page", listed_in = "doc/hpi/114078-q32-glb-m-v2" },
   { part = "part/hpi/114289", role = "kit", source = "doc/hpi/120000-kit-page" },
   { part = "part/hpi/114290", role = "kit", source = "doc/hpi/120000-kit-page" },
-  { part = "part/hpi/114291", role = "kit", source = "doc/hpi/120000-kit-page" },
+  { part = "part/hpi/114291", role = "kit", source = "doc/hpi/120000-kit-page", listed_in = "doc/hpi/114078-q32-glb-m-v2" },
   { part = "part/hpi/115506", role = "kit", source = "doc/hpi/120000-kit-page" },
   { part = "part/hpi/116017", role = "kit", source = "doc/hpi/120000-kit-page" },
   { part = "part/hpi/116023", role = "kit", source = "doc/hpi/120000-kit-page" },
@@ -26,8 +26,5 @@ contains = [
   { part = "part/hpi/116020", role = "option", source = "doc/hpi/120000-kit-page" },
   { part = "part/hpi/116024", role = "option", source = "doc/hpi/120000-kit-page" },
   { part = "part/hpi/116122", role = "option", source = "doc/hpi/120000-kit-page" },
-  { part = "part/hpi/114282", role = "listed", source = "doc/hpi/114078-q32-glb-m-v2" },
   { part = "part/hpi/114287", role = "listed", source = "doc/hpi/114078-q32-glb-m-v2" },
-  { part = "part/hpi/114288", role = "listed", source = "doc/hpi/114078-q32-glb-m-v2" },
-  { part = "part/hpi/114291", role = "listed", source = "doc/hpi/114078-q32-glb-m-v2" },
 ]
