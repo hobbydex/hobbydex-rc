@@ -15,6 +15,7 @@ from layout import ART_KINDS, DIRS, art_path, path_for
 ROOT = "data"
 ART_ROOT = "art"
 ART_MAX = 4096   # bytes per art file
+ART_PART_CATEGORIES = ("body", "body-accessory")   # the part categories that may have art: a shell, or a part fixed to one
 SVG_NS = "http://www.w3.org/2000/svg"
 GTIN_PLACEHOLDERS = {"1234567890128", "0000000000000", "1111111111116", "9876543210987"}   # passes the check digit, never printed
 GTIN_ASCENDING, GTIN_DESCENDING = "0123456789" * 3, "9876543210" * 3
@@ -959,11 +960,16 @@ def check_dealer_links(docs, errors):
         if pages:
             errors.append(f"{path}: dealer link beside a maker product page ({', '.join(pages)}); drop the dealer link")
 
+def art_parts(docs):
+    """The ids of the parts that may have art: category body or body-accessory (ART_PART_CATEGORIES)."""
+    return {d.get("id") for _, kind, d in docs if kind == "part" and d.get("category") in ART_PART_CATEGORIES}
+
 def check_art(ids, errors, body_parts=frozenset()):
     """art/<kits|releases|parts>/<brand>/<key>.svg: our own outline of a kit, release or body part (category
-    body), drawn by the site in its colours. One line: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 24">
-    with one or more <path d="..."/> and nothing else (no fill, style, transform, class or title), at most
-    ART_MAX bytes, named after a kit, release or body part that exists. Returns the number of art files."""
+    body, or body-accessory: a part fixed to a body; art_parts), drawn by the site in its colours. One line:
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 24"> with one or more <path d="..."/> and nothing else
+    (no fill, style, transform, class or title), at most ART_MAX bytes, named after a kit, release or body part
+    that exists. Returns the number of art files."""
     lower = {i.lower(): i for i in ids if isinstance(i, str)}
     dirs = {DIRS[k]: k for k in ART_KINDS}
     n = 0
@@ -983,7 +989,7 @@ def check_art(ids, errors, body_parts=frozenset()):
                 hint = f" (the id is {lower[eid.lower()]}: names match the id exactly)" if eid.lower() in lower else ""
                 errors.append(f"{path}: orphan art, no {eid}{hint}")
             elif eid.startswith("part/") and eid not in body_parts:
-                errors.append(f"{path}: art is for body parts only, and {eid} is not of category body")
+                errors.append(f"{path}: art is for body parts only, and {eid} is not of category body or body-accessory")
             elif parts[1] != parts[1].lower():
                 errors.append(f"{path}: brand directory must be lowercase")
             size = os.path.getsize(path)
@@ -2173,7 +2179,7 @@ def main():
                 break
             seen.append(cur)
             cur = supersedes[cur]
-    body_parts = {d.get("id") for _, kind, d in docs if kind == "part" and d.get("category") == "body"}
+    body_parts = art_parts(docs)
     counts["art"] = check_art(ids, errors, body_parts)
     check_release_related(docs, errors)
     check_release_ranges(docs, errors)
