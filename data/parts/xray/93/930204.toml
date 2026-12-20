@@ -6,3 +6,9 @@ pack_qty = 2
 pack_qty_basis = "manual"
 documents = ["doc/xray/x12i-2027-part-list"]
 category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/2x4x2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+material = "steel"
+seal = "metal"
+lubricant = "oil"
