@@ -6,7 +6,7 @@ status = "discontinued"
 seen_by = "2014-04-27"
 seen_by_source = "https://web.archive.org/web/20140427151031/http://www.arrma-rc.com:80/part/AR742300/SET-SCREW-SET-(M3x3M3x10M3x16mm-2pcs-EACH)"
 pack_qty = 6
-pack_qty_basis = "page"
+pack_qty_basis = "includes"
 links = [
   { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/arrma-set-screw-set-3x3mm-3x10mm-3x16mm-6/ARAC9825.html" },
 ]
@@ -20,3 +20,8 @@ former_ids = ["part/arrma/AR742300"]
 numbers = ["AR742300"]
 color = "black"
 provenance = "Colour read from the maker's product photo"
+includes = [
+  { spec = "spec/screw/m3x3-set-hex", qty = 2, notes = "Size and count from the maker's page (M3x3, M3x10, M3x16mm, 2pcs each)" },
+  { spec = "spec/screw/m3x10-set-hex", qty = 2, notes = "Size and count from the maker's page (M3x3, M3x10, M3x16mm, 2pcs each)" },
+  { spec = "spec/screw/m3x16-set-hex", qty = 2, notes = "Size and count from the maker's page (M3x3, M3x10, M3x16mm, 2pcs each)" },
+]
