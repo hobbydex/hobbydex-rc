@@ -27,7 +27,9 @@ def _status(db):
     for pid, d in db.execute(q, cats):
         p = json.loads(d)
         bad += [(pid, m) for m in rf.marker_problems(p, REGISTRY, specs, brands)]
-        stale += [(pid, f"marked {fid}, but the fact is set") for fid in rf.stale_markers(p, REGISTRY, specs)]
+        live = {f.fact for f in rf.applicable(p, REGISTRY, specs)}
+        stale += [(pid, f"marked {fid}, but the fact is set" if fid in live else f"marked {fid}, but the fact does not apply")
+                  for fid in rf.stale_markers(p, REGISTRY, specs)]
         cat = REGISTRY.get(p.get("category"))
         for fid in rf.missing(p, REGISTRY, specs):
             out[(p["category"], fid)].append((pid, f"no {cat.fact(fid).label.lower()}: {p.get('name', '')}"))
@@ -51,6 +53,7 @@ def test_required_fact_unstated_valid(hard, db):
 
 
 def test_required_fact_unstated_stale(ratchet, db):
-    """A part does not mark a fact it has as unstated or unchecked: the writer that filled the fact drops the marker
-    (tools/required_facts.py drop_stale). Reported, not blocking."""
+    """A part does not mark a fact it has, or one that does not apply to it, as unstated or unchecked: the writer that
+    filled the fact or took the part out of its scope drops the marker (tools/required_facts.py drop_stale). Reported,
+    not blocking."""
     ratchet("required-fact-unstated-stale", _status(db)[2], blocking=False)
