@@ -10,3 +10,8 @@ category = "pinion"
 category_source = "curated"
 documents = ["doc/cen/mt-series-b50-hl150-manual"]
 links = [ { site = "CEN Racing", url = "https://www.cenracingusa.com/products/cq0233" } ]
+teeth = 16
+pitch_dp = 48
+equivalent_to = [
+  { spec = "spec/pinion/48dp-16t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

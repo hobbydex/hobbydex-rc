@@ -6,3 +6,7 @@ gtin = "4548565535132"
 documents = ["doc/kyosho/rc-newitem-2026-12-parts"]
 notes = "Kyosho lists it among the new items of December 2026"
 category = "oil-grease"
+volume_ml = 40
+equivalent_to = [
+  { spec = "spec/oil/silicone-12500cst", match = "functional", notes = "Viscosity number #12500 as the brand states it, on the cSt scale; measuring temperature not given" },
+]
