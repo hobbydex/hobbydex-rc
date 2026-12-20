@@ -6,3 +6,6 @@ name_source = "manufacturer"
 notes = "Revision letter of E2264: the parts lists print it small after the number"
 category = "gear"
 documents = ["doc/mugen/mbx8tr-eco-part-list-ja", "doc/mugen/mbx8tr-part-list-ja"]
+fits = [
+  { kit = "kit/mugen/mbx8t-eco", type = "direct", source = "doc/mugen/mbx8tr-eco-part-list" },
+]
