@@ -158,6 +158,23 @@ class Repository(unittest.TestCase):
         self.assertEqual([(e["id"], e["field"]) for e in ck.events if e["regression"]], [("part/a/S1", "name")])
         self.assertTrue(any(e["field"] == "fits" and "not derived" in e["reason"] for e in ck.events))
 
+    PART = 'id = "part/a/P1"\nbrand = "brand/a"\nname = "ESC"\nlinks = [ { url = "https://maker.example/p/1" } ]\n'
+
+    def test_base_file_that_does_not_parse_is_a_note(self):
+        # a broken main (a key twice, from two PRs merged apart) is repaired by a PR: its base cannot be compared
+        broken = {"data/parts/a/P1.toml": self.PART + "current_a = 60\ncurrent_a = 60\n"}
+        fixed = {"data/parts/a/P1.toml": self.PART + "current_a = 60\n"}
+        ck = self.check(broken, fixed)
+        self.assertEqual(len(ck.notes), 1)
+        self.assertIn("data/parts/a/P1.toml", ck.notes[0])
+        self.assertEqual([e for e in ck.events if e["regression"]], [])
+
+    def test_head_file_that_does_not_parse_still_stops_the_check(self):
+        ok = {"data/parts/a/P1.toml": self.PART + "current_a = 60\n"}
+        broken = {"data/parts/a/P1.toml": self.PART + "current_a = 60\ncurrent_a = 60\n"}
+        with self.assertRaisesRegex(RuntimeError, "does not parse"):
+            self.check(ok, broken)
+
 
 
 class Removals(unittest.TestCase):

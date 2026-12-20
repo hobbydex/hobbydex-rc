@@ -58,6 +58,8 @@ Exit: 0 no regressions, or all expected; 3 (EXIT_REGRESSIONS) regressions to jud
 2 the check could not run; any other code (1: an uncaught error) is a failure of the
 check itself. A caller that judges regressions (the local loop's derive) treats 3 as an
 answer, not a failure; CI and ship_pr fail on any non-zero code.
+A base file that does not parse (a broken main being repaired) is not compared: it is
+printed as a note. A head file that does not parse stops the check (exit 2).
 Run from the repository root.
 """
 import argparse, collections, datetime, json, os, re, subprocess, sys, tomllib, unicodedata, urllib.parse
@@ -294,6 +296,7 @@ class Check:
         self.counts = collections.defaultdict(collections.Counter)   # (kind, field) -> added/removed/changed/regressions
         self.recs = collections.defaultdict(collections.Counter)     # kind -> records added/removed/changed
         self._former = self._gone = self._replaced = self._docs = self._supersedes = self._derived = None
+        self.notes = []                        # base files that do not parse: not compared (a broken main being fixed)
 
     def count(self, kind, field, what, n=1):
         self.counts[(kind, field)][what] += n
@@ -386,7 +389,12 @@ class Check:
         new = blobs(self.head, [p for s, p, _ in changes if s in "AMT"])
         for status, path, rid in changes:
             kind = rid.split("/", 1)[0]
-            o = parse(old[path], path) if status in "DMT" and old.get(path) is not None else None
+            o = None
+            if status in "DMT" and old.get(path) is not None:
+                try:
+                    o = parse(old[path], path)
+                except RuntimeError as e:   # the base is broken (invalid TOML on main): nothing to compare it with
+                    self.notes.append(f"base {e}; not compared")
             n = parse(new[path], path) if status in "AMT" and new.get(path) is not None else None
             if o is None and n is None:
                 continue
@@ -791,6 +799,7 @@ def write_markdown(ck, path, base, head, verdict_text):
     cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
     md = ["### Data regression check", "",
           f"`{base[:10]}` to `{head[:10]}`: **{cell(verdict_text)}**", "",
+          *[f"Note: {cell(n)}" for n in ck.notes], *([""] if ck.notes else []),
           "| entity | records added | removed | changed | values added | removed | changed | regressions |",
           "|---|---:|---:|---:|---:|---:|---:|---:|"]
     for r in kind_rows(ck):
@@ -835,6 +844,8 @@ def main():
     text = verdict(ck, expected)
     print(f"Data regression check: base {base[:10]}, head {head[:10]}")
     print("\n".join(kind_table(kind_rows(ck))))
+    for note in ck.notes:
+        print(f"Note: {note}")
     rows = field_rows(ck)
     if rows:
         print(f"\nFields with changes ({len(rows)}; the report file has all)")
@@ -860,7 +871,7 @@ def main():
                                    e["change"], e["old"], e["new"], e["reason"]]) + "\n")
     if args.json:
         with open(args.json, "w", encoding="utf-8") as f:
-            json.dump(dict(base=base, head=head, result=result_word(regs, expected), regressions=regs, expected=expected,
+            json.dump(dict(base=base, head=head, result=result_word(regs, expected), regressions=regs, expected=expected, notes=ck.notes,
                            counts={f"{k}/{f}": dict(c) for (k, f), c in ck.counts.items()}),
                       f, indent=1, ensure_ascii=True)
     if args.markdown:
