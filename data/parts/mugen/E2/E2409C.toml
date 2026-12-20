@@ -6,3 +6,8 @@ name_source = "manufacturer"
 notes = "Revision letter of E2409: the parts lists print it small after the number"
 category = "bumper-guard"
 documents = ["doc/mugen/mbx8r-eco-part-list-ja", "doc/mugen/mbx8r-part-list-ja"]
+pack_qty = 20
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/mugen/mbx8", type = "direct", source = "doc/mugen/mbx8r-part-list" },
+]
