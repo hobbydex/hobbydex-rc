@@ -112,6 +112,20 @@ class Facts(unittest.TestCase):
         rf.drop_stale(p, REG, {})
         self.assertNotIn("unstated", p)
 
+    def test_marker_of_a_fact_that_no_longer_applies_is_stale(self):
+        # a shock base that lost shock_part = "complete" has no length to state; a brushed motor no sensored fact
+        p = {"category": "shock", "name": "R8.5 Front Shock Base", "unchecked": {"length": "doc/arc/r8-5-manual"}}
+        self.assertEqual(rf.stale_markers(p, REG, {}), ["length"])
+        self.assertEqual(rf.drop_stale(p, REG, {}), ["length"])
+        self.assertNotIn("unchecked", p)
+        q = {"category": "shock", "name": "Shock", "shock_part": "complete", "unchecked": {"length": PAGE}}
+        self.assertEqual(rf.stale_markers(q, REG, {}), [])
+        m = {"category": "motor", "name": "540 Motor", "motor_type": "brushed", "unstated": {"sensored": PAGE}}
+        self.assertEqual(rf.stale_markers(m, REG, {}), ["sensored"])
+        # a servo case is out of the servo category's scope (exclude_name)
+        c = {"category": "servo", "name": "Servo case", "unstated": {"torque": PAGE}}
+        self.assertEqual(rf.drop_stale(c, REG, {}), ["torque"])
+
     def test_unchecked_is_marked_but_not_unstated(self):
         p = {"category": "servo", "name": "Servo 1"}
         self.assertEqual(rf.mark_unchecked(p, PAGE, REG, {}, facts=["size"]), ["size"])

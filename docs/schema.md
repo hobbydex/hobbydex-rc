@@ -841,7 +841,8 @@ page or the doc id that was read (an http page only on the part's brand's own we
 `website_http_only`), `unstated = { torque = "https://maker.example/servo-1", speed = "https://maker.example/servo-1" }`.
 Importers set it when the page they read gives no value (tools/required_facts.py `mark_unstated(part, page, ...)`, or
 the descriptor's `[required_facts]` in hobbydex-tools). It names only facts of the part's category (required-fact-unstated-valid);
-whoever fills a fact drops its marker (`drop_stale`; a stale one is reported as required-fact-unstated-stale).
+whoever fills a fact, or takes the part out of the fact's scope (a shock part that is no longer a complete shock has
+no length to state), drops its marker (`drop_stale`; a stale one is reported as required-fact-unstated-stale).
 
 `unchecked` (optional, part) records a required fact a part lacks whose page nobody has looked at for it yet: the same
 table of fact id to the part's own page, `unchecked = { offset = "https://maker.example/wheel-1" }`. The refresh's
