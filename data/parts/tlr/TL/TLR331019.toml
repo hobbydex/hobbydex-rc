@@ -12,6 +12,8 @@ links = [
 ]
 fits = [
   { kit = "kit/tlr/22", type = "direct", source = "doc/tlr/horizon-product-catalogue" },
+  { kit = "kit/tlr/22sct", type = "replaces", replaces = "part/tlr/TLR231038", source = "doc/tlr/tlr03009-parts-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/tlr/22t", type = "replaces", replaces = "part/tlr/TLR231038", source = "doc/tlr/tlr03011-manual-multi", notes = "Same part in another material (link_upgrades.py)" },
 ]
 category = "chassis"
 material = "aluminium"
