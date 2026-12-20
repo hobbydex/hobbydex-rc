@@ -9,7 +9,8 @@ daily metrics, the importers and the descriptor engine), so the rules live in on
                                              # (an https URL or a doc id; brand=: an http-only maker site) states none
     rf.mark_unchecked(part, source, reg, specs)  # set `unchecked`: the part's page, not yet looked at for the facts
     rf.confirm_unstated(part, facts)         # a check of the cited page found no value: unchecked becomes unstated
-    rf.drop_stale(part, reg, specs)          # a writer that fills a fact drops its marker (either kind)
+    rf.drop_stale(part, reg, specs)          # a writer that fills a fact, or takes the part out of its scope, drops
+                                             # its marker (either kind)
 
 `specs` maps a spec id to its record (the specs a part is `equivalent_to` are read for its facts); pass {} when there
 are none at hand, and a fact that only a spec gives is then counted as missing.
@@ -232,13 +233,17 @@ def marker_problems(part, reg, specs, brands=None):
 
 
 def stale_markers(part, reg, specs):
-    """The facts the part marks (unstated or unchecked) and has after all (a later source filled them): drop_stale
-    removes them."""
+    """The facts the part marks (unstated or unchecked) that it has after all (a later source filled them) or that no
+    longer apply to it (a shock part that is no longer a complete shock has no length to state): drop_stale removes
+    them. A marker of a fact its category does not list is wrong, not stale (marker_problems)."""
     cat = reg.get(part.get("category"))
     if not cat:
         return []
     marked = set(unstated(part)) | set(unchecked(part))
-    return sorted(fid for fid in marked if cat.fact(fid) and has(part, cat.fact(fid), specs))
+    if not marked:
+        return []
+    apply = {f.fact for f in applicable(part, reg, specs)}
+    return sorted(fid for fid in marked if cat.fact(fid) and (fid not in apply or has(part, cat.fact(fid), specs)))
 
 
 def _drop(part, key, facts):
@@ -251,7 +256,7 @@ def _drop(part, key, facts):
 
 
 def drop_stale(part, reg, specs):
-    """Remove the markers (both kinds) of facts the part has, in place (a table goes when it is empty); returns the
+    """Remove the markers (both kinds) of facts the part has or that no longer apply to it, in place (a table goes when it is empty); returns the
     facts."""
     gone = stale_markers(part, reg, specs)
     if gone:

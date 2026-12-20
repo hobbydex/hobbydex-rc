@@ -14,3 +14,6 @@ range = "jconcepts/3420-colours"
 fits = [
   { kit = "kit/team-associated/pro4-sc10", type = "replaces", source = "doc/jconcepts/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
 ]
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]

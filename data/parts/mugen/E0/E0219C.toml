@@ -6,3 +6,7 @@ name_source = "manufacturer"
 notes = "Revision letter of E0219: the parts lists print it small after the number"
 category = "nut"
 documents = ["doc/mugen/mbx8r-eco-part-list-ja"]
+fits = [
+  { kit = "kit/mugen/mbx8-eco", type = "direct", source = "doc/mugen/mbx8r-eco-part-list" },
+  { kit = "kit/mugen/mbx8t", type = "direct", source = "doc/mugen/mbx8tr-part-list" },
+]

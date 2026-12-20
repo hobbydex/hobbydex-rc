@@ -2,5 +2,14 @@ id = "part/tlr/TLR331006"
 brand = "brand/tlr"
 number = "TLR331006"
 name = "Carbon Battery Strap, SCTE 2.0"
+seen_by = "2013-09-19"
+seen_by_source = "https://web.archive.org/web/20130919183757/http://www.tlracing.com/ProdInfo/Files/TLR03000_Exploded.pdf"
 category = "chassis"
 documents = ["doc/tlr/tlr03000-exploded", "doc/tlr/tlr03008-exploded-view-and-parts"]
+material = "carbon"
+fits = [
+  { kit = "kit/tlr/ten-scte", type = "replaces", replaces = "part/tlr/TLR231002", source = "doc/tlr/tlr03000-exploded", notes = "Same part in another material (link_upgrades.py)" },
+]
+links = [
+  { site = "Horizon Hobby (Internet Archive)", url = "https://web.archive.org/web/20221127080809/https://www.horizonhobby.com/product/carbon-battery-strap-scte-2.0/TLR331006.html", kind = "archive" },
+]

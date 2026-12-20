@@ -6,3 +6,8 @@ name_source = "manufacturer"
 notes = "Revision letter of E2718: the parts lists print it small after the number"
 category = "engine-fuel"
 documents = ["doc/mugen/mbx8r-part-list-ja", "doc/mugen/mbx8tr-part-list-ja"]
+pack_qty = 4
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/mugen/mbx8", type = "direct", source = "doc/mugen/mbx8r-part-list" },
+]

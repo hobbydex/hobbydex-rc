@@ -11,9 +11,9 @@ links = [
 pack_qty = 4
 pack_qty_basis = "name"
 category = "shock"
-shock_part = "complete"
 material = "aluminium"
 
-
-[unstated]
-length = "https://www.rc-tworks.com/products/te-100"
+fits = [
+  { kit = "kit/xray/xb4", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Xray XB4/XB2C 2018 (link_car_kits.py)" },
+  { kit = "kit/xray/xb2", type = "replaces", source = "doc/t-works/store", notes = "Listed for the Xray XB4/XB2C 2018 (link_car_kits.py)" },
+]

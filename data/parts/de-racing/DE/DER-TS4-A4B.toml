@@ -14,7 +14,13 @@ category = "wheel"
 color = "black"
 vehicle = "short-course"
 
-[unchecked]
+
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]
+fits = [
+  { kit = "kit/team-associated/sc10", type = "replaces", source = "doc/de-racing/maker-store", notes = "The maker's product title names the Team Associated SC10" },
+]
+[unstated]
 size = "https://www.deracing.net/store/index.php?route=product/product&product_id=642"
-hex = "https://www.deracing.net/store/index.php?route=product/product&product_id=642"
 offset = "https://www.deracing.net/store/index.php?route=product/product&product_id=642"

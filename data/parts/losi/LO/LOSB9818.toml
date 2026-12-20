@@ -2,8 +2,19 @@ id = "part/losi/LOSB9818"
 brand = "brand/losi"
 number = "LOSB9818"
 name = "7.4v 1000mAh 2S LiPo Pack: 10-T"
+seen_by = "2012-10-28"
+seen_by_source = "https://web.archive.org/web/20121028214851/http://www.tlracing.com/ProdInfo/Files/TLR0129_Manual.pdf"
 category = "battery"
 chemistry = "lipo"
 cells = 2
 voltage = 7.4
 documents = ["doc/losi/tlr0129-manual"]
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-1000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 1000
+links = [
+  { site = "Horizon Hobby (Internet Archive)", url = "https://web.archive.org/web/20140803085536/http://www.horizonhobby.com/products/7-4v-1000mah-2s-lipo-pack-10-t-LOSB9818", kind = "archive" },
+]
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"

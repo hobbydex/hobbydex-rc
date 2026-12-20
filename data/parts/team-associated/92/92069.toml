@@ -12,3 +12,10 @@ category = "bearing"
 fits = [
   { kit = "kit/team-associated/rc10b64", type = "direct", source = "doc/team-associated/90015-page" },
 ]
+includes = [
+  { spec = "spec/bearing/5x10x4", qty = 4 },
+  { spec = "spec/bearing/6x13x5", qty = 2 },
+  { spec = "spec/bearing/10x15x4", qty = 12 },
+]
+pack_qty = 18
+pack_qty_basis = "includes"
