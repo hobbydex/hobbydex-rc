@@ -1,7 +1,7 @@
 id = "part/team-associated/42420"
 brand = "brand/team-associated"
 number = "42420"
-name = "ENDURO RC10TT ALUM. BUMPER SKID PLATES, GOLD"
+name = "ENDURO RC10 TT Aluminum Bumper Skid Plates, Gold"
 gtin = "784695424203"
 numbers = ["AS42420"]
 documents = ["doc/team-associated/cml-distribution-spares"]
@@ -12,5 +12,7 @@ category = "bumper-guard"
 color = "gold"
 fits = [
   { kit = "kit/team-associated/rc10-trail-truck", releases = ["release/team-associated/40137"], type = "direct", source = "doc/team-associated/40137-rc10tt-manual-07-15-2025", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/team-associated/rc10-trail-truck", type = "direct", source = "doc/team-associated/store" },
 ]
 material = "aluminium"
+former_names = ["ENDURO RC10TT ALUM. BUMPER SKID PLATES, GOLD"]
