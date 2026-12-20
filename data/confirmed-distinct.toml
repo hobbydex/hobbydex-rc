@@ -1,6 +1,7 @@
-# Tamiya part-number pairs confirmed as two different parts: each number is
-# printed in a manual of its own (the manual named in evidence). The audit's
-# ocr-number-twins check skips these pairs.
+# Part-number pairs confirmed as two different parts: each number is printed
+# in a manual of its own (the manual named in evidence). The audit's
+# ocr-number-twins check skips these pairs, and so does the invariant
+# twin-parts (one number and name under two unrelated brands).
 #
 # [[release_pair]]: two releases whose item numbers differ by a suffix that
 # name one barcode or one maker page, and that the maker sells apart (its own
@@ -593,6 +594,11 @@ reason = "E1071-A is the window mask: the MBX8R parts list prints \"E1071 (0.8mm
 parts = ["part/mugen/E1072-A", "part/mugen/E1072A"]
 evidence = ["doc/mugen/mbx8-eco-part-list"]
 reason = "E1072-A is the window mask: the MBX8 ECO parts lists print \"E1072-A (Window Mask) 1pc.\" beside the body E1072; E1072A is the body's revision, which the store sells as E1072a \"MBX-8 ECO BODY (0,8mm)\" (https://www.mugenshop.eu/en/MBX-8-ECO-BODY-0-8mm/E1072a)"
+
+[[pair]]
+parts = ["part/himoto/21001", "part/team-associated/21001"]
+evidence = ["doc/himoto/option-parts", "doc/team-associated/20110-drawing-18b-mt-t"]
+reason = "Two makers' own numbers that happen to match: Himoto's parts list gives 21001 as the chassis of its 1/12 Prowler trucks; Team Associated's 21001 is the chassis of its 1/18 18B, 18MT and 18T, in that car's drawing"
 
 [[release_pair]]
 releases = ["release/team-associated/80939", "release/team-associated/80939R"]
