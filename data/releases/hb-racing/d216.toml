@@ -4,10 +4,13 @@ brand = "brand/hb-racing"
 name = "D216"
 kind = "kit"
 status = "released"
-seen_by = "2022-01-15"
-seen_by_source = "https://web.archive.org/web/20220115174227/https://hbracing.com/var/files/drive/hbracingblog/D216/instruction_manual.pdf"
+seen_by = "2018-11"
+seen_by_source = "https://web.archive.org/web/20181103185309/https://hbracing.com/de/hb-racing-d216-1-10-2wd-off-road-buggy/"
 documents = ["doc/hb-racing/d216-instruction-manual", "doc/hb-racing/d216-exploded-view"]
 notes = "Release year unknown: the manual states none"
+links = [
+  { site = "hbracing.com (Internet Archive)", url = "https://web.archive.org/web/20181103185309/https://hbracing.com/de/hb-racing-d216-1-10-2wd-off-road-buggy/", kind = "archive" },
+]
 contains = [
   { part = "part/hb-racing/HB100551", role = "kit", source = "doc/hb-racing/d216-instruction-manual" },
   { part = "part/hb-racing/HB100554", role = "kit", source = "doc/hb-racing/d216-instruction-manual" },
