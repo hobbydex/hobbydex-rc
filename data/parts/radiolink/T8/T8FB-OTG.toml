@@ -2,6 +2,9 @@ id = "part/radiolink/T8FB-OTG"
 brand = "brand/radiolink"
 number = "T8FB-OTG"
 name = "T8FB(OTG) radio"
+status = "discontinued"
+seen_by = "2020-08-08"
+seen_by_source = "https://web.archive.org/web/20200808233134/https://radiolink.com/t8fb"
 category = "radio"
 category_source = "curated"
 radio_unit = "set"
@@ -23,5 +26,6 @@ compatible_receivers = [
 ]
 documents = ["doc/radiolink/t8fb", "doc/radiolink/t8fb-specifications"]
 
+protocols = ["spec/protocol/radiolink-fhss"]
 [sources]
 compatible_receivers = "https://www.radiolink.com/t8fb_specification"

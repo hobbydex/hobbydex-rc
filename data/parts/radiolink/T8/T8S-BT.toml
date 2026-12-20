@@ -2,6 +2,8 @@ id = "part/radiolink/T8S-BT"
 brand = "brand/radiolink"
 number = "T8S-BT"
 name = "T8S(BT) radio"
+seen_by = "2020-08-08"
+seen_by_source = "https://web.archive.org/web/20200808230603/https://radiolink.com/t8s"
 category = "radio"
 category_source = "curated"
 radio_unit = "set"
@@ -32,6 +34,7 @@ compatible_receivers = [
 ]
 documents = ["doc/radiolink/t8s", "doc/radiolink/t8s-specifications", "doc/radiolink/t8s-manual"]
 
+protocols = ["spec/protocol/radiolink-fhss"]
 [sources]
 outputs = "https://www.radiolink.com/t8s_specifications"
 operating_v = "https://www.radiolink.com/t8s_specifications"
