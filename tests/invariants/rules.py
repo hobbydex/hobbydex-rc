@@ -332,7 +332,8 @@ PLUG = re.compile(r"\b(plug|connector|bullet|xt\d*|deans|jr|t-plug|banana|jst|xh
 BALANCE_NAME = re.compile(r"\bbalanc\w*[^,;|()]{0,30}\bjst[- ]?xhr?\b|\bjst[- ]?xhr?\b[^,;|()]{0,30}\bbalanc\w*", re.I)
 # battery-accessory-name: an accessory (tape, lid, clasp ...) or a device named with its battery, filed as battery
 BATTERY_ACCESSORY = re.compile(r"\b(tapes?|lids?|clasp|cups?|straps?|holders?|trays?|covers?|clamps?|plates?|mounts?|boosters?)\b", re.I)
-BATTERY_ITSELF = re.compile(r"lipo|li-?po|nimh|li-?ion|\bpack\b|\d{3,5} ?mah", re.I)
+# a "booster battery" is the cell itself (Tamiya 41004, the 1.5 V cell of a glow starter), a "battery booster" the device
+BATTERY_ITSELF = re.compile(r"lipo|li-?po|nimh|li-?ion|\bpack\b|\d{3,5} ?mah|\bbooster batter(y|ies)\b", re.I)
 # bearing-default-material: the name words of each bearing material
 MAT_WORDS = {"steel": r"steel|chrom|hardened", "ceramic": r"ceramic", "stainless": r"stainless", "titanium": r"titan",
              "aluminium": r"alumin", "carbide": r"carbide", "brass": r"brass", "bronze": r"bronze",
