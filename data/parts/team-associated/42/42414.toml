@@ -1,7 +1,7 @@
 id = "part/team-associated/42414"
 brand = "brand/team-associated"
 number = "42414"
-name = "ENDURO RC10TT PORTAL AXLE BOX, NATURAL"
+name = "ENDURO Portal Axle Box, Natural"
 gtin = "784695424142"
 numbers = ["AS42414"]
 documents = ["doc/team-associated/cml-distribution-spares"]
@@ -11,4 +11,6 @@ links = [
 category = "drivetrain"
 fits = [
   { kit = "kit/team-associated/rc10-trail-truck", releases = ["release/team-associated/40137"], type = "replaces", source = "doc/team-associated/40137-rc10tt-manual-07-15-2025", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/team-associated/rc10-trail-truck", type = "direct", source = "doc/team-associated/store" },
 ]
+former_names = ["ENDURO RC10TT PORTAL AXLE BOX, NATURAL"]

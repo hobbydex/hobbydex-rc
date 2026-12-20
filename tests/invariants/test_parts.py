@@ -1,6 +1,7 @@
 """Parts: names and categories (the data-only checks of the daily audit, under their audit names)."""
-import collections, json, re
+import collections, json, os, re, tomllib
 
+from snapshot import RC
 from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
                    scale_divisor, scaled_name_scales, servo_name_gaps, small_line, stated_part_scales, spec_dump_problem,
                    SPEC_RADIO_UNITS, tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
@@ -249,7 +250,10 @@ def test_twin_parts(ratchet, db):
     """The same part number and name under two brands is shared only when the brands are related and each record
     cites its own brand's source (or one names the other in rebrand_of, or they state different measures). A copy
     (a record cites the other brand's site or document) moves to the brand that makes it; an unclear pair needs both
-    brands' sources checked."""
+    brands' sources checked. Two different parts of unrelated brands whose numbers and names happen to match are listed
+    in data/confirmed-distinct.toml [[pair]] with each maker's document."""
+    with open(os.path.join(RC, "data", "confirmed-distinct.toml"), "rb") as f:
+        distinct = {frozenset(p["parts"]) for p in tomllib.load(f).get("pair", [])}
     pairs = twin_pairs([{"id": i, "brand": b, "name": n, "number": num} for i, b, n, num in db.execute("""SELECT id,
         json_extract(data, '$.brand'), json_extract(data, '$.name'), json_extract(data, '$.number') FROM records
         WHERE kind = 'part' AND truthy(json_extract(data, '$.number')) AND json_type(data, '$.name') = 'text'""")])
@@ -264,6 +268,8 @@ def test_twin_parts(ratchet, db):
     docs = {i: {"brand": b} for i, b in db.execute("SELECT id, json_extract(data, '$.brand') FROM records WHERE kind = 'doc'")}
     rows = []
     for a, b in pairs:
+        if frozenset((a["id"], b["id"])) in distinct:
+            continue
         cls = twin_class(full[a["id"]], full[b["id"]], brands, companies, docs)
         if cls != "shared":
             rows += [(a["id"], f"{cls} twin of {b['id']}"), (b["id"], f"{cls} twin of {a['id']}")]
