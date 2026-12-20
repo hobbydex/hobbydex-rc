@@ -2,6 +2,8 @@ id = "part/arrma/ARA-5586"
 brand = "brand/arrma"
 number = "ARA-5586"
 name = "CVD Pin set (8pcs)"
+pack_qty = 8
+pack_qty_basis = "name"
 seen_by = "2026-12-19"
 seen_by_source = "https://www.horizonhobby.com/product/arrma-cvd-pin-set-8pcs/ARA-5586.html"
 first_seen = "2026-12-19"
@@ -10,3 +12,7 @@ links = [
 ]
 gtin = "660132760427"
 category = "pin"
+fits = [
+  { kit = "kit/arrma/quake-4s", type = "direct", source = "doc/arrma/horizon-part-pages", notes = "Optional part" },
+]
+material = "stainless"
