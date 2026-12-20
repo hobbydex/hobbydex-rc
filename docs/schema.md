@@ -1142,7 +1142,7 @@ motor_can_mm = 42
 ESCs are parts with category esc and, when stated, `current_a` and
 `peak_current_a` (continuous and burst amps), `lipo_cells`, `dimensions_mm`,
 `weight_g` and `sensored` (true when the ESC has a sensor port and runs
-sensored motors, false when it is sensorless only). A motor and ESC combo lists its components with `includes`.
+sensored motors, false when it is sensorless only). A motor and ESC combo lists its components with `includes`. A combo or a 2-in-1 unit is one part that carries the facts of both halves where its maker states them (a set filed as `esc` takes the motor's `kv`, a unit filed as `motor` the ESC's `current_a` and `lipo_cells`); the required facts it is judged on are those of the category it is filed under (most combos are `esc`).
 
 ESC properties, all set only from the maker's own wording in the name or notes
 (tools/link_esc_props.py fills them; a value a part already has is never
