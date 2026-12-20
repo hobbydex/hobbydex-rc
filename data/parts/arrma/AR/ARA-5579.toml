@@ -2,6 +2,8 @@ id = "part/arrma/ARA-5579"
 brand = "brand/arrma"
 number = "ARA-5579"
 name = "Steel CNC Axle Set (2pcs)"
+pack_qty = 2
+pack_qty_basis = "name"
 seen_by = "2026-12-19"
 seen_by_source = "https://www.horizonhobby.com/product/arrma-steel-cnc-axle-set-2pcs/ARA-5579.html"
 first_seen = "2026-12-19"
@@ -11,3 +13,6 @@ links = [
 gtin = "660132760250"
 category = "drivetrain"
 material = "steel"
+fits = [
+  { kit = "kit/arrma/quake-4s", type = "replaces", source = "doc/arrma/horizon-part-pages" },
+]
