@@ -1,16 +1,20 @@
 id = "release/hb-racing/d819"
 kit = "kit/hb-racing/d819"
 brand = "brand/hb-racing"
+number = "HB204450"
 name = "D819 Competition 1/8 Scale 4WD Nitro Buggy"
 sources = { name = "https://web.archive.org/web/20240622233058/https://hbracing.com/var/files/drive/hbracingblog/D819/instruction_manual.pdf" }
 kind = "kit"
 power = "nitro"
 power_source = "part/hb-racing/HB114760"
 status = "released"
-seen_by = "2024-06-15"
-seen_by_source = "https://web.archive.org/web/20240615184406/https://hbracing.com/var/files/drive/hbracingblog/D819/exploded_view.pdf"
+seen_by = "2023-04"
+seen_by_source = "https://web.archive.org/web/20230405000209/https://hbracing.com/hb-racing-d819-1-8-world-champion-nitro-buggy-en/"
 documents = ["doc/hb-racing/d819-instruction-manual", "doc/hb-racing/d819-exploded-view"]
 notes = "Release year unknown: the manual states none"
+links = [
+  { site = "hbracing.com (Internet Archive)", url = "https://web.archive.org/web/20230405000209/https://hbracing.com/hb-racing-d819-1-8-world-champion-nitro-buggy-en/", kind = "archive" },
+]
 contains = [
   { part = "part/hb-racing/HB100550", role = "kit", source = "doc/hb-racing/d819-instruction-manual" },
   { part = "part/hb-racing/HB100551", role = "kit", source = "doc/hb-racing/d819-instruction-manual" },
