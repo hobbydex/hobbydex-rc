@@ -4,3 +4,7 @@ number = "TLR331006"
 name = "Carbon Battery Strap, SCTE 2.0"
 category = "chassis"
 documents = ["doc/tlr/tlr03000-exploded", "doc/tlr/tlr03008-exploded-view-and-parts"]
+material = "carbon"
+fits = [
+  { kit = "kit/tlr/ten-scte", type = "replaces", replaces = "part/tlr/TLR231002", source = "doc/tlr/tlr03000-exploded", notes = "Same part in another material (link_upgrades.py)" },
+]

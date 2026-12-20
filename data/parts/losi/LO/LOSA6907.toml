@@ -5,3 +5,6 @@ name = "5x8mm Ball Bearings"
 notes = "Number read from a Losi document (TLR0022_manual.PDF); no listing names it"
 category = "bearing"
 documents = ["doc/tlr/tlr0022-parts-explosion", "doc/tlr/tlr0023-parts-explosion", "doc/tlr/tlr0024-exploded-view"]
+equivalent_to = [
+  { spec = "spec/bearing/5x8x2.5", match = "close", notes = "Width not stated in the name; 2.5 mm is the standard width of a 5x8 bearing (MR85)" },
+]
