@@ -32,7 +32,7 @@ DIRS = {"brand": "brands", "kit": "kits", "release": "releases", "part": "parts"
         "spec": "specs", "doc": "documents", "shop": "shops", "category": "categories",
         "standard": "standards", "company": "companies", "make": "makes"}
 PART_PREFIX = 2
-ART_KINDS = ("kit", "release", "part")   # a part only when its category is body (validate.py)
+ART_KINDS = ("kit", "release", "part")   # a part only when its category is body or body-accessory (validate.py)
 
 def path_for(entity_id, root="data"):
     kind, _, rest = entity_id.partition("/")
