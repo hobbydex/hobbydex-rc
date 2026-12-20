@@ -15,6 +15,9 @@ vehicle = "rally"
 position = "rear"
 range = "de-racing/der-wr4-world-rally-2.2-2wd-4wd-rear-wheels-associated-t-3b1b-colours"
 
-[unchecked]
-hex = "https://www.deracing.net/store/index.php?route=product/product&product_id=934"
+
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]
+[unstated]
 offset = "https://www.deracing.net/store/index.php?route=product/product&product_id=934"
