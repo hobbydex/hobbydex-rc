@@ -11,6 +11,14 @@ links = [
 fits = [
   { kit = "kit/team-associated/apex2", type = "direct", source = "doc/team-associated/store" },
 ]
-category = "screw"
+category = "pin"
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+category_source = "curated"
+status = "discontinued"
+pack_qty = 6
+pack_qty_basis = "owner"
+equivalent_to = [
+  { spec = "spec/pin/4x12-screw", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+former_names = ["4x12mm Screw Pin"]
