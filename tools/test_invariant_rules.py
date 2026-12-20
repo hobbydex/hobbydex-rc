@@ -136,7 +136,8 @@ class TitleLanguage(unittest.TestCase):
     def test_own_language_files_keep_their_title(self):
         self.assertIn("manual", rules.OWN_LANGUAGE_FILES)
         self.assertIn("setup_sheet", rules.OWN_LANGUAGE_FILES)
-        self.assertNotIn("video", rules.OWN_LANGUAGE_FILES)
+        self.assertIn("video", rules.OWN_LANGUAGE_FILES)
+        self.assertNotIn("product_page", rules.OWN_LANGUAGE_FILES)
 
 
 class Brackets(unittest.TestCase):
