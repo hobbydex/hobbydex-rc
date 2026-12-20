@@ -14,3 +14,8 @@ category = "drivetrain"
 equivalent_to = [
   { spec = "spec/wheel-hex/23mm", match = "exact", notes = "Hex size from the name" },
 ]
+fits = [
+  { kit = "kit/traxxas/stampede-2wd", type = "replaces", source = "doc/integy/store", notes = "Listed for the 1/10 Stampede 2WD (link_car_kits.py)" },
+  { kit = "kit/traxxas/rustler-2wd", type = "replaces", source = "doc/integy/store", notes = "Listed for the Rustler 2WD (link_car_kits.py)" },
+  { kit = "kit/traxxas/bandit", type = "replaces", source = "doc/integy/store", notes = "Listed for the Bandit 1654 3654 (link_car_kits.py)" },
+]

@@ -2,6 +2,8 @@ id = "part/radiolink/T8FB-BT"
 brand = "brand/radiolink"
 number = "T8FB-BT"
 name = "T8FB(BT) radio"
+seen_by = "2020-09-20"
+seen_by_source = "https://web.archive.org/web/20200920233826/https://radiolink.com/t8fb_bt"
 category = "radio"
 category_source = "curated"
 radio_unit = "set"
@@ -30,8 +32,9 @@ compatible_receivers = [
   { part = "part/radiolink/R4FGM" },
   { part = "part/radiolink/R12FL" },
 ]
-documents = ["doc/radiolink/t8fb-bt", "doc/radiolink/t8fb-bt-specifications", "doc/radiolink/t8fb-bt-manual"]
+documents = ["doc/radiolink/t8fb-bt", "doc/radiolink/t8fb-bt-specifications", "doc/radiolink/t8fb-bt-manual", "doc/radiolink/youtube-D2cwvloIMDM", "doc/radiolink/youtube-E2oQ65nYBGs", "doc/radiolink/youtube-hp4g-NTMqMg"]
 
+protocols = ["spec/protocol/radiolink-fhss"]
 [sources]
 outputs = "https://www.radiolink.com/t8fb_bt_specification"
 operating_v = "https://www.radiolink.com/t8fb_bt_specification"
