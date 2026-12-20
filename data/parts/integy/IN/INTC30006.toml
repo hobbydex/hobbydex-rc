@@ -4,6 +4,10 @@ number = "INTC30006"
 numbers = ["C30006"]
 name = "Realistic Rear Mount Exhaust System for Axial 1/10 SCX-10 & Traxxas TRX-4"
 applies_to = "Axial 1/10 SCX-10 & Traxxas TRX-4"
+fits = [
+  { kit = "kit/axial/scx10", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Axial 1/10 SCX-10 (link_car_kits.py)" },
+  { kit = "kit/traxxas/trx-4", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Traxxas TRX-4 (link_car_kits.py)" },
+]
 links = [
   { site = "Integy", url = "https://integy.com/products/axial-scx-10-c30006" },
 ]

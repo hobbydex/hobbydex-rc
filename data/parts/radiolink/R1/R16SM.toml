@@ -2,8 +2,8 @@ id = "part/radiolink/R16SM"
 brand = "brand/radiolink"
 number = "R16SM"
 name = "R16SM receiver"
-seen_by = "2026-10-28"
-seen_by_source = "https://web.archive.org/web/20261028203456/https://www.radiolink.com/en/home"
+seen_by = "2023-04"
+seen_by_source = "doc/radiolink/r16sm-manual"
 category = "radio"
 category_source = "curated"
 radio_unit = "receiver"
@@ -27,8 +27,9 @@ compatible_transmitters = [
   { part = "part/radiolink/RC6GS" },
   { part = "part/radiolink/RC4GS" },
 ]
-documents = ["doc/radiolink/r16sm", "doc/radiolink/r16sm-specifications", "doc/radiolink/r16sm-manual"]
+documents = ["doc/radiolink/r16sm", "doc/radiolink/r16sm-specifications", "doc/radiolink/r16sm-manual", "doc/radiolink/youtube-9fBfAbz_GmU", "doc/radiolink/youtube-FqRfRkSxDpk", "doc/radiolink/youtube-j3pR8dbC5iU"]
 
+protocols = ["spec/protocol/radiolink-fhss"]
 [sources]
 outputs = "https://www.radiolink.com/r16sm_specifications"
 operating_v = "https://www.radiolink.com/r16sm_specifications"
