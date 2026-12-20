@@ -13,5 +13,10 @@ material = "aluminium"
 links = [
   { site = "Horizon Hobby (Internet Archive)", url = "https://web.archive.org/web/20150915041627/http://www.horizonhobby.com/product/cars-and-trucks/car-and-truck-accessory/all-surface-parts/rear-hub-carriers--aluminum:-8b--8t-20-losa1732", kind = "archive" },
 ]
+fits = [
+  { kit = "kit/tlr/8ight", type = "replaces", replaces = "part/losi/LOSA1731", source = "doc/tlr/tlr04000-parts-explosion", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/tlr/8ight-e", type = "replaces", replaces = "part/losi/LOSA1731", source = "doc/tlr/tlr04002-parts-explosion", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/tlr/8ight-t", type = "replaces", replaces = "part/losi/LOSA1731", source = "doc/tlr/tlr04001-exploded-view", notes = "Same part in another material (link_upgrades.py)" },
+]
 [sources]
 name = "https://www.horizonhobby.com/product/losi-1-8-8ight-4x4-nitro-buggy-rtr-red-yellow/LOS04010V2.html"
