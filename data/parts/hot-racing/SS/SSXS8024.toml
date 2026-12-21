@@ -9,5 +9,8 @@ category = "pinion"
 material = "steel"
 
 pitch_dp = 48
+equivalent_to = [
+  { spec = "spec/pinion/48dp-28t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
 [sources]
 material = "https://store.hot-racing.com/product-page/ssxs8024-speed-tune-pinion-gear-set-28t-30t-32t-34t"
