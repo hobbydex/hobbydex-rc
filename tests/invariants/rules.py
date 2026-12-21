@@ -701,8 +701,10 @@ def edition_pair(a, b):
     if not c or not colour_numbers_near(a["number"], b["number"]):
         return None
     sa, sb = site_colour_code(a["number"]), site_colour_code(b["number"])
-    if sa and sa == sb and all(c):
-        return None   # the site pairs these by item number and name already (colourSiblings.ts)
+    if sa and sa == sb and all(x or d.get("color") for x, d in zip(c, (a, b))):
+        # the site pairs these by item number and name already (colourSiblings.ts): a colour on both sides, from the
+        # name's clause or the colour field ("Volcano EPX Pro RTR, blue/silver" / "..., silver")
+        return None
     return ("colour",) + c
 
 
