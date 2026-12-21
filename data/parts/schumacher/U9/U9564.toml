@@ -7,3 +7,7 @@ pack_qty_basis = "name"
 name_source = "manual"
 category = "bearing"
 documents = ["doc/schumacher/cat-pbr-manual"]
+equivalent_to = [
+  { spec = "spec/bearing/2x5x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"

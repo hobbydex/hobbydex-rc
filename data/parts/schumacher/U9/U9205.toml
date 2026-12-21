@@ -7,3 +7,6 @@ pack_qty_basis = "name"
 name_source = "manual"
 category = "nut"
 documents = ["doc/schumacher/cat-pbr-manual"]
+equivalent_to = [
+  { spec = "spec/nut/m2.6-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
