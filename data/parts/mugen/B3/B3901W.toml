@@ -6,7 +6,7 @@ gtin = "4944925922220"
 category = "wheel"
 applies_to = "MSX-1"
 fits = [
-  { kit = "kit/mugen/msx1", type = "direct", source = "doc/mugen/eu-shop" },
+  { kit = "kit/mugen/msx1", type = "direct", source = "doc/mugen/eu-shop", notes = "Also listed by doc/mugen/b3001-msx1-parts-list-rev-2603" },
 ]
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/4WD-Front-Wheels-2.2in-12mm-Hex-White/B3901W" },
@@ -19,5 +19,7 @@ equivalent_to = [
   { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
 ]
 range = "mugen/b3901-colours"
+pack_qty = 2
+pack_qty_basis = "manual"
 [unstated]
 offset = "https://www.mugenshop.eu/en/4WD-Front-Wheels-2.2in-12mm-Hex-White/B3901W"
