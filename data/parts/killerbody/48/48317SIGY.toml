@@ -18,3 +18,9 @@ range = "killerbody/48317-colours"
 links = [ { site = "Killerbody store", url = "http://rc.killerbody.com/page/prodetail.aspx?itemno=48317SIGY" } ]
 universal = true
 universal_basis = "size"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", source = "doc/killerbody/product-pages", notes = "Hex size from the product page (Hub)" },
+]
+
+[unstated]
+size = "doc/killerbody/product-pages"
