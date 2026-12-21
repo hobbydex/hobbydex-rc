@@ -245,7 +245,7 @@ def edition_pairs(db, unnumbered=False):
     unnumbered, releases with no item number too (colour pairs of two such releases)."""
     groups = collections.defaultdict(list)
     for rid, d in db.execute("""SELECT id, json_object('name', json_extract(data, '$.name'),
-            'number', json_extract(data, '$.number'), 'range', json_extract(data, '$.range'),
+            'number', json_extract(data, '$.number'), 'range', json_extract(data, '$.range'), 'color', json_extract(data, '$.color'),
             'depicts', json_extract(data, '$.depicts'), 'year', json_extract(data, '$.year'),
             'released', json_extract(data, '$.released'), 'announced', json_extract(data, '$.announced'),
             'seen_by', json_extract(data, '$.seen_by'), 'supersedes', json_extract(data, '$.supersedes'),
