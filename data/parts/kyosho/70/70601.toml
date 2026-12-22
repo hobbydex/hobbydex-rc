@@ -11,7 +11,12 @@ fits = [
   { kit = "kit/kyosho/psycho-kruiser", type = "direct", source = "doc/kyosho/34256-mm02-psycho-kruiser-ve2-0-spop" },
 ]
 category = "motor"
+motor_type = "brushless"
+sensored = false
 kv = 2000
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/70601.html" },
 ]
+
+[unstated]
+can = "https://rc.kyosho.com/en/70601.html"
