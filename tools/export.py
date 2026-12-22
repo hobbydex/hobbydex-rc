@@ -101,7 +101,8 @@ def history():
             _, _, old, new, status = meta.split()
             if status[0] == "R":
                 path = canon(paths[1])
-                alias[paths[0]] = path
+                if paths[0] != path:   # equal: the file came back to a name it had before; an alias to itself never ends
+                    alias[paths[0]] = path
                 if status == "R100":
                     continue
             elif status[0] in "AMTD":   # a removed art file changes the page too (its outline goes)
