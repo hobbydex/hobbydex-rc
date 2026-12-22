@@ -10,6 +10,10 @@ links = [
 ]
 notes = "Discontinued: in LRP's archive ('Auslaufartikel')"
 chemistry = "lipo"
+cells = 3
+equivalent_to = [
+  { spec = "spec/battery/lipo-3s-2400mah", match = "functional", notes = "Chemistry, cells and capacity from LRP's name and specifications; check size and plug" },
+]
 capacity_mah = 2400
 dimensions_mm = [140.5, 44.5, 13]
 documents = ["doc/lrp/79988-de-manual"]
