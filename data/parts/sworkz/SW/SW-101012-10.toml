@@ -7,5 +7,7 @@ seen_by_source = "https://web.archive.org/web/20251012103519/https://sworkz.com/
 pack_qty = 10
 pack_qty_basis = "manual"
 documents = ["doc/sworkz/s14-4c-manual", "doc/sworkz/s14-4d-manual"]
-category = "misc"
-category_source = "fallback"
+category = "washer-shim"
+equivalent_to = [
+  { spec = "spec/washer/3x6x0.1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

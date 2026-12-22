@@ -7,6 +7,8 @@ seen_by_source = "https://web.archive.org/web/20151225210944/http://sworkz.com:8
 links = [
   { site = "Sworkz", url = "https://sworkz.com/parts/sw-101012" },
 ]
-category = "misc"
-category_source = "fallback"
+category = "washer-shim"
 former_names = ["Washer M3x6xT0.6mm"]
+equivalent_to = [
+  { spec = "spec/washer/3x6x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
