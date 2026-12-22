@@ -5,8 +5,12 @@ name = "GM Pro 6T Delta Wind BL Motor"
 seen_by = "2010-01-25"
 seen_by_source = "https://web.archive.org/web/20100125084219/http://www.racing-cars.com:80/pp/Manufacturer/GM_Racing/GM97286.html"
 name_source = "manual"
-documents = ["doc/schumacher/mi4cxl-manual"]
+documents = ["doc/schumacher/mi4cxl-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi4cx-spares-archive"]
 category = "motor"
 motor_type = "brushless"
 turns = 6
 range = "schumacher/gm-pro-delta-wind-bl-motor"
+fits = [
+  { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4cx", type = "direct", source = "doc/schumacher/mi4cx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

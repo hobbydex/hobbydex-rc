@@ -4,9 +4,13 @@ number = "CR492"
 name = "LAC20 - 1S-4S 20W AC Charger"
 seen_by = "2015-04-04"
 seen_by_source = "https://web.archive.org/web/20150404002824/http://www.racing-cars.com:80/pp/Manufacturer/Core_RC/CR492.html"
-documents = ["doc/schumacher/atom-manual", "doc/schumacher/supastox-gt-spares-archive"]
+documents = ["doc/schumacher/atom-manual", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/atom-spares-archive", "doc/schumacher/mi1v2-spares-archive", "doc/schumacher/mi6-spares-archive", "doc/schumacher/supastox-spares-archive"]
 category = "charger"
 fits = [
   { kit = "kit/schumacher/supastox-gt", type = "direct", source = "doc/schumacher/supastox-gt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi1v2", type = "direct", source = "doc/schumacher/mi1v2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi6", type = "direct", source = "doc/schumacher/mi6-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 name_source = "manufacturer"

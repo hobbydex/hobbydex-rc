@@ -8,5 +8,12 @@ gtin = "5051294015039"
 category = "suspension"
 material = "aluminium"
 color = "purple"
-documents = ["doc/schumacher/c2w-manual"]
+documents = ["doc/schumacher/c2w-manual", "doc/schumacher/axis2-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/nitrosst/purple-alloy-pivot-blocks-1-8-u2365" } ]
+fits = [
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xt", type = "direct", source = "doc/schumacher/nitro21xt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr", type = "direct", source = "doc/schumacher/nitro21xtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr-tt", type = "direct", source = "doc/schumacher/nitro21xtr-tt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/nitro21xtr3e-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

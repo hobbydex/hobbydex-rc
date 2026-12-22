@@ -1,10 +1,13 @@
 id = "part/schumacher/U3325"
 brand = "brand/schumacher"
 number = "U3325"
-name = "U3325"
+name = "Spring Tuning Set; Fr-Off Road 6pr"
 seen_by = "2017-09-11"
 seen_by_source = "https://web.archive.org/web/20170911110153/http://www.racing-cars.com:80/sp/category/Old_Cars_and_Parts/subcategory/Cat_SX/templateid/12/searchbox7/Springs.html"
-notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/schumacher/cat-sx-exploded-l"]
+documents = ["doc/schumacher/cat-sx-exploded-l", "doc/schumacher/cat-sx-spares-archive"]
+fits = [
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+name_source = "manufacturer"

@@ -5,8 +5,11 @@ name = "Brushless GM PRO 13.5T Metal"
 seen_by = "2011-06-11"
 seen_by_source = "https://web.archive.org/web/20110611200621/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=343&templateid=69&sortname1=partno"
 name_source = "manual"
-documents = ["doc/schumacher/mi4cxl-manual"]
+documents = ["doc/schumacher/mi4cxl-manual", "doc/schumacher/mi1-spares-archive"]
 category = "motor"
 motor_type = "brushless"
 turns = 13.5
 range = "schumacher/brushless-gm-pro-metal"
+fits = [
+  { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

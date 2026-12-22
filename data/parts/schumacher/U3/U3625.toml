@@ -15,8 +15,10 @@ pitch_dp = 64
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/lmp-12/eclipse-5/pinion-hard-alloy-64dp-25t-u3625" } ]
 fits = [
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/mi3-spares-archive"]
+documents = ["doc/schumacher/mi3-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive"]
 
 [sources]
 material = "https://www.racing-cars.com/lmp-12/eclipse-5/pinion-hard-alloy-64dp-25t-u3625"

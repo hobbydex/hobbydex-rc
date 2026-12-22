@@ -7,6 +7,9 @@ seen_by_source = "https://web.archive.org/web/20160430154625/http://www.racing-c
 gtin = "5051294073947"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/cat-k1-manual"]
+documents = ["doc/schumacher/cat-k1-manual", "doc/schumacher/cat-k1-spares-archive"]
 category = "manual"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-k1/instruction-manual-cat-k1-u4148" } ]
+fits = [
+  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

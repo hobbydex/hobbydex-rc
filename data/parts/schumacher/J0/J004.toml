@@ -7,11 +7,21 @@ seen_by_source = "https://web.archive.org/web/20150201051640/http://www.racing-c
 gtin = "5051294091088"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/atom-manual", "doc/schumacher/cougar-kd-spares-archive", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/supastox-gt-spares-archive"]
+documents = ["doc/schumacher/atom-manual", "doc/schumacher/cougar-kd-spares-archive", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/atom-spares-archive", "doc/schumacher/cat-k2-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cougar-kc-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/cougar-kr-spares-archive", "doc/schumacher/mi1v2-spares-archive", "doc/schumacher/mi5-spares-archive", "doc/schumacher/supastox-spares-archive"]
 category = "tool"
 fits = [
   { kit = "kit/schumacher/cougar-kd", type = "direct", source = "doc/schumacher/cougar-kd-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/supastox-gt", type = "direct", source = "doc/schumacher/supastox-gt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k2", type = "direct", source = "doc/schumacher/cat-k2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kc", type = "direct", source = "doc/schumacher/cougar-kc-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/cougar-kf2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kr", type = "direct", source = "doc/schumacher/cougar-kr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi1v2", type = "direct", source = "doc/schumacher/mi1v2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi5", type = "direct", source = "doc/schumacher/mi5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/accessories/set-up-equipment/1-8th-on-road/contact-rc-neoprene-bag-j004" } ]

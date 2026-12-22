@@ -9,5 +9,8 @@ pack_qty = 6
 pack_qty_basis = "name"
 category = "tool"
 category_source = "curated"
-documents = ["doc/schumacher/top-cat-manual"]
+documents = ["doc/schumacher/top-cat-manual", "doc/schumacher/cat-xls-masami-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/accessories/tools/needle-files-in-case-6pc-cr265" } ]
+fits = [
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

@@ -8,7 +8,10 @@ gtin = "5051294028527"
 category = "suspension"
 fits = [
   { kit = "kit/schumacher/cat-sx2", type = "direct", source = "doc/schumacher/catsx2-exploded-iss2-l", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k1-aero", type = "direct", source = "doc/schumacher/cat-k1-aero-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/cat-k1-exploded", "doc/schumacher/catsx2-exploded-iss2-l"]
+documents = ["doc/schumacher/cat-k1-exploded", "doc/schumacher/catsx2-exploded-iss2-l", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-sx-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-sx3/hub-carrier-front-pr-sx-2-3-k1-aero-k2-u3300" } ]
 name_source = "manufacturer"

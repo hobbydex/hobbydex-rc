@@ -8,7 +8,7 @@ gtin = "5051294012373"
 pack_qty = 8
 pack_qty_basis = "name"
 category = "clip"
-documents = ["doc/schumacher/c2w-manual", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive"]
+documents = ["doc/schumacher/c2w-manual", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/axis2-spares-archive", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-k2-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/cougar-kc-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive", "doc/schumacher/firebladeusa-spares-archive", "doc/schumacher/fusion-28-turbo-spares-archive", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/fusion28-spares-archive", "doc/schumacher/havoc-spares-archive", "doc/schumacher/manic-spares-archive", "doc/schumacher/menace-gtr-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive", "doc/schumacher/mi4cx-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive", "doc/schumacher/rascal-spares-archive", "doc/schumacher/riot-spares-archive", "doc/schumacher/wildcat-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/r12/speed-pack-e-clips-2-x-8pcs-u1551" } ]
 fits = [
   { kit = "kit/schumacher/atom-2", type = "direct", source = "doc/schumacher/atom2-exploded", notes = "Shown on the car's exploded diagram" },
@@ -35,4 +35,28 @@ fits = [
   { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k1-aero", type = "direct", source = "doc/schumacher/cat-k1-aero-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat3000", type = "direct", source = "doc/schumacher/cat3000-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/firebladeusa", type = "direct", source = "doc/schumacher/firebladeusa-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion-28-turbo", type = "direct", source = "doc/schumacher/fusion-28-turbo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion28", type = "direct", source = "doc/schumacher/fusion28-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/havoc", type = "direct", source = "doc/schumacher/havoc-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/manic", type = "direct", source = "doc/schumacher/manic-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4cx", type = "direct", source = "doc/schumacher/mi4cx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro10-mk2", type = "direct", source = "doc/schumacher/nitro10-mk2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xt", type = "direct", source = "doc/schumacher/nitro21xt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr", type = "direct", source = "doc/schumacher/nitro21xtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr-tt", type = "direct", source = "doc/schumacher/nitro21xtr-tt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/nitro21xtr3e-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/riot", type = "direct", source = "doc/schumacher/riot-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/wildcat", type = "direct", source = "doc/schumacher/wildcat-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

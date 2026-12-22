@@ -4,11 +4,14 @@ number = "G834"
 name = "Charger 240v UK; 7.2/Tx/Croc 1.2-12v"
 seen_by = "2011-06-11"
 seen_by_source = "https://web.archive.org/web/20110611200621/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=343&templateid=69&sortname1=partno"
-documents = ["doc/schumacher/cougar-sv2-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi5-spares-archive"]
+documents = ["doc/schumacher/cougar-sv2-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi5-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive", "doc/schumacher/mi5-evo-spares-archive"]
 category = "charger"
 fits = [
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi5", type = "direct", source = "doc/schumacher/mi5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi5-evo", type = "direct", source = "doc/schumacher/mi5-evo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 name_source = "manufacturer"
 charges = ["lipo"]

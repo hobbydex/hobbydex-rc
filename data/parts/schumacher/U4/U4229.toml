@@ -6,9 +6,13 @@ seen_by = "2013-03-10"
 seen_by_source = "https://web.archive.org/web/20130310050019/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/CAT_K1/U4229.html"
 gtin = "5051294074753"
 category = "tool"
-documents = ["doc/schumacher/mi7-manual", "doc/schumacher/supastox-gt-spares-archive"]
+documents = ["doc/schumacher/mi7-manual", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/atom-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/supastox-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/lmp-12/eclipse-4/steel-spanner-5-5mm-3-9mm-u4229" } ]
 fits = [
   { kit = "kit/schumacher/supastox-gt", type = "direct", source = "doc/schumacher/supastox-gt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 material = "steel"

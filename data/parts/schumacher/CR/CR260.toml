@@ -7,6 +7,9 @@ seen_by_source = "https://web.archive.org/web/20120825050721/http://www.racing-c
 gtin = "5051294075422"
 category = "tool"
 category_source = "llm"
-documents = ["doc/schumacher/top-cat-manual"]
+documents = ["doc/schumacher/top-cat-manual", "doc/schumacher/cat-xls-masami-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/steel-ruler-12-300mm-cr260" } ]
 material = "steel"
+fits = [
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

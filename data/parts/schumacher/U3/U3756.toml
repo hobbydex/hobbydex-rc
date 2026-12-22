@@ -1,10 +1,14 @@
 id = "part/schumacher/U3756"
 brand = "brand/schumacher"
 number = "U3756"
-name = "U3756"
+name = "Med Front Wheels; White - Cougar SV"
 seen_by = "2010-08-11"
 seen_by_source = "https://web.archive.org/web/20100811080828/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Cougar_SV/templateid/12/searchbox7/Wheels_and_Inserts_-_2_and_2.2.html"
-notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
-documents = ["doc/schumacher/cougar-sv2-manual"]
+documents = ["doc/schumacher/cougar-sv2-manual", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+name_source = "manufacturer"

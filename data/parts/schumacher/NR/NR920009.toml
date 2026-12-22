@@ -6,9 +6,16 @@ seen_by = "2018-01-11"
 seen_by_source = "https://web.archive.org/web/20180111045340/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Cougar_KC/templateid/12/searchbox7/Brushless_Motors.html"
 gtin = "5051294127916"
 name_source = "manual"
-documents = ["doc/schumacher/cat-l1-manual"]
+documents = ["doc/schumacher/cat-l1-manual", "doc/schumacher/cat-k2-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cougar-kc-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/mi6evo-spares-archive"]
 category = "motor"
 motor_type = "brushless"
 turns = 5
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/new-products-1/nosram-n22-modified-motor-5-0t-nr920009" } ]
 range = "schumacher/nosram-n22-modified-motor"
+fits = [
+  { kit = "kit/schumacher/cat-k2", type = "direct", source = "doc/schumacher/cat-k2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kc", type = "direct", source = "doc/schumacher/cougar-kc-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/cougar-kf2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi6evo", type = "direct", source = "doc/schumacher/mi6evo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

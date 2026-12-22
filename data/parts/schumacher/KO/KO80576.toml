@@ -6,6 +6,10 @@ gtin = "5051294119300"
 seen_by = "2017-02-16"
 seen_by_source = "https://web.archive.org/web/20170216013808/http://www.racing-cars.com:80/pp/Product_Category/Electrics/KO80576.html"
 name_source = "manual"
-documents = ["doc/schumacher/cat-l1-manual"]
+documents = ["doc/schumacher/cat-l1-manual", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive"]
 category = "radio"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/radio-gear/radio-sets/ko-ex-rr-w-kr-415fhd-ko80576" } ]
+fits = [
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

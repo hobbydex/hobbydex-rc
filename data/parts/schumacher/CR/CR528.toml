@@ -7,5 +7,8 @@ seen_by_source = "https://web.archive.org/web/20170820211205/http://www.racing-c
 gtin = "5051294102463"
 name_source = "manufacturer"
 category = "tool"
-documents = ["doc/schumacher/atom3-instructionmanual", "doc/schumacher/c2w-manual", "doc/schumacher/cat2000-classic-manual"]
+documents = ["doc/schumacher/atom3-instructionmanual", "doc/schumacher/c2w-manual", "doc/schumacher/cat2000-classic-manual", "doc/schumacher/cat-xls-masami-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/accessories/tools/snipe-nose-serrated-pliers-125mm-cr528" } ]
+fits = [
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

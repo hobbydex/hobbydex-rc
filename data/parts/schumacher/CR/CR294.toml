@@ -5,7 +5,7 @@ name = "CORE RC-4000mAHr 7.4V 30/60C 2S Shorty Lipo"
 seen_by = "2014-12-31"
 seen_by_source = "https://web.archive.org/web/20141231102227/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=696&templateid=69&sortname1=partno"
 category = "battery"
-documents = ["doc/schumacher/mi7-manual", "doc/schumacher/cougar-kd-spares-archive", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/supastox-gt-spares-archive"]
+documents = ["doc/schumacher/mi7-manual", "doc/schumacher/cougar-kd-spares-archive", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cougar-kc-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/mi5-evo-spares-archive", "doc/schumacher/mi6-spares-archive", "doc/schumacher/mi6evo-spares-archive"]
 chemistry = "lipo"
 cells = 2
 voltage = 7.4
@@ -13,6 +13,12 @@ fits = [
   { kit = "kit/schumacher/cougar-kd", type = "direct", source = "doc/schumacher/cougar-kd-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/supastox-gt", type = "direct", source = "doc/schumacher/supastox-gt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kc", type = "direct", source = "doc/schumacher/cougar-kc-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/cougar-kf2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi5-evo", type = "direct", source = "doc/schumacher/mi5-evo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi6", type = "direct", source = "doc/schumacher/mi6-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi6evo", type = "direct", source = "doc/schumacher/mi6evo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 equivalent_to = [
   { spec = "spec/battery/lipo-2s-4000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
