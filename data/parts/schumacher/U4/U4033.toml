@@ -7,6 +7,10 @@ seen_by = "2012-02"
 seen_by_source = "doc/schumacher/cougar-sv2-manual"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/cougar-sv2-manual"]
+documents = ["doc/schumacher/cougar-sv2-manual", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
 category = "chassis"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-2wd-buggy/cougar-svr/post-caps-4-sv-svr-u4033" } ]
+fits = [
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

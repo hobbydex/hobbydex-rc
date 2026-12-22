@@ -5,7 +5,7 @@ name = "Big Bore Shock Rods; Long pr"
 seen_by = "2010-08-11"
 seen_by_source = "https://web.archive.org/web/20100811080957/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Cougar_SV/templateid/12/searchbox7/Big_Bore_Shocks.html"
 gtin = "5051294041731"
-documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-kf-spares-archive"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
 category = "shock"
 fits = [
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Also listed by doc/schumacher/kf-exploded; Listed on the maker's spares list for the car (racing-cars.com archive); Shown on the car's exploded diagram" },
@@ -18,6 +18,9 @@ fits = [
   { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/kf2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-kr", type = "direct", source = "doc/schumacher/kr-exploded-l", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 name_source = "manufacturer"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-sx3/big-bore-shock-rods-long-pr-u3669" } ]

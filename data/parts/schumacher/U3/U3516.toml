@@ -7,5 +7,8 @@ seen_by_source = "https://web.archive.org/web/20110221074438/http://www.racing-c
 pack_qty = 7
 pack_qty_basis = "name"
 name_source = "manual"
-documents = ["doc/schumacher/mi4cxl-manual"]
+documents = ["doc/schumacher/mi4cxl-manual", "doc/schumacher/mi4-spares-archive"]
 category = "turnbuckle"
+fits = [
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

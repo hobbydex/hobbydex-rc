@@ -11,7 +11,7 @@ category = "washer-shim"
 equivalent_to = [
   { spec = "spec/washer/5x7x0.4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
-documents = ["doc/schumacher/eclipse6-maunal", "doc/schumacher/neon-ft-manual", "doc/schumacher/neon-manual"]
+documents = ["doc/schumacher/eclipse6-maunal", "doc/schumacher/neon-ft-manual", "doc/schumacher/neon-manual", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-l1-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/atom-3/speed-pack-shims-5-x-7-x-0-4mm-pk6-u4124" } ]
 fits = [
   { kit = "kit/schumacher/cat-l1r", type = "direct", source = "doc/schumacher/catl1r-exploded-diagram-v2", notes = "Shown on the car's exploded diagram" },
@@ -23,4 +23,6 @@ fits = [
   { kit = "kit/schumacher/mission-ft", type = "direct", source = "doc/schumacher/mission-ft-exploded-v2", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-kr", type = "direct", source = "doc/schumacher/kr-exploded-l", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-ld2", type = "direct", source = "doc/schumacher/ld2-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

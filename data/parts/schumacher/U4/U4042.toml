@@ -1,10 +1,12 @@
 id = "part/schumacher/U4042"
 brand = "brand/schumacher"
 number = "U4042"
-name = "U4042"
+name = "Roll Bar Set ( x 3 ) - Cougar SV2"
 seen_by = "2012-02"
 seen_by_source = "doc/schumacher/cougar-sv2-manual"
-notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
-documents = ["doc/schumacher/cougar-sv2-manual"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/schumacher/cougar-sv2-manual", "doc/schumacher/cougar-sv2-spares-archive"]
+category = "suspension"
+fits = [
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+name_source = "manufacturer"

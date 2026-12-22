@@ -7,8 +7,11 @@ seen_by_source = "https://web.archive.org/web/20081117181947/http://www.racing-c
 gtin = "5051294023911"
 category = "pin"
 color = "yellow"
-documents = ["doc/schumacher/mi7-manual", "doc/schumacher/mi3-spares-archive"]
+documents = ["doc/schumacher/mi7-manual", "doc/schumacher/mi3-spares-archive", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/sst-mini-pin-20-yellow-pr-u6671" } ]
 fits = [
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

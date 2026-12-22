@@ -8,9 +8,10 @@ pack_qty = 2
 pack_qty_basis = "name"
 category = "pin"
 color = "silver"
-documents = ["doc/schumacher/cougar-laydown-manual", "doc/schumacher/top-cat-manual"]
+documents = ["doc/schumacher/cougar-laydown-manual", "doc/schumacher/top-cat-manual", "doc/schumacher/cougar-sv-spares-archive"]
 fits = [
   { kit = "kit/schumacher/top-cat", type = "direct", source = "doc/schumacher/topcat-explode", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [
   { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20141203204820/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Cougar_KF/U6779.html", kind = "archive" },

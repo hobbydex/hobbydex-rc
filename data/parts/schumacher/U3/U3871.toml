@@ -7,7 +7,7 @@ seen_by_source = "https://web.archive.org/web/20131216171417/http://www.racing-c
 gtin = "5051294043735"
 category = "bearing"
 color = "red"
-documents = ["doc/schumacher/catl1r-instruction-manual-v2"]
+documents = ["doc/schumacher/catl1r-instruction-manual-v2", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-l1-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/electric-truck/storm-st/ball-bearing-5x9x3-red-seal-pr-u3871" } ]
 equivalent_to = [
   { spec = "spec/bearing/5x9x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
@@ -21,4 +21,6 @@ fits = [
   { kit = "kit/schumacher/cougar-laydown", type = "direct", source = "doc/schumacher/cougar-laydown-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-ld2", type = "direct", source = "doc/schumacher/ld2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/storm-st", type = "direct", source = "doc/schumacher/storm-st-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

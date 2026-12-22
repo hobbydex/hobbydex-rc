@@ -7,6 +7,9 @@ seen_by_source = "https://web.archive.org/web/20130818053825/http://www.racing-c
 gtin = "5051294045395"
 category = "tire"
 color = "silver"
-documents = ["doc/schumacher/storm-st-manual"]
+documents = ["doc/schumacher/storm-st-manual", "doc/schumacher/wildcat-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/mini-spike-silver-truck-tyres-pr-u6785" } ]
 mounting = "unmounted"
+fits = [
+  { kit = "kit/schumacher/wildcat", type = "direct", source = "doc/schumacher/wildcat-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

@@ -7,7 +7,13 @@ seen_by_source = "https://web.archive.org/web/20081119190532/http://www.racing-c
 gtin = "5051294023485"
 category = "tire"
 color = "blue"
-documents = ["doc/schumacher/storm-st-manual"]
+documents = ["doc/schumacher/storm-st-manual", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/vee-4-blue-truck-tyres-pr-u6503" } ]
 mounting = "unmounted"
 position = "rear"
+fits = [
+  { kit = "kit/schumacher/nitro21xt", type = "direct", source = "doc/schumacher/nitro21xt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr", type = "direct", source = "doc/schumacher/nitro21xtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr-tt", type = "direct", source = "doc/schumacher/nitro21xtr-tt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/nitro21xtr3e-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

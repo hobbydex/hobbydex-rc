@@ -5,10 +5,11 @@ name = "Pulley; CNC Alloy 20t 6mm - SX/2/3"
 gtin = "5051294029111"
 seen_by = "2008-11-22"
 seen_by_source = "https://web.archive.org/web/20081122034911/http://www.racing-cars.com/images/u3358_wt.jpg"
-documents = ["doc/schumacher/cat-sx3-manual"]
+documents = ["doc/schumacher/cat-sx3-manual", "doc/schumacher/cat-sx-spares-archive"]
 category = "gear"
 fits = [
   { kit = "kit/schumacher/cat-sx2", type = "direct", source = "doc/schumacher/catsx2-exploded-iss2-l", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-sx3/pulley-cnc-alloy-20t-6mm-sx-2-3-u3358" } ]
 name_source = "manufacturer"

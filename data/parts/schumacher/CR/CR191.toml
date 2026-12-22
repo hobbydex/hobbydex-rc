@@ -6,9 +6,15 @@ seen_by = "2013-02-27"
 seen_by_source = "https://web.archive.org/web/20130227075921/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=597&templateid=69&sortname1=partno"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-kf-spares-archive"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-k2-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/cougar-kr-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
 category = "shock"
 fits = [
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k1-aero", type = "direct", source = "doc/schumacher/cat-k1-aero-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k2", type = "direct", source = "doc/schumacher/cat-k2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/cougar-kf2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kr", type = "direct", source = "doc/schumacher/cougar-kr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 shock_part = "spring-cup"

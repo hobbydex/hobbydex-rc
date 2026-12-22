@@ -5,10 +5,11 @@ name = "Alloy Mount M4; Front RH Trans - SX/2/3"
 seen_by = "2013-04-04"
 seen_by_source = "https://web.archive.org/web/20130404013721/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/CAT_SX3/templateid/12/searchbox7/Transmission.html"
 gtin = "5051294039608"
-documents = ["doc/schumacher/cat-sx3-manual"]
+documents = ["doc/schumacher/cat-sx3-manual", "doc/schumacher/cat-sx-spares-archive"]
 category = "chassis"
 fits = [
   { kit = "kit/schumacher/cat-sx2", type = "direct", source = "doc/schumacher/catsx2-exploded-iss2-l", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-sx3/alloy-mount-m4-front-rh-trans-sx-2-3-u3558" } ]
 name_source = "manufacturer"

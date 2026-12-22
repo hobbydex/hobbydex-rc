@@ -7,6 +7,9 @@ seen_by_source = "https://web.archive.org/web/20100811081053/http://www.racing-c
 gtin = "5051294042660"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/schumacher/cougar-sv-manual"]
+documents = ["doc/schumacher/cougar-sv-manual", "doc/schumacher/cougar-sv-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-2wd-buggy/cougar-sv/saddle-pack-cf-parts-only-cougar-sv-u3764" } ]
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

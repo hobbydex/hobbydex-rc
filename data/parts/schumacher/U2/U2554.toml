@@ -6,6 +6,19 @@ seen_by = "2008-11-23"
 seen_by_source = "https://web.archive.org/web/20081123094812/http://www.racing-cars.com/images/u2554_wt.jpg"
 gtin = "5051294016210"
 category = "engine-fuel"
-documents = ["doc/schumacher/fusion-21-manual"]
+documents = ["doc/schumacher/fusion-21-manual", "doc/schumacher/fusion-28-turbo-spares-archive", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/fusion28-spares-archive", "doc/schumacher/menace-gtr-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive", "doc/schumacher/rascal-spares-archive", "doc/schumacher/riot-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/menace-gtr/flywheel-18-21-u2554" } ]
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/schumacher/fusion-28-turbo", type = "direct", source = "doc/schumacher/fusion-28-turbo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion21", type = "direct", source = "doc/schumacher/fusion21-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion28", type = "direct", source = "doc/schumacher/fusion28-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro10-mk2", type = "direct", source = "doc/schumacher/nitro10-mk2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xt", type = "direct", source = "doc/schumacher/nitro21xt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr", type = "direct", source = "doc/schumacher/nitro21xtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr-tt", type = "direct", source = "doc/schumacher/nitro21xtr-tt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/nitro21xtr3e-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/rascal", type = "direct", source = "doc/schumacher/rascal-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/riot", type = "direct", source = "doc/schumacher/riot-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

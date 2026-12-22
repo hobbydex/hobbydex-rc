@@ -5,6 +5,9 @@ name = "Temperature Probe - UDC 30"
 seen_by = "2011-02-21"
 seen_by_source = "https://web.archive.org/web/20110221074422/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Mi4CX/templateid/12/searchbox7/Chargers_and_Dischargers.html"
 name_source = "manual"
-documents = ["doc/schumacher/mi4cxl-manual"]
+documents = ["doc/schumacher/mi4cxl-manual", "doc/schumacher/mi4cx-spares-archive"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/schumacher/mi4cx", type = "direct", source = "doc/schumacher/mi4cx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
