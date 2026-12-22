@@ -16,3 +16,7 @@ fits = [
   { kit = "kit/team-associated/reflex-14b", type = "direct", source = "doc/team-associated/store" },
 ]
 bore_mm = 2.3
+module = 0.5
+equivalent_to = [
+  { spec = "spec/pinion/mod0.5-16t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

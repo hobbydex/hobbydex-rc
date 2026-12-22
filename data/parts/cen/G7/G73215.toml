@@ -10,5 +10,9 @@ links = [
 category = "pinion"
 teeth = 16
 
+module = 0.6
+equivalent_to = [
+  { spec = "spec/pinion/mod0.6-16t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
 [unstated]
 bore = "https://www.cenracingusa.com/products/g73215-pinion-gear-16t-0-6-pitch"

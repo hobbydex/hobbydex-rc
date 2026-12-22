@@ -12,5 +12,7 @@ teeth = 14
 
 
 bore_mm = 3.17
-[unstated]
-pitch = "https://integy.com/products/rock-crawlers-hop-up-parts-c27566"
+module = 0.8
+equivalent_to = [
+  { spec = "spec/pinion/mod0.8-14t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

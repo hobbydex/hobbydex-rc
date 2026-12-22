@@ -12,3 +12,7 @@ fits = [
 category = "pinion"
 teeth = 16
 bore_mm = 2.3
+module = 0.5
+equivalent_to = [
+  { spec = "spec/pinion/mod0.5-16t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
