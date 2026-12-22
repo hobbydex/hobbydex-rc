@@ -8,3 +8,10 @@ links = [
 category = "chassis"
 material = "aluminium"
 material_grade = "7075"
+fits = [
+  { kit = "kit/traxxas/slash-1-16", type = "direct", source = "doc/hot-racing/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/traxxas/slash-4x4", type = "direct", source = "doc/hot-racing/store", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+]
+related = [
+  { part = "part/traxxas/7490", relation = "replaces", notes = "link_part_refs" },
+]
