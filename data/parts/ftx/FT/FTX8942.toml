@@ -2,6 +2,8 @@ id = "part/ftx/FTX8942"
 brand = "brand/ftx"
 number = "FTX8942"
 name = "Ravine Tyres And Sponge (pr)"
+pack_qty = 2
+pack_qty_basis = "name"
 name_source = "manufacturer"
 notes = "Name from FTX's spare-parts listing on ftx-rc.com"
 links = [
@@ -12,3 +14,7 @@ fits = [
   { kit = "kit/ftx/ravine", type = "direct", notes = "Named by the maker's spares listing page on ftx-rc.com (import_ftx.py --link-fits)" },
 ]
 mounting = "unmounted"
+
+[unstated]
+size = "https://ftx-rc.com/ftx-spares-parts/ftx-ravine-tyres-and-sponge"
+compound = "https://ftx-rc.com/ftx-spares-parts/ftx-ravine-tyres-and-sponge"

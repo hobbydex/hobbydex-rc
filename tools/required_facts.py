@@ -155,6 +155,27 @@ def applicable(part, reg, specs):
 
 MARKERS = ("unstated", "unchecked")
 
+# the pack count of hardware: no fact of the registry (the invariant hw-no-pack-count counts it), but a part whose own
+# page states none marks it the same way, unstated = { pack-count = "<page>" }
+PACK_COUNT = "pack-count"
+# hardware bought in packs: the pack tools' categories (tools/link_pack_qty.py PAGE_HARDWARE) and the name words of
+# a bag of small items or a set (packqty SMALL, set, kit, pack, pair). A single turnbuckle or rod end needs no count.
+PACK_SOLD_CATS = {"bearing", "screw", "nut", "washer-shim", "clip", "pin", "ball-end", "o-ring-seal", "turnbuckle", "rod-end"}
+PACK_SOLD_NAME = re.compile(r"(?i)screw|bolt|clip|\bpins?\b|shim|washer|\bnuts?\b|locknut|\bballs?\b|bearing|bushing|sleeve"
+                            r"|\bo[- ]?rings?\b|\be-?rings?\b|\bc-?rings?\b|rivet|spacer|collar|\bstuds?\b|\b(?:button|truss|countersunk|tapping|philips|grub)\b"
+                            r"|\bsets?\b|\bkits?\b|\bpacks?\b|\bpairs?\b|\bbags?\b|\bassort\w*|\bcombo\b")
+
+
+def sold_in_packs(part):
+    """True when a hardware part is one of the small items sold in packs: its category and a name word of a bag or set."""
+    return part.get("category") in PACK_SOLD_CATS and PACK_SOLD_NAME.search(part.get("name") or "") is not None
+
+
+def lacks_pack_count(part):
+    """The part is hardware sold in packs with no count (pack_qty), no contents (includes) and no marker for it."""
+    return (sold_in_packs(part) and part.get("pack_qty") is None and not part.get("includes")
+            and PACK_COUNT not in unstated(part) and PACK_COUNT not in unchecked(part))
+
 
 def unstated(part):
     u = part.get("unstated")
@@ -224,7 +245,10 @@ def marker_problems(part, reg, specs, brands=None):
             out.append(f"{key} is not a table of fact = source")
             continue
         for fid, src in sorted(u.items()):
-            if not (cat and cat.fact(fid)):
+            if fid == PACK_COUNT and part.get("category") in PACK_SOLD_CATS:
+                if not valid_source(src, brand):
+                    out.append(f"{key} {fid}: source {src!r} is not {SOURCE_RULE}")
+            elif not (cat and cat.fact(fid)):
                 out.append(f"{key} {fid}: not a required fact of category {part.get('category')}")
             elif not valid_source(src, brand):
                 out.append(f"{key} {fid}: source {src!r} is not {SOURCE_RULE}")
@@ -237,13 +261,18 @@ def stale_markers(part, reg, specs):
     longer apply to it (a shock part that is no longer a complete shock has no length to state): drop_stale removes
     them. A marker of a fact its category does not list is wrong, not stale (marker_problems)."""
     cat = reg.get(part.get("category"))
-    if not cat:
-        return []
     marked = set(unstated(part)) | set(unchecked(part))
     if not marked:
         return []
+    if PACK_COUNT in marked and part.get("category") in PACK_SOLD_CATS and (
+            part.get("pack_qty") is not None or part.get("includes") or not sold_in_packs(part)):
+        pack = [PACK_COUNT]
+    else:
+        pack = []
+    if not cat:
+        return pack
     apply = {f.fact for f in applicable(part, reg, specs)}
-    return sorted(fid for fid in marked if cat.fact(fid) and (fid not in apply or has(part, cat.fact(fid), specs)))
+    return pack + sorted(fid for fid in marked if cat.fact(fid) and (fid not in apply or has(part, cat.fact(fid), specs)))
 
 
 def _drop(part, key, facts):
@@ -274,6 +303,8 @@ def mark_unstated(part, source, reg, specs, facts=None, brand=None):
     if not valid_source(source, brand):
         raise ValueError(f"unstated source {source!r} is not {SOURCE_RULE}")
     want = [k for k, v in status(part, reg, specs).items() if v in ("missing", "unchecked")]
+    if facts is not None and PACK_COUNT in facts and lacks_pack_count(part):   # only when asked for: it is no registry fact
+        want.append(PACK_COUNT)
     if facts is not None:
         want = [f for f in want if f in facts]
     if want:

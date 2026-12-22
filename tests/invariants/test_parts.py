@@ -319,21 +319,23 @@ SERVO_ACCESSORY = re.compile(r"(?i)horn|saver|\barm\b|case|gear|mount|tape|holde
 
 def _servos(db):
     rows = db.execute("""SELECT id, json_extract(data, '$.name'), json_extract(data, '$.torque_kgcm'),
-          json_extract(data, '$.speed_s'), json_extract(data, '$.performance'), json_extract(data, '$.equivalent_to')
+          json_extract(data, '$.speed_s'), json_extract(data, '$.performance'), json_extract(data, '$.equivalent_to'),
+          json_extract(data, '$.unstated')
         FROM records WHERE kind = 'part' AND json_extract(data, '$.category') = 'servo'""")
     out = []
-    for pid, name, tq, sp, pf, eq in rows:
+    for pid, name, tq, sp, pf, eq, none in rows:
+        none = json.loads(none) if none else {}   # facts the maker's page was read for and does not state
         pf = json.loads(pf) if pf else []
         figures = tq is not None or sp is not None or pf
         if figures or (re.search(r"(?i)\bservo\b", name or "") and not SERVO_ACCESSORY.search(name or "")):
-            out.append((pid, name, tq is not None or any("torque_kgcm" in r for r in pf),
-                        sp is not None or any("speed_s" in r for r in pf),
-                        any(str(e.get("spec", "")).startswith("spec/servo/") for e in json.loads(eq or "[]"))))
+            out.append((pid, name, "torque" in none or tq is not None or any("torque_kgcm" in r for r in pf),
+                        "speed" in none or sp is not None or any("speed_s" in r for r in pf),
+                        "size" in none or any(str(e.get("spec", "")).startswith("spec/servo/") for e in json.loads(eq or "[]"))))
     return out
 
 
 def test_servo_no_speed(ratchet, db):
-    """A servo with no speed (s/60 degrees) stated, top-level or in performance: read it from the maker's page
+    """A servo with no speed (s/60 degrees) stated, top-level or in performance, and no `unstated` marker of it: read it from the maker's page
     (hobbydex-tools tools/link_servo_pages.py, tools/servo_performance.py for a new page layout). Reported, not
     blocking: importers add servos from sources that state no figures."""
     ratchet("servo-no-speed", [(pid, f"no speed: {name}") for pid, name, _, sp, _ in _servos(db) if not sp], blocking=False)

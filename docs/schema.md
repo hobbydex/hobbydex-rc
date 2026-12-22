@@ -853,6 +853,14 @@ turns the marker into `unstated` with the same page (`confirm_unstated`, applied
 so does an importer that reads the page and marks the fact (`mark_unstated`). A fact is never in both tables
 (required-fact-unstated-valid); a filled fact drops it like an `unstated` one.
 
+`pack-count` is the one marker that is not a category's required fact: a hardware part (bearing, screw, washer, nut,
+pin, ...) without `pack_qty` or `includes` whose own page, read for the count, gives none:
+`unstated = { pack-count = "https://maker.example/bearing-1" }`. Audit "hw-pack-count-unstated" counts it instead of
+"hw-no-pack-count". A `pack_qty` drops it.
+
+The last step of the daily derive in hobbydex-tools (tools/mark_unstated_facts.py) writes the markers the facts-on-pages
+sweep found: the part's own page is cached and neither it nor the part's name mentions the fact.
+
 The invariants count, per category and fact, the parts that lack the fact and have neither marker (docs/invariants.md);
 a change may only lower those counts.
 
