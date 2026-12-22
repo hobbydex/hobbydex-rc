@@ -1,7 +1,7 @@
 id = "part/futaba/S9650"
 brand = "brand/futaba"
 number = "S9650"
-name = "S9650"
+name = "Digital Mini Surface Servo"
 seen_by = "2019-07-17"
 seen_by_source = "https://web.archive.org/web/20190717163644/https://futabausa.com/shop/servos/s9650/"
 category = "servo"
@@ -15,7 +15,8 @@ motor = "cored"
 equivalent_to = [
   { spec = "spec/servo/mini-25t", match = "functional", notes = "Size class from the case size, spline from Futaba's specifications; check the mounting holes" },
 ]
-notes = "Futaba stock number 01102170-1."
+notes = "Futaba stock number 01102170-1.; Named on the maker's own product page"
+provenance = "Named on the maker's own product page (archived copy)"
 links = [
   { site = "Futaba", url = "https://futabausa.com/product/s9650/" },
 ]
@@ -24,3 +25,4 @@ performance = [
   { voltage = 4.8, torque_kgcm = 3.6, speed_s = 0.11, source = "doc/futaba/product-pages-futabausa-com" },
   { voltage = 6, torque_kgcm = 4.5, speed_s = 0.14, source = "doc/futaba/product-pages-futabausa-com" },
 ]
+name_source = "manufacturer"
