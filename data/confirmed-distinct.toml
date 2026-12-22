@@ -262,10 +262,6 @@ parts = ["part/tamiya/19805111", "part/tamiya/19805717"]
 evidence = ["doc/tamiya/47330-manual", "doc/tamiya/84111-manual"]
 
 [[pair]]
-parts = ["part/tamiya/50692", "part/tamiya/60692"]
-evidence = ["doc/tamiya/47329-manual-usa", "doc/tamiya/57987-manual"]
-
-[[pair]]
 parts = ["part/tamiya/19494255", "part/tamiya/19494265"]
 evidence = ["doc/tamiya/47489-manual", "doc/tamiya/47524-manual"]
 
@@ -334,28 +330,12 @@ parts = ["part/tamiya/19806557", "part/tamiya/19806567"]
 evidence = ["doc/tamiya/58643-manual", "doc/tamiya/47489-manual"]
 
 [[pair]]
-parts = ["part/tamiya/50586", "part/tamiya/60586"]
-evidence = ["doc/tamiya/42139-manual-usa", "doc/tamiya/47486-manual"]
-
-[[pair]]
 parts = ["part/tamiya/42359", "part/tamiya/42369"]
 evidence = ["doc/tamiya/42364-manual", "doc/tamiya/42384-manual"]
 
 [[pair]]
 parts = ["part/tamiya/50575", "part/tamiya/50675"]
 evidence = ["doc/tamiya/42104-manual", "doc/tamiya/47518-manual"]
-
-[[pair]]
-parts = ["part/tamiya/50576", "part/tamiya/60576"]
-evidence = ["doc/tamiya/42104-manual", "doc/tamiya/47484-manual"]
-
-[[pair]]
-parts = ["part/tamiya/50822", "part/tamiya/60822"]
-evidence = ["doc/tamiya/47382-manual", "doc/tamiya/spb-51707-manual"]
-
-[[pair]]
-parts = ["part/tamiya/51238", "part/tamiya/61238"]
-evidence = ["doc/tamiya/58368-manual-usa", "doc/tamiya/58427-manual"]
 
 [[pair]]
 parts = ["part/tamiya/11054582", "part/tamiya/11054682"]
@@ -600,6 +580,16 @@ parts = ["part/himoto/21001", "part/team-associated/21001"]
 evidence = ["doc/himoto/option-parts", "doc/team-associated/20110-drawing-18b-mt-t"]
 reason = "Two makers' own numbers that happen to match: Himoto's parts list gives 21001 as the chassis of its 1/12 Prowler trucks; Team Associated's 21001 is the chassis of its 1/18 18B, 18MT and 18T, in that car's drawing"
 
+[[pair]]
+parts = ["part/himoto/108015", "part/himoto/188015"]
+evidence = ["doc/himoto/option-parts"]
+reason = "Himoto lists each number with its own picture (108015.jpg, 188015.jpg) on the option pages of different cars"
+
+[[pair]]
+parts = ["part/himoto/54030", "part/himoto/54080"]
+evidence = ["doc/himoto/option-parts", "doc/himoto/manual-hi4054"]
+reason = "Himoto lists both numbers, each with its own picture (54030.jpg, 54080.jpg), on the option page of the same car, and the HI4054 manual prints 54030 on page 10 and 54080 on page 13"
+
 [[release_pair]]
 releases = ["release/team-associated/80939", "release/team-associated/80939R"]
 reason = "80939R is the maker's own listing of the kit refurbished (its own product page, sold out); the two share the barcode of the new kit"
@@ -611,6 +601,154 @@ reason = "350021-C is the XB8'26 kit with an FX K303 engine (a combo); 350021 is
 [[release_pair]]
 releases = ["release/team-associated/6058", "release/team-associated/6062"]
 reason = "two editions of the RC10 Factory Team kit, each with its own product page and manual: the Blue Edition (6058) and the USA Edition (6062) differ in about 20 parts of the box, not only in colour"
+
+[[release_pair]]
+releases = ["release/blackzon/540200", "release/blackzon/540208"]
+reason = "Blackzon sells two runs of the Slyder MT Turbo 2S under their own numbers: 540200 and 540201 (2024) and 540208 to 540211 (2026)"
+
+[[release_pair]]
+releases = ["release/blackzon/540200", "release/blackzon/540209"]
+reason = "Blackzon sells two runs of the Slyder MT Turbo 2S under their own numbers: 540200 and 540201 (2024) and 540208 to 540211 (2026)"
+
+[[release_pair]]
+releases = ["release/blackzon/540200", "release/blackzon/540210"]
+reason = "Blackzon sells two runs of the Slyder MT Turbo 2S under their own numbers: 540200 and 540201 (2024) and 540208 to 540211 (2026)"
+
+[[release_pair]]
+releases = ["release/blackzon/540200", "release/blackzon/540211"]
+reason = "Blackzon sells two runs of the Slyder MT Turbo 2S under their own numbers: 540200 and 540201 (2024) and 540208 to 540211 (2026)"
+
+[[release_pair]]
+releases = ["release/blackzon/540201", "release/blackzon/540208"]
+reason = "Blackzon sells two runs of the Slyder MT Turbo 2S under their own numbers: 540200 and 540201 (2024) and 540208 to 540211 (2026)"
+
+[[release_pair]]
+releases = ["release/blackzon/540201", "release/blackzon/540209"]
+reason = "Blackzon sells two runs of the Slyder MT Turbo 2S under their own numbers: 540200 and 540201 (2024) and 540208 to 540211 (2026)"
+
+[[release_pair]]
+releases = ["release/blackzon/540201", "release/blackzon/540210"]
+reason = "Blackzon sells two runs of the Slyder MT Turbo 2S under their own numbers: 540200 and 540201 (2024) and 540208 to 540211 (2026)"
+
+[[release_pair]]
+releases = ["release/blackzon/540201", "release/blackzon/540211"]
+reason = "Blackzon sells two runs of the Slyder MT Turbo 2S under their own numbers: 540200 and 540201 (2024) and 540208 to 540211 (2026)"
+
+[[release_pair]]
+releases = ["release/carson/500404067", "release/carson/500404068"]
+reason = "the green X-Crawlee XL (500404068) is a later version with its own product page; the first one (500404067) was announced in February 2014"
+
+[[release_pair]]
+releases = ["release/element-rc/40112", "release/element-rc/40117"]
+reason = "three launches of the Enduro Ecto, each with its own number: 40112 (May 2021), the green 40117 (2022) and the black 40122 (April 2023)"
+
+[[release_pair]]
+releases = ["release/element-rc/40112", "release/element-rc/40122"]
+reason = "three launches of the Enduro Ecto, each with its own number: 40112 (May 2021), the green 40117 (2022) and the black 40122 (April 2023)"
+
+[[release_pair]]
+releases = ["release/element-rc/40117", "release/element-rc/40122"]
+reason = "three launches of the Enduro Ecto, each with its own number: 40112 (May 2021), the green 40117 (2022) and the black 40122 (April 2023)"
+
+[[release_pair]]
+releases = ["release/element-rc/40112C", "release/element-rc/40117C"]
+reason = "three launches of the Enduro Ecto, each with its own number: 40112 (May 2021), the green 40117 (2022) and the black 40122 (April 2023); these are the LiPo combos"
+
+[[release_pair]]
+releases = ["release/element-rc/40112C", "release/element-rc/40122C"]
+reason = "three launches of the Enduro Ecto, each with its own number: 40112 (May 2021), the green 40117 (2022) and the black 40122 (April 2023); these are the LiPo combos"
+
+[[release_pair]]
+releases = ["release/element-rc/40117C", "release/element-rc/40122C"]
+reason = "three launches of the Enduro Ecto, each with its own number: 40112 (May 2021), the green 40117 (2022) and the black 40122 (April 2023); these are the LiPo combos"
+
+[[release_pair]]
+releases = ["release/element-rc/40113", "release/element-rc/40115"]
+reason = "the blue Knightrunner (40115, 2022) is a later version with its own product page; the first one (40113) came out in 2021"
+
+[[release_pair]]
+releases = ["release/element-rc/40125", "release/element-rc/40126"]
+reason = "the Bushido+ (40126) and the Bushido (40125) are two versions of the truck, each with its own name and product page"
+
+[[release_pair]]
+releases = ["release/fanrc/FR-01", "release/fanrc/FR-01BU"]
+reason = "three versions of the Graphite Worlds kit, each with its own number: FR-01 (announced June 2024), the blue special FR-01BU (January 2025) and the gold kit FR-01G"
+
+[[release_pair]]
+releases = ["release/fanrc/FR-01", "release/fanrc/FR-01G"]
+reason = "three versions of the Graphite Worlds kit, each with its own number: FR-01 (announced June 2024), the blue special FR-01BU (January 2025) and the gold kit FR-01G"
+
+[[release_pair]]
+releases = ["release/fanrc/FR-01BU", "release/fanrc/FR-01G"]
+reason = "three versions of the Graphite Worlds kit, each with its own number: FR-01 (announced June 2024), the blue special FR-01BU (January 2025) and the gold kit FR-01G"
+
+[[release_pair]]
+releases = ["release/hpi/116715", "release/hpi/116706"]
+reason = "116715 is a later Formula Q32 with its own supplement sheet; the blue and red cars (116706, 116710) were announced together in January 2016"
+
+[[release_pair]]
+releases = ["release/hpi/116715", "release/hpi/116710"]
+reason = "116715 is a later Formula Q32 with its own supplement sheet; the blue and red cars (116706, 116710) were announced together in January 2016"
+
+[[release_pair]]
+releases = ["release/kyosho/32281bcbw", "release/kyosho/32281bccl"]
+reason = "two body and chassis sets with their own product page: 32281BCCL is the one with a clear body"
+
+[[release_pair]]
+releases = ["release/kyosho/33201", "release/kyosho/33205"]
+reason = "the red Audi R8 LMS (33205) came out in January 2017, the first one (33201) in October 2015"
+
+[[release_pair]]
+releases = ["release/tamiya/57916", "release/tamiya/57919"]
+reason = "the white GR Supra (57919) came out in September 2020, the red one (57916) in November 2019"
+
+[[release_pair]]
+releases = ["release/tamiya/57925", "release/tamiya/57926"]
+reason = "the white GR Yaris (57926) came out in October 2021, the red one (57925) in December 2020"
+
+[[release_pair]]
+releases = ["release/team-associated/40005", "release/team-associated/40006"]
+reason = "the white and blue CR12 Tioga (40006) was announced in October 2020, the first one (40005) in February 2019"
+
+[[release_pair]]
+releases = ["release/team-associated/70025", "release/team-associated/70026"]
+reason = "three launches of the DR10 RTR, each with its own number: orange 70025 (February 2020), green 70026 (May 2020) and purple 70028 (October 2020)"
+
+[[release_pair]]
+releases = ["release/team-associated/70025", "release/team-associated/70028"]
+reason = "three launches of the DR10 RTR, each with its own number: orange 70025 (February 2020), green 70026 (May 2020) and purple 70028 (October 2020)"
+
+[[release_pair]]
+releases = ["release/team-associated/70026", "release/team-associated/70028"]
+reason = "three launches of the DR10 RTR, each with its own number: orange 70025 (February 2020), green 70026 (May 2020) and purple 70028 (October 2020)"
+
+[[release_pair]]
+releases = ["release/team-associated/9064", "release/team-associated/9065"]
+reason = "the Classic Blue YZ-10 kit (9065) followed the first classic kit (9064, July 2024) under its own number and product page"
+
+[[release_pair]]
+releases = ["release/yokomo/sdr-030cbz", "release/yokomo/sdr-030cbl"]
+reason = "two launches of the SD3.0 Competition Kit: bronze and pink (March 2026), then blue, purple and red (announced June 2026)"
+
+[[release_pair]]
+releases = ["release/yokomo/sdr-030cbz", "release/yokomo/sdr-030cp"]
+reason = "two launches of the SD3.0 Competition Kit: bronze and pink (March 2026), then blue, purple and red (announced June 2026)"
+
+[[release_pair]]
+releases = ["release/yokomo/sdr-030cbz", "release/yokomo/sdr-030cr"]
+reason = "two launches of the SD3.0 Competition Kit: bronze and pink (March 2026), then blue, purple and red (announced June 2026)"
+
+[[release_pair]]
+releases = ["release/yokomo/sdr-030cpi", "release/yokomo/sdr-030cbl"]
+reason = "two launches of the SD3.0 Competition Kit: bronze and pink (March 2026), then blue, purple and red (announced June 2026)"
+
+[[release_pair]]
+releases = ["release/yokomo/sdr-030cpi", "release/yokomo/sdr-030cp"]
+reason = "two launches of the SD3.0 Competition Kit: bronze and pink (March 2026), then blue, purple and red (announced June 2026)"
+
+[[release_pair]]
+releases = ["release/yokomo/sdr-030cpi", "release/yokomo/sdr-030cr"]
+reason = "two launches of the SD3.0 Competition Kit: bronze and pink (March 2026), then blue, purple and red (announced June 2026)"
 
 [[shared_page]]
 part = "part/kyosho/IFW332-01B"

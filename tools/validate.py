@@ -1037,6 +1037,13 @@ def check_art(ids, errors, body_parts=frozenset()):
                     errors.append(f"{path}: <path> must be empty")
     return n
 
+def owner_copy_problem(doc):
+    """Why a document's owner_copy is wrong, or None: true, on a document with no url and no page."""
+    if "owner_copy" in doc and (doc["owner_copy"] is not True or doc.get("url") or doc.get("page")):
+        return "owner_copy = true is for the owner's paper that is not online: no url and no page"
+    return None
+
+
 # the plug names of a wire part's `connectors` and of the battery and ESC `connector` field (tools/link_connector_specs.py PLUG_NAME);
 # "JR/Futaba" is one plug sold as fitting both servo plugs, so it names both specs; "T-Plug" is the Deans Ultra plug
 # under another maker's name (data/specs/connector/deans.toml: "called T-plug or T-connector when other makers build it")
@@ -1640,6 +1647,8 @@ def main():
             for f in ("url", "page"):
                 if f in d and not str(d[f]).startswith(("https://", "http://")):
                     errors.append(f"{path}: {f} must be a web link, got {d[f]!r}")
+            if owner_copy_problem(d):
+                errors.append(f"{path}: {owner_copy_problem(d)}")
             if "manual_no" in d and not (isinstance(d["manual_no"], str) and d["manual_no"].strip()):
                 errors.append(f"{path}: manual_no must be a non-empty string, got {d['manual_no']!r}")
         for l in d.get("links", []) if kind in ("part", "release", "kit") else []:

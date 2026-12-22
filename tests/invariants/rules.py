@@ -4,6 +4,7 @@ import collections, os, re, sys, tomllib, urllib.parse
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
 from required_facts import PACK_COUNT, sold_in_packs, unstated  # noqa: E402,F401 (sold_in_packs: read from here by the tests)
+from validate import PLUG_SPEC  # noqa: E402
 
 # platform-year-name: a year in a name (1950 to 2049)
 YEAR = re.compile(r"(?<!\d)(19[5-9]\d|20[0-4]\d)(?!\d)")
@@ -956,6 +957,26 @@ def spec_dump_problem(notes, part):
 def has_maker_page(links):
     """A link of the part's own (no kind), or of kind maker or archive: the page the rest of the spec is on."""
     return any(isinstance(l, dict) and l.get("kind") in (None, "maker", "archive") for l in links or [])
+
+
+# spec-unlinked: the fields that name a plug (docs/schema.md); the site links each to the plug's connector spec
+PLUG_FIELDS = ("connector", "connectors", "motor_connector", "receiver_connector", "output_connector", "dc_input_connector",
+               "balance_connector")
+
+
+def plug_specs(part):
+    """The connector specs a part's plug fields stand for (validate.py PLUG_SPEC). A JST-XH balance lead is the plug
+    with one pin more than the pack has cells (docs/schema.md "Batteries"); without a cell count it names none."""
+    out = set()
+    for f in PLUG_FIELDS[:-1]:
+        v = part.get(f)
+        for name in v if isinstance(v, list) else [v]:
+            s = PLUG_SPEC.get(name) if isinstance(name, str) else None
+            out |= {f"spec/connector/{x}" for x in ((s,) if isinstance(s, str) else s or ())}
+    cells = part.get("cells")
+    if part.get("balance_connector") == "JST-XH" and type(cells) is int and 2 <= cells <= 8:
+        out.add(f"spec/connector/jst-xh-{cells + 1}")
+    return out
 
 
 # Inch bearings (hobbydex-tools tools/bearing_sizes.py, the same rules): a bearing whose three sizes are 64ths of an

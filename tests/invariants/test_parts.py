@@ -3,7 +3,7 @@ import collections, json, os, re, tomllib
 
 from snapshot import RC
 from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
-                   scale_divisor, scaled_name_scales, servo_name_gaps, small_line, stated_part_scales, spec_dump_problem,
+                   PLUG_FIELDS, plug_specs, scale_divisor, scaled_name_scales, servo_name_gaps, small_line, stated_part_scales, spec_dump_problem,
                    SPEC_RADIO_UNITS, tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
 
 
@@ -202,16 +202,20 @@ def test_fits_part_scale_contradicts_kit(ratchet, db):
     ratchet("fits-part-scale-contradicts-kit", rows)
 
 
-def test_spec_unlinked(ratchet):
-    """Every spec is used by a part (equivalent_to, includes or protocols): link a part to it, or retire it."""
-    ratchet("spec-unlinked", """WITH used AS (
-          SELECT json_extract(j.value, '$.spec') AS spec FROM records r, json_each(r.data, '$.equivalent_to') j
+def test_spec_unlinked(ratchet, db):
+    """Every spec is used by a part: by a link (equivalent_to, includes or protocols), or, for a connector, by a plug
+    field, which the site links to the plug's spec (docs/schema.md; rules.plug_specs)."""
+    used = {s for (s,) in db.execute("""
+          SELECT json_extract(j.value, '$.spec') FROM records r, json_each(r.data, '$.equivalent_to') j
             WHERE r.kind = 'part' AND json_type(r.data, '$.equivalent_to') = 'array' AND j.type = 'object'
           UNION SELECT json_extract(row, '$.spec') FROM list_rows WHERE field = 'includes' AND json_type(row) = 'object'
           UNION SELECT j.value FROM records r, json_each(r.data, '$.protocols') j
-            WHERE r.kind = 'part' AND json_type(r.data, '$.protocols') = 'array' AND j.type = 'text')
-        SELECT id AS record, 'no part uses it' AS problem FROM records
-        WHERE kind = 'spec' AND id NOT IN (SELECT spec FROM used WHERE spec IS NOT NULL)""")
+            WHERE r.kind = 'part' AND json_type(r.data, '$.protocols') = 'array' AND j.type = 'text'""")}
+    plugs = " OR ".join(f"json_type(data, '$.{f}') IS NOT NULL" for f in PLUG_FIELDS)
+    for (data,) in db.execute(f"SELECT data FROM records WHERE kind = 'part' AND ({plugs})"):
+        used |= plug_specs(json.loads(data))
+    ratchet("spec-unlinked", [(s, "no part uses it") for (s,) in db.execute("SELECT id FROM records WHERE kind = 'spec' ORDER BY id")
+                              if s not in used])
 
 
 def _tamiya_parts(db):
