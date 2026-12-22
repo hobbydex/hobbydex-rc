@@ -8,11 +8,18 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap3.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/6x10x3" },
+  { spec = "spec/bearing/8x16x5" },
+  { spec = "spec/bearing/15x21x4" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Mugen Seiki MGT7 ECO (#E2018)"
 fits = [
   { kit = "kit/mugen/mgt7-eco", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Mugen Seiki MGT7 ECO (#E2018) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: the description lists no sizes"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/mug033b-mugen-seiki-mgt7-eco-metal-shielded-bearings/" },
 ]

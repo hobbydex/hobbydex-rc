@@ -7,11 +7,16 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap4.xml"
 category = "bearing"
 category_source = "curated"
 seal = "rubber"
+includes = [
+  { spec = "spec/bearing/5x11x4" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Tamiya Neo Fighter Buggy (#58587)"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/tamiya/dt-03", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Tamiya Neo Fighter Buggy (#58587) (link_car_kits.py)", releases = ["release/tamiya/58587"] },
 ]
-provenance = "Contents not recorded: the description lists no sizes"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/tam207r-tamiya-neo-fighter-buggy-58587-rubber-shielded-bearing-kit/" },
 ]

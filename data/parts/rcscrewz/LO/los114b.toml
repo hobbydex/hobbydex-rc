@@ -7,11 +7,21 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap5.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/5x11x4" },
+  { spec = "spec/bearing/6x10x3" },
+  { spec = "spec/bearing/flanged-8x14x4" },
+  { spec = "spec/bearing/8x16x5" },
+  { spec = "spec/bearing/1-2x3-4x5-32-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Losi 8ight XE/Elite (#TLR04011)"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/losi/8ight-xe", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Losi 8ight XE/Elite (#TLR04011) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: line '1/2″ x 3/4″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/los114b-losi-8ight-xe-elite-tlr03022-04008-metal-shielded-bearing-kit/" },
 ]

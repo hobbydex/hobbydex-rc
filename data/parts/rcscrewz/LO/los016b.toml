@@ -7,11 +7,20 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap7.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/3-32x3-16x3-32-in" },
+  { spec = "spec/bearing/3-16x3-8x1-8-in" },
+  { spec = "spec/bearing/1-8x3-8x5-32-in" },
+  { spec = "spec/bearing/1-2x3-4x5-32-in" },
+  { spec = "spec/bearing/5x8x2.5" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Team Losi XXX BK2 1/10th (#LOSA0030)"
 fits = [
   { kit = "kit/losi/xxx-bk2", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Team Losi XXX BK2 1/10th (#LOSA0030) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: line '3/32 x 3/16 bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/los016b-team-losi-xxx-bk2-1-10th-losa0030-compatible-metal-shielded-bearing-kit/" },
 ]

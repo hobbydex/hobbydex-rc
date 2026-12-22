@@ -7,11 +7,17 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap4.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/5x8x2.5" },
+  { spec = "spec/bearing/5x11x4" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Traxxas F150 Raptor SVT (#58064)"
 fits = [
   { kit = "kit/traxxas/ford-raptor", releases = ["release/traxxas/58064"], type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Traxxas F150 Raptor SVT (#58064) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: the description lists no sizes"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/tra046b-traxxas-f150-raptor-metal-shielded-bearings/" },
 ]

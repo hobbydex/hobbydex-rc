@@ -7,11 +7,19 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap5.xml"
 category = "bearing"
 category_source = "curated"
 seal = "rubber"
+includes = [
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/3-16x3-8x1-8-in" },
+  { spec = "spec/bearing/1-8x3-8x5-32-in" },
+  { spec = "spec/bearing/1-2x3-4x5-32-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Losi XXX SCT 1/10th"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/losi/xxx-sct", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Losi XXX SCT 1/10th (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: line '3/16″ x 3/8″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/los056r-losi-xxx-sct-1-10th-rubber-shielded-bearings/" },
 ]

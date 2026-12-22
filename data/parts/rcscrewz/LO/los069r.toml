@@ -7,12 +7,22 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap3.xml"
 category = "bearing"
 category_source = "curated"
 seal = "rubber"
+includes = [
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/5x13x4" },
+  { spec = "spec/bearing/6x10x3" },
+  { spec = "spec/bearing/8x14x4" },
+  { spec = "spec/bearing/flanged-8x14x4" },
+  { spec = "spec/bearing/1-2x3-4x5-32-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Losi 8ight 3.0 (TLR04000)"
 fits = [
   { kit = "kit/losi/8ight", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Losi 8ight 3.0 (TLR04000) (link_car_kits.py)" },
   { kit = "kit/tlr/8ight", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Losi 8ight 3.0 (TLR04000) (link_car_kits.py)", releases = ["release/tlr/tlr04000"] },
 ]
-provenance = "Contents not recorded: line '1/2″ x 3/4″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/los069r-losi-8ight-3-0-tlr04000-rubber-shielded-bearing-kit/" },
 ]

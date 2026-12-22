@@ -7,11 +7,20 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap3.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/3x7x3" },
+  { spec = "spec/bearing/5x8x2.5" },
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/6x13x5" },
+  { spec = "spec/bearing/10x15x4" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Associated RC10 B6.1D (90021)"
 fits = [
   { kit = "kit/team-associated/rc10b61", releases = ["release/team-associated/90021"], type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Associated RC10 B6.1D (90021) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: the description lists no sizes"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/ass091b-associated-rc10-b6-1d-90021-metal-shielded-bearing-kit/" },
 ]

@@ -7,7 +7,18 @@ seen_by_source = "https://web.archive.org/web/20190505161024/http://www.rcscrewz
 category = "bearing"
 category_source = "curated"
 seal = "metal"
-provenance = "Contents not recorded: line '1/2″ x 3/4″ bearings' could not be read"
+includes = [
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/5x11x4" },
+  { spec = "spec/bearing/5x13x4" },
+  { spec = "spec/bearing/6x10x3" },
+  { spec = "spec/bearing/8x14x4" },
+  { spec = "spec/bearing/flanged-8x14x4" },
+  { spec = "spec/bearing/1-2x3-4x5-32-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/los079b-metal-shielded-bearing-kit-for-the-losi-8ight-t-3-0-nitro-1-8th-tlr04001/" },
 ]

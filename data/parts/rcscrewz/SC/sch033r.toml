@@ -7,11 +7,17 @@ seen_by_source = "https://web.archive.org/web/20190919091452/https://www.rcscrew
 category = "bearing"
 category_source = "curated"
 seal = "rubber"
+includes = [
+  { spec = "spec/bearing/1-8x1-4x7-64-in" },
+  { spec = "spec/bearing/8x16x5" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Schumacher Cat XLS Masami (#K172)"
 fits = [
   { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Schumacher Cat XLS Masami (#K172) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: line '1/8″ x 1/4″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/sch033r-schumacher-cat-xls-masami-rubber-shielded-bearings/" },
 ]
