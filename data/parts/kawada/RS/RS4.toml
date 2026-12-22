@@ -7,6 +7,10 @@ seen_by_source = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RS4"
 first_seen = "2026-12-19"
 name_source = "manufacturer"
 gtin = "4946649003520"
+fits = [
+  { kit = "kit/kawada/m300rs", type = "replaces", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300RS" },
+  { kit = "kit/kawada/m300ex", type = "replaces", source = "doc/kawada/product-list", notes = "Kawada names it for the M300RS and EX" },
+]
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RS4" },
 ]
