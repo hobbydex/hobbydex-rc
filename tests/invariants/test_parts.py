@@ -354,15 +354,15 @@ def test_servo_no_size_spec(ratchet, db):
 
 
 def test_servo_figure_out_of_range(hard):
-    """A servo whose headline speed_s is not seconds per 60 degrees (0.005 to 2) or whose torque_kgcm is not kg-cm (0.1 to
-    500): a misread figure (".10 sec" read as 0, ".062 sec" as 2, ".07sec" as 7). Fix the reader (hobbydex-tools
+    """A servo whose headline speed_s is not seconds per 60 degrees (0.005 to 2) or whose torque_kgcm is not kg-cm (0.05 to
+    500; a 1.7 g micro servo has 0.075): a misread figure (".10 sec" read as 0, ".062 sec" as 2, ".07sec" as 7). Fix the reader (hobbydex-tools
     tools/horizon_specs.py, tools/servo_performance.py) and the value from the maker's page, as performance rows are
     checked by tools/validate.py."""
     hard("""SELECT id AS record, 'speed_s ' || coalesce(json_extract(data, '$.speed_s'), '-')
             || ', torque_kgcm ' || coalesce(json_extract(data, '$.torque_kgcm'), '-') AS problem FROM records
         WHERE kind = 'part' AND json_extract(data, '$.category') = 'servo'
           AND (json_extract(data, '$.speed_s') NOT BETWEEN 0.005 AND 2
-               OR json_extract(data, '$.torque_kgcm') NOT BETWEEN 0.1 AND 500)""", "servo-figure-out-of-range")
+               OR json_extract(data, '$.torque_kgcm') NOT BETWEEN 0.05 AND 500)""", "servo-figure-out-of-range")
 
 
 def test_servo_case_oversize(hard):
