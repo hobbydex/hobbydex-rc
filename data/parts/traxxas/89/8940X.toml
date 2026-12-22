@@ -2,13 +2,19 @@ id = "part/traxxas/8940X"
 brand = "brand/traxxas"
 number = "8940X"
 name = "Suspension pin set, complete (hardened steel), 4x64mm (4), 4x22mm (4), 4x38mm (4), 4x33mm (4), 4x47mm (4)/ 3x8mm BCS (14)/ 3x6mm BCS (4)/ retainers"
-pack_qty = 8
-pack_qty_basis = "manual"
 seen_by = "2020-08-06"
 seen_by_source = "https://web.archive.org/web/20200806101142/https://traxxas.com/products/parts/8940X"
 gtin = "020334894090"
 category = "pin"
 material = "steel"
+includes = [
+  { spec = "spec/pin/4x64", qty = 4, notes = "Size and count from the maker's part name" },
+  { spec = "spec/pin/4x22", qty = 4, notes = "Size and count from the maker's part name" },
+  { spec = "spec/pin/4x38", qty = 4, notes = "Size and count from the maker's part name" },
+  { spec = "spec/pin/4x33", qty = 4, notes = "Size and count from the maker's part name" },
+  { spec = "spec/pin/4x47", qty = 4, notes = "Size and count from the maker's part name" },
+]
+notes = "Also holds 3x8 mm (14) and 3x6 mm (4) button-head screws and the retainers"
 fits = [
   { kit = "kit/traxxas/maxx-slash", type = "direct", source = "doc/traxxas/102076-4-parts-list" },
   { kit = "kit/traxxas/maxx", type = "direct", source = "doc/traxxas/89086-4-parts-list" },

@@ -567,5 +567,21 @@ class ScaleWithoutSlash(unittest.TestCase):
             self.assertFalse(rules.SPACED_SCALE.search(name), name)
 
 
+class PlugSpecs(unittest.TestCase):
+    """spec-unlinked: the connector specs a part's plug fields stand for."""
+
+    def test_plug_fields_name_their_spec(self):
+        self.assertEqual(rules.plug_specs({"connector": "P5"}), {"spec/connector/p5"})
+        self.assertEqual(rules.plug_specs({"connectors": ["JST-RCY", "XT60"]}), {"spec/connector/jst-rcy", "spec/connector/xt60"})
+        self.assertEqual(rules.plug_specs({"receiver_connector": "JR/Futaba"}),
+                         {"spec/connector/servo-jr", "spec/connector/servo-futaba"})
+
+    def test_balance_lead_follows_the_cells(self):
+        self.assertEqual(rules.plug_specs({"balance_connector": "JST-XH", "cells": 3}), {"spec/connector/jst-xh-4"})
+        for part in ({"balance_connector": "JST-XH"}, {"balance_connector": "JST-XH", "cells": 1},
+                     {"balance_connector": "JST-XHR", "cells": 3}, {"cells": 3}, {"connector": "no such plug"}):
+            self.assertEqual(rules.plug_specs(part), set(), part)
+
+
 if __name__ == "__main__":
     unittest.main()
