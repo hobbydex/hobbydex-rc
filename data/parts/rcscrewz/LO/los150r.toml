@@ -7,11 +7,20 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap7.xml"
 category = "bearing"
 category_source = "curated"
 seal = "rubber"
+includes = [
+  { spec = "spec/bearing/5x8x2.5" },
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/5x13x4" },
+  { spec = "spec/bearing/10x15x4" },
+  { spec = "spec/bearing/1-2x3-4x5-32-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Team Losi 22s Sprint 2WD 1/10 (#LOS1387)"
 fits = [
   { kit = "kit/losi/22s-sprint", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Team Losi 22s Sprint 2WD 1/10 (#LOS1387) (link_car_kits.py)", releases = ["release/losi/los-1387t1", "release/losi/los-1387t2"] },
 ]
-provenance = "Contents not recorded: line '1/2″ x 3/4″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/los150r-team-losi-22s-sprint-2wd-1-10-los1387-compatible-rubber-shielded-bearing-kit/" },
 ]

@@ -7,11 +7,19 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap4.xml"
 category = "bearing"
 category_source = "curated"
 seal = "rubber"
+includes = [
+  { spec = "spec/bearing/5-32x5-16x1-8-in" },
+  { spec = "spec/bearing/3-16x3-8x1-8-in" },
+  { spec = "spec/bearing/1-4x3-8x1-8-in" },
+  { spec = "spec/bearing/3-8x5-8x5-32-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Associated RC10T (Original)"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/team-associated/rc10t", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Associated RC10T (Original) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: line '5/32 x 5/16 bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/asc108r-associated-rc10t-original-rubber-shielded-bearing-kit/" },
 ]

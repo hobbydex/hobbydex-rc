@@ -7,11 +7,18 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap6.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/3-16x5-16x1-8-in" },
+  { spec = "spec/bearing/flanged-3-16x5-16x1-8-in" },
+  { spec = "spec/bearing/flanged-1-4x3-8x1-8-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Associated RC10 Classic (#ASC6001)"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/team-associated/rc10", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Associated RC10 Classic (#ASC6001) (link_car_kits.py)", releases = ["release/team-associated/6002", "release/team-associated/6007", "release/team-associated/6025", "release/team-associated/6030", "release/team-associated/6037", "release/team-associated/6049", "release/team-associated/6050", "release/team-associated/6051"] },
 ]
-provenance = "Contents not recorded: line '3/16″ x 5/16″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/asc055b-metal-shielded-bearing-kit-for-the-associated-rc10-classic-asc6001/" },
 ]

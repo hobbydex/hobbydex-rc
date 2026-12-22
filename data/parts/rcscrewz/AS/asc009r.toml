@@ -7,11 +7,18 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap6.xml"
 category = "bearing"
 category_source = "curated"
 seal = "rubber"
+includes = [
+  { spec = "spec/bearing/5-32x5-16x1-8-in" },
+  { spec = "spec/bearing/3-16x3-8x1-8-in" },
+  { spec = "spec/bearing/3-8x5-8x5-32-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Associated B2 RTR/Factory 1/10th (#9000, 9011)"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/team-associated/rc10b2", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Associated B2 RTR/Factory 1/10th (#9000, 9011) (link_car_kits.py)", releases = ["release/team-associated/9000"] },
 ]
-provenance = "Contents not recorded: line '5/32 x 5/16″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/asc009r-associated-b2-rtr-factory-1-10th-9000-9011-compatible-rubber-shielded-bearing-kit/" },
 ]

@@ -13,5 +13,9 @@ teeth = 9
 color = "black"
 provenance = "Colour read from the maker's product photo"
 
+module = 0.8
+equivalent_to = [
+  { spec = "spec/pinion/mod0.8-9t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
 [unstated]
 bore = "https://store.rc4wd.com/9-Tooth-8-Mod-Hardened-Steel-Long-Pinion-Gear_p_620.html"

@@ -7,11 +7,17 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap5.xml"
 category = "bearing"
 category_source = "curated"
 seal = "rubber"
+includes = [
+  { spec = "spec/bearing/5x11x4" },
+  { spec = "spec/bearing/6x12x4" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Tamiya Grand Hauler 1/14th (#56344)"
 fits = [
   { kit = "kit/tamiya/grand-hauler", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Tamiya Grand Hauler 1/14th (#56344) (link_car_kits.py)", releases = ["release/tamiya/56344"] },
 ]
-provenance = "Contents not recorded: the description lists no sizes"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/tam174r-tamiya-grand-hauler-1-14th-rubber-shielded-bearings/" },
 ]

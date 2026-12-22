@@ -17,3 +17,7 @@ teeth = 29
 fits = [
   { kit = "kit/redcat/tornado", type = "direct", source = "doc/redcat/store" },
 ]
+module = 0.6
+equivalent_to = [
+  { spec = "spec/pinion/mod0.6-29t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

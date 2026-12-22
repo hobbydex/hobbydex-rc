@@ -18,6 +18,21 @@ def test_name_unbalanced_bracket(ratchet, db):
     ratchet("name-unbalanced-bracket", [(pid, f"name {name!r}") for pid, name in rows if unbalanced(name)])
 
 
+def test_part_name_led_by_number_suffix(hard, db):
+    """A Kyosho part's name does not start with the end of another part's number ("01 Shock Cap" as the name of IFW140
+    while IFW140-01 exists): Kyosho prints the suffix on a second line under the number, and the name is the
+    sub-item's. Name the part from Kyosho's page or list, or retire it into the sub-items the list prints."""
+    rows = db.execute("""SELECT id, json_extract(data, '$.number'), json_extract(data, '$.name') FROM records
+        WHERE kind = 'part' AND id LIKE 'part/kyosho/%'""").fetchall()
+    numbers = {number for _, number, _ in rows}
+    out = []
+    for pid, number, name in rows:
+        m = re.match(r"(\d{1,3}[A-Z]{0,2})\s+\D", name or "")
+        if m and f"{number}-{m[1]}" in numbers:
+            out.append((pid, f"name {name!r} belongs to {number}-{m[1]}"))
+    hard(out, name="part-name-led-by-number-suffix")
+
+
 def test_part_notes_spec_dump(hard, db):
     """A part's notes hold no spec dump: three or more "Label: value" clauses, or a clause that only repeats a field
     the part has ("Weight: 39.9 g" where weight_g = 39.9). What a field holds is a field; the rest is on the maker's

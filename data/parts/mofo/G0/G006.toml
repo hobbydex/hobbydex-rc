@@ -12,3 +12,8 @@ material = "steel"
 color = "silver"
 provenance = "Colour read from the maker's product photo"
 teeth = 8
+bore_mm = 1.5
+module = 0.5
+equivalent_to = [
+  { spec = "spec/pinion/mod0.5-8t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

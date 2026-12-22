@@ -7,11 +7,18 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap5.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/1-8x1-4x7-64-in" },
+  { spec = "spec/bearing/3-16x3-8x1-8-in" },
+  { spec = "spec/bearing/flanged-10x16x5" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Associated SC10/10.2 (#7038)"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/team-associated/sc10", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Associated SC10/10.2 (#7038) (link_car_kits.py)", releases = ["release/team-associated/7038"] },
 ]
-provenance = "Contents not recorded: line '1/8″ x 1/4″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/ass038b-associated-sc10-10-2-precision-bearing-kit/" },
 ]

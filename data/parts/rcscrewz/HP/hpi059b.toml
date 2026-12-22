@@ -7,11 +7,19 @@ seen_by_source = "https://web.archive.org/web/20230130011711/https://www.rcscrew
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/5x8x2.5" },
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/1-4x3-8x1-8-in" },
+  { spec = "spec/bearing/flanged-1-4x3-8x1-8-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "HPI Racing Formula 10 (#102851)"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/hpi/formula-ten", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the HPI Racing Formula 10 (#102851) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: line '1/4″ x 3/8″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/hpi059b-hpi-racing-formula-10-102851-compatible-metal-shielded-bearing-kit/" },
 ]

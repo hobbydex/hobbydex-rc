@@ -7,11 +7,19 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap6.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/5-32x5-16x1-8-in" },
+  { spec = "spec/bearing/3-16x3-8x1-8-in" },
+  { spec = "spec/bearing/1-4x3-8x1-8-in" },
+  { spec = "spec/bearing/3-8x5-8x5-32-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Associated RC10T2 Stadium Truck 1/10th (#7012, 7035, 7036)"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Associated RC10T2 Stadium Truck 1/10th (#7012, 7035, 7036) (link_car_kits.py)", releases = ["release/team-associated/7036"] },
 ]
-provenance = "Contents not recorded: line '5/32″ x 5/16″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/asc109b-associated-rc10t2-stadium-truck-1-10th-7012-35-36-compatible-metal-shielded-bearing-kit/" },
 ]

@@ -7,11 +7,20 @@ seen_by_source = "https://web.archive.org/web/20230624152510/https://www.rcscrew
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/3-16x3-8x1-8-in" },
+  { spec = "spec/bearing/3-32x3-16x3-32-in", notes = "Metal shielded only" },
+  { spec = "spec/bearing/1-8x3-8x5-32-in" },
+  { spec = "spec/bearing/1-2x3-4x5-32-in" },
+  { spec = "spec/bearing/5x8x2.5" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
 applies_to = "Losi XXX-T/MF1 1/10th Truggy"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 fits = [
   { kit = "kit/losi/xxx-t", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Losi XXX-T/MF1 1/10th Truggy (link_car_kits.py)", car = "XXX-T/MF1 1/10th Truggy" },
 ]
-provenance = "Contents not recorded: line '3/16″ x 3/8″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/los003b-metal-shielded-bearing-kit-for-the-losi-xxx-t-mf1-1-10th-truggy/" },
 ]

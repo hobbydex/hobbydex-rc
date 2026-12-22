@@ -47,6 +47,9 @@ ratchet `fact-<category>-<fact>` counts the parts that lack the fact and mark it
 "Required facts"); `required-fact-unstated-valid` (hard) checks the markers. A new category or fact in the file needs
 its count in baseline.toml (the run names it).
 
+Number suffixes (`test_parts.py`, hard): `part-name-led-by-number-suffix` fails a Kyosho part whose name starts with the
+end of a sub-item's number ("01 Shock Cap" on IFW140 while IFW140-01 exists).
+
 Spec text (`test_parts.py`, hard): `part-notes-spec-dump` fails a part whose notes hold the maker's spec text (three
 or more "Label: value" clauses or comma items) or a clause that only repeats one of its fields ("Weight: 39.9 g" where
 `weight_g = 39.9`, "Waterproof" where `waterproof = true`, a servo's "Stall torque 11.82 kg.cm at 6 V, 13.56 kg.cm at

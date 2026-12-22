@@ -8,7 +8,14 @@ category = "bearing"
 category_source = "curated"
 seal = "rubber"
 applies_to = ""
-provenance = "Contents not recorded: line '3/16″ x 5/16″ bearings' could not be read"
+includes = [
+  { spec = "spec/bearing/3-16x5-16x1-8-in" },
+  { spec = "spec/bearing/flanged-3-16x5-16x1-8-in" },
+  { spec = "spec/bearing/1-4x3-8x1-8-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/asc017r-rubber-shielded-bearing-kit-compatible-with-associated-rc10-vintage/" },
 ]

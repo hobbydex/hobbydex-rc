@@ -7,11 +7,19 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap7.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/flanged-5x8x2.5" },
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/1-4x3-8x1-8-in" },
+  { spec = "spec/bearing/flanged-1-4x3-8x1-8-in" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Serpent F110 SF2 1/10th (#410061)"
 fits = [
   { kit = "kit/serpent/f110", releases = ["release/serpent/410061"], type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Serpent F110 SF2 1/10th (#410061) (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: line '1/4″ x 3/8″ bearings' could not be read"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/ser044b-serpent-f110-sf2-1-10th-410061-compatible-metal-shielded-bearing-kit/" },
 ]

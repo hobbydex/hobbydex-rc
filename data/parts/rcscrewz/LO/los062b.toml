@@ -7,11 +7,19 @@ seen_by_source = "https://www.rcscrewz.com/product-sitemap2.xml"
 category = "bearing"
 category_source = "curated"
 seal = "metal"
+includes = [
+  { spec = "spec/bearing/5x8x2.5" },
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/5x13x4" },
+  { spec = "spec/bearing/10x15x4" },
+]
+includes_qty = "unstated"
+includes_qty_note = "plus one spare of each size"
+notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 applies_to = "Losi Racing 22 Buggy"
 fits = [
   { kit = "kit/tlr/22", car = "Losi Racing 22 Buggy", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Losi Racing 22 Buggy (link_car_kits.py)" },
 ]
-provenance = "Contents not recorded: the description lists no sizes"
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/los062b-losi-racing-22-buggy-metal-shielded-bearing-kit/" },
 ]
