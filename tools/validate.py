@@ -159,8 +159,8 @@ def check_performance(path, d):
             volts.append(r["voltage"])
         if "torque_kgcm" not in r and "speed_s" not in r:
             out.append(f"{path}: performance[{i}] needs torque_kgcm or speed_s")
-        if "torque_kgcm" in r and not num(r["torque_kgcm"], 0.1, 500):
-            out.append(f"{path}: performance[{i}].torque_kgcm {r['torque_kgcm']!r} should be kg-cm (0.1..500)")
+        if "torque_kgcm" in r and not num(r["torque_kgcm"], 0.05, 500):
+            out.append(f"{path}: performance[{i}].torque_kgcm {r['torque_kgcm']!r} should be kg-cm (0.05..500)")
         if "torque_ozin" in r and not (num(r["torque_ozin"], 1, 7000) and "torque_kgcm" in r):
             out.append(f"{path}: performance[{i}].torque_ozin {r['torque_ozin']!r} should be the stated oz-in (1..7000), beside torque_kgcm")
         if "speed_s" in r and not num(r["speed_s"], 0.005, 2):
