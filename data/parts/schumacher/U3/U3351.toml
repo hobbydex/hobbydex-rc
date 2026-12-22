@@ -8,7 +8,7 @@ gtin = "5051294029043"
 name_source = "manufacturer"
 category = "spur-gear"
 teeth = 83
-documents = ["doc/schumacher/c2w-manual", "doc/schumacher/cougar-kf-spares-archive"]
+documents = ["doc/schumacher/c2w-manual", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-l1r/gear-83t-spur-slipper-u3351" } ]
 fits = [
   { kit = "kit/schumacher/cat-l1r", type = "direct", source = "doc/schumacher/catl1r-exploded-diagram-v2", notes = "Shown on the car's exploded diagram" },
@@ -23,4 +23,6 @@ fits = [
   { kit = "kit/schumacher/cougar-kr", type = "direct", source = "doc/schumacher/kr-exploded-l", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

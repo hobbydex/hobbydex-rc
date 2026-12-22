@@ -5,10 +5,13 @@ name = "Sealing Cap; Slipper Adjust pk3 - SX/2,SV/2"
 seen_by = "2010-08-11"
 seen_by_source = "https://web.archive.org/web/20100811080823/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Cougar_SV/templateid/12/searchbox7/Transmission.html"
 gtin = "5051294031428"
-documents = ["doc/schumacher/cougar-sv2-manual"]
+documents = ["doc/schumacher/cougar-sv2-manual", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive"]
 category = "gear"
 fits = [
   { kit = "kit/schumacher/cat-sx2", type = "direct", source = "doc/schumacher/catsx2-exploded-iss2-l", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-sx2/sealing-cap-slipper-adjust-pk3-sx-2-sv-2-u3410" } ]
 name_source = "manufacturer"

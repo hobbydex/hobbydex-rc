@@ -8,8 +8,10 @@ gtin = "5051294139391"
 name_source = "manufacturer"
 fits = [
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k2", type = "direct", source = "doc/schumacher/cat-k2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/cougar-kf2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/cougar-kf-spares-archive"]
+documents = ["doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cat-k2-spares-archive", "doc/schumacher/cougar-kf2-spares-archive"]
 category = "misc"
 category_source = "fallback"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/electrics/speed-controls/flow-x-off-road-lrp500003" } ]

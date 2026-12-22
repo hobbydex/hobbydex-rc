@@ -8,8 +8,11 @@ pack_qty = 4
 pack_qty_basis = "name"
 category = "body-accessory"
 color = "black"
-documents = ["doc/schumacher/mi7-manual"]
+documents = ["doc/schumacher/mi7-manual", "doc/schumacher/mi6evo-spares-archive"]
 material = "aluminium"
 links = [
   { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20160919122735/http://www.racing-cars.com:80/pp/Product_Category/Full_List/CR309.html", kind = "archive" },
+]
+fits = [
+  { kit = "kit/schumacher/mi6evo", type = "direct", source = "doc/schumacher/mi6evo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

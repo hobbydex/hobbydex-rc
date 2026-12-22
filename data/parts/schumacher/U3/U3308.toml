@@ -5,8 +5,11 @@ name = "Radius Arm; CNC Alloy LH - SX/2/3"
 gtin = "5051294028619"
 seen_by = "2008-11-22"
 seen_by_source = "https://web.archive.org/web/20081122040836/http://www.racing-cars.com/images/u3308_wt.jpg"
-documents = ["doc/schumacher/cat-sx3-manual"]
+documents = ["doc/schumacher/cat-sx3-manual", "doc/schumacher/cat-sx-spares-archive"]
 category = "suspension"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-sx3/radius-arm-cnc-alloy-lh-sx-2-3-u3308" } ]
 name_source = "manufacturer"
 material = "aluminium"
+fits = [
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

@@ -6,10 +6,11 @@ seen_by = "2016-01-23"
 seen_by_source = "https://web.archive.org/web/20160123210540/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Atom/templateid/12/searchbox7/Suspension.html"
 gtin = "5051294097905"
 category = "suspension"
-documents = ["doc/schumacher/atom-exploded"]
+documents = ["doc/schumacher/atom-exploded", "doc/schumacher/atom-spares-archive"]
 fits = [
   { kit = "kit/schumacher/atom-2", type = "family", source = "doc/schumacher/atom-exploded", notes = "The part names only the atom family (link_car_kits.py)" },
   { kit = "kit/schumacher/atom-3", type = "family", source = "doc/schumacher/atom-exploded", notes = "The part names only the atom family (link_car_kits.py)" },
+  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/atom/pod-pivot-atom-u4848" } ]
 name_source = "manufacturer"

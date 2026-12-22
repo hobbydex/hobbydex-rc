@@ -7,12 +7,18 @@ seen_by = "2008-11-17"
 seen_by_source = "https://web.archive.org/web/20081117120131/http://www.racing-cars.com/images/u2999_wt.jpg"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/mi3-spares-archive"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive", "doc/schumacher/mi4cx-spares-archive"]
 category = "o-ring-seal"
 fits = [
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/mi4cxl", type = "direct", source = "doc/schumacher/mi4cxl-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-k1-aero", type = "direct", source = "doc/schumacher/cat-k1-aero-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/cougar-kf2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4cx", type = "direct", source = "doc/schumacher/mi4cx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-touring/mi4lp-pro-cf/small-bore-shock-seal-rebuild-kit-u2999" } ]

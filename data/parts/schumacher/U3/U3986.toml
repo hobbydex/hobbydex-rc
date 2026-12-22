@@ -6,8 +6,9 @@ seen_by = "2015-11-23"
 seen_by_source = "https://web.archive.org/web/20151123215016/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/SupaStox_GT/templateid/12/searchbox7/Speed_Secret_-_Option_Parts.html"
 gtin = "5051294070175"
 category = "suspension"
-documents = ["doc/schumacher/procatclassic-manual", "doc/schumacher/supastox-gt-spares-archive"]
+documents = ["doc/schumacher/procatclassic-manual", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/supastox-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/supastox-gt/suspension-o-ring-tuning-set-ss-gt-cc-u3986" } ]
 fits = [
   { kit = "kit/schumacher/supastox-gt", type = "direct", source = "doc/schumacher/supastox-gt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

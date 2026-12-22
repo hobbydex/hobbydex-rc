@@ -6,7 +6,7 @@ seen_by = "2010-08-11"
 seen_by_source = "https://web.archive.org/web/20100811081053/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=330&templateid=69&sortname1=partno"
 gtin = "5051294042103"
 category = "rod-end"
-documents = ["doc/schumacher/ld2-manual"]
+documents = ["doc/schumacher/ld2-manual", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-2wd-buggy/cougar-ld3/rod-end-ball-socket-pr-cougar-u3706" } ]
 fits = [
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/kf-exploded", notes = "Shown on the car's exploded diagram" },
@@ -14,4 +14,6 @@ fits = [
   { kit = "kit/schumacher/cougar-laydown", type = "direct", source = "doc/schumacher/cougar-laydown-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-ld2", type = "direct", source = "doc/schumacher/ld2-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

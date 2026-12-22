@@ -9,8 +9,11 @@ pack_qty = 2
 pack_qty_basis = "name"
 category = "shock"
 shock_part = "shaft"
-documents = ["doc/schumacher/c2w-manual", "doc/schumacher/bosscat-spares-archive"]
+documents = ["doc/schumacher/c2w-manual", "doc/schumacher/bosscat-spares-archive", "doc/schumacher/cat2000-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/rascal-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/nitro-off-road/rascal/piston-rod-med-shock-pr-u1233" } ]
 fits = [
   { kit = "kit/schumacher/bosscat", type = "direct", source = "doc/schumacher/bosscat-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat2000", type = "direct", source = "doc/schumacher/cat2000-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat3000", type = "direct", source = "doc/schumacher/cat3000-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/rascal", type = "direct", source = "doc/schumacher/rascal-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
