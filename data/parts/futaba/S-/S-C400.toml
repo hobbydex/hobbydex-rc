@@ -1,7 +1,7 @@
 id = "part/futaba/S-C400"
 brand = "brand/futaba"
 number = "S-C400"
-name = "S-C400"
+name = "S.Bus2 High-Voltage Surface Servo"
 seen_by = "2024-06-24"
 seen_by_source = "https://web.archive.org/web/20240624000518/https://futabausa.com/product/s-c400/"
 category = "servo"
@@ -16,7 +16,8 @@ voltage_range = "4.0V ~ 8.4V"
 equivalent_to = [
   { spec = "spec/servo/low-profile-25t", match = "functional", notes = "Size class from the case size, spline from Futaba's specifications; check the mounting holes" },
 ]
-notes = "Futaba stock number 01102404-3."
+notes = "Futaba stock number 01102404-3.; Named on the maker's own product page"
+provenance = "Named on the maker's own product page (archived copy)"
 links = [
   { site = "Futaba", url = "https://futabausa.com/product/s-c400/" },
 ]
@@ -24,3 +25,4 @@ performance = [
   { voltage = 6, torque_kgcm = 6.6, torque_ozin = 91.6, speed_s = 0.1, source = "doc/futaba/product-pages-futabausa-com" },
   { voltage = 7.4, torque_kgcm = 8.0, torque_ozin = 111.1, speed_s = 0.08, source = "doc/futaba/product-pages-futabausa-com" },
 ]
+name_source = "manufacturer"
