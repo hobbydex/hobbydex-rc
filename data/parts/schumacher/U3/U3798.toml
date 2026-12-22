@@ -11,9 +11,5 @@ teeth = 34
 equivalent_to = [
   { spec = "spec/pinion/48dp-34t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
-documents = ["doc/schumacher/c2w-manual", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive"]
+documents = ["doc/schumacher/c2w-manual"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-xls-masami/34t-steel-pinion-48-d-p-u3798" } ]
-fits = [
-  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-]

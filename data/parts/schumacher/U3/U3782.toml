@@ -9,7 +9,7 @@ pack_qty = 4
 pack_qty_basis = "name"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
+documents = ["doc/schumacher/cat-k1-aero-manual"]
 category = "o-ring-seal"
 fits = [
   { kit = "kit/schumacher/cat-k1-aero", type = "direct", source = "doc/schumacher/cat-k1-aero-exploded", notes = "Shown on the car's exploded diagram" },
@@ -19,9 +19,5 @@ fits = [
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/kf-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/mi5", type = "direct", source = "doc/schumacher/mi5-exploded", notes = "Shown on the car's exploded diagram" },
-  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-touring/mi5/hd-diaphragm-big-bore-pk4-u3782" } ]

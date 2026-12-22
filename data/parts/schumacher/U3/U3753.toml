@@ -8,14 +8,11 @@ gtin = "5051294042554"
 pack_qty = 8
 pack_qty_basis = "name"
 category = "screw"
-documents = ["doc/schumacher/neon-manual", "doc/schumacher/vibeft-manual", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
+documents = ["doc/schumacher/neon-manual", "doc/schumacher/vibeft-manual"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/atom-3/speed-pack-m2-5x6-button-hd-pk8-u3753" } ]
 fits = [
   { kit = "kit/schumacher/cougar-laydown", type = "direct", source = "doc/schumacher/cougar-laydown-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/storm-st", type = "direct", source = "doc/schumacher/storm-st-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/icon-2", type = "direct", source = "doc/schumacher/icon2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-ld2", type = "direct", source = "doc/schumacher/ld2-exploded", notes = "Shown on the car's exploded diagram" },
-  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

@@ -13,14 +13,8 @@ category = "pinion"
 material = "aluminium"
 teeth = 42
 pitch_dp = 48
-documents = ["doc/schumacher/neon-ft-manual", "doc/schumacher/vibeft-manual", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/mi4-spares-archive", "doc/schumacher/supastox-spares-archive"]
+documents = ["doc/schumacher/neon-ft-manual", "doc/schumacher/vibeft-manual"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/supastox/pinion-hard-alloy-48dp-42t-u4442" } ]
 
-fits = [
-  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-]
 [sources]
 material = "https://www.racing-cars.com/gt12/supastox/pinion-hard-alloy-48dp-42t-u4442"

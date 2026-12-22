@@ -7,11 +7,10 @@ seen_by_source = "https://web.archive.org/web/20160123210701/http://www.racing-c
 gtin = "5051294097561"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/atom-manual", "doc/schumacher/atom-spares-archive"]
+documents = ["doc/schumacher/atom-manual"]
 category = "drivetrain"
 fits = [
   { kit = "kit/schumacher/eclipse-2", type = "direct", source = "doc/schumacher/eclipse2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/eclipse-3", type = "direct", source = "doc/schumacher/eclipse3-exploded", notes = "Shown on the car's exploded diagram" },
-  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/lmp-12/eclipse-5/front-axle-a1-e2-e5-u4814" } ]

@@ -7,10 +7,9 @@ seen_by_source = "https://web.archive.org/web/20151123215016/http://www.racing-c
 gtin = "5051294087203"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/atom-manual", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/atom-spares-archive"]
+documents = ["doc/schumacher/atom-manual", "doc/schumacher/supastox-gt-spares-archive"]
 category = "chassis"
 fits = [
   { kit = "kit/schumacher/supastox-gt", type = "direct", source = "doc/schumacher/supastox-gt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/supastox-gt/1-10th-servo-mounting-ss-gt-a1-u4587" } ]

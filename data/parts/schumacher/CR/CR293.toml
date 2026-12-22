@@ -6,7 +6,7 @@ seen_by = "2015-01-19"
 seen_by_source = "https://web.archive.org/web/20150119065308/http://www.racing-cars.com:80/pp/Product_Category/Batteries/CR293.html"
 gtin = "5051294095567"
 category = "battery"
-documents = ["doc/schumacher/top-cat-manual", "doc/schumacher/cat-xls-masami-spares-archive"]
+documents = ["doc/schumacher/top-cat-manual"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/electrics/batteries/core-rc-4000mahr-7-4v-30-60c-2s-lipo-cr293" } ]
 connector = "Deans"
 equivalent_to = [
@@ -19,6 +19,3 @@ c_rating = 60
 voltage = 7.4
 balance_connector = "JST-XH"
 balance_connector_basis = "maker"
-fits = [
-  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-]

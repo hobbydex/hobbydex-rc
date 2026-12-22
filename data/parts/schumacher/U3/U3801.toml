@@ -6,13 +6,10 @@ seen_by = "2017-08-20"
 seen_by_source = "https://web.archive.org/web/20170820211205/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=1022&templateid=69&sortname1=partno"
 gtin = "5051294043032"
 category = "pinion"
-documents = ["doc/schumacher/top-cat-manual", "doc/schumacher/cat-xls-masami-spares-archive"]
+documents = ["doc/schumacher/top-cat-manual"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-xls-masami/35t-steel-pinion-48dp-u3801" } ]
 material = "steel"
 equivalent_to = [
   { spec = "spec/pinion/48dp-35t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
 teeth = 35
-fits = [
-  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-]

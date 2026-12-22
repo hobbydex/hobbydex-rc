@@ -8,7 +8,7 @@ gtin = "5051294097790"
 pack_qty = 8
 pack_qty_basis = "name"
 category = "screw"
-documents = ["doc/schumacher/eclipse6-maunal", "doc/schumacher/neon-ft-manual", "doc/schumacher/neon-manual", "doc/schumacher/atom-spares-archive"]
+documents = ["doc/schumacher/eclipse6-maunal", "doc/schumacher/neon-ft-manual", "doc/schumacher/neon-manual"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/lmp-12/eclipse-4/speed-pack-m2-5x10-cap-hd-pk8-u4837" } ]
 equivalent_to = [
   { spec = "spec/screw/m2.5x10-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
@@ -19,5 +19,4 @@ fits = [
   { kit = "kit/schumacher/eclipse-3", type = "direct", source = "doc/schumacher/eclipse3-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/icon-2", type = "direct", source = "doc/schumacher/icon2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/icon", type = "direct", source = "doc/schumacher/icon-exploded", notes = "Shown on the car's exploded diagram" },
-  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

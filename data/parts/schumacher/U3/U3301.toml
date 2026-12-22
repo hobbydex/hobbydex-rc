@@ -1,16 +1,13 @@
 id = "part/schumacher/U3301"
 brand = "brand/schumacher"
 number = "U3301"
-name = "Hub Carrier; Rear - Odeg CAT/Cougar pr"
+name = "U3301"
 seen_by = "2008-11-22"
 seen_by_source = "https://web.archive.org/web/20081122040536/http://www.racing-cars.com/images/u3301_wt.jpg"
+notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
 category = "misc"
 category_source = "fallback"
 fits = [
   { kit = "kit/schumacher/cat-sx2", type = "direct", source = "doc/schumacher/catsx2-exploded-iss2-l", notes = "Shown on the car's exploded diagram" },
-  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
-  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/cat-k1-exploded", "doc/schumacher/catsx2-exploded-iss2-l", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-sv-spares-archive"]
-name_source = "manufacturer"
+documents = ["doc/schumacher/cat-k1-exploded", "doc/schumacher/catsx2-exploded-iss2-l"]
