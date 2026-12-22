@@ -985,6 +985,8 @@ these fields when the part is written, and the note keeps only what no field tak
 Whether a pack fits a car depends on the part's `c_rating`, `case` (hard |
 soft | shorty), `dimensions_mm` ([length, width, height]), `weight_g` and
 `connector` (XT60, EC5, Deans, ...), so those stay on the part.
+`c_rating` is the continuous discharge rating; a pack named with two ("120C/60C",
+"30/60C") takes the lower one, the other is the burst rating.
 `balance_connector` is the balance lead, in the same plug vocabulary as
 `connector` ("JST-XH" only, for now): the maker states it, and no cell count
 alone sets it. Its pin count follows from `cells` (pins = cells + 1), so the
