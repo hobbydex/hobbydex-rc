@@ -35,6 +35,28 @@ class LastCommitDates(unittest.TestCase):
         self.assertEqual(got["data/parts/b/AB/AA1.toml"], "2026-01-01")   # a pure move is no change
         self.assertEqual(got["data/parts/b/BB/BB1.toml"], "2026-02-01")
 
+    def test_a_file_moved_away_and_back_ends(self):
+        """hobbydex-rc#4614: a record moved to another folder and back made canon() follow an alias to itself forever."""
+        old = os.getcwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            os.chdir(tmp)
+            try:
+                self.git("init", "-q")
+                body = "id = 'x'\n" + "name = 'a long enough body to be recognised as a rename'\n" * 5
+                self.write("data/parts/b/AA1.toml", body)
+                self.git("add", "-A"); self.git("commit", "-qm", "a", when="2026-01-01T12:00:00+00:00")
+                os.makedirs("data/releases/b")
+                self.git("mv", "data/parts/b/AA1.toml", "data/releases/b/AA1.toml")
+                self.git("commit", "-qm", "away", when="2026-02-01T12:00:00+00:00")
+                os.makedirs("data/parts/b", exist_ok=True)
+                self.git("mv", "data/releases/b/AA1.toml", "data/parts/b/AA1.toml")
+                self.git("commit", "-qm", "back", when="2026-03-01T12:00:00+00:00")
+                code = "import sys; sys.path.insert(0, %r); import export; print(export.last_commit_dates()['data/parts/b/AA1.toml'])" % os.path.dirname(os.path.abspath(export.__file__))
+                got = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, timeout=30, check=True).stdout.strip()
+            finally:
+                os.chdir(old)
+        self.assertEqual(got, "2026-01-01")
+
     def test_a_removed_art_file_dates_its_record_at_the_removal(self):
         old = os.getcwd()
         with tempfile.TemporaryDirectory() as tmp:
