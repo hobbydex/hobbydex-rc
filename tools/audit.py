@@ -222,7 +222,7 @@ NOT_MANUAL_NAME = re.compile(r"msds|sicherheit|safety|warning|hinweis|akku|batte
                              r"datenblatt|data ?sheet|spruehfarbe|paint|flyer|leaflet|declaration|conformity|konformit|"
                              r"catalog|katalog|preis|price|compatib|required.?separately|setting.?sheet|"
                              r"spezifikation|specification|leistungsmerkmale|\u898f\u683c\u66f8|\u89c4\u683c\u4e66|\u304a\u77e5\u3089\u305b|"
-                             r"^od\d{4}[a-z]?-20\d{6}-", re.I)
+                             r"^od\d{4}[a-z]?-20\d{6}-|_qc_20\d{6}[-_](?:doc|reach)|-kd\d+-r\d+-.*box", re.I)
 # The \u escapes are Japanese and Chinese words for a spec sheet and a notice (規格書, 规格书, お知らせ). The last pattern is
 # Overdose's shop notice ("OD2500-20250922-OD2491-OD3889-o": an item, the date, the items it names): a one-page image
 # of "商品に関するお知らせ" (delivery dates of the named parts), never a manual.
