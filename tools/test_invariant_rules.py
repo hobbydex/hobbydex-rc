@@ -340,6 +340,11 @@ class EditionsNotGrouped(unittest.TestCase):
         self.assertEqual(rules.market_bucket(a, b), "together")
         # a colour code the site reads from the item number (30615C / 30615R) pairs there without a range
         self.assertIsNone(rules.edition_pair(rel("k/1", "30615C", "Inferno Red"), rel("k/2", "30615R", "Inferno Blue")))
+        # one name's colour shared by the other ("blue/silver" / "silver"): the colour fields name both sides
+        bs = rel("redcat/bs", "VOLCANOEPPRO-94111PRO-BS", "Volcano EPX Pro RTR, blue/silver", color="blue/silver")
+        sbr = rel("redcat/sbr", "VOLCANOEPPRO-94111PRO-SBR", "Volcano EPX Pro RTR, silver", color="silver")
+        self.assertIsNone(rules.edition_pair(bs, sbr))
+        self.assertEqual(rules.edition_pair(bs, dict(sbr, color=None))[0], "colour")
         # not a colour: another product
         self.assertIsNone(rules.edition_pair(rel("x/1", "100", "Buggy RTR Brushless"), rel("x/2", "101", "Buggy RTR")))
 
