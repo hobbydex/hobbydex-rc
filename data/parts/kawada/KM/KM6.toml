@@ -3,6 +3,10 @@ brand = "brand/kawada"
 number = "KM6"
 name = "モーターマウント R"
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/kawada/m300", type = "replaces", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300 and M300-88" },
+  { kit = "kit/kawada/m300ex", type = "replaces", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300EX" },
+]
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KM6" },
 ]

@@ -6,6 +6,11 @@ seen_by = "2024-05-30"
 seen_by_source = "https://web.archive.org/web/20240530154335/https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KM92"
 name_source = "manufacturer"
 gtin = "4946649004350"
+fits = [
+  { kit = "kit/kawada/m300", type = "direct", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300 and M300-88" },
+  { kit = "kit/kawada/m300ex", type = "direct", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300EX" },
+  { kit = "kit/kawada/m300rs", type = "direct", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300RS" },
+]
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KM92" },
 ]

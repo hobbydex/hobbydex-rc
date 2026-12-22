@@ -5,6 +5,10 @@ name = "Front Weight Bar for Traxxas TRX4MT/TRX4M High Trail K10"
 seen_by = "2024-09-08"
 seen_by_source = "https://www.hackfabhobbies.com/products/hackfab-front-weight-bar-for-traxxas-trx4mt-trx4m-high-trail-k10"
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/traxxas/trx-4mt", type = "direct", source = "doc/hackfab/store", notes = "The maker's product title names the TRX-4MT" },
+  { kit = "kit/traxxas/trx-4m", releases = ["release/traxxas/97064-1"], type = "direct", source = "doc/hackfab/store", notes = "The maker's product title names the TRX-4M High Trail K10" },
+]
 links = [
   { site = "HackFab", url = "https://www.hackfabhobbies.com/products/hackfab-front-weight-bar-for-traxxas-trx4mt-trx4m-high-trail-k10" },
 ]

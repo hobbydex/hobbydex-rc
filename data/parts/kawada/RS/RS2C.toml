@@ -5,6 +5,10 @@ name = "カーボンTバー t=1.6"
 seen_by = "2025-02-11"
 seen_by_source = "https://web.archive.org/web/20250211221106/https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RS2C"
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/kawada/m300rs", type = "replaces", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300RS" },
+  { kit = "kit/kawada/m300rsz", type = "replaces", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300RSZ" },
+]
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RS2C" },
 ]
