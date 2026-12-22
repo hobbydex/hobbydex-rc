@@ -4,6 +4,10 @@ number = "KM31"
 name = "スパーギヤ 96Ｔ"
 name_source = "manufacturer"
 gtin = "4946649000796"
+fits = [
+  { kit = "kit/kawada/m300", releases = ["release/kawada/m300-88"], type = "replaces", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300-88" },
+  { kit = "kit/kawada/m300ex", type = "replaces", source = "doc/kawada/product-list", notes = "Kawada's page lists it for the M300EX" },
+]
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KM31" },
 ]
