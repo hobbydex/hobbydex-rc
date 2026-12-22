@@ -14,3 +14,8 @@ material = "steel"
 equivalent_to = [
   { spec = "spec/pinion/32dp-13t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
+fits = [
+  { kit = "kit/traxxas/stampede-4x4", type = "direct", source = "doc/traxxas/67086-3-exploded-transmission-assembly" },
+  { kit = "kit/traxxas/slash-4x4", type = "direct", source = "doc/traxxas/68077-24-exploded-transmission-assembly" },
+  { kit = "kit/traxxas/rally", type = "direct", source = "doc/traxxas/74076-3-exploded-transmission-assembly" },
+]
