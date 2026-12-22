@@ -4,9 +4,11 @@ from rules import NON_ENGLISH, OWN_LANGUAGE_FILES, placeholder_title
 
 
 def test_doc_has_url_or_page(ratchet):
-    """A document names where it is: a url or a page (a document with neither cannot be checked or linked)."""
+    """A document names where it is: a url or a page (a document with neither cannot be checked or linked). An owner
+    report (docs/schema.md "Owner reports") is its own source and has no page."""
     ratchet("doc-no-url-or-page", """SELECT id AS record, 'no url and no page' AS problem FROM records
-        WHERE kind = 'doc' AND json_extract(data, '$.url') IS NULL AND json_extract(data, '$.page') IS NULL""")
+        WHERE kind = 'doc' AND json_extract(data, '$.url') IS NULL AND json_extract(data, '$.page') IS NULL
+          AND json_extract(data, '$.kind') IS NOT 'owner_report'""")
 
 
 def test_product_page_url_unique(ratchet):

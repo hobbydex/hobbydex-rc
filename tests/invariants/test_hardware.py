@@ -23,7 +23,8 @@ def _in(values):
 
 def test_hw_pack_counts(ratchet, db):
     """Hardware sold in packs (a bag of small items or a set: sold_in_packs) states its count (pack_qty) or lists the
-    bag's specs (includes). Reported, not blocking: importers add parts before their count is read."""
+    bag's specs (includes), or marks the count as not stated on its own page (unstated = { pack-count = <page> }).
+    Reported, not blocking: importers add parts before their count is read."""
     brands = _pack_counts(db)
     no_pack = [p for p in _parts(db, f"""json_extract(p.data, '$.category') IN {_in(HW)}
         AND json_type(p.data, '$.pack_qty') IS NULL AND NOT truthy(json_extract(p.data, '$.includes'))""")
@@ -34,7 +35,7 @@ def test_hw_pack_counts(ratchet, db):
 
 def test_hw_pack_count_unstated(ratchet, db):
     """Hardware sold in packs whose maker states only a minimum count ("180+ pieces.") or none (the brand's
-    pack_counts = false): nothing to fill (informational, not blocking)."""
+    pack_counts = false, or the part's unstated pack-count with the page that was read): nothing to fill (informational, not blocking)."""
     brands = _pack_counts(db)
     no_pack = [p for p in _parts(db, f"""json_extract(p.data, '$.category') IN {_in(HW)}
         AND json_type(p.data, '$.pack_qty') IS NULL AND NOT truthy(json_extract(p.data, '$.includes'))""")
@@ -113,10 +114,12 @@ def test_servo_plug_crossed(hard, db):
 
 
 def test_battery_esc_no_connector(ratchet):
-    """Batteries and ESCs state the plug they use (connector). Reported, not blocking."""
+    """Batteries and ESCs state the plug they use (connector), or their page was read and states none (`unstated`).
+    Reported, not blocking."""
     ratchet("battery-esc-no-connector", """SELECT id AS record, json_extract(data, '$.category') || ' with no connector' AS problem
         FROM records WHERE kind = 'part' AND json_extract(data, '$.category') IN ('battery', 'esc')
-          AND NOT truthy(json_extract(data, '$.connector'))""", blocking=False)
+          AND NOT truthy(json_extract(data, '$.connector'))
+          AND json_extract(data, '$.unstated.connector') IS NULL""", blocking=False)
 
 
 def test_battery_balance_name_no_connector(hard, db):

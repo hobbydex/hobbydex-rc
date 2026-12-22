@@ -1,6 +1,9 @@
 """The word rules and small helpers the invariants share: data-shape rules (what a name, title or date may look like),
 nothing about fetching. Each pattern says which invariant reads it."""
-import collections, os, re, tomllib, urllib.parse
+import collections, os, re, sys, tomllib, urllib.parse
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
+from required_facts import PACK_COUNT, sold_in_packs, unstated  # noqa: E402,F401 (sold_in_packs: read from here by the tests)
 
 # platform-year-name: a year in a name (1950 to 2049)
 YEAR = re.compile(r"(?<!\d)(19[5-9]\d|20[0-4]\d)(?!\d)")
@@ -278,22 +281,10 @@ def gear_pitch_as_count(p):
 SPEC_KIT_NAME = re.compile(r"\b(?:rebuild|repair|maintenance|conversion)\b")
 
 
-# hardware bought in packs: the pack tools' categories (tools/link_pack_qty.py PAGE_HARDWARE) and the name words of
-# a bag of small items or a set (packqty SMALL, set, kit, pack, pair). A single turnbuckle or rod end needs no count.
-PACK_SOLD_CATS = {"bearing", "screw", "nut", "washer-shim", "clip", "pin", "ball-end", "o-ring-seal", "turnbuckle", "rod-end"}
-PACK_SOLD_NAME = re.compile(r"(?i)screw|bolt|clip|\bpins?\b|shim|washer|\bnuts?\b|locknut|\bballs?\b|bearing|bushing|sleeve"
-                            r"|\bo[- ]?rings?\b|\be-?rings?\b|\bc-?rings?\b|rivet|spacer|collar|\bstuds?\b|\b(?:button|truss|countersunk|tapping|philips|grub)\b"
-                            r"|\bsets?\b|\bkits?\b|\bpacks?\b|\bpairs?\b|\bbags?\b|\bassort\w*|\bcombo\b")
-
-
-def sold_in_packs(p):
-    """True when a hardware part is one of the small items sold in packs: its category and a name word of a bag or set."""
-    return p.get("category") in PACK_SOLD_CATS and PACK_SOLD_NAME.search(p.get("name") or "") is not None
-
-
 def count_unstated(p, brands):
-    """True when the maker states no exact count for a kit: a minimum (the importer's "180+ pieces." note) or none (its brand has pack_counts = false)."""
-    return re.match(r"\d+\+ pieces?\b", p.get("notes", "")) is not None or brands.get(p.get("brand"), {}).get("pack_counts") is False
+    """True when the maker states no exact count: a minimum (the importer's "180+ pieces." note), none for any kit (its
+    brand has pack_counts = false), or none on the part's own page (unstated = { pack-count = <page> })."""
+    return PACK_COUNT in unstated(p) or re.match(r"\d+\+ pieces?\b", p.get("notes", "")) is not None or brands.get(p.get("brand"), {}).get("pack_counts") is False
 
 
 def spec_mismatches(parts):
