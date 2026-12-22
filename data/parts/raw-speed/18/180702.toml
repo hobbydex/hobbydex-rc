@@ -11,5 +11,8 @@ pack_qty = 4
 pack_qty_basis = "name"
 vehicle = "truggy"
 
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the product page" },
+]
 [unstated]
 offset = "https://rawspeedrc.com/truggy-wheel-4-pcs/"
