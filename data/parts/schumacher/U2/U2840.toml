@@ -9,8 +9,13 @@ pack_qty_basis = "name"
 gtin = "5051294018689"
 name_source = "manufacturer"
 category = "washer-shim"
-documents = ["doc/schumacher/eclipse6-maunal", "doc/schumacher/mi1-spares-archive"]
+documents = ["doc/schumacher/eclipse6-maunal", "doc/schumacher/mi1-spares-archive", "doc/schumacher/fusion-28-turbo-spares-archive", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/fusion28-spares-archive", "doc/schumacher/menace-gtr-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-touring/mi3/speed-pack-body-washers-pk-12-u2840" } ]
 fits = [
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion-28-turbo", type = "direct", source = "doc/schumacher/fusion-28-turbo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion21", type = "direct", source = "doc/schumacher/fusion21-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion28", type = "direct", source = "doc/schumacher/fusion28-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/nitro21xtr3e-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

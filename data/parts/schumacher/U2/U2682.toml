@@ -7,7 +7,10 @@ pack_qty_basis = "name"
 gtin = "5051294017422"
 seen_by = "2004-09-27"
 seen_by_source = "https://web.archive.org/web/20040927235654/http://www.racing-cars.com:80/images/U2682_W.jpg"
-documents = ["doc/schumacher/explodedmenace"]
+documents = ["doc/schumacher/explodedmenace", "doc/schumacher/menace-gtr-spares-archive"]
 category = "drivetrain"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/menace-gtr/wheel-hex-menace-pr-u2682" } ]
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

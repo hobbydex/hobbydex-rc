@@ -5,11 +5,14 @@ name = "SPEED PACK - DiscSprings+DrivePins"
 seen_by = "2008-11-22"
 seen_by_source = "https://web.archive.org/web/20081122221818/http://www.racing-cars.com/images/u2184_wt.jpg"
 gtin = "5051294013820"
-documents = ["doc/schumacher/neon-ft-manual", "doc/schumacher/neon-manual", "doc/schumacher/vibeft-manual", "doc/schumacher/mi1-spares-archive"]
+documents = ["doc/schumacher/neon-ft-manual", "doc/schumacher/neon-manual", "doc/schumacher/vibeft-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/fusion-28-turbo-spares-archive", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/fusion28-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/r12/speed-pack-discsprings-drivepins-u2184" } ]
 category = "misc"
 category_source = "fallback"
 fits = [
   { kit = "kit/schumacher/mission-ft", type = "direct", source = "doc/schumacher/mission-ft-exploded-v2", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/fusion-28-turbo", type = "direct", source = "doc/schumacher/fusion-28-turbo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion21", type = "direct", source = "doc/schumacher/fusion21-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/fusion28", type = "direct", source = "doc/schumacher/fusion28-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

@@ -1,11 +1,13 @@
 id = "part/schumacher/U6739"
 brand = "brand/schumacher"
 number = "U6739"
-name = "Yellow Compound Pre-Glued Pin Drive"
+name = "Mini Spike2 Pre-Glue; Yellow - Cat Front (pr)"
 seen_by = "2008-11-20"
 seen_by_source = "https://web.archive.org/web/20081120002605/http://www.racing-cars.com/images/u6739_wt.jpg"
-color = "yellow"
-documents = ["doc/schumacher/cat-k1-aero-manual"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-sv-spares-archive"]
 category = "misc"
 category_source = "fallback"
-name_source = "ocr"
+fits = [
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+name_source = "manufacturer"

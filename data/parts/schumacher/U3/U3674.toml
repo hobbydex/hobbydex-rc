@@ -1,12 +1,10 @@
 id = "part/schumacher/U3674"
 brand = "brand/schumacher"
 number = "U3674"
-name = "U3674"
+name = "Big Bore Spring Tuning Set; Long 6prs"
 seen_by = "2010-08-11"
 seen_by_source = "https://web.archive.org/web/20100811081053/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=330&templateid=69&sortname1=partno"
-notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "shock-spring"
 fits = [
   { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cat-sx2", type = "direct", source = "doc/schumacher/catsx2-exploded-iss2-l", notes = "Shown on the car's exploded diagram" },
@@ -14,5 +12,8 @@ fits = [
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/kf-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-svr-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-k1-aero", type = "direct", source = "doc/schumacher/cat-k1-aero-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/cat-k1-aero-exploded", "doc/schumacher/cat-k1-exploded", "doc/schumacher/cat-sx3-exploded-l", "doc/schumacher/catsx2-exploded-iss2-l", "doc/schumacher/cougar-svr-exploded", "doc/schumacher/kf-exploded"]
+documents = ["doc/schumacher/cat-k1-aero-exploded", "doc/schumacher/cat-k1-exploded", "doc/schumacher/cat-sx3-exploded-l", "doc/schumacher/catsx2-exploded-iss2-l", "doc/schumacher/cougar-svr-exploded", "doc/schumacher/kf-exploded", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
+name_source = "manufacturer"

@@ -2,19 +2,22 @@ id = "part/schumacher/U6843"
 brand = "brand/schumacher"
 number = "U6843"
 name = "Cactus 1/10 - Front - 4WD - Silver - pr"
-pack_qty = 2
-pack_qty_basis = "name"
 seen_by = "2017-09-12"
 seen_by_source = "https://web.archive.org/web/20170912202625/http://www.racing-cars.com:80/scp/Old_Cars_and_Parts/search.asp?subcatid=347&templateid=69&sortname1=partno"
 gtin = "5051294118105"
 name_source = "manufacturer"
 color = "silver"
-documents = ["doc/schumacher/cat2000-classic-manual"]
+documents = ["doc/schumacher/cat2000-classic-manual", "doc/schumacher/cat-sx-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/cactus-1-10-front-4wd-silver-pr-u6843" } ]
 category = "tire"
 category_source = "curated"
 scale = "1/10"
 position = "front-4wd"
+fits = [
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
 
 [unstated]
 size = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/cactus-1-10-front-4wd-silver-pr-u6843"

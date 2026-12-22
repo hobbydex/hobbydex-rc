@@ -2,18 +2,22 @@ id = "part/schumacher/U6828"
 brand = "brand/schumacher"
 number = "U6828"
 name = "Mini Dart 1/10 - Front - 4WD - Blue (pr)"
-pack_qty = 2
-pack_qty_basis = "name"
 seen_by = "2016-12-19"
 seen_by_source = "https://web.archive.org/web/20161219181351/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Cougar_KF2/U6828.html"
 gtin = "5051294101022"
 name_source = "manufacturer"
 color = "blue"
-documents = ["doc/schumacher/cat2000-classic-manual"]
+documents = ["doc/schumacher/cat2000-classic-manual", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-sv-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/mini-dart-1-10-front-4wd-blue-pr-u6828" } ]
 category = "tire"
 scale = "1/10"
 position = "front-4wd"
+fits = [
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
 
 [unstated]
 size = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/mini-dart-1-10-front-4wd-blue-pr-u6828"

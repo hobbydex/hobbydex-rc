@@ -1,11 +1,13 @@
 id = "part/schumacher/U6753"
 brand = "brand/schumacher"
 number = "U6753"
-name = "Yellow Compound Pre-Glued Pin Drive"
+name = "Mini Spike; Slim Yellow - Pre-Glued pr"
 seen_by = "2012-02"
 seen_by_source = "doc/schumacher/cougar-sv2-manual"
-color = "yellow"
-documents = ["doc/schumacher/cougar-sv2-manual"]
+documents = ["doc/schumacher/cougar-sv2-manual", "doc/schumacher/cougar-sv2-spares-archive"]
 category = "misc"
 category_source = "fallback"
-name_source = "ocr"
+fits = [
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+name_source = "manufacturer"

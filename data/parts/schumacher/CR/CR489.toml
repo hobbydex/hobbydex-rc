@@ -6,12 +6,16 @@ seen_by = "2015-02-15"
 seen_by_source = "https://web.archive.org/web/20150215070113/http://www.racing-cars.com:80/pp/Manufacturer/Core_RC/CR489.html"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/atom-manual", "doc/schumacher/supastox-gt-spares-archive"]
+documents = ["doc/schumacher/atom-manual", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/atom-spares-archive", "doc/schumacher/mi1v2-spares-archive", "doc/schumacher/mi6-spares-archive", "doc/schumacher/supastox-spares-archive"]
 pack_qty = 3
 pack_qty_basis = "name"
 category = "tire"
 fits = [
   { kit = "kit/schumacher/supastox-gt", type = "direct", source = "doc/schumacher/supastox-gt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi1v2", type = "direct", source = "doc/schumacher/mi1v2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi6", type = "direct", source = "doc/schumacher/mi6-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [
   { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20150215070113/http://www.racing-cars.com:80/pp/Manufacturer/Core_RC/CR489.html", kind = "archive" },

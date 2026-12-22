@@ -7,10 +7,14 @@ pack_qty_basis = "name"
 gtin = "5051294021207"
 seen_by = "2008-11-17"
 seen_by_source = "https://web.archive.org/web/20081117051913/http://www.racing-cars.com/images/u3130_wt.jpg"
-documents = ["doc/schumacher/cat-sx3-manual", "doc/schumacher/mi3-spares-archive"]
+documents = ["doc/schumacher/cat-sx3-manual", "doc/schumacher/mi3-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive", "doc/schumacher/mi4cx-spares-archive"]
 category = "suspension"
 fits = [
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4cx", type = "direct", source = "doc/schumacher/mi4cx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 name_source = "manufacturer"
 material = "aluminium"

@@ -11,5 +11,7 @@ category = "body"
 gtin = "5051294129002"
 fits = [
   { kit = "kit/schumacher/cougar-laydown", releases = ["release/schumacher/cougar-laydown"], type = "replaces", source = "doc/schumacher/cougar-laydown-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/schumacher/cougar-kc", type = "direct", source = "doc/schumacher/cougar-kc-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 scale = "1/10"
+documents = ["doc/schumacher/cougar-kc-spares-archive"]

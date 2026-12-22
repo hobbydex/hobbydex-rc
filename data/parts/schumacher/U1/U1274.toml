@@ -7,11 +7,20 @@ pack_qty_basis = "name"
 gtin = "5051294011321"
 seen_by = "2008-11-23"
 seen_by_source = "https://web.archive.org/web/20081123093817/http://www.racing-cars.com/images/u1274_wt.jpg"
-documents = ["doc/schumacher/cat3exp", "doc/schumacher/bosscat-spares-archive"]
+documents = ["doc/schumacher/cat3exp", "doc/schumacher/bosscat-spares-archive", "doc/schumacher/cat-se-spares-archive", "doc/schumacher/firebladeusa-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive", "doc/schumacher/rascal-spares-archive", "doc/schumacher/riot-spares-archive"]
 category = "shock"
 fits = [
   { kit = "kit/schumacher/bosscat", type = "direct", source = "doc/schumacher/bosscat-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/cat3000", type = "direct", source = "doc/schumacher/cat3exp", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-se", type = "direct", source = "doc/schumacher/cat-se-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/firebladeusa", type = "direct", source = "doc/schumacher/firebladeusa-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro10-mk2", type = "direct", source = "doc/schumacher/nitro10-mk2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xt", type = "direct", source = "doc/schumacher/nitro21xt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr", type = "direct", source = "doc/schumacher/nitro21xtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr-tt", type = "direct", source = "doc/schumacher/nitro21xtr-tt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/nitro21xtr3e-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/rascal", type = "direct", source = "doc/schumacher/rascal-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/riot", type = "direct", source = "doc/schumacher/riot-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 name_source = "manufacturer"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/nitro-off-road/riot/vari-shock-body-long-pr-u1274" } ]

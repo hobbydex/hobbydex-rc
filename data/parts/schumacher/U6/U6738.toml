@@ -2,8 +2,6 @@ id = "part/schumacher/U6738"
 brand = "brand/schumacher"
 number = "U6738"
 name = "Foam Tyre Insert; Med - Slim 2WD (pr)"
-pack_qty = 2
-pack_qty_basis = "name"
 seen_by = "2010-08-11"
 seen_by_source = "https://web.archive.org/web/20100811080828/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Cougar_SV/templateid/12/searchbox7/Wheels_and_Inserts_-_2_and_2.2.html"
 gtin = "5051294029630"
@@ -13,6 +11,13 @@ links = [
 name_source = "manufacturer"
 category = "tire"
 mounting = "unmounted"
+fits = [
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+documents = ["doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive"]
+pack_qty = 2
+pack_qty_basis = "name"
 
 [unstated]
 compound = "https://www.racing-cars.com/wheels-tyres/inserts/foam-tyre-insert-med-slim-2wd-pr-u6738"

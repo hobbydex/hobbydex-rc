@@ -2,17 +2,23 @@ id = "part/schumacher/U6525"
 brand = "brand/schumacher"
 number = "U6525"
 name = "Stagger Rib - Blue - Truck Tyres (pr)"
-pack_qty = 2
-pack_qty_basis = "name"
 seen_by = "2008-11-20"
 seen_by_source = "https://web.archive.org/web/20081120002317/http://www.racing-cars.com/images/u6525_wt.jpg"
 gtin = "5051294023546"
 category = "tire"
 color = "blue"
-documents = ["doc/schumacher/storm-st-manual"]
+documents = ["doc/schumacher/storm-st-manual", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/stagger-rib-blue-truck-tyres-pr-u6525" } ]
 mounting = "unmounted"
 position = "front"
+fits = [
+  { kit = "kit/schumacher/nitro21xt", type = "direct", source = "doc/schumacher/nitro21xt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr", type = "direct", source = "doc/schumacher/nitro21xtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr-tt", type = "direct", source = "doc/schumacher/nitro21xtr-tt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/nitro21xtr3e-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
 
 [unstated]
 size = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/stagger-rib-blue-truck-tyres-pr-u6525"

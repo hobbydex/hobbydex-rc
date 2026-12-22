@@ -15,6 +15,13 @@ teeth = 41
 pitch_dp = 48
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/supastox/pinion-hard-alloy-48dp-41t-u4441" } ]
 
+fits = [
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+documents = ["doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/mi4-spares-archive", "doc/schumacher/supastox-spares-archive"]
 [sources]
 material = "https://www.racing-cars.com/gt12/supastox/pinion-hard-alloy-48dp-41t-u4441"
 

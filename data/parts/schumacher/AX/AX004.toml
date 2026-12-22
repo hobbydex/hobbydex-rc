@@ -5,7 +5,10 @@ name = "Aerox Body Shell Cat L1 - 0.75mm"
 seen_by = "2018-05-26"
 seen_by_source = "https://web.archive.org/web/20180526202220/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/CAT_L1/templateid/12/searchbox7/Bodyshells_and_Decals.html"
 name_source = "manual"
-documents = ["doc/schumacher/cat-l1-manual"]
+documents = ["doc/schumacher/cat-l1-manual", "doc/schumacher/cat-l1-spares-archive"]
 category = "body"
 thickness_mm = 0.75
 thickness_basis = "name"
+fits = [
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

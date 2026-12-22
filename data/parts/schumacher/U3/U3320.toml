@@ -8,10 +8,14 @@ seen_by = "2008-11-21"
 seen_by_source = "https://web.archive.org/web/20081121221328/http://www.racing-cars.com/images/u3320_wt.jpg"
 gtin = "5051294028732"
 category = "shock"
-documents = ["doc/schumacher/cat-sx-exploded-l", "doc/schumacher/cougar-kf-spares-archive"]
+documents = ["doc/schumacher/cat-sx-exploded-l", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-kf2-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-sx/small-bore-piston-3-hole-cnc-off-road-pr-u3320" } ]
 name_source = "manufacturer"
 fits = [
   { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-k1-aero", type = "direct", source = "doc/schumacher/cat-k1-aero-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/cougar-kf2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 shock_part = "piston"

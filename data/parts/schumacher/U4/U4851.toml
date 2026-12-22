@@ -8,7 +8,7 @@ seen_by = "2016-01-23"
 seen_by_source = "https://web.archive.org/web/20160123210540/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Atom/templateid/12/searchbox7/Suspension.html"
 gtin = "5051294097936"
 category = "shock"
-documents = ["doc/schumacher/icon-manual"]
+documents = ["doc/schumacher/icon-manual", "doc/schumacher/atom-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/lmp-12/eclipse-5/side-spring-seat-pr-a1-a3-e1-e5-icon-2-u4851" } ]
 shock_part = "spring-cup"
 fits = [
@@ -17,4 +17,5 @@ fits = [
   { kit = "kit/schumacher/eclipse-3", type = "direct", source = "doc/schumacher/eclipse3-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/icon-2", type = "direct", source = "doc/schumacher/icon2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/icon", type = "direct", source = "doc/schumacher/icon-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

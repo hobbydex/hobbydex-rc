@@ -2,8 +2,6 @@ id = "part/schumacher/U6763"
 brand = "brand/schumacher"
 number = "U6763"
 name = "Mini Spike 2; Rear Tyres - Silver (pr)"
-pack_qty = 2
-pack_qty_basis = "name"
 seen_by = "2011-04-30"
 seen_by_source = "https://web.archive.org/web/20110430042057/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Rascal/templateid/12/searchbox7/1-10_Buggy_Off_Road_Tyres.html"
 gtin = "5051294045173"
@@ -16,8 +14,14 @@ color = "silver"
 position = "rear"
 fits = [
   { kit = "kit/schumacher/top-cat", type = "direct", source = "doc/schumacher/topcat-explode", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/rascal", type = "direct", source = "doc/schumacher/rascal-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 mounting = "unmounted"
+documents = ["doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/rascal-spares-archive"]
+pack_qty = 2
+pack_qty_basis = "name"
 
 [unstated]
 size = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/mini-spike-2-rear-tyres-silver-pr-u6763"
