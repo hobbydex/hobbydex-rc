@@ -17,3 +17,10 @@ category = "servo"
 waterproof = true
 size_class = "micro"
 torque_kgcm = 7
+voltage_range = "4.8V - 8.4V"
+performance = [
+  { voltage = 6, torque_kgcm = 6, torque_ozin = 83.3, speed_s = 0.09, source = "doc/injora/store" },
+  { voltage = 8.4, torque_kgcm = 7, torque_ozin = 97.2, speed_s = 0.06, source = "doc/injora/store" },
+]
+voltage = 8.4
+speed_s = 0.06

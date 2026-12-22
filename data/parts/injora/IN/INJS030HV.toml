@@ -11,3 +11,10 @@ links = [
 category = "servo"
 waterproof = true
 torque_kgcm = 30
+voltage_range = "4.8V - 8.4V"
+performance = [
+  { voltage = 6, torque_kgcm = 24.3, speed_s = 0.17, source = "doc/injora/store" },
+  { voltage = 7.4, torque_kgcm = 30, speed_s = 0.15, source = "doc/injora/store" },
+]
+voltage = 7.4
+speed_s = 0.15

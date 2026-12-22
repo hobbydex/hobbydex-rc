@@ -17,3 +17,9 @@ fits = [
 category = "bearing"
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+includes = [
+  { spec = "spec/bearing/10x19x5", qty = 1 },
+  { spec = "spec/bearing/15x24x5", qty = 1 },
+]
+pack_qty = 2
+pack_qty_basis = "includes"

@@ -23,3 +23,7 @@ voltage_range = "4.8V - 8.4V"
 torque_kgcm = 6
 voltage = 6
 dead_band_us = 2
+performance = [
+  { voltage = 6, torque_kgcm = 6, source = "doc/injora/store" },
+  { voltage = 8.4, torque_kgcm = 7, source = "doc/injora/store" },
+]

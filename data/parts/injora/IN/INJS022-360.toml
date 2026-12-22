@@ -12,3 +12,9 @@ links = [
 category = "servo"
 size_class = "low-profile"
 torque_kgcm = 22
+voltage_range = "4.8V - 6.0V"
+performance = [
+  { voltage = 4.8, torque_kgcm = 17.6, source = "doc/injora/store" },
+  { voltage = 6, torque_kgcm = 22, source = "doc/injora/store" },
+]
+voltage = 6

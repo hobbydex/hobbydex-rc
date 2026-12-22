@@ -14,3 +14,11 @@ links = [
   { site = "Injora", url = "https://www.injora.com/products/emax-es08ma-ii-12g-analog-metal-gear-servo-servo-mount-bracket-for-axial-scx24?variant=48257893269762" },
 ]
 category = "servo"
+voltage_range = "4.8V - 6.0V"
+performance = [
+  { voltage = 4.8, torque_kgcm = 1.51, torque_ozin = 21, speed_s = 0.12, source = "doc/injora/store" },
+  { voltage = 6, torque_kgcm = 1.81, torque_ozin = 25.2, speed_s = 0.1, source = "doc/injora/store" },
+]
+voltage = 6
+torque_kgcm = 1.81
+speed_s = 0.1

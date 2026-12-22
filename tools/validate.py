@@ -115,7 +115,7 @@ ENUMS = {
     "spec.motor_type": {"brushed", "brushless"},
     "part.motor_type": {"brushed", "brushless", "both"},   # ESCs (docs/schema.md "ESCs")
     "spec.chemistry": {"lipo", "lihv", "life", "nimh"},
-    "part.chemistry": {"lipo", "lihv", "life", "nimh", "liion"},
+    "part.chemistry": {"lipo", "lihv", "life", "nimh", "liion", "nicd"},
     "part.case": {"hard", "soft", "shorty"},
     "part.name_source": {"ocr", "manufacturer", "manual", "dealer", "owner", "spec"},
     "part.ball_type": {"stud", "nut", "through-hole", "set-screw"},
