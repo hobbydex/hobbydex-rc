@@ -1,7 +1,7 @@
 id = "part/futaba/S9452"
 brand = "brand/futaba"
 number = "S9452"
-name = "S9452"
+name = "Digital Surface Servo"
 seen_by = "2019-07-17"
 seen_by_source = "https://web.archive.org/web/20190717165715/https://futabausa.com/shop/servos/s9452/"
 category = "servo"
@@ -16,7 +16,8 @@ gear_material = "metal"
 equivalent_to = [
   { spec = "spec/servo/standard-25t", match = "functional", notes = "Size class from the case size, spline from Futaba's specifications; check the mounting holes" },
 ]
-notes = "Futaba stock number 01102169-1."
+notes = "Futaba stock number 01102169-1.; Named on the maker's own product page"
+provenance = "Named on the maker's own product page (archived copy)"
 links = [
   { site = "Futaba", url = "https://futabausa.com/product/s9452/" },
 ]
@@ -24,3 +25,4 @@ documents = ["doc/futaba/s9452"]
 performance = [
   { voltage = 6, torque_kgcm = 9.2, torque_ozin = 127.8, speed_s = 0.11, source = "doc/futaba/product-pages-futabausa-com" },
 ]
+name_source = "manufacturer"
