@@ -7,3 +7,8 @@ seen_by_source = "https://web.archive.org/web/20100206190051/http://www.racing-c
 gtin = "5051294022259"
 category = "gear"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/electric-truck/storm-e2000/95t-qc-slipper-visco-gear-48-dp-u324" } ]
+fits = [
+  { kit = "kit/schumacher/cat-se", type = "direct", source = "doc/schumacher/cat-se-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cat3000", type = "direct", source = "doc/schumacher/cat3000-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+documents = ["doc/schumacher/cat-se-spares-archive", "doc/schumacher/cat3000-spares-archive"]

@@ -8,7 +8,7 @@ gtin = "5051294093457"
 pack_qty = 10
 pack_qty_basis = "name"
 category = "screw"
-documents = ["doc/schumacher/catl1r-instruction-manual-v2", "doc/schumacher/supastox-gt-spares-archive"]
+documents = ["doc/schumacher/catl1r-instruction-manual-v2", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/atom-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/supastox-gt/speed-pack-m3x4-grub-screw-cone-point-10pcs-u4662" } ]
 equivalent_to = [
   { spec = "spec/screw/m3x4-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
@@ -20,4 +20,5 @@ fits = [
   { kit = "kit/schumacher/cougar-ld2", type = "direct", source = "doc/schumacher/ld2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/mi7", type = "direct", source = "doc/schumacher/mi7-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/storm-st", type = "direct", source = "doc/schumacher/storm-st-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

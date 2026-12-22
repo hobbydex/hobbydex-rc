@@ -5,7 +5,11 @@ name = "Carb and Brake Links - Menace,Fusion"
 gtin = "5051294016296"
 seen_by = "2008-11-23"
 seen_by_source = "https://web.archive.org/web/20081123153652/http://www.racing-cars.com/images/u2562_wt.jpg"
-documents = ["doc/schumacher/explodedmenace"]
+documents = ["doc/schumacher/explodedmenace", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/menace-gtr-spares-archive"]
 category = "engine-fuel"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/menace-gtr/carb-and-brake-links-menace-fusion-u2562" } ]
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/schumacher/fusion21", type = "direct", source = "doc/schumacher/fusion21-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

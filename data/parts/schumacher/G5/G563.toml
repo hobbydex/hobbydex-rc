@@ -1,10 +1,17 @@
 id = "part/schumacher/G563"
 brand = "brand/schumacher"
 number = "G563"
-name = "G563"
+name = "Nitro 21 E-Start Engine - Complete"
 seen_by = "2010-02-25"
 seen_by_source = "https://web.archive.org/web/20100225132117/http://www.racing-cars.com:80/scp/Old_Cars_and_Parts/search.asp?subcatid=181&templateid=69&sortname1=partno"
-notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/schumacher/fusion-21-manual"]
+documents = ["doc/schumacher/fusion-21-manual", "doc/schumacher/menace-gtr-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive"]
+fits = [
+  { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xt", type = "direct", source = "doc/schumacher/nitro21xt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr", type = "direct", source = "doc/schumacher/nitro21xtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr-tt", type = "direct", source = "doc/schumacher/nitro21xtr-tt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/nitro21xtr3e-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+name_source = "manufacturer"

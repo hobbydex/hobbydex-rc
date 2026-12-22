@@ -9,7 +9,7 @@ pack_qty = 4
 pack_qty_basis = "name"
 category = "wheel"
 color = "white"
-documents = ["doc/schumacher/mi7-manual", "doc/schumacher/mi1-spares-archive"]
+documents = ["doc/schumacher/mi7-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/axis2-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/r12/rev-lite-wheel-std-20mm-white-pk4-u3792" } ]
 fits = [
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
@@ -20,4 +20,7 @@ fits = [
   { kit = "kit/schumacher/mi7", type = "direct", source = "doc/schumacher/mi7-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/mi8", type = "direct", source = "doc/schumacher/mi8-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/mission-ft", type = "direct", source = "doc/schumacher/mission-ft-exploded-v2", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

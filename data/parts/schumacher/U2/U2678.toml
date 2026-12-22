@@ -1,10 +1,13 @@
 id = "part/schumacher/U2678"
 brand = "brand/schumacher"
 number = "U2678"
-name = "U2678"
+name = "Dirt Covers; belt - Menace"
 seen_by = "2006-01-04"
 seen_by_source = "https://web.archive.org/web/20060104183503/http://www.racing-cars.com:80/usa/images/U2678_W.jpg"
-notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
-documents = ["doc/schumacher/explodedmenace"]
+documents = ["doc/schumacher/explodedmenace", "doc/schumacher/menace-gtr-spares-archive"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+name_source = "manufacturer"

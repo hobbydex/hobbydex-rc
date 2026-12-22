@@ -1,10 +1,16 @@
 id = "part/schumacher/CR171"
 brand = "brand/schumacher"
 number = "CR171"
-name = "CR171"
+name = "CORE RC - 4000mAHr 7.4V 20C/40C Saddle Lipo"
 seen_by = "2012-07-11"
 seen_by_source = "https://web.archive.org/web/20120711181318/http://www.racing-cars.com/images/Hot_stuff/hot_stuff_cr171.jpg"
-notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
-documents = ["doc/schumacher/cat-k1-aero-manual"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/schumacher/cat-k1-aero", type = "direct", source = "doc/schumacher/cat-k1-aero-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf", type = "direct", source = "doc/schumacher/cougar-kf-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-kf2", type = "direct", source = "doc/schumacher/cougar-kf2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+name_source = "manufacturer"

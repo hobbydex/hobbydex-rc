@@ -7,5 +7,8 @@ seen_by_source = "doc/schumacher/cat-xls-masami-manual"
 gtin = "5051294124144"
 name_source = "manual"
 category = "gear"
-documents = ["doc/schumacher/cat-xls-masami-manual"]
+documents = ["doc/schumacher/cat-xls-masami-manual", "doc/schumacher/cat-xls-masami-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-xls-masami/gear-cover-cat-xls-u5140" } ]
+fits = [
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

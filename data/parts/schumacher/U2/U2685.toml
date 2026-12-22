@@ -5,11 +5,12 @@ name = "SPEED PACK - Torx M3x6 Csk"
 gtin = "5051294017453"
 seen_by = "2004-09-28"
 seen_by_source = "https://web.archive.org/web/20040928002354/http://www.racing-cars.com:80/images/U2685_W.jpg"
-documents = ["doc/schumacher/explodedmenace", "doc/schumacher/mi1-spares-archive"]
+documents = ["doc/schumacher/explodedmenace", "doc/schumacher/mi1-spares-archive", "doc/schumacher/menace-gtr-spares-archive"]
 category = "screw"
 fits = [
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi1v2", type = "direct", source = "doc/schumacher/mi1-v2-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 name_source = "manufacturer"
 equivalent_to = [

@@ -6,4 +6,8 @@ seen_by = "2016-12-19"
 seen_by_source = "https://web.archive.org/web/20161219181625/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Cougar_KF2/U6822.html"
 category = "pin"
 color = "yellow"
-documents = ["doc/schumacher/cat-l1-evo-manual"]
+documents = ["doc/schumacher/cat-l1-evo-manual", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cougar-sv-spares-archive"]
+fits = [
+  { kit = "kit/schumacher/cat-sx", type = "direct", source = "doc/schumacher/cat-sx-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

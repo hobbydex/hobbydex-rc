@@ -6,5 +6,8 @@ seen_by = "2014-01-27"
 seen_by_source = "https://web.archive.org/web/20140127220544/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Cougar_KF/U3989.html"
 gtin = "5051294070205"
 category = "washer-shim"
-documents = ["doc/schumacher/cat2000-classic-manual"]
+documents = ["doc/schumacher/cat2000-classic-manual", "doc/schumacher/supastox-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/supastox/speed-pack-m4-washers-u3989" } ]
+fits = [
+  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

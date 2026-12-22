@@ -6,9 +6,10 @@ seen_by = "2010-06-16"
 seen_by_source = "https://web.archive.org/web/20100616074945/http://www.racing-cars.com:80/sp/category/Old_Cars_and_Parts/subcategory/Mission/templateid/12/searchbox7/Speed_Secret_-_Option_Parts.html"
 gtin = "5051294013080"
 category = "suspension"
-documents = ["doc/schumacher/mission-ft-manual-v2", "doc/schumacher/mi1-spares-archive"]
+documents = ["doc/schumacher/mission-ft-manual-v2", "doc/schumacher/mi1-spares-archive", "doc/schumacher/axis2-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/nitrosst/anti-roll-bar-set-sst2000-pr-u1919" } ]
 fits = [
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mission-ft", type = "direct", source = "doc/schumacher/mission-ft-exploded-v2", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
