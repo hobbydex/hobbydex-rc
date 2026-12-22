@@ -7,7 +7,7 @@ seen_by_source = "https://web.archive.org/web/20260511203913/http://www.t2m.fr/p
 name_fr = "Rlt 7.9x12.7x3.97mm"
 documents = ["doc/t2m/t2m-shop"]
 links = [
-  { site = "t2m.fr", url = "http://www.t2m.fr/product/t2m-rlt-7-9x12-7x3-97mm-T4992_52" },
+  { site = "t2m.fr", url = "https://www.t2m.fr/product/t2m-rlt-7-9x12-7x3-97mm-T4992_52" },
 ]
 notes = "English translated by Hobbydex from the maker's French name (name_fr); The store prints the item code as T4992/52."
 provenance = "Colour read from the maker's product photo"
@@ -20,3 +20,6 @@ fits = [
   { kit = "kit/t2m/pirate-monster-t-brushless", type = "direct", source = "doc/t2m/t2m-shop", notes = "Car named in the part's name or product page (link_car_names.py)" },
 ]
 color = "silver"
+
+[unstated]
+pack-count = "https://www.t2m.fr/product/t2m-rlt-7-9x12-7x3-97mm-T4992_52"

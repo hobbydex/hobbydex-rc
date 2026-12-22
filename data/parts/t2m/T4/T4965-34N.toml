@@ -7,7 +7,7 @@ seen_by_source = "https://web.archive.org/web/20260510111610/http://www.t2m.fr/p
 name_fr = "Accu Li-Ion 7.4V 2500 mAh"
 documents = ["doc/t2m/t2m-shop"]
 links = [
-  { site = "t2m.fr", url = "http://www.t2m.fr/product/t2m-accu-li-ion-7-4v-2500-mah-T4965_34N" },
+  { site = "t2m.fr", url = "https://www.t2m.fr/product/t2m-accu-li-ion-7-4v-2500-mah-T4965_34N" },
 ]
 notes = "English translated by Hobbydex from the maker's French name (name_fr); The store prints the item code as T4965/34N."
 category = "battery"
@@ -19,3 +19,7 @@ fits = [
   { kit = "kit/t2m/pirate-buster", type = "direct", source = "doc/t2m/t2m-shop", notes = "Listed for the T2M Pirate Buster (link_car_kits.py)" },
 ]
 cells = 2
+
+[unstated]
+c-rating = "https://www.t2m.fr/product/t2m-accu-li-ion-7-4v-2500-mah-T4965_34N"
+connector = "https://www.t2m.fr/product/t2m-accu-li-ion-7-4v-2500-mah-T4965_34N"

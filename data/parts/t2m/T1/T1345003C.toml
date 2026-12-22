@@ -5,7 +5,7 @@ name = "LiPo car battery 4500 mAh 3S 35C"
 name_fr = "Accu LiPo Car 4500mAh 3S 35C"
 documents = ["doc/t2m/t2m-shop"]
 links = [
-  { site = "t2m.fr", url = "http://www.t2m.fr/product/t2m-accu-lipo-car-4500mah-3s-35c-T1345003C" },
+  { site = "t2m.fr", url = "https://www.t2m.fr/product/t2m-accu-lipo-car-4500mah-3s-35c-T1345003C" },
 ]
 equivalent_to = [
   { spec = "spec/battery/lipo-3s-4500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
@@ -22,3 +22,6 @@ applies_to = ["Pirate XT-C"]
 fits = [
   { kit = "kit/t2m/pirate-xt-c", type = "direct", source = "doc/t2m/t2m-shop", notes = "Listed for the T2M Pirate XT-C (link_car_kits.py)" },
 ]
+
+[unstated]
+connector = "https://www.t2m.fr/product/t2m-accu-lipo-car-4500mah-3s-35c-T1345003C"

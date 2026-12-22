@@ -5,7 +5,7 @@ name = "BTR screw M3x32 mm"
 name_fr = "Vis BTR M3X32mm"
 documents = ["doc/t2m/t2m-shop"]
 links = [
-  { site = "t2m.fr", url = "http://www.t2m.fr/product/t2m-voiture-T4973_103" },
+  { site = "t2m.fr", url = "https://www.t2m.fr/product/t2m-voiture-T4973_103" },
 ]
 notes = "English translated by Hobbydex from the maker's French name (name_fr); The store prints the item code as T4973/103."
 category = "screw"
@@ -13,3 +13,6 @@ applies_to = ["Pirate STC-01"]
 fits = [
   { kit = "kit/t2m/pirate-stc-01", type = "direct", source = "doc/t2m/t2m-shop", notes = "Listed for the T2M Pirate STC-01 (link_car_kits.py)" },
 ]
+
+[unstated]
+pack-count = "https://www.t2m.fr/product/t2m-voiture-T4973_103"

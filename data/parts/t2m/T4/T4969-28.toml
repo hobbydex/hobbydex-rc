@@ -5,7 +5,7 @@ name = "60A ESC"
 name_fr = "Variateur 60A"
 documents = ["doc/t2m/t2m-shop"]
 links = [
-  { site = "t2m.fr", url = "http://www.t2m.fr/product/t2m-variateur-60a-1-10-T4969_28" },
+  { site = "t2m.fr", url = "https://www.t2m.fr/product/t2m-variateur-60a-1-10-T4969_28" },
 ]
 notes = "English translated by Hobbydex from the maker's French name (name_fr); The store prints the item code as T4969/28."
 category = "esc"
@@ -14,3 +14,7 @@ applies_to = ["Pirate Snake shooter"]
 fits = [
   { kit = "kit/t2m/pirate-snake-brushless", type = "replaces", source = "doc/t2m/t2m-shop", notes = "Car named in the part's name or product page (link_car_names.py)" },
 ]
+
+[unstated]
+cells = "https://www.t2m.fr/product/t2m-variateur-60a-1-10-T4969_28"
+connector = "https://www.t2m.fr/product/t2m-variateur-60a-1-10-T4969_28"
