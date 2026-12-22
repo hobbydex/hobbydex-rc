@@ -5,10 +5,11 @@ name = "Upper Suspension Mount - Menace"
 gtin = "5051294017507"
 seen_by = "2004-09-28"
 seen_by_source = "https://web.archive.org/web/20040928005336/http://www.racing-cars.com:80/images/U2690_W.jpg"
-documents = ["doc/schumacher/explodedmenace"]
+documents = ["doc/schumacher/explodedmenace", "doc/schumacher/menace-gtr-spares-archive"]
 category = "suspension"
 fits = [
   { kit = "kit/schumacher/menace21", type = "direct", source = "doc/schumacher/explodedmenace", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/menace-gtr/upper-suspension-mount-menace-u2690" } ]
 name_source = "manufacturer"

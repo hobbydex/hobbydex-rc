@@ -5,7 +5,11 @@ name = "SPEED PACK - M3x35 Csk Screws + Nuts"
 seen_by = "2010-08-11"
 seen_by_source = "https://web.archive.org/web/20100811081012/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Cougar_SV/templateid/12/searchbox7/Speed_Packs.html"
 gtin = "5051294013943"
-documents = ["doc/schumacher/cougar-sv2-manual"]
+documents = ["doc/schumacher/cougar-sv2-manual", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive"]
 category = "screw"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-2wd-buggy/fireblade-evo/speed-pack-m3x35-csk-nuts-u2207" } ]
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

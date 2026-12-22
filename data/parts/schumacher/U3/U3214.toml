@@ -1,12 +1,10 @@
 id = "part/schumacher/U3214"
 brand = "brand/schumacher"
 number = "U3214"
-name = "U3214"
+name = "Turnbuckle Adjuster; Gold - 60mm (pr)"
 seen_by = "2008-11-23"
 seen_by_source = "https://web.archive.org/web/20081123211237/http://www.racing-cars.com/images/u3214_wt.jpg"
-notes = "Named by its number only: the name on the scanned schumacher manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "turnbuckle"
 fits = [
   { kit = "kit/schumacher/cat-sx2", type = "direct", source = "doc/schumacher/catsx2-exploded-iss2-l", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cat-sx3", type = "direct", source = "doc/schumacher/cat-sx3-exploded-l", notes = "Shown on the car's exploded diagram" },
@@ -14,5 +12,8 @@ fits = [
   { kit = "kit/schumacher/riot-2", type = "direct", source = "doc/schumacher/riot2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/riot", type = "direct", source = "doc/schumacher/riot-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/manic", type = "direct", source = "doc/schumacher/manic-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/cat-k1-exploded", "doc/schumacher/cat-sx3-exploded-l", "doc/schumacher/catsx2-exploded-iss2-l", "doc/schumacher/cougar-sv-exploded", "doc/schumacher/cougar-svr-exploded", "doc/schumacher/riot-exploded", "doc/schumacher/riot2-exploded"]
+documents = ["doc/schumacher/cat-k1-exploded", "doc/schumacher/cat-sx3-exploded-l", "doc/schumacher/catsx2-exploded-iss2-l", "doc/schumacher/cougar-sv-exploded", "doc/schumacher/cougar-svr-exploded", "doc/schumacher/riot-exploded", "doc/schumacher/riot2-exploded", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive", "doc/schumacher/manic-spares-archive", "doc/schumacher/riot-spares-archive"]
+name_source = "manufacturer"

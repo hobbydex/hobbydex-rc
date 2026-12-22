@@ -7,7 +7,7 @@ seen_by_source = "https://web.archive.org/web/20151123215016/http://www.racing-c
 gtin = "5051294073589"
 category = "washer-shim"
 material = "steel"
-documents = ["doc/schumacher/eclipse6-maunal", "doc/schumacher/supastox-gt-spares-archive"]
+documents = ["doc/schumacher/eclipse6-maunal", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/atom-spares-archive", "doc/schumacher/supastox-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/lmp-12/eclipse-5/s-steel-shims-1-4x5-16x0-004-u4112" } ]
 fits = [
   { kit = "kit/schumacher/mi7", type = "direct", source = "doc/schumacher/mi7-exploded", notes = "Shown on the car's exploded diagram" },
@@ -17,4 +17,6 @@ fits = [
   { kit = "kit/schumacher/ft8", type = "direct", source = "doc/schumacher/ft8-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/icon", type = "direct", source = "doc/schumacher/icon-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/supastox-gt", type = "direct", source = "doc/schumacher/supastox-gt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/atom", type = "direct", source = "doc/schumacher/atom-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/supastox", type = "direct", source = "doc/schumacher/supastox-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

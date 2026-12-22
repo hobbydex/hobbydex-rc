@@ -6,7 +6,7 @@ seen_by = "2013-02-25"
 seen_by_source = "https://web.archive.org/web/20130225014140/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Cougar_SVR/templateid/12/searchbox7/Speed_Secret_-_Option_Parts.html"
 gtin = "5051294042929"
 category = "spur-gear"
-documents = ["doc/schumacher/catl1r-instruction-manual-v2"]
+documents = ["doc/schumacher/catl1r-instruction-manual-v2", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cougar-svr-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/electric-truck/storm-st2/gear-cnc-76t-spur-slipper-u3790" } ]
 fits = [
   { kit = "kit/schumacher/cat-k2", type = "direct", source = "doc/schumacher/cat-k2-exploded-links", notes = "Shown on the car's exploded diagram" },
@@ -19,5 +19,8 @@ fits = [
   { kit = "kit/schumacher/cougar-kr", type = "direct", source = "doc/schumacher/kr-exploded-l", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/cougar-ld2", type = "direct", source = "doc/schumacher/ld2-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/storm-st", type = "direct", source = "doc/schumacher/storm-st-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cougar-svr", type = "direct", source = "doc/schumacher/cougar-svr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 teeth = 76

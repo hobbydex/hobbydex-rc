@@ -7,7 +7,7 @@ seen_by = "2014-01-27"
 seen_by_source = "https://web.archive.org/web/20140127214053/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Cougar_KF/U4154.html"
 notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
 name_source = "ocr"
-documents = ["doc/schumacher/cat-k1-aero-manual"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cat-k1-spares-archive"]
 pack_qty = 4
 pack_qty_basis = "name"
 category = "screw"
@@ -15,3 +15,6 @@ equivalent_to = [
   { spec = "spec/screw/m4x20-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-k1-aero/speed-pack-m4x20-cap-hd-4-pcs-u4154" } ]
+fits = [
+  { kit = "kit/schumacher/cat-k1", type = "direct", source = "doc/schumacher/cat-k1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

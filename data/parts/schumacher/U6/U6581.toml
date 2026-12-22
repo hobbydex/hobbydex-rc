@@ -9,8 +9,11 @@ pack_qty = 2
 pack_qty_basis = "name"
 color = "yellow"
 category = "tire"
-documents = ["doc/schumacher/cougar-laydown-manual", "doc/schumacher/top-cat-manual"]
+documents = ["doc/schumacher/cougar-laydown-manual", "doc/schumacher/top-cat-manual", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/mini-spike-2-standard-yellow-slim-pr-u6581" } ]
 fits = [
   { kit = "kit/schumacher/top-cat", type = "direct", source = "doc/schumacher/topcat-explode", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/cat-xls-masami", type = "direct", source = "doc/schumacher/cat-xls-masami-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]

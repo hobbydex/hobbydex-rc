@@ -11,3 +11,8 @@ links = [
 name_source = "manufacturer"
 category = "tire"
 mounting = "unmounted"
+fits = [
+  { kit = "kit/schumacher/cougar-sv", type = "direct", source = "doc/schumacher/cougar-sv-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/cougar-sv2", type = "direct", source = "doc/schumacher/cougar-sv2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]
+documents = ["doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive"]

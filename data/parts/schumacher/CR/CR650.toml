@@ -7,10 +7,15 @@ seen_by_source = "https://web.archive.org/web/20170903121927/http://www.racing-c
 gtin = "5051294122478"
 name_de = "90mm Super Flex 26GA Silicone Sensor Wire"
 category = "wire"
-documents = ["doc/schumacher/mi7-manual"]
+documents = ["doc/schumacher/mi7-manual", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/mi5-spares-archive", "doc/schumacher/mi6evo-spares-archive"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/electrics/connectors-leads-wire/90mm-super-flex-26ga-silicone-sensor-wire-cr650" } ]
 equivalent_to = [
   { spec = "spec/wire/26awg", match = "functional" },
 ]
 wire_awg = 26
 insulation = "silicone"
+fits = [
+  { kit = "kit/schumacher/cat-l1", type = "direct", source = "doc/schumacher/cat-l1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi5", type = "direct", source = "doc/schumacher/mi5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/mi6evo", type = "direct", source = "doc/schumacher/mi6evo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+]

@@ -9,7 +9,8 @@ pack_qty_basis = "name"
 color = "yellow"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/schumacher/mission-ft-manual-v2"]
+documents = ["doc/schumacher/mission-ft-manual-v2", "doc/schumacher/mi4-spares-archive"]
 fits = [
   { kit = "kit/schumacher/mission-ft", type = "direct", source = "doc/schumacher/mission-ft-exploded-v2", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
