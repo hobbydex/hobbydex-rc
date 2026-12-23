@@ -199,10 +199,12 @@ def test_kv_thousands_separator(hard, db):
 
 
 def test_pinion_pack_teeth(hard, db):
-    """A pack of pinions of several tooth counts lists each in includes and has no `teeth` of its own."""
+    """A pack of pinions of several tooth counts lists each in includes and has no `teeth` of its own. A one-tooth
+    spec (a "MOD 1" read as a count, RRP2626) is no size of the pack."""
     bad = []
     for p in _parts(db, "json_extract(p.data, '$.category') = 'pinion' AND json_type(p.data, '$.teeth') IS NOT NULL"):
-        specs = {e.get("spec") for e in p.get("includes", []) if (e.get("spec") or "").startswith("spec/pinion/")}
+        specs = {e.get("spec") for e in p.get("includes", []) if (e.get("spec") or "").startswith("spec/pinion/")
+                 and not e["spec"].endswith("-1t")}
         if len(specs) > 1:
             bad.append((p["id"], f"teeth {p['teeth']} on a pack of {len(specs)} sizes"))
     hard(bad, name="pinion-pack-teeth")
