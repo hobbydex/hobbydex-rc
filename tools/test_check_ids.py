@@ -55,6 +55,12 @@ def test_a_gone_id_needs_a_trace():
         write(root, "data/retired.toml", '[[retired]]\nid = "kit/acme/a2"\nreason = "misread"\n')
         code, out = run(root, base)
         assert code == 0 and "0 gone without a trace" in out, out
+        # a file git does not track, or is told to ignore, counts too: it is on disk
+        write(root, ".gitignore", "a4.toml\n")
+        write(root, "data/kits/acme/a3.toml", 'name = "A3"\n')
+        write(root, "data/kits/acme/a4.toml", 'name = "A4"\nformer_ids = ["kit/acme/a1"]\n')
+        code, out = run(root, base)
+        assert code == 0 and "3 ids" in out and "2 now, 0 gone" in out, out
 
 
 def test_the_stages_are_spans_under_the_callers_step():

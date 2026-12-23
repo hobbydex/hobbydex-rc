@@ -7,8 +7,8 @@ data/retired.toml with a reason (an OCR misread that was never a real part).
 
     python3 -I tools/check_ids.py origin/main
 
-Its stages (`read git tree`, `read data`, `compute gone ids`) are spans under
-the caller's TRACEPARENT when HOBBYDEX_TOOLS names a hobbydex-tools checkout
+Its stages (`read git tree`, `read file names`, `run git grep former_ids`,
+`read former ids`, `compute gone ids`) are spans under the caller's TRACEPARENT when HOBBYDEX_TOOLS names a hobbydex-tools checkout
 (its tools/otel.py sends them); otherwise nothing is recorded.
 """
 import importlib, importlib.util, os, re, secrets, subprocess, sys, time, tomllib
@@ -80,26 +80,29 @@ def main(base):
     before = {i for i in map(id_of, out.splitlines()) if i}
     stage("read git tree", rev=base, rows=len(before))
     now, traced = set(), set()
-    files = parsed = 0
+    files = 0
     for dirpath, _, names in os.walk("data"):
         for fn in names:
-            path = os.path.join(dirpath, fn)
-            if path == "data/retired.toml":
-                with open(path, "rb") as f:
-                    traced |= {r["id"] for r in tomllib.load(f).get("retired", [])}
-                continue
-            i = id_of(path)
-            if not i: continue
-            now.add(i)
-            files += 1
-            with open(path, "rb") as f:
-                raw = f.read()
-            # only a file that names former_ids can have them: the others need no TOML parse (validate.py checks
-            # every file's syntax)
-            if b"former_ids" in raw:
-                parsed += 1
-                traced |= set(tomllib.loads(raw.decode("utf-8")).get("former_ids", []))
-    stage("read data", path="data", files=files, parsed=parsed)
+            i = id_of(os.path.join(dirpath, fn))
+            if i:
+                now.add(i)
+                files += 1
+    stage("read file names", path="data", files=files)
+    # only a file that names former_ids can have them: git finds those (its threads read the tree in about a second), the
+    # others need no TOML parse (validate.py checks every file's syntax)
+    r = subprocess.run(["git", "grep", "-lz", "--untracked", "--no-exclude-standard", "-F", "former_ids", "--", "data"],
+                       capture_output=True, text=True)
+    if r.returncode not in (0, 1):   # 1: no file has it
+        raise RuntimeError(f"git grep former_ids exited {r.returncode}: {r.stderr.strip()[:300]}")
+    named = [p for p in r.stdout.split("\0") if p and id_of(p)]
+    stage("run git grep former_ids", path="data", files=files, found=len(named))
+    for path in named:
+        with open(path, "rb") as f:
+            traced |= set(tomllib.load(f).get("former_ids", []))
+    if os.path.exists("data/retired.toml"):
+        with open("data/retired.toml", "rb") as f:
+            traced |= {r["id"] for r in tomllib.load(f).get("retired", [])}
+    stage("read former ids", path="data", parsed=len(named), ids=len(traced))
     gone = sorted(before - now - traced)
     stage("compute gone ids", items=len(gone))
     for i in gone:
