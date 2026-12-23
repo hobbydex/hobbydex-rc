@@ -10,3 +10,12 @@ links = [
 torque_kgcm = 9
 dimensions_mm = [41, 39, 20]
 weight_g = 40
+performance = [
+  { voltage = 4.8, torque_kgcm = 7.5, speed_s = 0.22, source = "doc/hrc-racing/store" },
+  { voltage = 6, torque_kgcm = 9, speed_s = 0.19, source = "doc/hrc-racing/store" },
+]
+voltage = 6
+speed_s = 0.19
+
+[unstated]
+voltage-range = "https://www.hrcdistribution.com/rc/articles.php?id_article=1000019068"

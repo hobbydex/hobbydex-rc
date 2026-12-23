@@ -2,8 +2,13 @@ id = "part/xpress/XP-11222"
 brand = "brand/xpress"
 number = "XP-11222"
 name = "Chassis Protection Skidblocks"
+seen_by = "2025-03-27"
+seen_by_source = "https://web.archive.org/web/20250327011219/https://www.rc-xpress.com/image/cache/product/00137087/00137087-xpress-xp-11222-001-250x250.jpg"
 links = [
   { site = "Xpress", url = "https://www.rc-xpress.com/xpress-chassis-protection-xp-11222-00137087" },
 ]
 numbers = ["00137087"]
 category = "chassis"
+fits = [
+  { kit = "kit/xpress/at1sr", releases = ["release/xpress/XP-90044"], type = "replaces", source = "doc/xpress/xpress-arrow-at1sr-manaul-xp-90044", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

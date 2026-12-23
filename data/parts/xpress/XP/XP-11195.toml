@@ -2,8 +2,13 @@ id = "part/xpress/XP-11195"
 brand = "brand/xpress"
 number = "XP-11195"
 name = "FRP Front Shock Tower Plate"
+seen_by = "2025-03-27"
+seen_by_source = "https://web.archive.org/web/20250327013721/https://www.rc-xpress.com/image/cache/product/00137089/00137089-xpress-xp-11195-001-500x500.jpg"
 links = [
   { site = "Xpress", url = "https://www.rc-xpress.com/xpress-frp-rear-shock-tower-plate-xp-11195-00137089" },
 ]
 numbers = ["00137089"]
 category = "chassis"
+fits = [
+  { kit = "kit/xpress/at1sr", releases = ["release/xpress/XP-90044"], type = "replaces", source = "doc/xpress/xpress-arrow-at1sr-manaul-xp-90044", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

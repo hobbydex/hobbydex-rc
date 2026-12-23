@@ -20,5 +20,6 @@ links = [
   { site = "Custom Works (Wayback Machine)", url = "https://web.archive.org/web/20010422123627/http://customworksrc.com/catalog/drivecat.htm", kind = "archive" },
 ]
 
-[unstated]
-size = "https://web.archive.org/web/20010422123627/http://customworksrc.com/catalog/drivecat.htm"
+equivalent_to = [
+  { spec = "spec/bearing/5x13x4", match = "close", notes = "Width not stated in the name; 4 mm is the standard width of a 5x13 bearing (695)" },
+]

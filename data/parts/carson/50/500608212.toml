@@ -11,3 +11,9 @@ links = [
   { site = "Carson (Internet Archive)", url = "https://web.archive.org/web/20190719022740/https://www.carson-modelsport.com/en/products/carson-modelsport/accessories/rechargeable-batteries-batteries/accu-racing-pack-72v2500mah-nimh-500608212/", kind = "archive" },
 ]
 chemistry = "nimh"
+voltage = 7.2
+capacity_mah = 2500
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-2500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 6
