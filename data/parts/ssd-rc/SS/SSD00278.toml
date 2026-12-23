@@ -12,3 +12,7 @@ wheel_size = "1.9\""
 material = "steel"
 universal = true
 universal_basis = "size"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]
+offset_mm = 3
