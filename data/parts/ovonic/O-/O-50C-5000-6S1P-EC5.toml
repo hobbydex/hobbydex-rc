@@ -1,0 +1,22 @@
+id = "part/ovonic/O-50C-5000-6S1P-EC5"
+brand = "brand/ovonic"
+number = "O-50C-5000-6S1P-EC5"
+name = "5000mah 6S 22.2V 50C Lipo Battery Pack for Aircraft Car SENTON 6S - EC5 Plug"
+category = "battery"
+capacity_mah = 5000
+cells = 6
+chemistry = "lipo"
+voltage = 22.2
+c_rating = 50
+connector = "EC5"
+balance_connector = "JST-XH"
+balance_connector_basis = "maker"
+dimensions_mm = [161, 45, 44]
+weight_g = 695
+notes = "Max burst discharge rate 100C"
+equivalent_to = [
+  { spec = "spec/battery/lipo-6s-5000mah", match = "functional", source = "doc/ovonic/shop", notes = "Chemistry, cells and capacity from the store's spec list or title; check size and plug" },
+]
+links = [
+  { site = "Ovonicshop", url = "https://www.ovonicshop.com/products/ovonic-5000mah-6s-22-2v-50c-lipo-battery-pack-with-ec5-plug-for-airplane-heli" },
+]

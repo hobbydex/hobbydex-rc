@@ -1,0 +1,24 @@
+id = "part/ovonic/O-50C-4500-3S1P-T-2P"
+brand = "brand/ovonic"
+number = "O-50C-4500-3S1P-T-2P"
+name = "11.1V 50C 3S 4500mAh LiPo Battery Pack with T Plug for RC Heli Car | Global Warehouse / 2 Packs"
+category = "battery"
+pack_qty = 2
+pack_qty_basis = "page"
+capacity_mah = 4500
+cells = 3
+chemistry = "lipo"
+voltage = 11.1
+c_rating = 50
+connector = "Deans"
+balance_connector = "JST-XH"
+balance_connector_basis = "maker"
+dimensions_mm = [138, 42, 25]
+weight_g = 323
+notes = "Max burst discharge rate 100C"
+equivalent_to = [
+  { spec = "spec/battery/lipo-3s-4500mah", match = "functional", source = "doc/ovonic/shop", notes = "Chemistry, cells and capacity from the store's spec list or title; check size and plug" },
+]
+links = [
+  { site = "Ovonicshop", url = "https://www.ovonicshop.com/products/ovonic-11-1v-4500mah-50c-3s-lipo-battery-pack-with-t-plug" },
+]

@@ -6,6 +6,7 @@ seen_by = "2024-10-09"
 seen_by_source = "https://web.archive.org/web/20241009233313/https://www.ovonicshop.com/products/ovonic-130c-22-2v-7000mah-6s1p-lipo-battery-with-ec5-plug-for-edf-multirotors-arrma-1-8-car"
 links = [
   { site = "Ovonic", url = "https://www.ovonicshop.com/products/pre-saleovonic-130c-22-2v-7000mah-6s1p-lipo-battery-with-ec5-plug-for-edf-multirotors-arrma-1-8-car" },
+  { site = "Ovonicshop", url = "https://www.ovonicshop.com/products/ovonic-130c-22-2v-7000mah-6s1p-lipo-battery-with-ec5-plug-for-edf-multirotors-arrma-1-8-car" },
 ]
 category = "battery"
 chemistry = "lipo"
@@ -16,7 +17,7 @@ balance_connector = "JST-XH"
 balance_connector_basis = "convention"
 connector = "EC5"
 equivalent_to = [
-  { spec = "spec/battery/lipo-6s-7000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+  { spec = "spec/battery/lipo-6s-7000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug", source = "doc/ovonic/shop" },
 ]
 capacity_mah = 7000
 c_rating = 130
