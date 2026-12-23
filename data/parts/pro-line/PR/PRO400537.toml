@@ -14,3 +14,10 @@ fits = [
 ]
 gtin = "675118170749"
 category = "bearing"
+includes = [
+  { spec = "spec/bearing/12x18x4", qty = 14 },
+  { spec = "spec/bearing/8x16x5", qty = 4 },
+  { spec = "spec/bearing/5x11x4", qty = 4 },
+]
+pack_qty = 22
+pack_qty_basis = "includes"

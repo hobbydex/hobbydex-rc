@@ -23,3 +23,10 @@ voltage_range = "4.8V - 8.4V"
 torque_kgcm = 6
 voltage = 6
 dead_band_us = 2
+performance = [
+  { voltage = 6, torque_kgcm = 6, source = "doc/injora/store" },
+  { voltage = 8.4, torque_kgcm = 7, source = "doc/injora/store" },
+]
+equivalent_to = [
+  { spec = "spec/servo/micro-25t", match = "close", basis = "dimensions", source = "doc/injora/store", notes = "Size class from the case dimensions (23x13x26 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

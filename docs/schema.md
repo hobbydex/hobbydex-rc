@@ -976,7 +976,7 @@ written only when the page, manual or name states it; a "(EU)" in the name is th
 maker's country. A DC input that is a barrel jack or a socket without a connector spec gets `dc_input_v` only.
 tools/link_charger_specs.py reads the values; tools/validate.py checks them.
 
-Batteries: the electrical group, `chemistry` (lipo | lihv | life | nimh | liion),
+Batteries: the electrical group, `chemistry` (lipo | lihv | life | nimh | nicd | liion),
 `cells`, `capacity_mah` and `nominal_v`; id `spec/battery/lipo-2s-5000mah`.
 The part's own `voltage` is the nominal volts its name or maker page states (7.4 for
 "7.4V"), set by tools/name_fields.py; the spec's `nominal_v` is what a spec row is matched on.
