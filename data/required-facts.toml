@@ -36,7 +36,7 @@ facts = [
 ]
 
 [motor]
-exclude_name = '(?i)\b(rotor|rotors|end ?bell|endbell|armature|brush|brushes|springs?|mount|mounts|plate|heat ?sink|fan|bearings?|sensor ?(wire|cable|board|harness|pcb)|pcb|solder ?tabs?|isolator|rebuild ?kit|caps?|cover|screws?|holder|stator|magnet|bushing|spacer|blades?|oil|pump|weights?|clamp|boot|tool|couplers?|motor sensor for|sensor (unit|assembly)|pods?|clutch|adapters?|adaptors?|motor cases?|top ?hat|terminals?|straps?|book|hardware|end ?plates?|foot rest|wiring set|kleinteileset|pinion set|conversion block)\b'
+exclude_name = '(?i)\b(rotor|rotors|end ?bell|endbell|armature|brush|brushes|springs?|mount|mounts|plate|heat ?sink|fan|bearings?|sensor ?(wire|cable|board|harness|pcb)|pcb|solder ?tabs?|isolator|rebuild ?kit|motor rebuild|caps?|cover|screws?|holder|stator|magnet|bushing|spacer|blades?|oil|pump|weights?|clamp|boot|tool|couplers?|motor sensor for|sensor (unit|assembly)|pods?|clutch|adapters?|adaptors?|motor cases?|top ?hat|terminals?|straps?|book|hardware|end ?plates?|foot rest|wiring set|kleinteileset|pinion set|conversion block)\b'
 marks = ["kv", "turns"]
 facts = [
   { fact = "type", label = "Brushed or brushless", any = ["motor_type"] },
@@ -74,7 +74,7 @@ facts = [
 ]
 
 [wheel]
-exclude_name = '(?i)\b(nuts?|wheel locks?|bead ?lock rings?|hubs?|adapters?|weights?|spacer|caps?|covers?|bolts?|screws?|stand|tool|steering|tweak|wheel disks?)\b'
+exclude_name = '(?i)\b(nuts?|wheel locks?|bead ?lock rings?|hubs?|adapters?|weights?|spacer|caps?|covers?|bolts?|screws?|stand|tool|steering|tweak|wheel disks?|adaptors?|protectors?|wideners?$|wheel stopper)\b|\bwheel wideners?\b'
 marks = ["offset_mm"]
 facts = [
   { fact = "size", label = "Rim size", any = ["wheel_size"] },
@@ -100,7 +100,7 @@ facts = [
 ]
 
 [bearing]
-exclude_name = '(?i)\b(adapter|adaptor|mount|holder|carrier|block|housing|hub|press|tool|oil|grease|cleaner|spacer|cup|retainer|collar|plate)\b'
+exclude_name = '(?i)\b(adapter|adaptor|mount|holder|carrier|block|housing|hub|press|tool|oil|grease|cleaner|spacer|cup|retainer|collar|plate|bearing spacers|thrust balls|bearing inserts)\b|^gear ?box \('
 facts = [
   { fact = "size", label = "Size", any = ["spec/bearing/"] },
 ]

@@ -14,3 +14,10 @@ weight_g = 21
 equivalent_to = [
   { spec = "spec/servo/mini", match = "close", notes = "Size class from the case size in the name (29.6x12.1x24.3 mm); spline not stated" },
 ]
+performance = [
+  { voltage = 4.8, torque_kgcm = 4.1, speed_s = 0.1, source = "doc/hrc-racing/store" },
+  { voltage = 6, torque_kgcm = 4.6, speed_s = 0.09, source = "doc/hrc-racing/store" },
+]
+voltage = 6
+speed_s = 0.09
+voltage_range = "4.8V - 6.0V"

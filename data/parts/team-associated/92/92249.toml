@@ -12,3 +12,11 @@ category = "bearing"
 fits = [
   { kit = "kit/team-associated/rc10b74", type = "direct", source = "doc/team-associated/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
 ]
+includes = [
+  { spec = "spec/bearing/5x10x4", qty = 6 },
+  { spec = "spec/bearing/10x15x4", qty = 8 },
+  { spec = "spec/bearing/4x7x2.5", qty = 4 },
+  { spec = "spec/bearing/5x12x4", qty = 4 },
+]
+pack_qty = 22
+pack_qty_basis = "includes"

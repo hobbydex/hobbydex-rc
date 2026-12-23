@@ -17,10 +17,10 @@ color = "silver"
 range = "mofo/787-colours"
 voltage_range = "4.8V - 8.4V"
 performance = [
-  { voltage = 4.8, speed_s = 0.06, source = "doc/mofo/shop" },
-  { voltage = 6, speed_s = 0.055, source = "doc/mofo/shop" },
-  { voltage = 7.4, speed_s = 0.05, source = "doc/mofo/shop" },
-  { voltage = 8.4, speed_s = 0.045, source = "doc/mofo/shop" },
+  { voltage = 4.8, speed_s = 0.06, source = "doc/mofo/shop", torque_kgcm = 3, torque_ozin = 41 },
+  { voltage = 6, speed_s = 0.055, source = "doc/mofo/shop", torque_kgcm = 4, torque_ozin = 55 },
+  { voltage = 7.4, speed_s = 0.05, source = "doc/mofo/shop", torque_kgcm = 4.5, torque_ozin = 63 },
+  { voltage = 8.4, speed_s = 0.045, source = "doc/mofo/shop", torque_kgcm = 5, torque_ozin = 69 },
 ]
 voltage = 8.4
 speed_s = 0.045

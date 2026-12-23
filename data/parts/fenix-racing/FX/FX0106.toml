@@ -15,5 +15,6 @@ category = "bearing"
 
 color = "silver"
 provenance = "Colour read from the maker's product photo"
-[unchecked]
-size = "https://www.fenixracingshop.com/ball-bearings/5-g42-ball-bearing-diff-ball-bearing.html"
+equivalent_to = [
+  { spec = "spec/bearing/10x15x4", match = "functional", notes = "Size from the product page" },
+]

@@ -12,10 +12,10 @@ links = [
 material = "aluminium"
 voltage_range = "4.8V - 8.4V"
 performance = [
-  { voltage = 4.8, speed_s = 0.105, source = "doc/mofo/shop" },
-  { voltage = 6, speed_s = 0.092, source = "doc/mofo/shop" },
-  { voltage = 7.4, speed_s = 0.075, source = "doc/mofo/shop" },
-  { voltage = 8.4, speed_s = 0.068, source = "doc/mofo/shop" },
+  { voltage = 4.8, speed_s = 0.105, source = "doc/mofo/shop", torque_kgcm = 9.5, torque_ozin = 131 },
+  { voltage = 6, speed_s = 0.092, source = "doc/mofo/shop", torque_kgcm = 11, torque_ozin = 152 },
+  { voltage = 7.4, speed_s = 0.075, source = "doc/mofo/shop", torque_kgcm = 12.8, torque_ozin = 178 },
+  { voltage = 8.4, speed_s = 0.068, source = "doc/mofo/shop", torque_kgcm = 14.8, torque_ozin = 205 },
 ]
 voltage = 8.4
 speed_s = 0.068

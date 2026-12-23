@@ -10,5 +10,9 @@ links = [
 ]
 category = "bearing"
 
-[unchecked]
-size = "https://www.perfectpassrc.com/products/oversized-rubber-sealed-bearing-set"
+includes = [
+  { spec = "spec/bearing/15x24x5", qty = 4 },
+  { spec = "spec/bearing/8x19x6", qty = 4 },
+]
+pack_qty = 8
+pack_qty_basis = "includes"

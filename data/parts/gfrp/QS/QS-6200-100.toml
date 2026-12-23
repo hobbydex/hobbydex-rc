@@ -12,13 +12,12 @@ size_class = "low-profile"
 spline_teeth = 25
 
 performance = [
-  { voltage = 6, speed_s = 0.13, source = "doc/gfrp/store" },
-  { voltage = 7.4, speed_s = 0.108, source = "doc/gfrp/store" },
+  { voltage = 6, speed_s = 0.13, source = "doc/gfrp/store", torque_kgcm = 16.53, torque_ozin = 229.54 },
+  { voltage = 7.4, speed_s = 0.108, source = "doc/gfrp/store", torque_kgcm = 20.03, torque_ozin = 278.23 },
 ]
 voltage = 7.4
 speed_s = 0.108
-[unchecked]
-torque = "https://teamgfrp.com/quasi-speed-low-profile-servo/"
+torque_kgcm = 20.03
 [unstated]
 voltage-range = "https://teamgfrp.com/quasi-speed-low-profile-servo/"
 size = "https://teamgfrp.com/quasi-speed-low-profile-servo/"

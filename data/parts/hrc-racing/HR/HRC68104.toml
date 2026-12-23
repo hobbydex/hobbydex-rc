@@ -11,6 +11,10 @@ torque_kgcm = 4
 dimensions_mm = [40, 38, 20]
 weight_g = 45.5
 
-[unstated]
-voltage = "https://www.hrcdistribution.com/rc/articles.php?id_article=1000025152"
-voltage-range = "https://www.hrcdistribution.com/rc/articles.php?id_article=1000025152"
+performance = [
+  { voltage = 4.8, torque_kgcm = 3.3, speed_s = 0.15, source = "doc/hrc-racing/store" },
+  { voltage = 6, torque_kgcm = 4, speed_s = 0.12, source = "doc/hrc-racing/store" },
+]
+voltage = 6
+speed_s = 0.12
+voltage_range = "4.8V - 6.0V"
