@@ -922,7 +922,11 @@ def main():
     failed = [n for n in results if results[n].get("error")]
     skipped = [n for n in results if results[n]["count"] is None and n not in failed]
     if args.list:
-        res = results.get(args.list, {})
+        if args.list not in results:   # no empty list for it: that reads as nothing left to do
+            print(f"{args.list}: no check of this script (the Rust audit counts it: hobbydex-audit --rc . --tools DIR --site DIR "
+                  f"--json FILE, or the name is wrong)", file=sys.stderr)
+            return 1
+        res = results[args.list]
         kit_of = res.get("kit_of", {})
         for i in res.get("all", []):
             print(f"{i}\t{kit_of[i]}" if kit_of else i)
