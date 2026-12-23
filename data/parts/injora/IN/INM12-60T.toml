@@ -6,11 +6,13 @@ seen_by = "2023-09-27"
 seen_by_source = "https://web.archive.org/web/20230927141142/https://www.injora.com/products/injora-130-brushed-motor-60t-80t-with-stainless-steel-pinion-for-1-24-fcx24-inm12"
 material = "stainless"
 applies_to = "FCX18, FCX24"
+can = "130"
 links = [
   { site = "Injora", url = "https://www.injora.com/products/injora-130-brushed-motor-60t-80t-with-stainless-steel-pinion-for-1-24-fcx24-inm12?variant=48257913061634" },
 ]
 color = "purple"
 category = "motor"
+motor_type = "brushed"
 fits = [
   { kit = "kit/fms/fcx18", type = "replaces", source = "doc/injora/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
   { kit = "kit/fms/fcx24", type = "replaces", source = "doc/injora/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
@@ -18,5 +20,3 @@ fits = [
 
 category_source = "curated"
 turns = 60
-motor_type = "brushed"
-can = "130"

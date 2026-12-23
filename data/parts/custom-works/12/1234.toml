@@ -18,5 +18,6 @@ links = [
   { site = "Custom Works (Wayback Machine)", url = "https://web.archive.org/web/20120905230757/http://www.customworksrc.com/CategoryProductList.jsp?cat=Kit+Parts%3ADominator%3AStock+Parts", kind = "archive" },
 ]
 
-[unstated]
-size = "https://web.archive.org/web/20120905230757/http://www.customworksrc.com/CategoryProductList.jsp?cat=Kit+Parts%3ADominator%3AStock+Parts"
+equivalent_to = [
+  { spec = "spec/bearing/10x15x4", match = "close", notes = "Width not stated in the name; 4 mm is the standard width of a 10x15 bearing (6700)" },
+]

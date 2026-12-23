@@ -17,3 +17,6 @@ fits = [
 ]
 documents = ["doc/schumacher/axis2-spares-archive", "doc/schumacher/cat-se-spares-archive", "doc/schumacher/cat2000-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/firebladeusa-spares-archive", "doc/schumacher/storm-n2000-spares-archive"]
 category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/4x8x2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

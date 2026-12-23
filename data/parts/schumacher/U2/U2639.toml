@@ -2,9 +2,9 @@ id = "part/schumacher/U2639"
 brand = "brand/schumacher"
 number = "U2639"
 name = "SPEED PACK - Torx M3x20mm Csk Hd"
+seen_by = "2008-11-23"
+seen_by_source = "https://web.archive.org/web/20081123154937/http://www.racing-cars.com/images/u2639_wt.jpg"
 name_source = "manufacturer"
-seen_by = "2019-06-11"
-seen_by_source = "https://web.archive.org/web/20190611214627/http://www.racing-cars.com/scp/Old_Cars_and_Parts/search.asp?subcatid=160&templateid=69&sortname1=partno"
 fits = [
   { kit = "kit/schumacher/fusion21", type = "direct", source = "doc/schumacher/fusion21-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/manic", type = "direct", source = "doc/schumacher/manic-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
@@ -13,3 +13,6 @@ fits = [
 ]
 documents = ["doc/schumacher/fusion21-spares-archive", "doc/schumacher/manic-spares-archive", "doc/schumacher/menace-gtr-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m3x20-countersunk-torx", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

@@ -2,14 +2,18 @@ id = "part/schumacher/U3099"
 brand = "brand/schumacher"
 number = "U3099"
 name = "Alloy Front Shocks; assembled - Rascal (pr)"
+seen_by = "2008-11-23"
+seen_by_source = "https://web.archive.org/web/20081123093743/http://www.racing-cars.com/images/u3099_wt.jpg"
 pack_qty = 2
 pack_qty_basis = "name"
 name_source = "manufacturer"
-seen_by = "2010-03-08"
-seen_by_source = "https://web.archive.org/web/20100308103348/http://www.racing-cars.com/scp/New_Cars_and_Parts/search.asp?subcatid=143&templateid=69&sortname1=partno"
 fits = [
   { kit = "kit/schumacher/rascal", type = "direct", source = "doc/schumacher/rascal-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 documents = ["doc/schumacher/rascal-spares-archive"]
 category = "shock"
 material = "aluminium"
+shock_part = "complete"
+
+[unstated]
+length = "doc/schumacher/rascal-spares-archive"

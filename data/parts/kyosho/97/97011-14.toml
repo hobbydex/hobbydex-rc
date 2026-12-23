@@ -2,6 +2,8 @@ id = "part/kyosho/97011-14"
 brand = "brand/kyosho"
 number = "97011-14"
 name = "Pin (2.5x14mm)"
+status = "discontinued"
+gtin = "4548565121052"
 seen_by = "2020-09-27"
 seen_by_source = "https://web.archive.org/web/20200927112108/https://rc.kyosho.com/en/97011-14.html"
 name_source = "manual"
@@ -10,4 +12,9 @@ pack_qty_basis = "manual"
 category = "pin"
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/97011-14.html" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/pin/2.5x14", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
 ]
