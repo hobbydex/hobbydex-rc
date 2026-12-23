@@ -186,3 +186,36 @@ def test_bearing_inch_id(hard, db):
         elif not want and s["id"].endswith("-in"):
             bad.append((s["id"], "an inch id on a bearing that is not an inch size"))
     hard(bad, name="bearing-inch-id")
+
+
+def test_kv_thousands_separator(hard, db):
+    """A motor's kV is the whole figure its name states: "2.500kV" is 2500, never 500."""
+    bad = []
+    for p in _parts(db, "json_type(p.data, '$.kv') = 'integer' AND json_extract(p.data, '$.name') REGEXP '(?i)\\d[.,]\\d{3}\\s?kv'"):
+        m = re.search(r"(?i)(?<![\d.,])(\d{1,2})[.,](\d{3})\s?kv\b", p["name"])
+        if m and p["kv"] != int(m[1] + m[2]):
+            bad.append((p["id"], f"kv {p['kv']}, the name says {m[1]}{m[2]}"))
+    hard(bad, name="kv-thousands-separator")
+
+
+def test_pinion_pack_teeth(hard, db):
+    """A pack of pinions of several tooth counts lists each in includes and has no `teeth` of its own. A one-tooth
+    spec (a "MOD 1" read as a count, RRP2626) is no size of the pack."""
+    bad = []
+    for p in _parts(db, "json_extract(p.data, '$.category') = 'pinion' AND json_type(p.data, '$.teeth') IS NOT NULL"):
+        specs = {e.get("spec") for e in p.get("includes", []) if (e.get("spec") or "").startswith("spec/pinion/")
+                 and not e["spec"].endswith("-1t")}
+        if len(specs) > 1:
+            bad.append((p["id"], f"teeth {p['teeth']} on a pack of {len(specs)} sizes"))
+    hard(bad, name="pinion-pack-teeth")
+
+
+def test_spring_length_is_the_bore(hard, db):
+    """A spring named by its shock's bore ("16mm Front Shock Spring", "16mm x 66L") does not have the bore as its length."""
+    bore = re.compile(r"(?i)(?<![\d.])(1[2-8](?:\.\d)?)\s?mm\s*(?:x\s*\d|(?:evo\s+)?(?:front|rear|rr|shocks?|springs?)\b)")
+    bad = []
+    for p in _parts(db, "json_extract(p.data, '$.category') = 'shock-spring' AND json_type(p.data, '$.free_length_mm') IN ('integer', 'real')"):
+        m = bore.search(p.get("name", ""))
+        if m and float(m[1]) == p["free_length_mm"]:
+            bad.append((p["id"], f"free_length_mm {p['free_length_mm']} is the bore in the name"))
+    hard(bad, name="spring-length-is-the-bore")
