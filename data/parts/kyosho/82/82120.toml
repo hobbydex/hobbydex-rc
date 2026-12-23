@@ -14,5 +14,11 @@ links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/82120.html" },
 ]
 
-[unstated]
-speed = "https://rc.kyosho.com/en/82120.html"
+voltage_range = "4.8V - 6.0V"
+performance = [
+  { voltage = 4.8, torque_kgcm = 3.2, speed_s = 0.25, source = "doc/kyosho/product-pages-rc-kyosho-com" },
+  { voltage = 6, torque_kgcm = 4.1, speed_s = 0.2, source = "doc/kyosho/product-pages-rc-kyosho-com" },
+]
+voltage = 6
+torque_kgcm = 4.1
+speed_s = 0.2

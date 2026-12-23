@@ -25,7 +25,7 @@
 # tests/invariants/baseline.toml. A count may only go down.
 
 [servo]
-exclude_name = '(?i)\b(cases|case set|(top|middle|bottom|upper|lower) case|brace|mount|mounts|horns?|saver|savers|bolts?|screws?|connector|plug|gear ?set|gear ?kit|parts|bracket|holder|cable|lead|extension|tester|arms?|stay|tray|plate|spacer|grommets?|cover|board|pot|potentiometer|installing|boot|replacement case|adapters?)\b'
+exclude_name = '(?i)\b(cases|case set|(top|middle|bottom|upper|lower) case|brace|mount|mounts|horns?|saver|savers|bolts?|screws?|connector|plug|gear ?set|gear ?kit|parts|bracket|holder|cable|lead|extension|tester|arms?|stay|tray|plate|spacer|grommets?|cover|board|pot|potentiometer|installing|boot|replacement case|adapters?|housing|servo top|servo case|rebuild|eyelet|controller|conversion|spool kit|servo shaft|bumper|(?:rs|hcs|drift) set\w*|receiver box|dig unit|axles)\b'
 marks = ["torque_kgcm", "speed_s"]
 facts = [
   { fact = "torque", label = "Torque", any = ["torque_kgcm"] },
@@ -36,7 +36,7 @@ facts = [
 ]
 
 [motor]
-exclude_name = '(?i)\b(rotor|rotors|end ?bell|endbell|armature|brush|brushes|springs?|mount|mounts|plate|heat ?sink|fan|bearings?|sensor ?(wire|cable|board|harness|pcb)|pcb|solder ?tabs?|isolator|rebuild ?kit|caps?|cover|screws?|holder|stator|magnet|bushing|spacer|blades?|oil|pump|weights?|clamp|boot|tool|couplers?|motor sensor for|sensor (unit|assembly)|pods?|clutch|adapters?|adaptors?)\b'
+exclude_name = '(?i)\b(rotor|rotors|end ?bell|endbell|armature|brush|brushes|springs?|mount|mounts|plate|heat ?sink|fan|bearings?|sensor ?(wire|cable|board|harness|pcb)|pcb|solder ?tabs?|isolator|rebuild ?kit|caps?|cover|screws?|holder|stator|magnet|bushing|spacer|blades?|oil|pump|weights?|clamp|boot|tool|couplers?|motor sensor for|sensor (unit|assembly)|pods?|clutch|adapters?|adaptors?|motor cases?|top ?hat|terminals?|straps?|book|hardware|end ?plates?|foot rest|wiring set|kleinteileset|pinion set|conversion block)\b'
 marks = ["kv", "turns"]
 facts = [
   { fact = "type", label = "Brushed or brushless", any = ["motor_type"] },
@@ -46,7 +46,7 @@ facts = [
 ]
 
 [battery]
-exclude_name = '(?i)\b(form|strap|straps|holder|mount|mounts|tray|box|door|cover|lid|clip|clips|clamp|post|posts|plate|bracket|hold ?down|tape|foam|velcro|stopper|spacer|bag|adapters?|adaptors?|adaptators?|bandages?|sponge|safe|strips?|shrink|checker|tester|alarm|jig|bars?|buch|book)\b|\ba[il]kaline\b|\bbatter(?:y|ies) (?:terminal|stiffener|contacts|housing|tab|storage case|seat|column|bones|block|stays|fixed part|positioning seat|code|stap|conversion)\b|\badjustment battery\b|\bconnector pack\b'
+exclude_name = '(?i)\b(form|strap|straps|holder|mount|mounts|tray|box|door|cover|lid|clip|clips|clamp|post|posts|plate|bracket|hold ?down|tape|foam|velcro|stopper|spacer|bag|adapters?|adaptors?|adaptators?|bandages?|sponge|safe|strips?|shrink|checker|tester|alarm|jig|bars?|buch|book|regulator|sleeve)\b|\ba[il]kaline\b|\bbatter(?:y|ies) (?:terminal|stiffener|contacts|housing|tab|storage case|seat|column|bones|block|stays|fixed part|positioning seat|code|stap|conversion)\b|\badjustment battery\b|\bconnector pack\b'
 marks = ["capacity_mah", "c_rating"]
 facts = [
   { fact = "chemistry", label = "Chemistry", any = ["chemistry"] },
@@ -57,7 +57,7 @@ facts = [
 ]
 
 [esc]
-exclude_name = '(?i)\b(fan|heat ?sink|case|cover|mount|mounts|plate|holder|tray|switch|capacitor|program ?(card|box)|program(ming)? module|screws?|stand)\b'
+exclude_name = '(?i)\b(fan|heat ?sink|case|cover|mount|mounts|plate|holder|tray|switch|capacitor|program ?(card|box)|program(ming)? module|screws?|stand|transmission gearbox|control line)\b'
 marks = ["current_a"]
 facts = [
   { fact = "current", label = "Current rating", any = ["current_a"] },

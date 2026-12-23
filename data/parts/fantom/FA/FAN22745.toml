@@ -12,8 +12,13 @@ category = "servo"
 size_class = "standard"
 torque_kgcm = 45
 
+voltage_range = "4.8V - 8.4V"
+performance = [
+  { voltage = 6, torque_kgcm = 34, torque_ozin = 473, speed_s = 0.115, source = "doc/fantom/product-pages-fantomracing-com" },
+  { voltage = 7.4, torque_kgcm = 39, torque_ozin = 542, speed_s = 0.1, source = "doc/fantom/product-pages-fantomracing-com" },
+  { voltage = 8.4, torque_kgcm = 45, torque_ozin = 625, speed_s = 0.085, source = "doc/fantom/product-pages-fantomracing-com" },
+]
+voltage = 8.4
+speed_s = 0.085
 [unchecked]
-speed = "https://fantomracing.com/products/fr745-45kg-high-torque-hv-standard-profile-programmable-digital-racing-servo"
-voltage = "https://fantomracing.com/products/fr745-45kg-high-torque-hv-standard-profile-programmable-digital-racing-servo"
-voltage-range = "https://fantomracing.com/products/fr745-45kg-high-torque-hv-standard-profile-programmable-digital-racing-servo"
 size = "https://fantomracing.com/products/fr745-45kg-high-torque-hv-standard-profile-programmable-digital-racing-servo"
