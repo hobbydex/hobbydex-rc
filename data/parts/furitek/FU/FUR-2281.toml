@@ -12,5 +12,8 @@ teeth = 16
 links = [{ site = "Furitek", url = "https://furitek.com/products/furitek-16t-high-quality-steel-pinion-for-mini-komodo" }]
 
 module = 0.3
+equivalent_to = [
+  { spec = "spec/pinion/mod0.3-16t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
 [unstated]
 bore = "https://furitek.com/products/furitek-16t-high-quality-steel-pinion-for-mini-komodo"

@@ -18,6 +18,7 @@ color = "silver/gold"
 material = "aluminium"
 universal = true
 universal_basis = "size"
-[unstated]
-hex = "https://www.batrazzi.com/products/batrazzi-aluminum-1.2-8-lug-revolver-beadlock-wheels-4pcs"
-offset = "https://www.batrazzi.com/products/batrazzi-aluminum-1.2-8-lug-revolver-beadlock-wheels-4pcs"
+offset_mm = -1
+equivalent_to = [
+  { spec = "spec/wheel-hex/7mm", match = "exact", notes = "Hex size from the product page" },
+]
