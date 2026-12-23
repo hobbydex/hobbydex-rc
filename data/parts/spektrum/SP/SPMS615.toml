@@ -15,6 +15,9 @@ waterproof = true
 size_class = "mini"
 torque_kgcm = 2.2
 
+equivalent_to = [
+  { spec = "spec/servo/mini", match = "functional", basis = "maker", notes = "Size class mini stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.horizonhobby.com/product/spektrum-s615-mini-2.2kg-waterproof-surface-servo-valvryn/SPMS615.html"
 voltage = "https://www.horizonhobby.com/product/spektrum-s615-mini-2.2kg-waterproof-surface-servo-valvryn/SPMS615.html"

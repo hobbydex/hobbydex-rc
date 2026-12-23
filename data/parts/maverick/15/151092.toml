@@ -19,3 +19,7 @@ performance = [
 voltage = 5
 torque_kgcm = 3
 speed_s = 0.2
+dimensions_mm = [28, 29.6, 13.2]
+equivalent_to = [
+  { spec = "spec/servo/mini-25t", match = "close", basis = "dimensions", source = "doc/maverick/product-pages-maverick-rc-com", notes = "Size class from the case dimensions (28x29.6x13.2 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

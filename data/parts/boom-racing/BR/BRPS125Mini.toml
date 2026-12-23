@@ -31,3 +31,7 @@ voltage = 8.4
 torque_kgcm = 9
 speed_s = 0.07
 voltage_range = "4.8V - 8.4V"
+dimensions_mm = [29, 13, 28]
+equivalent_to = [
+  { spec = "spec/servo/mini-25t", match = "close", basis = "maker", source = "doc/boom-racing/shop", notes = "Size class mini stated by the maker; 25T spline stated on the maker's page; check the mounting holes" },
+]

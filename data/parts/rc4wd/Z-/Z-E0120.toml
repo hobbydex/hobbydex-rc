@@ -21,5 +21,8 @@ voltage = 6
 torque_kgcm = 1.1
 speed_s = 0.08
 
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://store.rc4wd.com/micro-twister-servo-5g.html"

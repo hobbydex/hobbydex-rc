@@ -18,6 +18,9 @@ gear_material = "metal"
 connector = "JR"
 size_class = "standard"
 
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "maker", notes = "Size class standard stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.carson-modelsport.com/carson_en/categories/rc-systems/rc-servos/servo-cs-13-rc-servo-13-kg-waterproof-500502025-en.html"
 voltage = "https://www.carson-modelsport.com/carson_en/categories/rc-systems/rc-servos/servo-cs-13-rc-servo-13-kg-waterproof-500502025-en.html"

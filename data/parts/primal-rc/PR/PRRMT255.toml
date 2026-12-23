@@ -18,3 +18,6 @@ category = "pinion"
 teeth = 14
 module = 1.5
 bore_mm = 8
+equivalent_to = [
+  { spec = "spec/pinion/mod1.5-14t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

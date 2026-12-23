@@ -18,3 +18,6 @@ performance = [
 voltage = 6
 speed_s = 0.1
 torque_kgcm = 3.5
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "maker", notes = "Size class low-profile stated by the maker; spline not stated; check the mounting holes" },
+]

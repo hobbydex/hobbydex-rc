@@ -18,5 +18,9 @@ voltage = 6
 torque_kgcm = 21.8
 speed_s = 0.16
 
+dimensions_mm = [40.5, 20.2, 38]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40.5x20.2x38 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.etronix-rc.com/index.php?route=product/product&product_id=470"

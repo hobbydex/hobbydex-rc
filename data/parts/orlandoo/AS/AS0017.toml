@@ -14,5 +14,6 @@ torque_kgcm = 0.075
 speed_s = 0.05
 voltage = 3.7
 voltage_range = "2.8V - 4.2V"
-[unstated]
-size = "https://www.rcmart.com/sitemap1.xml"
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]

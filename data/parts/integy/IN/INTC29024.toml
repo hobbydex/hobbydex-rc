@@ -14,8 +14,10 @@ size_class = "mini"
 torque_kgcm = 2.2
 
 
+equivalent_to = [
+  { spec = "spec/servo/mini", match = "functional", basis = "maker", notes = "Size class mini stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://integy.com/products/all-terrain-off-road-vehicles-c29024"
 voltage = "https://integy.com/products/all-terrain-off-road-vehicles-c29024"
 voltage-range = "https://integy.com/products/all-terrain-off-road-vehicles-c29024"
-size = "https://integy.com/products/all-terrain-off-road-vehicles-c29024"

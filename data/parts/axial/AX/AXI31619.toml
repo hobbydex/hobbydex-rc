@@ -18,6 +18,9 @@ fits = [
   { kit = "kit/losi/micro-t-1-28", type = "direct", source = "doc/axial/horizon-part-pages" },
 ]
 
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 torque = "https://www.axialadventure.com/product/axial-as-1-micro-servo/AXI31619.html"
 speed = "https://www.axialadventure.com/product/axial-as-1-micro-servo/AXI31619.html"

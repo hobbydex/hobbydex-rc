@@ -22,5 +22,8 @@ voltage = 4.8
 torque_kgcm = 7.8
 speed_s = 0.13
 
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "close", basis = "maker", source = "doc/rc4wd/store", notes = "Size class low-profile stated by the maker; 25T spline stated on the maker's page; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://store.rc4wd.com/twister-low-profile-metal-gear-digital-shift-servo.html"

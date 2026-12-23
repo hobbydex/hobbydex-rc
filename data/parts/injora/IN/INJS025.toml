@@ -12,5 +12,9 @@ waterproof = true
 torque_kgcm = 25
 voltage_range = "4.8V - 6.0V"
 
+dimensions_mm = [40.5, 20, 40.5]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40.5x20x40.5 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage = "https://www.injora.com/products/injora-25kg-large-torque-waterproof-metal-gear-digital-servo-for-rc-model?variant=48257905066242"

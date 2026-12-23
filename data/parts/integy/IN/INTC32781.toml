@@ -11,8 +11,10 @@ size_class = "low-profile"
 torque_kgcm = 12
 
 
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "maker", notes = "Size class low-profile stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://integy.com/products/servos-digital-servos-for-rc-cars-boats-planes-helicopters-c32781"
 voltage = "https://integy.com/products/servos-digital-servos-for-rc-cars-boats-planes-helicopters-c32781"
 voltage-range = "https://integy.com/products/servos-digital-servos-for-rc-cars-boats-planes-helicopters-c32781"
-size = "https://integy.com/products/servos-digital-servos-for-rc-cars-boats-planes-helicopters-c32781"

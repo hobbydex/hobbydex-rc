@@ -20,3 +20,6 @@ speed_s = 0.1
 bearings = 2
 bearing_kind = "ball"
 dead_band_us = 2
+equivalent_to = [
+  { spec = "spec/servo/mini", match = "functional", basis = "maker", notes = "Size class mini stated by the maker; spline not stated; check the mounting holes" },
+]

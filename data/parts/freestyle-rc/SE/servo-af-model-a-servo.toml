@@ -18,3 +18,7 @@ performance = [
 voltage = 16.8
 torque_kgcm = 59.91
 speed_s = 0.1
+dimensions_mm = [40, 20, 41.5]
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "close", basis = "dimensions", source = "doc/freestyle-rc/product-pages-freestyle-rc-com", notes = "Size class from the case dimensions (40x20x41.5 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

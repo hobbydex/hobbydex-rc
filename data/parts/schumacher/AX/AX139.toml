@@ -16,8 +16,9 @@ voltage = 7.4
 torque_kgcm = 7.5
 speed_s = 0.08
 weight_g = 28.5
-[unchecked]
-size = "https://www.racing-cars.com/aerox-min1-coreless-1-12th-servo-ax139"
-
+dimensions_mm = [35, 15.1, 29.5]
+equivalent_to = [
+  { spec = "spec/servo/mini", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (35x15.1x29.5 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.racing-cars.com/aerox-min1-coreless-1-12th-servo-ax139"

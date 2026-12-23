@@ -21,5 +21,9 @@ voltage = 6
 torque_kgcm = 4
 speed_s = 0.1
 
+dimensions_mm = [32.2, 15, 28.1]
+equivalent_to = [
+  { spec = "spec/servo/mini", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (32.2x15x28.1 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://shop.lcracing.net/products/l6094-batan-d132f-digtal-servo-br-br-font-size-2-for-bhc-1-1st-font"

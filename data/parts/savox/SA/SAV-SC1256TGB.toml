@@ -15,3 +15,7 @@ performance = [
   { voltage = 6, torque_kgcm = 20, speed_s = 0.15, source = "doc/reedy/product-pages-cmldistribution-co-uk" },
 ]
 speed_s = 0.15
+dimensions_mm = [40.3, 20, 37.2]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40.3x20x37.2 mm); spline not stated; check the mounting holes" },
+]

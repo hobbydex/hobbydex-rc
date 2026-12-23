@@ -17,3 +17,7 @@ voltage = 6
 torque_kgcm = 10
 speed_s = 0.11
 voltage_range = "4.8-6V"
+dimensions_mm = [38, 41.8, 20.2]
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "close", basis = "dimensions", source = "doc/maverick/product-pages-maverick-rc-com", notes = "Size class from the case dimensions (38x41.8x20.2 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

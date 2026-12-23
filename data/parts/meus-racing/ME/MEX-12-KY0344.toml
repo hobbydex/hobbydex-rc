@@ -20,5 +20,7 @@ torque_kgcm = 8.5
 speed_s = 0.058
 voltage = 8.4
 voltage_range = "4.8V - 8.4V"
-[unstated]
-size = "https://www.meusracing.com/products/brushless-high-torque-micro-servo-us-warehouse?variant=44450824945801"
+dimensions_mm = [23, 12, 27]
+equivalent_to = [
+  { spec = "spec/servo/micro-25t", match = "close", basis = "maker", notes = "Size class micro stated by the maker; 25T spline stated on the maker's page; check the mounting holes" },
+]

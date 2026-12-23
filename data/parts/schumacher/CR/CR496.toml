@@ -20,5 +20,9 @@ voltage = 6
 speed_s = 0.08
 torque_kgcm = 9
 
+dimensions_mm = [40.4, 37.2, 20.2]
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "close", basis = "dimensions", source = "doc/schumacher/racing-cars-shop", notes = "Size class from the case dimensions (40.4x37.2x20.2 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.racing-cars.com/radio-gear/servos/core-rc-9008tg-digital-servo-9kg-08-sec-cr496"

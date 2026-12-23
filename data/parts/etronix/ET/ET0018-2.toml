@@ -17,5 +17,9 @@ voltage = 7.4
 torque_kgcm = 9
 speed_s = 0.13
 
+dimensions_mm = [40.7, 20.4, 37]
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "close", basis = "maker", source = "doc/etronix/product-pages-etronix-rc-com", notes = "Size class standard stated by the maker; 25T spline stated on the maker's page; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.etronix-rc.com/index.php?route=product/product&product_id=591"

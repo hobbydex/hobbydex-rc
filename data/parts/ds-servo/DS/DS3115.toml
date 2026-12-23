@@ -26,5 +26,6 @@ links = [
   { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-ds3115-ds003", kind = "dealer" },
 ]
 
-[unstated]
-size = "doc/ds-servo/ds3115-datasheet"
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40x20x40.5 mm); spline not stated; check the mounting holes" },
+]

@@ -12,3 +12,6 @@ documents = ["doc/axial/tacj0300-manual-multi"]
 links = [
   { site = "Horizon Hobby (Internet Archive)", url = "https://web.archive.org/web/20210116030737/https://www.horizonhobby.com/product/tsx35-standard-analog-sport-servo/TACM0235.html", kind = "archive" },
 ]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "maker", notes = "Size class standard stated by the maker; spline not stated; check the mounting holes" },
+]

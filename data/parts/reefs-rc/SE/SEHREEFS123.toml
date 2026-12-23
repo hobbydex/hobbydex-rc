@@ -19,3 +19,6 @@ bearing_kind = "ball"
 dead_band_us = 2
 torque_kgcm = 13.83
 voltage = 6
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "maker", notes = "Size class standard stated by the maker; spline not stated; check the mounting holes" },
+]

@@ -22,5 +22,6 @@ performance = [
   { voltage = 8.4, torque_kgcm = 104.66, torque_ozin = 1453.5, source = "doc/spektrum/product-pages-horizonhobby-com" },
 ]
 
-[unstated]
-size = "https://www.horizonhobby.com/product/spektrum-s9120bl-1-5-digital-hv-high-torque-brushless-metal-gear-surface-servo/SPMSS9120BL.html"
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (62.7x30x27.2 mm); spline not stated; check the mounting holes" },
+]

@@ -16,6 +16,9 @@ notes = "Horizon's page states 102 x 51 x 28 mm as the product size: too large f
 gear_material = "metal"
 torque_kgcm = 9
 
+equivalent_to = [
+  { spec = "spec/servo/standard-23t", match = "close", basis = "maker", notes = "Size class standard stated by the maker; 23T spline stated in the name; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.horizonhobby.com/product/spektrum-s605-standard-hv-waterproof-9kg-23t-metal-gear-surface-servo/SPMS605HV.html"
 voltage = "https://www.horizonhobby.com/product/spektrum-s605-standard-hv-waterproof-9kg-23t-metal-gear-surface-servo/SPMS605HV.html"

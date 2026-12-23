@@ -20,5 +20,7 @@ torque_kgcm = 8.5
 speed_s = 0.058
 voltage = 8.4
 voltage_range = "4.8V - 8.4V"
-[unstated]
-size = "https://www.meusracing.com/products/v2-brushless-high-torque-micro-shifting-servo?variant=45079976312969"
+dimensions_mm = [23, 12, 27]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]

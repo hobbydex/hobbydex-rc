@@ -19,3 +19,6 @@ bearings = 2
 bearing_kind = "ball"
 dead_band_us = 2
 material = "brass"
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]

@@ -16,6 +16,9 @@ size_class = "micro"
 torque_kgcm = 1.5
 voltage = 4.8
 
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://carisma-shop.com/products/carisma-f14-evo-ms20ds-micro-servo-1-5kg-4-8v"
 voltage-range = "https://carisma-shop.com/products/carisma-f14-evo-ms20ds-micro-servo-1-5kg-4-8v"

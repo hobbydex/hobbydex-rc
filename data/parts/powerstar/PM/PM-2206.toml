@@ -18,5 +18,6 @@ spline_teeth = 24
 gear_material = "steel"
 motor = "coreless"
 
-[unchecked]
-size = "https://circusrc.com/2026/11/powerstar-pm-2206-coreless-programmable-pico-servo/"
+equivalent_to = [
+  { spec = "spec/servo/micro-24t", match = "close", basis = "dimensions", notes = "Size class from the case dimensions (20x22.4x8 mm); 24T spline; check the mounting holes" },
+]

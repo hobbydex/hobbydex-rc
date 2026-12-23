@@ -19,7 +19,9 @@ color = "black"
 torque_kgcm = 1.0
 voltage = 7.4
 voltage_range = "5V - 7.4V"
+dimensions_mm = [24, 17, 9]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unchecked]
 speed = "https://www.meusracing.com/products/scx30-coreless-micro-servo?variant=45240930697353"
-[unstated]
-size = "https://www.meusracing.com/products/scx30-coreless-micro-servo?variant=45240930697353"

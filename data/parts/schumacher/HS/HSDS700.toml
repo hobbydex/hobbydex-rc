@@ -21,3 +21,7 @@ performance = [
 voltage = 7.4
 speed_s = 0.06
 voltage_range = "6.0V - 7.4V"
+dimensions_mm = [39.5, 20, 38.6]
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "close", basis = "dimensions", source = "doc/schumacher/racing-cars-shop", notes = "Size class from the case dimensions (39.5x20x38.6 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

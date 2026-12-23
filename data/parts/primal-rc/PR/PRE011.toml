@@ -20,3 +20,8 @@ torque_kgcm = 100
 links = [
   { site = "Fearless RC", url = "https://fearlessrc.com/product/prpre011/", kind = "dealer" },
 ]
+dimensions_mm = [65.8, 30, 57.4]
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (65.8x30x57.4 mm); spline not stated; check the mounting holes" },
+]
+speed_s = 0.13

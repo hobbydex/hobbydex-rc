@@ -14,6 +14,9 @@ notes = "Horizon's page states 140 x 102 x 13 mm as the product size: too large 
 gear_material = "metal"
 torque_kgcm = 2.5
 
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.horizonhobby.com/product/spektrum-micro-metal-gear-servo-2.5kg/SPMSSX114.html"
 voltage = "https://www.horizonhobby.com/product/spektrum-micro-metal-gear-servo-2.5kg/SPMSSX114.html"

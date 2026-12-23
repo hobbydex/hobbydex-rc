@@ -17,3 +17,7 @@ performance = [
 ]
 voltage = 14
 torque_kgcm = 48
+dimensions_mm = [40, 20, 30]
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "close", basis = "dimensions", source = "doc/holmes-hobbies/store", notes = "Size class from the case dimensions (40x20x30 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

@@ -21,5 +21,6 @@ voltage = 8.4
 torque_kgcm = 33
 speed_s = 0.068
 voltage_range = "4.8V - 8.4V"
-[unchecked]
-size = "https://r1wurks.com/products/r1wurks-digital-drive-4-servo-low-profile"
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "close", basis = "maker", source = "doc/r1-wurks/store", notes = "Size class low-profile stated by the maker; 25T spline stated on the maker's page; check the mounting holes" },
+]

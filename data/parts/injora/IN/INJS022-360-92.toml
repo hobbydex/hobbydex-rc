@@ -17,3 +17,7 @@ performance = [
   { voltage = 6, torque_kgcm = 22, source = "doc/injora/store" },
 ]
 voltage = 6
+dimensions_mm = [40, 20, 28.8]
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40x20x28.8 mm); spline not stated; check the mounting holes" },
+]
