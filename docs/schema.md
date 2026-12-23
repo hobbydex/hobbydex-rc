@@ -1303,11 +1303,14 @@ never from a list of figures or a figure that belongs to another item; a
 degree sign alone (Kyosho, Atomic RC) is not stored. A tyre on a wheel links to
 the wheel hex spec like a wheel.
 
-Shock springs carry, when the name states them: `rate` (the brand's word:
-soft | medium | hard | super soft | super hard), `rate_n_mm` (XRAY's C=0.86),
+Shock springs carry, when the name states them: `rate` (the brand's word
+with its step: soft | medium | hard, "super soft", "2x hard", "xx-hard",
+"medium soft"; none when the name lists several), `rate_n_mm` (XRAY's C=0.86),
 `rate_lb_in` (3.95 lb), `wire_mm` and `free_length_mm` (a number, or a range
-as written, "75-77"). Rates are kept as stated, never converted. A brand's
-series of springs that differ only in those values shares a `range`
+as written, "75-77"). A bare 12, 13 or 14 mm is the bore of the shock
+the spring is for and is not stored. Rates are kept as stated, never
+converted. A brand's series of springs that differ only in those values
+shares a `range`
 ("team-corally/shock-spring-free-rate-wire-c-00180-springs"), set by
 tools/link_spring_props.py.
 
