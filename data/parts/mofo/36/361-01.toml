@@ -14,10 +14,10 @@ color = "black"
 material = "aluminium"
 voltage_range = "4.8V - 8.4V"
 performance = [
-  { voltage = 4.8, speed_s = 0.155, source = "doc/mofo/shop" },
-  { voltage = 6, speed_s = 0.132, source = "doc/mofo/shop" },
-  { voltage = 7.4, speed_s = 0.105, source = "doc/mofo/shop" },
-  { voltage = 8.4, speed_s = 0.093, source = "doc/mofo/shop" },
+  { voltage = 4.8, speed_s = 0.155, source = "doc/mofo/shop", torque_kgcm = 7.8, torque_ozin = 108 },
+  { voltage = 6, speed_s = 0.132, source = "doc/mofo/shop", torque_kgcm = 9.6, torque_ozin = 134 },
+  { voltage = 7.4, speed_s = 0.105, source = "doc/mofo/shop", torque_kgcm = 11.2, torque_ozin = 156 },
+  { voltage = 8.4, speed_s = 0.093, source = "doc/mofo/shop", torque_kgcm = 12.9, torque_ozin = 179 },
 ]
 voltage = 8.4
 speed_s = 0.093

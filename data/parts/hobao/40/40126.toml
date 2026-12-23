@@ -13,5 +13,9 @@ fits = [
   { kit = "kit/hobao/hyper-ex10", type = "replaces", source = "doc/hobao/cml-distribution-spares", notes = "Car named in the part's name or product page (link_car_names.py)" },
 ]
 
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
+]
+wheel_size = "2.2\""
 [unstated]
 offset = "https://hobaorc.myshopify.com/products/40126-front-wheel-2pcs"

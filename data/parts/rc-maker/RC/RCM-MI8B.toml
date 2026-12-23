@@ -13,5 +13,12 @@ material = "ceramic"
 
 color = "silver"
 provenance = "Colour read from the maker's product photo"
-[unchecked]
-size = "https://www.rcmaker.com.au/products/premium-ceramic-abec7-bearing-set-for-schumacher-mi8"
+includes = [
+  { spec = "spec/bearing/3-16x5-16x1-8-in", qty = 1 },
+  { spec = "spec/bearing/flanged-3-16x5-16x1-8-in", qty = 1 },
+  { spec = "spec/bearing/5x10x3", qty = 2 },
+  { spec = "spec/bearing/5x10x4", qty = 6 },
+  { spec = "spec/bearing/10x15x4", qty = 4 },
+]
+pack_qty = 14
+pack_qty_basis = "includes"

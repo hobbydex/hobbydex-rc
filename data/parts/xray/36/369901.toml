@@ -17,5 +17,8 @@ fits = [
 ]
 documents = ["doc/xray/xb4-2015-part-list", "doc/xray/xb4-2014-part-list"]
 
+equivalent_to = [
+  { spec = "spec/wheel-hex/14mm", match = "exact", notes = "Hex size from the product page" },
+]
 [unstated]
 offset = "https://www.teamxray.com/teamxray/products/proddesc.php?prod_id=4467"

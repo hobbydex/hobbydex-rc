@@ -10,5 +10,9 @@ links = [
 ]
 category = "bearing"
 
-[unchecked]
-size = "https://exorcdesign.com/products/ttf004b-ball-bearing-set"
+includes = [
+  { spec = "spec/bearing/5x11x4", qty = 16 },
+  { spec = "spec/bearing/5x8x2.5", qty = 10 },
+]
+pack_qty = 26
+pack_qty_basis = "includes"

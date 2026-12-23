@@ -14,9 +14,9 @@ category = "servo"
 spline_teeth = 25
 material = "aluminium"
 performance = [
-  { voltage = 6, speed_s = 0.15, source = "doc/reedy/product-pages-associatedelectrics-com" },
-  { voltage = 7.4, speed_s = 0.135, source = "doc/reedy/product-pages-associatedelectrics-com" },
-  { voltage = 8.4, speed_s = 0.12, source = "doc/reedy/product-pages-associatedelectrics-com" },
+  { voltage = 6, speed_s = 0.15, source = "doc/reedy/product-pages-associatedelectrics-com", torque_kgcm = 37, torque_ozin = 514 },
+  { voltage = 7.4, speed_s = 0.135, source = "doc/reedy/product-pages-associatedelectrics-com", torque_kgcm = 44, torque_ozin = 612 },
+  { voltage = 8.4, speed_s = 0.12, source = "doc/reedy/product-pages-associatedelectrics-com", torque_kgcm = 50, torque_ozin = 695 },
 ]
 voltage = 8.4
 speed_s = 0.12

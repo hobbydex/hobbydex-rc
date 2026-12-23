@@ -13,3 +13,10 @@ dimensions_mm = [23, 11, 21]
 equivalent_to = [
   { spec = "spec/servo/micro", match = "close", notes = "Size class from the case size in the name (23x11x21 mm); spline not stated" },
 ]
+performance = [
+  { voltage = 4.8, torque_kgcm = 1.6, speed_s = 0.12, source = "doc/hrc-racing/store" },
+  { voltage = 6, torque_kgcm = 1.8, speed_s = 0.1, source = "doc/hrc-racing/store" },
+]
+voltage = 4.8
+speed_s = 0.12
+voltage_range = "4.8V - 6.0V"

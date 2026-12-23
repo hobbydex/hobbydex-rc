@@ -13,3 +13,12 @@ material = "titanium"
 torque_kgcm = 20
 dimensions_mm = [40.8, 26.5, 20.2]
 weight_g = 51
+performance = [
+  { voltage = 4.8, torque_kgcm = 13.5, speed_s = 0.11, source = "doc/hrc-racing/store" },
+  { voltage = 6, torque_kgcm = 15, speed_s = 0.09, source = "doc/hrc-racing/store" },
+  { voltage = 7.2, torque_kgcm = 18.5, speed_s = 0.07, source = "doc/hrc-racing/store" },
+  { voltage = 8.4, torque_kgcm = 20, speed_s = 0.065, source = "doc/hrc-racing/store" },
+]
+voltage = 8.4
+speed_s = 0.065
+voltage_range = "4.8V - 8.4V"

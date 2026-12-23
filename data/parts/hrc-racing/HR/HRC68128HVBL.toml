@@ -14,3 +14,10 @@ links = [
 torque_kgcm = 28
 dimensions_mm = [42, 38, 20]
 weight_g = 53
+performance = [
+  { voltage = 6, torque_kgcm = 24, speed_s = 0.08, source = "doc/hrc-racing/store" },
+  { voltage = 7.4, torque_kgcm = 28, speed_s = 0.07, source = "doc/hrc-racing/store" },
+]
+voltage = 7.4
+speed_s = 0.07
+voltage_range = "6.0V - 7.4V"

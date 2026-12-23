@@ -14,3 +14,12 @@ links = [
 material = "titanium"
 torque_kgcm = 44
 dimensions_mm = [40, 37, 20]
+performance = [
+  { voltage = 4.8, torque_kgcm = 27.5, speed_s = 0.13, source = "doc/hrc-racing/store" },
+  { voltage = 6, torque_kgcm = 31.8, speed_s = 0.1, source = "doc/hrc-racing/store" },
+  { voltage = 7.4, torque_kgcm = 38.2, speed_s = 0.09, source = "doc/hrc-racing/store" },
+  { voltage = 8.4, torque_kgcm = 44, speed_s = 0.08, source = "doc/hrc-racing/store" },
+]
+voltage = 8.4
+speed_s = 0.08
+voltage_range = "4.8V - 8.4V"

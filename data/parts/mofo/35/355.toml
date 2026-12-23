@@ -14,10 +14,10 @@ color = "black"
 material = "brass"
 voltage_range = "4.8V - 8.4V"
 performance = [
-  { voltage = 4.8, speed_s = 0.155, source = "doc/mofo/shop" },
-  { voltage = 6, speed_s = 0.132, source = "doc/mofo/shop" },
-  { voltage = 7.4, speed_s = 0.105, source = "doc/mofo/shop" },
-  { voltage = 8.4, speed_s = 0.093, source = "doc/mofo/shop" },
+  { voltage = 4.8, speed_s = 0.155, source = "doc/mofo/shop", torque_kgcm = 4.2, torque_ozin = 58 },
+  { voltage = 6, speed_s = 0.132, source = "doc/mofo/shop", torque_kgcm = 4.7, torque_ozin = 65 },
+  { voltage = 7.4, speed_s = 0.105, source = "doc/mofo/shop", torque_kgcm = 5.5, torque_ozin = 77 },
+  { voltage = 8.4, speed_s = 0.093, source = "doc/mofo/shop", torque_kgcm = 6.3, torque_ozin = 88 },
 ]
 voltage = 8.4
 speed_s = 0.093
