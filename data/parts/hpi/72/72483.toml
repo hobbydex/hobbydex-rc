@@ -18,3 +18,6 @@ material = "steel"
 color = "black"
 bore_mm = 2
 pitch_dp = 48
+equivalent_to = [
+  { spec = "spec/pinion/48dp-11t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

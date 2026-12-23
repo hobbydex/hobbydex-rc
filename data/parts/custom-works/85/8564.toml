@@ -13,5 +13,7 @@ links = [
 pack_qty = 2
 pack_qty_basis = "name"
 
-[unstated]
-size = "https://web.archive.org/web/20250321202926/https://www.customworksrc.com/product-category/parts/parts-by-kits/out5-rock5/page/11/"
+material = "ceramic"
+equivalent_to = [
+  { spec = "spec/bearing/5x13x4", match = "close", notes = "Width not stated in the name; 4 mm is the standard width of a 5x13 bearing (695)" },
+]

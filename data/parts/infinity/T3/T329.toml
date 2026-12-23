@@ -6,3 +6,8 @@ notes = "Name read by OCR from a scanned infinity manual; verify before relying 
 name_source = "ocr"
 documents = ["doc/infinity/10180-001"]
 category = "chassis"
+material = "carbon"
+fits = [
+  { kit = "kit/infinity/if14-2-mid", releases = ["release/infinity/if14-2-mid"], type = "replaces", source = "doc/infinity/10256-001", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/infinity/if14-2-team-edition", releases = ["release/infinity/if14-2-team-edition"], type = "replaces", source = "doc/infinity/10180-001", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

@@ -18,5 +18,6 @@ links = [
 pack_qty = 2
 pack_qty_basis = "name"
 
-[unstated]
-size = "https://web.archive.org/web/20230322170402/https://www.customworksrc.com/product-category/parts-by-kits/enforcer-7-parts/"
+equivalent_to = [
+  { spec = "spec/bearing/5x8x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
