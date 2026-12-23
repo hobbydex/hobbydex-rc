@@ -14,9 +14,13 @@ links = [
 ]
 
 name_source = "dealer"
+performance = [
+  { voltage = 6, torque_kgcm = 7, speed_s = 0.13, source = "doc/g-force/product-pages-gforce-hobby-jp" },
+  { voltage = 7.4, torque_kgcm = 8, speed_s = 0.11, source = "doc/g-force/product-pages-gforce-hobby-jp" },
+]
+voltage = 7.4
+torque_kgcm = 8
+speed_s = 0.11
 [unstated]
-torque = "https://www.rcmart.com/sitemap4.xml"
-speed = "https://www.rcmart.com/sitemap4.xml"
-voltage = "https://www.rcmart.com/sitemap4.xml"
 voltage-range = "https://www.rcmart.com/sitemap4.xml"
 size = "https://www.rcmart.com/sitemap4.xml"

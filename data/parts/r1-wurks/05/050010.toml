@@ -11,9 +11,15 @@ links = [
 category = "servo"
 size_class = "low-profile"
 
+performance = [
+  { voltage = 4.8, torque_kgcm = 20, torque_ozin = 278, speed_s = 0.11, source = "doc/r1-wurks/store" },
+  { voltage = 6, torque_kgcm = 25, torque_ozin = 347, speed_s = 0.09, source = "doc/r1-wurks/store" },
+  { voltage = 7.4, torque_kgcm = 30, torque_ozin = 417, speed_s = 0.08, source = "doc/r1-wurks/store" },
+  { voltage = 8.4, torque_kgcm = 33, torque_ozin = 458, speed_s = 0.068, source = "doc/r1-wurks/store" },
+]
+voltage = 8.4
+torque_kgcm = 33
+speed_s = 0.068
+voltage_range = "4.8V - 8.4V"
 [unchecked]
-torque = "https://r1wurks.com/products/r1wurks-digital-drive-4-servo-low-profile"
-speed = "https://r1wurks.com/products/r1wurks-digital-drive-4-servo-low-profile"
-voltage = "https://r1wurks.com/products/r1wurks-digital-drive-4-servo-low-profile"
-voltage-range = "https://r1wurks.com/products/r1wurks-digital-drive-4-servo-low-profile"
 size = "https://r1wurks.com/products/r1wurks-digital-drive-4-servo-low-profile"

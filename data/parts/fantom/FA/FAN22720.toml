@@ -12,8 +12,13 @@ category = "servo"
 size_class = "low-profile"
 torque_kgcm = 20
 
+voltage_range = "4.8V - 8.4V"
+performance = [
+  { voltage = 6, torque_kgcm = 17, torque_ozin = 236, speed_s = 0.09, source = "doc/fantom/product-pages-fantomracing-com" },
+  { voltage = 7.4, torque_kgcm = 19.5, torque_ozin = 271, speed_s = 0.08, source = "doc/fantom/product-pages-fantomracing-com" },
+  { voltage = 8.4, torque_kgcm = 20, torque_ozin = 278, speed_s = 0.07, source = "doc/fantom/product-pages-fantomracing-com" },
+]
+voltage = 8.4
+speed_s = 0.07
 [unchecked]
-speed = "https://fantomracing.com/products/fr720-20kg-high-torque-hv-low-profile-programmable-digital-racing-servo"
-voltage = "https://fantomracing.com/products/fr720-20kg-high-torque-hv-low-profile-programmable-digital-racing-servo"
-voltage-range = "https://fantomracing.com/products/fr720-20kg-high-torque-hv-low-profile-programmable-digital-racing-servo"
 size = "https://fantomracing.com/products/fr720-20kg-high-torque-hv-low-profile-programmable-digital-racing-servo"
