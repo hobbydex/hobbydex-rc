@@ -13,6 +13,9 @@ gtin = "605482132234"
 category = "servo"
 size_class = "standard"
 
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "maker", notes = "Size class standard stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 torque = "https://www.horizonhobby.com/product/spektrum-a391-standard-digital-servo/SPMSA391.html"
 speed = "https://www.horizonhobby.com/product/spektrum-a391-standard-digital-servo/SPMSA391.html"

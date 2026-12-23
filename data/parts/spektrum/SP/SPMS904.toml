@@ -14,7 +14,9 @@ dimensions_mm = [59.1, 29, 54.9]
 torque_kgcm = 35.8
 
 voltage = 6
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (59.1x29x54.9 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.horizonhobby.com/product/spektrum-s904-1-6-scale-digital-18kg-waterproof-surface-servo/SPMS904.html"
-size = "https://www.horizonhobby.com/product/spektrum-s904-1-6-scale-digital-18kg-waterproof-surface-servo/SPMS904.html"
 voltage-range = "https://www.horizonhobby.com/product/spektrum-s904-1-6-scale-digital-18kg-waterproof-surface-servo/SPMS904.html"

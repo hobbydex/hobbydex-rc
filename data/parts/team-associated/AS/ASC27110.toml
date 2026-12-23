@@ -16,3 +16,6 @@ dimensions_mm = [41, 20, 38]
 voltage_range = "6.0V - 7.4V"
 torque_kgcm = 7.0
 voltage = 7.4
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (41x20x38 mm); spline not stated; check the mounting holes" },
+]

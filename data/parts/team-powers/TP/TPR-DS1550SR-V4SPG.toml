@@ -19,5 +19,6 @@ performance = [
   { voltage = 8.4, torque_kgcm = 15, source = "doc/team-powers/product-pages-team-powers-com" },
 ]
 material = "aluminium"
-[unstated]
-size = "https://www.team-powers.com/index.php?thispage=viewproduct&c=-1&s=-1&p=623"
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "maker", notes = "Size class low-profile stated by the maker; spline not stated; check the mounting holes" },
+]

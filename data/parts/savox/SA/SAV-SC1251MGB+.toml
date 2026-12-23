@@ -15,3 +15,6 @@ performance = [
   { voltage = 6, torque_kgcm = 9, torque_ozin = 125, speed_s = 0.09, source = "doc/reedy/product-pages-cmldistribution-co-uk" },
 ]
 speed_s = 0.09
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "maker", notes = "Size class low-profile stated by the maker; spline not stated; check the mounting holes" },
+]

@@ -18,7 +18,9 @@ material = "brass"
 torque_kgcm = 4.8
 voltage = 7.4
 voltage_range = "5V - 7.4V"
+dimensions_mm = [16.8, 9.1, 23]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (16.8x9.1x23 mm); spline not stated; check the mounting holes" },
+]
 [unchecked]
 speed = "https://www.meusracing.com/products/scx30-v2-coreless-high-torque-servo?variant=48619130355849"
-[unstated]
-size = "https://www.meusracing.com/products/scx30-v2-coreless-high-torque-servo?variant=48619130355849"

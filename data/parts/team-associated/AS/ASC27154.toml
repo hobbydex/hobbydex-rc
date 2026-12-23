@@ -17,3 +17,6 @@ gear_material = "metal"
 voltage_range = "4.8V - 8.4V"
 torque_kgcm = 13
 voltage = 6
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "maker", notes = "Size class low-profile stated by the maker; spline not stated; check the mounting holes" },
+]

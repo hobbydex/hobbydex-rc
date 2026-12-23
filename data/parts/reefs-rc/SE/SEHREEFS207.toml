@@ -14,3 +14,6 @@ voltage_range = "4.8V - 8.4V"
 dead_band_us = 2
 torque_kgcm = 2.66
 voltage = 6
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (20x8x18 mm); spline not stated; check the mounting holes" },
+]

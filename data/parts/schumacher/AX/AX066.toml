@@ -20,8 +20,9 @@ voltage = 8.4
 torque_kgcm = 30
 speed_s = 0.055
 weight_g = 63
-[unchecked]
-size = "https://www.racing-cars.com/aerox-mp1-1-10th-brushless-servo-ax066"
-
+dimensions_mm = [41, 20, 29]
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "close", basis = "dimensions", source = "doc/schumacher/racing-cars-shop", notes = "Size class from the case dimensions (41x20x29 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.racing-cars.com/aerox-mp1-1-10th-brushless-servo-ax066"

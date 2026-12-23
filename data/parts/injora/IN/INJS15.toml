@@ -24,3 +24,7 @@ voltage = 7.4
 torque_kgcm = 17.7
 speed_s = 0.073
 documents = ["doc/injora/youtube-wOJ0JbYCPxw"]
+dimensions_mm = [23, 12, 27.5]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]

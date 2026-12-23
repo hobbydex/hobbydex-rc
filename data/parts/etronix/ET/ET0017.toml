@@ -18,5 +18,9 @@ voltage = 6
 torque_kgcm = 6
 speed_s = 0.19
 
+dimensions_mm = [40.5, 20, 35.5]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "maker", notes = "Size class standard stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.etronix-rc.com/index.php?route=product/product&product_id=550"

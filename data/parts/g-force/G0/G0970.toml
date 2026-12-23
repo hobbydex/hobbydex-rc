@@ -19,7 +19,10 @@ performance = [
 ]
 voltage = 7.4
 torque_kgcm = 9
+dimensions_mm = [40.8, 20.2, 27.1]
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40.8x20.2x27.1 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.rcmart.com/sitemap4.xml"
 voltage-range = "https://www.rcmart.com/sitemap4.xml"
-size = "https://www.rcmart.com/sitemap4.xml"

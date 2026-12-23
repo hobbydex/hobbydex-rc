@@ -17,3 +17,6 @@ dimensions_mm = [38.5, 19, 32]
 weight_g = 39
 connector = "JR"
 size_class = "standard"
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "maker", notes = "Size class standard stated by the maker; spline not stated; check the mounting holes" },
+]

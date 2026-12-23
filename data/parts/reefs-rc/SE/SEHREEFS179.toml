@@ -17,3 +17,6 @@ dead_band_us = 2
 material = "brass"
 torque_kgcm = 54.73
 voltage = 6
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40x20x38 mm); spline not stated; check the mounting holes" },
+]

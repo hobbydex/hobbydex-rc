@@ -24,3 +24,7 @@ performance = [
 ]
 voltage = 7.4
 speed_s = 0.13
+dimensions_mm = [65.8, 30, 57.4]
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (65.8x30x57.4 mm); spline not stated; check the mounting holes" },
+]

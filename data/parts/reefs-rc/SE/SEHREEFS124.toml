@@ -19,3 +19,6 @@ bearing_kind = "ball"
 dead_band_us = 2
 voltage = 12
 voltage_range = "12.0V - 16.8V"
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "maker", notes = "Size class standard stated by the maker; spline not stated; check the mounting holes" },
+]

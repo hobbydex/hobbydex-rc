@@ -20,3 +20,6 @@ performance = [
   { voltage = 6, torque_kgcm = 3.01, torque_ozin = 41.8, source = "doc/spektrum/product-pages-horizonhobby-com" },
 ]
 
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]

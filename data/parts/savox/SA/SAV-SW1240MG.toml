@@ -16,3 +16,7 @@ performance = [
   { voltage = 8.4, torque_kgcm = 75, speed_s = 0.15, source = "doc/reedy/product-pages-cmldistribution-co-uk" },
 ]
 speed_s = 0.17
+dimensions_mm = [59, 54.35, 29]
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (59x54.35x29 mm); spline not stated; check the mounting holes" },
+]

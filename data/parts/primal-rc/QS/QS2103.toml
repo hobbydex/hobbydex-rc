@@ -22,3 +22,7 @@ performance = [
 voltage = 5
 torque_kgcm = 20
 speed_s = 0.16
+dimensions_mm = [40.8, 20.1, 38]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40.8x20.1x38 mm); spline not stated; check the mounting holes" },
+]

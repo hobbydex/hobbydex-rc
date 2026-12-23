@@ -22,5 +22,8 @@ voltage = 6
 torque_kgcm = 5.94
 speed_s = 0.12
 
+equivalent_to = [
+  { spec = "spec/servo/mini-21t", match = "close", basis = "maker", source = "doc/rc4wd/store", notes = "Size class mini stated by the maker; 21T spline stated on the maker's page; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://store.rc4wd.com/mini-shift-servo-for-miller-motorsports-pro-rock-racer.html"

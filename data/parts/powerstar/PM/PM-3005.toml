@@ -18,5 +18,6 @@ spline_teeth = 25
 gear_material = "steel"
 motor = "brushless"
 
-[unchecked]
-size = "https://circusrc.com/2026/10/powerstar-pm-3005-high-torque-low-profile-servo/"
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "close", basis = "dimensions", notes = "Size class from the case dimensions (40.8x20.2x30 mm); 25T spline; check the mounting holes" },
+]

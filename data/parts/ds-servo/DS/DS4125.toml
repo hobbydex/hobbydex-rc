@@ -15,6 +15,8 @@ links = [
   { site = "Robitronic (dealer)", url = "https://shop.robitronic.com/en/dsservo-ds4125-ds027", kind = "dealer" },
 ]
 
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "maker", notes = "Size class low-profile stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage-range = "doc/ds-servo/robitronic-shop"
-size = "doc/ds-servo/robitronic-shop"

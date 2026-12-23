@@ -26,5 +26,6 @@ performance = [
   { voltage = 6, speed_s = 0.095, source = "doc/meus-racing/shop" },
   { voltage = 8.4, torque_kgcm = 8, torque_ozin = 111, speed_s = 0.075, source = "doc/meus-racing/shop" },
 ]
-[unstated]
-size = "https://www.meusracing.com/products/m3280s-8kg-digital-micro-servo"
+equivalent_to = [
+  { spec = "spec/servo/micro-25t", match = "close", basis = "maker", source = "doc/meus-racing/shop", notes = "Size class micro stated by the maker; 25T spline stated on the maker's page; check the mounting holes" },
+]

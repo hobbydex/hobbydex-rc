@@ -18,3 +18,7 @@ performance = [
 voltage = 8.4
 torque_kgcm = 38
 speed_s = 0.11
+dimensions_mm = [40, 20, 40.5]
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "close", basis = "dimensions", source = "doc/etronix/product-pages-etronix-rc-com", notes = "Size class from the case dimensions (40x20x40.5 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

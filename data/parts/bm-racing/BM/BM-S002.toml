@@ -16,7 +16,10 @@ performance = [
 voltage = 6
 torque_kgcm = 1.4
 weight_g = 9.35
+dimensions_mm = [24, 28, 11.3]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (24x28x11.3 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.rcmart.com/sitemap2.xml"
 voltage-range = "https://www.rcmart.com/sitemap2.xml"
-size = "https://www.rcmart.com/sitemap2.xml"

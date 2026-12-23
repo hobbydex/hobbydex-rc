@@ -19,3 +19,7 @@ performance = [
   { voltage = 6, torque_kgcm = 35, source = "doc/injora/store" },
 ]
 voltage = 6
+dimensions_mm = [40.5, 20, 40.5]
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "close", basis = "dimensions", notes = "Size class from the case dimensions (40.5x20x40.5 mm); 25T spline stated in the name; check the mounting holes" },
+]

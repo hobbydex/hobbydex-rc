@@ -18,5 +18,8 @@ links = [
 documents = ["doc/traxxas/89086-4-parts-list", "doc/traxxas/89087-4-parts-list"]
 
 wheel_size = "2.8\""
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the product page" },
+]
 [unstated]
 offset = "https://traxxas.com/8971-maxx-28-black-wheels-2"

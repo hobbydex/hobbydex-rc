@@ -13,8 +13,10 @@ category = "servo"
 dimensions_mm = [59.1, 29, 54.9]
 torque_kgcm = 35.8
 
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (59.1x29x54.9 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.horizonhobby.com/product/spektrum-s904hv-1-6-scale-digital-hv-18kg-steering-servo/SPMS904HV.html"
 voltage = "https://www.horizonhobby.com/product/spektrum-s904hv-1-6-scale-digital-hv-18kg-steering-servo/SPMS904HV.html"
 voltage-range = "https://www.horizonhobby.com/product/spektrum-s904hv-1-6-scale-digital-hv-18kg-steering-servo/SPMS904HV.html"
-size = "https://www.horizonhobby.com/product/spektrum-s904hv-1-6-scale-digital-hv-18kg-steering-servo/SPMS904HV.html"

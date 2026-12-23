@@ -27,5 +27,6 @@ performance = [
 ]
 material = "aluminium"
 
-[unstated]
-size = "https://www.horizonhobby.com/product/spektrum-a7100-mt-ms-metal-gear-hv-wing-servo/SPMSA7100.html"
+equivalent_to = [
+  { spec = "spec/servo/wing", match = "functional", basis = "maker", notes = "Size class wing stated by the maker; spline not stated; check the mounting holes" },
+]

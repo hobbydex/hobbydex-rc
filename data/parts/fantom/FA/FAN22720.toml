@@ -20,5 +20,6 @@ performance = [
 ]
 voltage = 8.4
 speed_s = 0.07
-[unchecked]
-size = "https://fantomracing.com/products/fr720-20kg-high-torque-hv-low-profile-programmable-digital-racing-servo"
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "maker", notes = "Size class low-profile stated by the maker; spline not stated; check the mounting holes" },
+]

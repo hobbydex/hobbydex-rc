@@ -10,6 +10,9 @@ links = [
 category = "servo"
 size_class = "micro"
 
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 torque = "https://shop.thundertiger.com/products/ace-c0915-micro-servo-8131"
 speed = "https://shop.thundertiger.com/products/ace-c0915-micro-servo-8131"

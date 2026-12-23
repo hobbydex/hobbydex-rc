@@ -27,5 +27,8 @@ fits = [
   { kit = "kit/losi/mtxl", type = "direct", source = "doc/losi/horizon-part-pages" },
 ]
 
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (66x58x30 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.losi.com/product/losi-s900s-1-5-scale-digital-metal-gear-servo/LOSB0884.html"

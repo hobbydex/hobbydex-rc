@@ -19,3 +19,6 @@ speed_s = 0.09
 bearings = 2
 bearing_kind = "ball"
 dead_band_us = 2
+equivalent_to = [
+  { spec = "spec/servo/low-profile", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (41x20x29 mm); spline not stated; check the mounting holes" },
+]

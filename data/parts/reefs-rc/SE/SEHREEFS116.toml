@@ -19,3 +19,6 @@ speed_s = 0.16
 bearings = 5
 bearing_kind = "ball"
 dead_band_us = 2
+equivalent_to = [
+  { spec = "spec/servo/jumbo", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (66x30x59 mm); spline not stated; check the mounting holes" },
+]

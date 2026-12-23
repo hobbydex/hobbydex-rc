@@ -18,5 +18,9 @@ performance = [
 ]
 voltage = 4.8
 
+dimensions_mm = [23, 12.2, 29]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.etronix-rc.com/index.php?route=product/product&product_id=346"
