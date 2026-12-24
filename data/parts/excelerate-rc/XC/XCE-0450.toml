@@ -12,5 +12,10 @@ category = "bearing"
 color = "silver"
 provenance = "Colour read from the maker's product photo"
 
-[unstated]
-size = "https://exceleraterc.com/team-gfrp-rubber-tire-ion-plus-bearing-kit/"
+includes = [
+  { spec = "spec/bearing/5x10x4", qty = 8 },
+  { spec = "spec/bearing/6x13x5", qty = 2 },
+  { spec = "spec/bearing/10x15x4", qty = 4 },
+]
+pack_qty = 14
+pack_qty_basis = "includes"

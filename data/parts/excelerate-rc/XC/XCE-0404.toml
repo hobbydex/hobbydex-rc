@@ -11,5 +11,11 @@ category = "bearing"
 
 color = "silver"
 provenance = "Colour read from the maker's product photo"
-[unchecked]
-size = "https://exceleraterc.com/team-associated-b74-2-ion-plus-bearing-kit/"
+includes = [
+  { spec = "spec/bearing/5x10x4", qty = 2 },
+  { spec = "spec/bearing/flanged-5x10x4", qty = 4 },
+  { spec = "spec/bearing/5x12x4", qty = 4 },
+  { spec = "spec/bearing/10x15x4", qty = 8 },
+]
+pack_qty = 18
+pack_qty_basis = "includes"

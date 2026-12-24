@@ -13,5 +13,9 @@ color = "silver"
 provenance = "Colour read from the maker's product photo"
 material = "ceramic"
 
-[unstated]
-size = "https://exceleraterc.com/prodigy-12-wgt-r-ion-plus-ceramic-bearing-kit/"
+includes = [
+  { spec = "spec/bearing/flanged-1-4x3-8x1-8-in", qty = 2 },
+  { spec = "spec/bearing/flanged-3-16x5-16x1-8-in", qty = 4 },
+]
+pack_qty = 6
+pack_qty_basis = "includes"

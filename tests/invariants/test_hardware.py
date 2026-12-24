@@ -3,7 +3,8 @@ their audit names)."""
 import collections, json, re
 
 from rules import (BALANCE_NAME, bearing_inch_id, BATTERY_ACCESSORY, BATTERY_ITSELF, ELEC_FIELDS, HW, MAT_WORDS, PLUG, count_unstated,
-                   gear_pitch_as_count, kit_sum, servo_named, servo_plugs, sold_in_packs, spec_mismatches)
+                   gear_pitch_as_count, kit_sum, rim_size_as_offset, servo_named, servo_plugs, sold_in_packs,
+                   spec_mismatches)
 
 
 def _parts(db, where, params=()):
@@ -83,6 +84,12 @@ def test_pack_qty_is_pitch(hard, db):
         if why:
             rows.append((p["id"], why))
     hard(rows, name="pack-qty-is-pitch")
+
+
+def test_offset_is_the_rim_size(hard, db):
+    """A wheel's offset_mm is not the rim width or diameter its name gives before the offset ("W=26mm Offset 3.5mm")."""
+    rows = [(p["id"], rim_size_as_offset(p)) for p in _parts(db, "json_type(p.data, '$.offset_mm') IS NOT NULL")]
+    hard([(i, why) for i, why in rows if why], name="offset-is-the-rim-size")
 
 
 def test_spec_mismatch(hard, db):
