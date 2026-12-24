@@ -132,6 +132,10 @@ host of one of them; an earlier `seen_by` may cite anything (the maker sitemap's
 that replaced the first one); a `seen_by` after it,
 or none without a stated date, fails too (docs/schema.md "first_seen").
 
+Wrong evidence for a bound (`test_releases.py`, hard): `seen-by-component-manual` fails a release whose `seen_by` comes from the
+manual of a radio, receiver, ESC or charger (it dates its own product); `seen-by-horizon-hyphen` fails a release or part with one
+of Horizon's hyphen numbers (`TLR-1053`) seen before 2023 (the source shows the older `TLR1053`).
+
 ## Adding an invariant
 
 A class of data bug we fix gets an invariant, so it cannot come back.
