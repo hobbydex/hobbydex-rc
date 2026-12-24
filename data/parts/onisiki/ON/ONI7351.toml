@@ -14,7 +14,6 @@ pack_qty = 2
 pack_qty_basis = "name"
 chemistry = "lipo"
 voltage = 6.0
-
 capacity_mah = 5800
 equivalent_to = [
   { spec = "spec/battery/lihv-2s-5800mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
@@ -22,7 +21,9 @@ equivalent_to = [
 cells = 2
 c_rating = 150
 case = "shorty"
-connector = "XT60"
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
 name_source = "dealer"
+
+[unstated]
+connector = "https://www.onisiki.com/onisiki-5800mah-2s-7-6v-150c-hv-5mm-lcg-shorty-lipo-battery-oni7346-x-2pcs-oni7351-00125561"

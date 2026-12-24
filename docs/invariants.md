@@ -66,6 +66,10 @@ charger, pack, axle) state none; a name figure beside a headline at another volt
 fields from the name on every part write and in the daily derive's name fields step; the rules are in
 `tests/invariants/rules.py` (`servo_name_figures`, `servo_name_gaps`).
 
+Weights of a shared page (`test_parts.py`, hard): `part-weight-of-shared-page` fails five or more parts of three or more
+categories that link one page and have the same `weight_g`: the weight is that of one product on a list, or of the
+product whose page the parts link. A weight a list states in the part's own row differs from its neighbours'.
+
 Material grades (`test_parts.py`, hard): `material-grade-model-year` fails a part with `material_grade = "2024"`: 2024 alone in a
 name is a model year; the alloy is named with its temper (2024-T3).
 
