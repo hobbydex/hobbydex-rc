@@ -2,6 +2,8 @@ id = "part/takashima/TKSM-067"
 brand = "brand/takashima"
 number = "TKSM-067"
 name = "E-Ring Stainless Ø1.2 Mi9 fit"
+seen_by = "2025-05-28"
+seen_by_source = "https://targetrc.com/products/takashima-d-13-maintainance-grease-diff-shock-black-ball-diff"
 name_source = "manufacturer"
 links = [
   { site = "Takashima D-13", url = "https://targetrc.com/products/takashima-d-13-e-ring-stainless-o1-2-mi9-fit-20pcs", kind = "maker" },
@@ -9,3 +11,10 @@ links = [
 pack_qty = 20
 pack_qty_basis = "name"
 category = "clip"
+equivalent_to = [
+  { spec = "spec/eclip/1.2mm", match = "functional", notes = "Shaft size from the name" },
+]
+material = "stainless"
+fits = [
+  { kit = "kit/schumacher/mi9", type = "direct", source = "doc/takashima/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
