@@ -23,3 +23,7 @@ voltage = 6
 torque_kgcm = 1.1
 speed_s = 0.12
 voltage_range = "4.8V - 6.0V"
+dimensions_mm = [23, 27.3, 12]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
