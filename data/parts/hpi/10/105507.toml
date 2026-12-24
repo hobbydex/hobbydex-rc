@@ -13,6 +13,9 @@ fits = [
 category = "servo"
 size_class = "micro"
 
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 torque = "https://www.hpiracing.com/en/part/105507"
 speed = "https://www.hpiracing.com/en/part/105507"

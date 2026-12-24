@@ -21,6 +21,7 @@ vehicle = "crawler"
 beadlock = true
 range = "meus-racing/scx30-df69-colours"
 
-[unstated]
-hex = "https://www.meusracing.com/products/0-7-inch-wheels-rims-for-scx30-ascent-32?variant=45168973185161"
-offset = "https://www.meusracing.com/products/0-7-inch-wheels-rims-for-scx30-ascent-32?variant=45168973185161"
+offset_mm = -0.75
+equivalent_to = [
+  { spec = "spec/wheel-hex/5mm", match = "exact", source = "doc/meus-racing/shop", notes = "Hex size from the product page" },
+]
