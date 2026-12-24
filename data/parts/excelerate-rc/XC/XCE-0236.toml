@@ -13,5 +13,9 @@ links = [
 category = "bearing"
 
 material = "ceramic"
-[unchecked]
-size = "https://exceleraterc.com/prodigy-f1-ion-ceramic-bearing-kit/"
+includes = [
+  { spec = "spec/bearing/flanged-1-4x3-8x1-8-in", qty = 2 },
+  { spec = "spec/bearing/5x10x4", qty = 4 },
+]
+pack_qty = 6
+pack_qty_basis = "includes"
