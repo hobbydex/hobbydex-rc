@@ -11,5 +11,11 @@ category = "bearing"
 
 material = "ceramic"
 
-[unstated]
-size = "https://exceleraterc.com/custom-works-rocket-5-outlaw-5-ion-ceramic-bearing-kit/"
+includes = [
+  { spec = "spec/bearing/5x8x2.5", qty = 2 },
+  { spec = "spec/bearing/5x10x4", qty = 10 },
+  { spec = "spec/bearing/5x13x4", qty = 2 },
+  { spec = "spec/bearing/10x15x4", qty = 2 },
+]
+pack_qty = 16
+pack_qty_basis = "includes"
