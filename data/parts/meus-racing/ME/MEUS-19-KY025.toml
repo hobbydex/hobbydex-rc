@@ -12,8 +12,13 @@ links = [
 ]
 category = "wheel"
 color = "gold"
-
-[unstated]
-size = "https://www.meusracing.com/products/mw1902-1-9-inch-wheels?variant=49693154541705"
-hex = "https://www.meusracing.com/products/mw1902-1-9-inch-wheels?variant=49693154541705"
-offset = "https://www.meusracing.com/products/mw1902-1-9-inch-wheels?variant=49693154541705"
+wheel_size = "1.9\""
+scale = "1/10"
+beadlock = true
+material = "aluminium"
+offset_mm = 0
+pack_qty = 4
+pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", source = "doc/meus-racing/shop", notes = "Hex size from the product page" },
+]

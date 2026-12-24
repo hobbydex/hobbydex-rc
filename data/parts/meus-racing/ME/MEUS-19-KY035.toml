@@ -12,8 +12,14 @@ links = [
 ]
 category = "wheel"
 color = "silver"
-
-[unstated]
-size = "https://www.meusracing.com/products/mw1905-1-9-inch-beadlock-wheels?variant=49693430415497"
-hex = "https://www.meusracing.com/products/mw1905-1-9-inch-beadlock-wheels?variant=49693430415497"
-offset = "https://www.meusracing.com/products/mw1905-1-9-inch-beadlock-wheels?variant=49693430415497"
+wheel_size = "1.9\""
+scale = "1/10"
+vehicle = "crawler"
+beadlock = true
+material = "aluminium"
+offset_mm = 0
+pack_qty = 4
+pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", source = "doc/meus-racing/shop", notes = "Hex size from the product page" },
+]
