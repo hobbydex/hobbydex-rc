@@ -226,3 +226,15 @@ def test_spring_length_is_the_bore(hard, db):
         if m and float(m[1]) == p["free_length_mm"]:
             bad.append((p["id"], f"free_length_mm {p['free_length_mm']} is the bore in the name"))
     hard(bad, name="spring-length-is-the-bore")
+
+
+def test_motor_spec_of_another_type(hard, db):
+    """A brushless motor links no spec of a brushed motor, and a brushed one none of a brushless motor: "540" in a
+    brushless motor's name is the size of its can, not the brushed 540 motor. The motor linker of hobbydex-tools
+    (tools/data/linkers/motor_specs.toml) reads the part's motor_type and takes such a row away."""
+    kind = {i: t for i, t in db.execute("SELECT id, json_extract(data, '$.motor_type') FROM records WHERE kind = 'spec' AND id LIKE 'spec/motor/%'")}
+    rows = []
+    for pid, mt, eq in db.execute("""SELECT id, json_extract(data, '$.motor_type'), json_extract(data, '$.equivalent_to') FROM records
+            WHERE kind = 'part' AND json_extract(data, '$.motor_type') IS NOT NULL AND json_type(data, '$.equivalent_to') = 'array'"""):
+        rows += [(pid, f"{mt} motor linked to {e['spec']}") for e in json.loads(eq) if kind.get(e.get("spec"), mt) not in (mt, None)]
+    hard(rows, name="motor-spec-of-another-type")
