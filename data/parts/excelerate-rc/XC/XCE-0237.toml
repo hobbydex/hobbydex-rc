@@ -11,5 +11,9 @@ category = "bearing"
 
 material = "ceramic"
 
-[unstated]
-size = "https://exceleraterc.com/ion-carpet-oval-ceramic-bearing-kit-spool/"
+includes = [
+  { spec = "spec/bearing/flanged-1-8x5-16x9-64-in", qty = 4 },
+  { spec = "spec/bearing/flanged-1-4x3-8x1-8-in", qty = 2 },
+]
+pack_qty = 6
+pack_qty_basis = "includes"
