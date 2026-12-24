@@ -414,3 +414,17 @@ def test_material_grade_model_year(hard):
     the temper (2024-T3), which the grade then carries."""
     hard("""SELECT id AS record, 'material_grade 2024 from ' || json_extract(data, '$.name') AS problem
         FROM records WHERE kind = 'part' AND json_extract(data, '$.material_grade') = '2024'""", name="material-grade-model-year")
+
+
+def test_part_weight_of_shared_page(hard):
+    """Five or more parts of three or more categories link one page and have the same weight: the page is a list of
+    products or the page of another product, and the weight is one row's of it (KO Propo's discontinued products: 312
+    parts of 42 g, the page's counter weight). Take the weight off the parts whose own text or row does not state it,
+    and keep the reader off the page (hobbydex-tools tools/data/linkers/name_values.toml list_page)."""
+    hard("""WITH w AS (SELECT id, json_extract(data, '$.weight_g') AS g, json_extract(data, '$.category') AS cat
+          FROM records WHERE kind = 'part' AND json_extract(data, '$.weight_g') IS NOT NULL),
+        p AS (SELECT DISTINCT w.id, w.g, w.cat, l.nurl FROM w JOIN links l ON l.owner = w.id
+          WHERE l.nurl IS NOT NULL AND coalesce(l.kind, '') != 'dealer'),
+        s AS (SELECT nurl, g FROM p GROUP BY nurl, g HAVING count(*) >= 5 AND count(DISTINCT cat) >= 3)
+        SELECT p.id AS record, 'weight_g ' || p.g || ' shared on ' || p.nurl AS problem
+        FROM p JOIN s ON s.nurl = p.nurl AND s.g = p.g""", "part-weight-of-shared-page")
