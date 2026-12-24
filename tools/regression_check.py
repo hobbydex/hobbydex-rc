@@ -32,7 +32,7 @@ NAME_WITHOUT_SOURCE below): the change must say where the name comes from.
 A part (data/parts) added or changed by the change with no documents, links or sources
 is a regression too: its values have no provenance. Parts the change does not touch do not
 count. The fix is the same for each: run
-HOBBYDEX_RC=<worktree> python3 -I <tools>/tools/link_part_sources.py
+HOBBYDEX_RC=<worktree> hobbydex-link run link_part_sources.py --tools <tools>
 on the branch first (the reason printed says so).
 
 Not regressions: values added; values that only differ in form (TOML layout,
@@ -713,7 +713,7 @@ def canonical_removal(o, n, k, row):
 
 
 UNSOURCED_PART = ("part added or changed with no documents, links or sources; run "
-                  "HOBBYDEX_RC=<worktree> python3 -I <tools>/tools/link_part_sources.py first")
+                  "HOBBYDEX_RC=<worktree> hobbydex-link run link_part_sources.py --tools <tools> first")
 
 
 NAME_WITHOUT_SOURCE = ("part named by its number now has a real name but no name_source (manufacturer, manual, dealer, ocr "
