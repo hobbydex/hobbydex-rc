@@ -44,7 +44,8 @@ def test_body_manual_only(ratchet, db):
         json_extract(data, '$.title') FROM records WHERE kind = 'doc'""")}
 
     def body(d):
-        return is_body_set_doc(docs.get(d, (None, ""))[1], d)
+        kind, title = docs.get(d, (None, ""))   # a truck's product page may name its body set too: no body-set manual
+        return kind == "manual" and is_body_set_doc(title, d)
 
     srcs = collections.defaultdict(set)
     for owner, src in db.execute("""SELECT owner, json_extract(row, '$.source') FROM list_rows WHERE field = 'contains'
