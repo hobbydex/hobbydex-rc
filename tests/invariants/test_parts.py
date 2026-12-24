@@ -355,7 +355,7 @@ def _servos(db):
 
 def test_servo_no_speed(ratchet, db):
     """A servo with no speed (s/60 degrees) stated, top-level or in performance, and no `unstated` marker of it: read it from the maker's page
-    (hobbydex-tools tools/link_servo_pages.py, tools/servo_performance.py for a new page layout). Reported, not
+    (hobbydex-link run link_servo_pages.py, tools/servo_performance.py for a new page layout). Reported, not
     blocking: importers add servos from sources that state no figures."""
     ratchet("servo-no-speed", [(pid, f"no speed: {name}") for pid, name, _, sp, _ in _servos(db) if not sp], blocking=False)
 
@@ -367,7 +367,7 @@ def test_servo_no_torque(ratchet, db):
 
 def test_servo_no_size_spec(ratchet, db):
     """A servo linked to no spec/servo size spec: the maker states no size class, and its dimensions fit no size range
-    or no spline is stated (hobbydex-tools tools/link_servo_pages.py counts each reason)."""
+    or no spline is stated (hobbydex-link run link_servo_pages.py counts each reason)."""
     ratchet("servo-no-size-spec", [(pid, f"no size spec: {name}") for pid, name, _, _, spec in _servos(db) if not spec],
             blocking=False)
 
