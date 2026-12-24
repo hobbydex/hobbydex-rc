@@ -84,6 +84,9 @@ row notes name the car at another scale than the kit's ("1/24 4WD Temper" on the
 hobbydex-tools, and the record writers they share, refuse such a fit by the same ratio and the same name rule
 (tools/scale_class.py).
 
+Wheel offsets (`test_hardware.py`, hard): `offset-is-the-rim-size` fails a wheel whose `offset_mm` is the rim width or
+diameter its name gives before the offset ("W=26mm Offset 3.5mm", "Rim 20mm OFFSET 3").
+
 Video dates (`test_releases.py`, hard): `video-names-another-brand` fails a video document that lists a release while
 its title names another brand that shares a YouTube channel with the release's brand (their `youtube` lists) and not
 the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a video the maker's product page embeds

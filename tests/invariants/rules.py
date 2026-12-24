@@ -279,6 +279,20 @@ def gear_pitch_as_count(p):
         return f"pack_qty {pq} is the pitch printed in the name"
     return None
 
+
+# "W=26mm Offset 3.5mm", "Rim 20mm OFFSET 3 (TYPE 1)", "red r11 offset 1": the rim's own figure, then the offset
+RIM_THEN_OFFSET = re.compile(r"(?i)(?:\bW=|\b[fr]|\s)(\d{1,2})\s?(?:mm)? offset (\d+(?:\.\d+)?)(?![\d./])(?!\s?mm \(pr\))")
+
+
+def rim_size_as_offset(p):
+    """Why a wheel's offset_mm is its rim width or diameter, or None: the name gives a figure before the word offset and
+    another one after it, and the part holds the first ("3mm Offset 26mm (Pr)" of HPI is the other way round)."""
+    off = p.get("offset_mm")
+    m = RIM_THEN_OFFSET.search(p.get("name") or "")
+    if off is None or not m or float(m.group(1)) != off or float(m.group(2)) == off: return None
+    return f"offset_mm {off} is the rim's figure, the name's offset is {m.group(2)}"
+
+
 SPEC_KIT_NAME = re.compile(r"\b(?:rebuild|repair|maintenance|conversion)\b")
 
 
