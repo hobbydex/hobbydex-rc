@@ -21,3 +21,6 @@ performance = [
 voltage = 7.4
 speed_s = 0.07
 voltage_range = "6.0V - 7.4V"
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (42x38x20 mm); spline not stated; check the mounting holes" },
+]

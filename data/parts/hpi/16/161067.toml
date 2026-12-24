@@ -21,3 +21,7 @@ voltage = 8.4
 torque_kgcm = 14
 speed_s = 0.074
 voltage_range = "4.8V - 8.4V"
+dimensions_mm = [40.8, 20.2, 26.1]
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "close", basis = "dimensions", source = "doc/hpi/product-pages-hpiracing-com", notes = "Size class from the case dimensions (40.8x20.2x26.1 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]
