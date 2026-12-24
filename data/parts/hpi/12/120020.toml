@@ -18,9 +18,14 @@ waterproof = true
 spline_teeth = 25
 weight_g = 200
 performance = [
+  { voltage = 6, torque_kgcm = 28, speed_s = 0.18, source = "doc/hpi/product-pages-hpiracing-com" },
   { voltage = 7.4, torque_kgcm = 35, speed_s = 0.15, source = "doc/hpi/product-pages-hpiracing-com" },
 ]
 voltage = 7.4
 torque_kgcm = 35
 speed_s = 0.15
 voltage_range = "6.0V - 7.4V"
+dimensions_mm = [65.8, 59.1, 30]
+equivalent_to = [
+  { spec = "spec/servo/jumbo-25t", match = "close", basis = "dimensions", source = "doc/hpi/product-pages-hpiracing-com", notes = "Size class from the case dimensions (65.8x59.1x30 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]
