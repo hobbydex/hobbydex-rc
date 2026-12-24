@@ -14,5 +14,6 @@ pack_qty_basis = "name"
 category = "bearing"
 
 
-[unstated]
-size = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=BIR26"
+equivalent_to = [
+  { spec = "spec/bearing/1-8x3-8x5-32-in", match = "exact", notes = "Size from the product page" },
+]

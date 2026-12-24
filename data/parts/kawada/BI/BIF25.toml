@@ -17,5 +17,6 @@ category = "bearing"
 fits = [
   { kit = "kit/kawada/m500wgt", type = "direct", source = "doc/kawada/product-list" },
 ]
-[unstated]
-size = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=BIF25"
+equivalent_to = [
+  { spec = "spec/bearing/flanged-1-8x5-16x9-64-in", match = "exact", notes = "Size from the product page" },
+]
