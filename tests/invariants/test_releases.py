@@ -374,3 +374,29 @@ def test_video_names_another_brand(hard, db):
             if other:
                 rows.append((rid, f"{did} {title!r} names {', '.join(other)}, not {own}"))
     hard(rows)
+
+
+# the manual of a radio, receiver, ESC or charger, by its title, or by FlySky's codes in its title or id
+COMPONENT_MANUAL = re.compile(r"(?i)\b(?:receiver|transmitter|radio(?: system)?|esc|gyro|telemetry)s?\s*-?\s*(?:user'?s?\s+|operating\s+)?"
+                              r"(?:manual|instructions?|guide|quick start)|\b(?:fly-?sky|fs-[gr]\d)")
+# Horizon Hobby's hyphen numbers came in 2023: TLR-1053 is not the TLR1053 of a 2011 manual
+HORIZON_HYPHEN = re.compile(r"(?:ARA|AXI|DYN|ECX|LOS|PRO|SPM|TLR)-\d{3,5}(?!\d)", re.I)
+
+
+def test_seen_by_from_a_component_manual(hard, db):
+    """No release with a seen_by from the manual of a radio, receiver, ESC or charger: that manual dates its own product,
+    not the car it came with. Take the car's own manual, press release or page."""
+    title = {i: t for i, t in db.execute("SELECT id, json_extract(data, '$.title') FROM records WHERE kind = 'doc'")}
+    hard([(rid, f"seen_by from {src} ({title.get(src)})") for rid, src in db.execute("""SELECT id,
+              json_extract(data, '$.seen_by_source') FROM records WHERE kind = 'release'
+              AND json_extract(data, '$.seen_by_source') LIKE 'doc/%'""")
+          if COMPONENT_MANUAL.search(title.get(src) or "") or re.search(r"(?i)\b(?:flysky|fs-[gr]\d)", src)], name="seen-by-component-manual")
+
+
+def test_seen_by_of_a_horizon_hyphen_number(hard, db):
+    """No release or part with one of Horizon's hyphen numbers (TLR-1053, LOS-4138) seen before 2023: the source shows the
+    older item whose number has the same letters and digits without the hyphen (TLR1053)."""
+    hard([(rid, f"{num} seen by {sb} from {src}") for rid, num, sb, src in db.execute("""SELECT id, json_extract(data, '$.number'),
+              CAST(json_extract(data, '$.seen_by') AS TEXT), json_extract(data, '$.seen_by_source') FROM records
+              WHERE kind IN ('release', 'part') AND json_extract(data, '$.seen_by') < '2023'""")
+          if HORIZON_HYPHEN.match(str(num or ""))], name="seen-by-horizon-hyphen")
