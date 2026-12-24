@@ -3,14 +3,10 @@ brand = "brand/himoto"
 number = "80211"
 name = "Ball head screwdrivers (2mm,2.5mm,3mm)"
 name_source = "ocr"
-category = "ball-end"
+category = "tool"
 documents = ["doc/himoto/option-parts"]
 fits = [
   { kit = "kit/himoto/torpeda", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/torpeda-pro", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/torpeda-pro-upgrade", type = "direct", source = "doc/himoto/option-parts" },
 ]
-equivalent_to = [
-  { spec = "spec/ball-end/3mm-stud", match = "functional" },
-]
-ball_type = "stud"
