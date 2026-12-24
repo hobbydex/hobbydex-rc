@@ -5,6 +5,7 @@ name = "Coreless Programmable Pico Servo"
 announced = "2026-11-12"
 announced_source = "https://circusrc.com/2026/11/powerstar-pm-2206-coreless-programmable-pico-servo/"
 links = [
+  { site = "Powerstar", url = "https://www.powerstar-racing.com/products/powerstar/servo/pico-servo/copy3_of_pico-coreless-motor-plastic-gear-servo" },
   { site = "Circus RC", url = "https://circusrc.com/2026/11/powerstar-pm-2206-coreless-programmable-pico-servo/", kind = "press" },
 ]
 category = "servo"
@@ -20,4 +21,8 @@ motor = "coreless"
 
 equivalent_to = [
   { spec = "spec/servo/micro-24t", match = "close", basis = "dimensions", notes = "Size class from the case dimensions (20x22.4x8 mm); 24T spline; check the mounting holes" },
+]
+performance = [
+  { voltage = 6, speed_s = 0.05, source = "doc/powerstar/product-pages-powerstar-racing-com" },
+  { voltage = 7.4, speed_s = 0.04, source = "doc/powerstar/product-pages-powerstar-racing-com" },
 ]

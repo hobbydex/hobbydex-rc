@@ -20,3 +20,6 @@ performance = [
 voltage = 6
 speed_s = 0.21
 voltage_range = "4.8V - 8.4V"
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "close", basis = "dimensions", source = "doc/hrc-racing/store", notes = "Size class from the case dimensions (40x38x20 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

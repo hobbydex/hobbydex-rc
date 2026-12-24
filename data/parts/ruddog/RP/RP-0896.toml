@@ -14,6 +14,9 @@ links = [
 motor = "coreless"
 torque_kgcm = 2.7
 
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "maker", notes = "Size class micro stated by the maker; spline not stated; check the mounting holes" },
+]
 [unstated]
 speed = "https://www.ruddog.eu/RUDDOG-Racing-RR206-HV-Coreless-Micro-Size-Servo-0056s27kg-Fits-RC28R-RC10-Model-24_1"
 voltage = "https://www.ruddog.eu/RUDDOG-Racing-RR206-HV-Coreless-Micro-Size-Servo-0056s27kg-Fits-RC28R-RC10-Model-24_1"
