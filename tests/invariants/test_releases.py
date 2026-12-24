@@ -401,3 +401,22 @@ def test_seen_by_of_a_horizon_hyphen_number(hard, db):
               CAST(json_extract(data, '$.seen_by') AS TEXT), json_extract(data, '$.seen_by_source') FROM records
               WHERE kind IN ('release', 'part') AND json_extract(data, '$.seen_by') < '2023'""")
           if HORIZON_HYPHEN.match(str(num or ""))], name="seen-by-horizon-hyphen")
+
+
+MODEL_YEAR_TAG = re.compile(r"[A-Za-z0-9]['\u2019](\d\d)(?!\d)")   # X12'21
+
+
+def test_video_of_another_model_year(hard, db):
+    """A video whose title names one model year of a car (XRAY "X12'21 Exclusive Pre-Release") lists a release named
+    for another one (X12'22, X12'23). Take the release off the video, and the video off the release: the video importer
+    of hobbydex-tools does so on every run (import_brand_videos.not_meant)."""
+    names = dict(db.execute("SELECT id, json_extract(data, '$.name') FROM records WHERE kind = 'release'"))
+    rows = []
+    for did, title, rels in db.execute("""SELECT id, json_extract(data, '$.title'), json_extract(data, '$.releases') FROM records
+            WHERE kind = 'doc' AND json_extract(data, '$.kind') = 'video' AND json_type(data, '$.releases') = 'array'"""):
+        want = set(MODEL_YEAR_TAG.findall(title or ""))
+        for rid in json.loads(rels) if want else ():
+            got = set(MODEL_YEAR_TAG.findall(names.get(rid) or ""))
+            if got and not got & want:
+                rows.append((did, f"{title!r} lists {rid} ({names[rid]})"))
+    hard(rows, name="video-of-another-model-year")
