@@ -16,5 +16,6 @@ links = [
   { site = "Destiny", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1161", kind = "maker" },
 ]
 
-[unstated]
-size = "https://www.rocherc.com/index.php?route=product/product&product_id=1161"
+equivalent_to = [
+  { spec = "spec/bearing/4x7x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
