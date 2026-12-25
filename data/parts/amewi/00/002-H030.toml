@@ -15,5 +15,6 @@ fits = [
 ]
 category = "bearing"
 
-[unchecked]
-size = "https://amewi.com/H030-Kugellager-7x11x3-mm-6-Stueck"
+equivalent_to = [
+  { spec = "spec/bearing/7x11x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
