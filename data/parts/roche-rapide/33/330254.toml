@@ -8,5 +8,14 @@ name_source = "manufacturer"
 category = "shock-spring"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095709/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=5", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1239" },
 ]
 rate = "hard"
+applies_to = "Roche Rapide P10 WGTR, Roche Rapide P12 EVO, Roche Rapide P12 EVO2, Roche Rapide P12-2017, Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-2017", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+]

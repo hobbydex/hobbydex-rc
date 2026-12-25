@@ -8,5 +8,10 @@ name_source = "manufacturer"
 category = "shock-spring"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095709/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=5", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1349" },
 ]
 rate = "hard"
+applies_to = "Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+]

@@ -8,8 +8,13 @@ name_source = "manufacturer"
 category = "chassis"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023716/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=10", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=691" },
 ]
 material = "aluminium"
 fits = [
   { kit = "kit/roche-rapide/rapide-f1-evo", type = "replaces", source = "doc/roche-rapide/shop", notes = "Listed for the Roche Rapide Rapide F1 EVO (link_car_kits.py)" },
+  { kit = "kit/roche-rapide/rapide-f1-2016", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w3", type = "direct", source = "doc/roche-rapide/shop" },
 ]
+applies_to = "Roche Rapide F1 EVO, Roche Rapide F1-2016, Roche Rapide P10 WGTR, Roche Rapide P10W3"

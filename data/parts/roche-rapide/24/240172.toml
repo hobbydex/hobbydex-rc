@@ -8,4 +8,10 @@ name_source = "manufacturer"
 category = "drivetrain"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103721/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=4", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1014" },
+]
+applies_to = "Roche Rapide P10 WGTR, Roche Rapide P12 EVO"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
 ]

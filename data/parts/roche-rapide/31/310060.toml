@@ -9,8 +9,12 @@ category = "drivetrain"
 applies_to = "Roche Rapide P10"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095709/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=5", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=148" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
 material = "aluminium"
 material_grade = "7075"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10", type = "direct", source = "doc/roche-rapide/shop" },
+]

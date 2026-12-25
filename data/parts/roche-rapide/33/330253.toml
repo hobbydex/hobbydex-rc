@@ -8,6 +8,7 @@ name_source = "manufacturer"
 category = "ball-end"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023342/https://www.rocherc.com/index.php?route=product/manufacturer/info&manufacturer_id=14", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1238" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
@@ -17,3 +18,8 @@ equivalent_to = [
 material = "steel"
 ball_mm = 4.8
 ball_type = "stud"
+applies_to = "Roche Rapide P10W3, Roche Rapide P12 EVO2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w3", type = "direct", source = "doc/roche-rapide/shop" },
+]

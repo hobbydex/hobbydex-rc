@@ -8,9 +8,14 @@ name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095814/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=7", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1679" },
 ]
 pack_qty = 6
 pack_qty_basis = "name"
 equivalent_to = [
   { spec = "spec/screw/m3x8-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
 ]
