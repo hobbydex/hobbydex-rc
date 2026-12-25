@@ -12,3 +12,8 @@ equivalent_to = [
   { spec = "spec/motor/brushed-550-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
 ]
 links = [ { site = "FMS", url = "https://www.fmshobby.com/products/1-10-mashigan-35t-brushed-550-motor" } ]
+fits = [
+  { kit = "kit/roc-hobby/1941-mb", type = "replaces", source = "doc/fms/store", notes = "The maker's product page lists 1:6 1941 MB SCALER (fmshobby.com)" },
+  { kit = "kit/roc-hobby/mashigan-v2", type = "replaces", source = "doc/fms/store", notes = "The maker's product page lists 1:10 MASHIGAN (fmshobby.com)" },
+  { kit = "kit/roc-hobby/atlas-mud-master", type = "replaces", source = "doc/fms/store", notes = "The maker's product page lists 1:10 ATLAS 4X4 (fmshobby.com)" },
+]
