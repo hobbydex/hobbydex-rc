@@ -1,0 +1,15 @@
+id = "part/tlr/TLR3980"
+brand = "brand/tlr"
+number = "TLR3980"
+name = "78T Spur Gear, 22"
+name_source = "manual"
+documents = ["doc/tlr/tlr0023-parts-explosion", "doc/tlr/tlr0024-exploded-view", "doc/tlr/valkyrie-22sct-0024-exploded-view", "doc/tlr/valkyrie-22t-0023-exploded-view"]
+category = "spur-gear"
+fits = [
+  { kit = "kit/tlr/22t", type = "replaces", source = "doc/tlr/tlr0023-parts-explosion" },
+  { kit = "kit/tlr/22sct", type = "direct", source = "doc/tlr/tlr0024-exploded-view" },
+]
+teeth = 78
+
+[unchecked]
+pitch = "doc/tlr/tlr0023-parts-explosion"
