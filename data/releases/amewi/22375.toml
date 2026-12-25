@@ -8,5 +8,8 @@ sources = { kind = "https://amewi.com/Gelaendewagen-Crawler-4WD-1-12-RTR-rot" }
 status = "released"
 seen_by = "2022-04"
 seen_by_source = "https://web.archive.org/web/20220430200423/https://amewi.com/downloads/conformity/Conformity_22375.pdf"
-documents = ["doc/amewi/22373-22374-22375-22376-22377-22378-de-en-manual", "doc/amewi/22373_de_en-manual"]
+documents = ["doc/amewi/22373-22374-22375-22376-22377-22378-de-en-manual", "doc/amewi/22373_de_en-manual", "doc/amewi/parts-list-422"]
 notes = "Name from the manual cover (D90 Crawler, item 22375, RTR); the cover gives no colour. Its sibling release 22374 is the red one."
+contains = [
+  { part = "part/amewi/28889", role = "listed", source = "doc/amewi/parts-list-422" },
+]
