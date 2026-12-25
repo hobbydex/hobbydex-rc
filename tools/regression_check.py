@@ -13,7 +13,8 @@ when a source stated it:
   color, former_names, name_de, name_fr, name_ja, documents, contains, notes, applies_to; category with
   category_source = "curated"; pack_qty with a stated pack_qty_basis (name, page,
   maker, distributor, owner, includes, photos); any field with a <field>_source beside it or a
-  key in `sources`; equivalent_to rows that carry a source;
+  key in `sources`; equivalent_to rows that carry a source; an equivalent_to row read from the name ("Hex size from
+  the name") while the name stays the same and no other row of that kind of spec takes its place;
 - a free-text value changed (name, notes, description, also the notes of a fit or link row) is a regression
   whatever its source, unless the old value was an importer placeholder (the number as name, or its digits without the letter prefix, or a note that is only
   "Named by its number only: ..." read-failure clauses), a note whose new text keeps the whole old text and adds to
@@ -283,6 +284,20 @@ def field_sourced(rec, k, val=MISSING):
     return k in (rec.get("sources") or {})
 
 
+FROM_NAME = re.compile(r"\bfrom the name\b", re.I)
+
+
+def lost_name_link(old, new, k, row):
+    """An equivalent_to row that the name gives ("Hex size from the name"), gone while the name still says it: the name
+    is the same and the record has no other row of that kind of spec (spec/wheel-hex/...)."""
+    if k != "equivalent_to" or not isinstance(row, dict) or not FROM_NAME.search(str(row.get("notes", ""))):
+        return False
+    if old.get("name") != new.get("name"):
+        return False
+    group = str(row.get("spec", "")).rpartition("/")[0]
+    return not any(isinstance(x, dict) and str(x.get("spec", "")).rpartition("/")[0] == group for x in new.get(k) or [])
+
+
 def element_sourced(rec, k, row):
     if k == "equivalent_to":
         return isinstance(row, dict) and "source" in row
@@ -475,6 +490,9 @@ class Check:
         self.event(kind, rid, k, "removed", ov, MISSING, reg, "stated field removed" if reg else "not stated")
 
     def removed_row(self, kind, rid, o, n, k, row):
+        if lost_name_link(o, n, k, row):
+            self.event(kind, rid, k, "removed", row, MISSING, True, "row read from the name removed, the name still says it")
+            return
         if not element_sourced(o, k, row):
             self.event(kind, rid, k, "removed", row, MISSING, False, "not stated")
             return
