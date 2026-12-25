@@ -1563,7 +1563,9 @@ def main():
                 check_ref(k, v, "")
             elif k in LIST_REFS and isinstance(v, list):
                 for x in v:
-                    if x not in ids:
+                    if k == "documents" and not (isinstance(x, str) and x.startswith("doc/")):
+                        errors.append(f"{path}: documents holds {x!r}, which is not a document id")
+                    elif x not in ids:
                         errors.append(f"{path}: {k} -> {x} does not exist")
             elif isinstance(v, list) and v and isinstance(v[0], dict):
                 for i, row in enumerate(v):
@@ -1577,8 +1579,10 @@ def main():
                 errors.append(f"{path}: release kind {v!r} is not kit, rtr, arr or roller (docs/schema.md \"release\")")
             elif key in ENUMS and v not in ENUMS[key]:
                 errors.append(f"{path}: {key} = {v!r} not in {sorted(ENUMS[key])}")
-        # a contains row upgraded from listed to kit by a maker manual keeps the listing that held it (docs/schema.md "release", contains)
+        # a contains row names a part; one upgraded from listed to kit by a maker manual keeps the listing that held it (docs/schema.md "release", contains)
         for i, row in enumerate(d.get("contains", []) if kind == "release" else []):
+            if isinstance(row, dict) and not isinstance(row.get("part"), str):
+                errors.append(f"{path}: contains[{i}] names no part")
             if isinstance(row, dict) and "listed_in" in row:
                 if row.get("role") != "kit":
                     errors.append(f"{path}: contains[{i}].listed_in only goes with role kit (the listing a manual upgraded)")
@@ -1586,6 +1590,8 @@ def main():
                     errors.append(f"{path}: contains[{i}].listed_in is the row's own source; it names the earlier listing")
         # a fit narrowed to the releases the maker lists the part for (releases of that kit, at least one), or to a car
         for i, f in enumerate(d.get("fits", []) if kind == "part" else []):
+            if not isinstance(f.get("kit", f.get("part")), str):
+                errors.append(f"{path}: fits[{i}] names no kit or part")
             if "cross_scale" in f and (f["cross_scale"] is not True or not f.get("source")):
                 errors.append(f"{path}: fits[{i}].cross_scale is only true, on a row whose source is the maker document that states the fit")
             if "car" in f:   # the car the maker lists the part for, when none of the kit's releases is that car
