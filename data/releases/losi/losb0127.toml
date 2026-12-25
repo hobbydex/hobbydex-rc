@@ -4,13 +4,15 @@ brand = "brand/losi"
 number = "LOSB0127"
 name = "TEN-SCTE 4WD Short Course Rolling Chassis"
 kind = "roller"
+power = "none"
+power_source = "kind"
 status = "discontinued"
-seen_by = "2011-11"
-seen_by_source = "https://web.archive.org/web/20111104063743/http://www.horizonhobby.com/Products/quickview.aspx?ProdID=LOSb0127"
+announced = "2011-01-20"
+announced_source = "https://www.youtube.com/watch?v=z0ME0cP4Voc"
 links = [
   { site = "Losi", url = "https://web.archive.org/web/20220809233049/https://www.losi.com/default/product/ten-scte-4wd-short-course-rolling-chassis/LOSB0127.html", kind = "archive" },
 ]
-documents = ["doc/losi/losb0127-losb0127-manual-english", "doc/losi/losb0127-losb0127-manual-german"]
+documents = ["doc/losi/losb0127-product-page", "doc/losi/losb0127-losb0127-manual-english", "doc/losi/losb0127-losb0127-manual-german"]
 contains = [
   { part = "part/losi/LOSA4006", role = "kit", source = "doc/losi/losb0127-losb0127-manual-english" },
   { part = "part/losi/LOSA5224", role = "kit", source = "doc/losi/losb0127-losb0127-manual-german" },
@@ -126,4 +128,11 @@ contains = [
   { part = "part/losi/LOSB7018", role = "kit", source = "doc/losi/losb0127-losb0127-manual-english" },
   { part = "part/losi/LOSB7019", role = "kit", source = "doc/losi/losb0127-losb0127-manual-english" },
   { part = "part/losi/LOSB8028", role = "kit", source = "doc/losi/losb0127-losb0127-manual-english" },
+  { part = "part/losi/LOSB2415", role = "kit", source = "doc/losi/losb0127-losb0127-manual-english" },
+  { part = "part/losi/LOSB2416", role = "kit", source = "doc/losi/losb0127-losb0127-manual-english" },
+  { part = "part/losi/LOSA99004", role = "option", source = "doc/losi/losb0127-losb0127-manual-english" },
+  { part = "part/losi/LOSA99006", role = "option", source = "doc/losi/losb0127-losb0127-manual-english" },
+  { part = "part/losi/LOSA99013", role = "option", source = "doc/losi/losb0127-losb0127-manual-english" },
+  { part = "part/losi/LOSA3576", role = "listed", source = "doc/losi/losb0127-losb0127-manual-english" },
+  { part = "part/losi/LOSA3577", role = "listed", source = "doc/losi/losb0127-losb0127-manual-english" },
 ]
