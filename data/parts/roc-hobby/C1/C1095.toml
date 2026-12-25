@@ -7,8 +7,13 @@ seen_by_source = "https://web.archive.org/web/20230207202158/https://www.fmshobb
 name_source = "dealer"
 links = [
   { site = "AsiaTees", url = "https://www.asiatees.com/display?ROC-Hobby-SCALER-Parts-Hop-Ups-Upgrades&brand=ROC%20Hobby&model=SCALER&id=190881&pid=1", kind = "dealer" },
+  { site = "beez2b", url = "https://www.beez2b.com/en/cat/13466-rocc1095-ROCC1095-5404039215889", kind = "dealer" },
 ]
 category = "body-accessory"
 fits = [
   { kit = "kit/roc-hobby/1941-mb", type = "direct", source = "doc/fms/store", notes = "Named for the 1:6 1941 MB Scaler on FMS's part page" },
+  { kit = "kit/roc-hobby/1941-mb", type = "replaces", source = "doc/roc-hobby/dealer-store", notes = "Car named in the part's name or product page (link_car_names.py)" },
 ]
+gtin = "5404039215889"
+scale = "1/6"
+numbers = ["ROCC1095"]

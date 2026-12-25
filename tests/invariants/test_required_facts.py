@@ -2,7 +2,7 @@
 that lack the fact and mark it neither as not stated by their source (`unstated`) nor as not yet checked on their page
 (`unchecked`). One blocking ratchet per category and fact,
 named fact-<category>-<fact>: a change may lower a count, never raise it."""
-import functools, json
+import functools, json, re
 
 import pytest
 
@@ -57,3 +57,15 @@ def test_required_fact_unstated_stale(ratchet, db):
     filled the fact or took the part out of its scope drops the marker (tools/required_facts.py drop_stale). Reported,
     not blocking."""
     ratchet("required-fact-unstated-stale", _status(db)[2], blocking=False)
+
+
+def test_marker_cites_a_sitemap(hard, db):
+    """No `unstated` or `unchecked` marker cites a sitemap: a list of addresses shows nothing about what the maker states
+    (318 parts cited rcMart's sitemap files as the page that lacked a wheel's offset). Cite the part's own page under
+    `unchecked` until someone has read it."""
+    rows = []
+    for pid, table, fid, src in db.execute("""SELECT r.id, m.key, f.key, f.value FROM records r, json_each(r.data) m, json_each(m.value) f
+            WHERE r.kind = 'part' AND m.key IN ('unstated', 'unchecked') AND m.type = 'object'"""):
+        if re.search(r"/[^/?]*sitemap[^/?]*\.xml", str(src)):
+            rows.append((pid, f"{table} {fid} cites {src}"))
+    hard(rows, name="marker-cites-a-sitemap")

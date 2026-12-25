@@ -1,8 +1,15 @@
 id = "part/traxxas/6972"
 brand = "brand/traxxas"
 number = "6972"
-name = "6972"
+name = "Wheels, rear (chrome)"
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-rear-assembly"]
+documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-rear-assembly", "doc/traxxas/6907-parts-list"]
+fits = [
+  { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+]
+color = "chrome"

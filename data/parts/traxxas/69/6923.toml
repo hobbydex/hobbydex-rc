@@ -1,8 +1,13 @@
 id = "part/traxxas/6923"
 brand = "brand/traxxas"
 number = "6923"
-name = "6923"
+name = "Tie bar, front, aluminum (titanium-anodized)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-front-assembly"]
+documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-front-assembly", "doc/traxxas/6907-parts-list"]
+fits = [
+  { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+]
+color = "titanium"

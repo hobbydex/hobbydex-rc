@@ -1,8 +1,12 @@
 id = "part/traxxas/6918"
 brand = "brand/traxxas"
 number = "6918"
-name = "6918"
+name = "Mounts, rear suspension (upper & lower)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-motor-pod-assembly"]
+documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-motor-pod-assembly", "doc/traxxas/6907-parts-list"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+]
