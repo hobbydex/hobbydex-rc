@@ -8,3 +8,12 @@ category = "pinion"
 fits = [
   { kit = "kit/hobbytech/over-d10", type = "direct", source = "doc/hobbytech/kit-over-d10-notice-web" },
 ]
+teeth = 25
+pitch_dp = 48
+material = "steel"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-25t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unchecked]
+bore = "doc/hobbytech/kit-over-d10-notice-web"

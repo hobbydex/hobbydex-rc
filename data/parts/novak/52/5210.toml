@@ -6,3 +6,8 @@ name_source = "manual"
 documents = ["doc/novak/55-3400-1-r6-motor-instr-3-2008"]
 category = "pinion"
 status = "discontinued"
+includes = [
+  { spec = "spec/pinion/mod0.5-11t", qty = 1, notes = "Pitch and teeth parsed from the manufacturer's description" },
+  { spec = "spec/pinion/mod0.5-12t", qty = 1, notes = "Pitch and teeth parsed from the manufacturer's description" },
+  { spec = "spec/pinion/mod0.5-13t", qty = 1, notes = "Pitch and teeth parsed from the manufacturer's description" },
+]

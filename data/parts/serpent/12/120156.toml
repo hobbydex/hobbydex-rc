@@ -10,3 +10,11 @@ fits = [
   { kit = "kit/serpent/spyder-sct", type = "direct", source = "doc/serpent/500005-spyder-sct-rtr-manual-french-v1-lr" },
   { kit = "kit/serpent/spyder-srx2", type = "direct", source = "doc/serpent/500006-spyder-mm-rtr-manual-v1-1" },
 ]
+teeth = 18
+pitch_dp = 48
+equivalent_to = [
+  { spec = "spec/pinion/48dp-18t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unchecked]
+bore = "doc/serpent/500005-spyder-sct-rtr-manual-french-v1-lr"

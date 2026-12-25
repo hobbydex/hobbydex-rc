@@ -6,3 +6,11 @@ name_source = "manual"
 documents = ["doc/novak/55-3400-1-r6-motor-instr-3-2008"]
 category = "pinion"
 status = "discontinued"
+teeth = 11
+module = 1
+equivalent_to = [
+  { spec = "spec/pinion/mod1-11t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unchecked]
+bore = "doc/novak/55-3400-1-r6-motor-instr-3-2008"
