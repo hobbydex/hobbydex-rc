@@ -11,3 +11,7 @@ fits = [
   { kit = "kit/igt8/gte", type = "direct", source = "doc/igt8/gte-exploded-view" },
   { kit = "kit/igt8/red", type = "direct", source = "doc/igt8/red-exploded-view" },
 ]
+equivalent_to = [
+  { spec = "spec/screw/m4x10-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+documents = ["doc/igt8/gt-2017-exploded-view", "doc/igt8/gt-2019-exploded-view", "doc/igt8/gte-exploded-view"]

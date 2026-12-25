@@ -9,5 +9,7 @@ fits = [
   { kit = "kit/igt8/gt-2017", type = "direct", source = "doc/igt8/gt-2017-manual" },
 ]
 
-[unstated]
-size = "https://igt8.com/m/gtnitro/"
+equivalent_to = [
+  { spec = "spec/bearing/5x11x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+documents = ["doc/igt8/gt-2017-manual"]

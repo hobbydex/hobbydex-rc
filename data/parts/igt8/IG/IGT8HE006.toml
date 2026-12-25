@@ -16,5 +16,7 @@ fits = [
   { kit = "kit/igt8/gte-evo", type = "direct", source = "doc/igt8/gte-evo-exploded-view" },
 ]
 
-[unstated]
-size = "https://igt8.com/m/gtnitro/"
+equivalent_to = [
+  { spec = "spec/bearing/8x14x4", match = "close", notes = "Width not stated in the name; 4 mm is the standard width of a 8x14 bearing (MR148)" },
+]
+documents = ["doc/igt8/gt-2017-exploded-view", "doc/igt8/gt-2019-exploded-view", "doc/igt8/gt-2021-exploded-view"]
