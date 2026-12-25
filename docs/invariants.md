@@ -84,6 +84,12 @@ row notes name the car at another scale than the kit's ("1/24 4WD Temper" on the
 hobbydex-tools, and the record writers they share, refuse such a fit by the same ratio and the same name rule
 (tools/scale_class.py).
 
+Marker sources (`test_required_facts.py`, hard): `marker-cites-a-sitemap` fails an `unstated` or `unchecked` marker whose
+source is a sitemap file.
+
+Motor specs (`test_hardware.py`, hard): `motor-spec-of-another-type` fails a brushless motor linked to a brushed motor's
+spec, and the reverse.
+
 Wheel offsets (`test_hardware.py`, hard): `offset-is-the-rim-size` fails a wheel whose `offset_mm` is the rim width or
 diameter its name gives before the offset ("W=26mm Offset 3.5mm", "Rim 20mm OFFSET 3").
 
@@ -92,6 +98,9 @@ its title names another brand that shares a YouTube channel with the release's b
 the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a video the maker's product page embeds
 (its `page`) and that dates nothing passes. The video dating of hobbydex-tools refuses such a title. The lines are
 `SMALL_LINES` in `tests/invariants/rules.py`.
+
+Video model years (`test_releases.py`, hard): `video-of-another-model-year` fails a video document whose title names one
+model year of a car ("X12'21 Exclusive Pre-Release") and that lists a release named for another ("X12'22").
 
 Vehicle models (`test_kits.py`, hard): `depicts-model-listing-text` fails a release or part whose `depicts.model`
 holds shop listing text instead of the real vehicle's model: a dealer's "serie <item number>", an item number, a

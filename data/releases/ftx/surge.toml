@@ -3,8 +3,6 @@ kit = "kit/ftx/surge"
 brand = "brand/ftx"
 name = "Surge"
 kind = "rtr"
-power = "brushless"
-power_source = "part/ftx/FTX7321"
 status = "discontinued"
 documents = ["doc/ftx/cml-surge-manual"]
 notes = "Release year unknown (the archive's documents are later scans). Part numbers and names read by OCR from scanned FTX documents"
@@ -25,6 +23,7 @@ contains = [
   { part = "part/ftx/FTX7209", role = "kit", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX7210", role = "kit", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX7211", role = "kit", source = "doc/ftx/cml-surge-manual" },
+  { part = "part/ftx/FTX7212", role = "kit", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX7213", role = "kit", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX7214", role = "kit", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX7215", role = "kit", source = "doc/ftx/cml-surge-manual" },
@@ -102,9 +101,10 @@ contains = [
   { part = "part/ftx/FTX7303", role = "kit", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX7304", role = "kit", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX7305", role = "kit", source = "doc/ftx/cml-surge-manual" },
-  { part = "part/ftx/FTX7321", role = "kit", source = "doc/ftx/cml-surge-manual" },
-  { part = "part/ftx/FTX7322", role = "kit", source = "doc/ftx/cml-surge-manual" },
-  { part = "part/ftx/FTX77373", role = "kit", source = "doc/ftx/cml-surge-manual" },
+  { part = "part/ftx/FTX7320", role = "option", source = "doc/ftx/cml-surge-manual" },
+  { part = "part/ftx/FTX7321", role = "option", source = "doc/ftx/cml-surge-manual" },
+  { part = "part/ftx/FTX7322", role = "option", source = "doc/ftx/cml-surge-manual" },
+  { part = "part/ftx/FTX7323", role = "option", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX8587", role = "kit", source = "doc/ftx/cml-surge-manual" },
   { part = "part/ftx/FTX8618", role = "kit", source = "doc/ftx/cml-surge-manual" },
 ]
