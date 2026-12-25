@@ -276,6 +276,28 @@ class Removals(unittest.TestCase):
         head = self.part('')
         self.assertEqual([f for f, _ in self.regs(self.check(base, head))], ["equivalent_to"])
 
+    def lost(self, base, head):
+        ck = rc.Check("a", "b")
+        ck._replaced = {"spec/bearing/old"}
+        ck.compare("part", "part/a/p", {"id": "part/a/p", **base}, {"id": "part/a/p", **head})
+        return [(e["regression"], e["reason"]) for e in ck.events if e["field"] == "equivalent_to"]
+
+    def test_a_spec_row_a_linker_wrote_is_a_regression_by_name_when_it_goes(self):
+        hexa = [{"spec": "spec/wheel-hex/12mm", "match": "exact", "notes": "Hex size from the name"}]
+        (reg, why), = self.lost({"equivalent_to": hexa}, {"fits": [{"kit": "kit/a/k"}]})
+        self.assertTrue(reg and "spec/wheel-hex/12mm" in why, why)
+        pack = {"name": "Speedpack2 7.2V", "cells": 6, "equivalent_to": [{"spec": "spec/battery/nimh-6s-3300mah", "match": "exact"}]}
+        self.assertEqual([x[0] for x in self.lost(pack, {"name": "Speedpack2 7.2V", "cells": 6})], [True])
+        self.assertEqual([x[0] for x in self.lost(pack, {"name": "Speedpack2 7.2V"})], [True])   # the fact went too: still a loss
+
+    def test_a_spec_row_that_is_corrected_is_no_regression(self):
+        pack = {"chemistry": "lipo", "equivalent_to": [{"spec": "spec/battery/lipo-1s-10500mah", "match": "exact"}]}
+        self.assertEqual([x[0] for x in self.lost(pack, {"chemistry": "li-ion"})], [False])
+        old = {"equivalent_to": [{"spec": "spec/bearing/5x10x4", "match": "exact"}, {"spec": "spec/pinion/m1", "match": "exact"}]}
+        new = {"equivalent_to": [{"spec": "spec/bearing/5x11x4", "match": "exact"}]}
+        self.assertEqual(sorted(x[0] for x in self.lost(old, new)), [False, True])   # the bearing size corrected, the pinion lost
+        self.assertEqual([x[0] for x in self.lost({"equivalent_to": [{"spec": "spec/bearing/old", "match": "exact"}]}, {})], [False])
+
     def test_removed_fits_row_is_a_regression(self):
         row = '{ kit = "kit/a/k", type = "fits", source = "doc/a/m" }'
         base = self.part('fits = [ %s ]\n' % row)
