@@ -7,9 +7,16 @@ seen_by_source = "https://web.archive.org/web/20230928103214/https://www.fmshobb
 name_source = "dealer"
 links = [
   { site = "AsiaTees", url = "https://www.asiatees.com/display?ROC-Hobby-SCALER-Parts-Hop-Ups-Upgrades&brand=ROC%20Hobby&model=SCALER&id=190841&pid=1", kind = "dealer" },
+  { site = "beez2b", url = "https://www.beez2b.com/en/cat/13372-rocc1001-ROCC1001-5404039215001", kind = "dealer" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
 category = "shock"
 shock_part = "complete"
 length_mm = 80
+gtin = "5404039215001"
+fits = [
+  { kit = "kit/roc-hobby/1941-mb", type = "replaces", source = "doc/roc-hobby/dealer-store", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+former_names = ["1/6 1941 MB SCALER - OIL SHOCK ABSORBERS ASSEMBLY L:80mm (1 Pair)"]
+numbers = ["ROCC1001"]

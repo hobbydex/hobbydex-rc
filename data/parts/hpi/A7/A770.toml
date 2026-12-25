@@ -11,6 +11,8 @@ links = [
 ]
 fits = [
   { kit = "kit/hpi/nitro-rs4-3", type = "direct", source = "doc/hpi/part-pages" },
+  { kit = "kit/hpi/super-nitro-rs4", type = "replaces", source = "doc/hpi/part-pages", notes = "Hops up #6807, #A471, #A540" },
+  { kit = "kit/hpi/super-rs4", type = "replaces", source = "doc/hpi/part-pages", notes = "Hops up #6807, #A471, #A540" },
 ]
 category = "shock"
 shock_part = "complete"
