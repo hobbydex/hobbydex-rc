@@ -17,7 +17,8 @@ when a source stated it:
 - an equivalent_to row removed, with a source or without: a spec linker writes its rows without one and its --prune
   takes them away when its rule reads the value no longer, so a rule that got worse shows here and nowhere else. No
   loss: another spec of the same kind takes its place, the spec is retired with replaced_by, or the battery pack
-  states another chemistry, cell count, capacity or voltage now (SPEC_BASIS);
+  states another chemistry, cell count, capacity or voltage now (SPEC_BASIS), or the row was read from the name
+  ("Hex size from the name") and the name no longer gives the numbers it gave;
 - a free-text value changed (name, notes, description, also the notes of a fit or link row) is a regression
   whatever its source, unless the old value was an importer placeholder (the number as name, or its digits without the letter prefix, or a note that is only
   "Named by its number only: ..." read-failure clauses), a note whose new text keeps the whole old text and adds to
@@ -289,6 +290,10 @@ def field_sourced(rec, k, val=MISSING):
     return k in (rec.get("sources") or {})
 
 
+FROM_NAME = re.compile(r"\bfrom the name\b", re.I)   # an equivalent_to row a linker read from the name ("Hex size from the name")
+NUMBERS = re.compile(r"\d+(?:\.\d+)?")
+
+
 def element_sourced(rec, k, row):
     if k == "equivalent_to":
         return isinstance(row, dict) and "source" in row
@@ -494,6 +499,9 @@ class Check:
         moved = [f for f in SPEC_BASIS.get(family, ()) if f in o and f in n and canon(o[f]) != canon(n[f])]
         if moved:
             return False, f"{', '.join(moved)} of the part changed, which {spec} was read from"
+        was, now = (set(NUMBERS.findall(str(x.get("name", "")))) for x in (o, n))
+        if FROM_NAME.search(str(row.get("notes", ""))) and not was <= now:
+            return False, f"the name changed, which {spec} was read from"
         return True, f"lost {spec}: no other {family} spec took its place and no fact it was read from changed"
 
     def removed_row(self, kind, rid, o, n, k, row):
