@@ -335,6 +335,9 @@ def test_variant_listing_phrase(hard, db):
 
 # words that name a brand besides its own name and slug: Team Losi Racing's titles say Losi or TLR for either brand
 BRAND_ALIASES = {"brand/tlr": {"losi", "team losi"}, "brand/losi": {"tlr"}}
+# a brand named as the maker of the radio the car is used with ("How To Bind the 1/10 Strike to your Spektrum
+# Transmitter") is not whose car the video shows; {} is the brand's word (hobbydex-tools tools/video_brands.py, the same rule)
+RADIO_OF = r" (?:to|with|using)(?: an?| the| your| any)? {}(?: [a-z0-9]+){{0,2}} (?:transmitter|receiver|radio|remote)s?(?= )"
 
 
 def test_video_names_another_brand(hard, db):
@@ -342,7 +345,8 @@ def test_video_names_another_brand(hard, db):
     YouTube channel with the release's brand (both brands' youtube lists name it) and not the release's own brand: Horizon's
     channel serves ARRMA and Duratrax, and ARRMA's Vendetta video was put on the 2005 Duratrax Vendetta. Remove the
     release from the document, and the date the video gave (the video dating in hobbydex-tools refuses such a title by
-    the same rule, other_brand). A title names a brand by its name, its id or an @handle that starts with it. A video
+    the same rule, other_brand). A title names a brand by its name, its id or an @handle that starts with it; a brand
+    named only as the maker of the radio (RADIO_OF) is not whose car it shows. A video
     the maker's product page embeds (the document's page) shows the release and passes, unless it dates it."""
     def norm(s):
         return " " + re.sub(r"[^a-z0-9]+", " ", str(s or "").lower()).strip() + " "
@@ -365,13 +369,13 @@ def test_video_names_another_brand(hard, db):
         handles = " ".join(re.findall(r"@(\w+)", title or ""))
         t = norm(re.sub(r"[#@]\w+", " ", title or ""))
         h = norm(handles)
-        def names(b):
-            return any(w in t for w in words[b]) or any(f" {w.strip()}" in h for w in words[b] if w.strip())
+        def names(b, but=None):
+            return any(w in (re.sub(but.format(re.escape(w.strip())), " ", t) if but else t) for w in words[b]) or any(f" {w.strip()}" in h for w in words[b] if w.strip())
         for rid in json.loads(rels):
             own = brand_of.get(rid)
             if not own or own not in mates or names(own) or (page and url not in dated_by[rid]):
                 continue
-            other = sorted(b for b in mates[own] if names(b))
+            other = sorted(b for b in mates[own] if names(b, RADIO_OF))
             if other:
                 rows.append((rid, f"{did} {title!r} names {', '.join(other)}, not {own}"))
     hard(rows)

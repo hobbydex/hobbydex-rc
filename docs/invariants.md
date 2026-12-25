@@ -97,7 +97,8 @@ diameter its name gives before the offset ("W=26mm Offset 3.5mm", "Rim 20mm OFFS
 
 Video dates (`test_releases.py`, hard): `video-names-another-brand` fails a video document that lists a release while
 its title names another brand that shares a YouTube channel with the release's brand (their `youtube` lists) and not
-the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a video the maker's product page embeds
+the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a brand named only as the maker of the
+radio ("to your Spektrum Transmitter") does not count, and a video the maker's product page embeds
 (its `page`) and that dates nothing passes. The video dating of hobbydex-tools refuses such a title. The lines are
 `SMALL_LINES` in `tests/invariants/rules.py`.
 
