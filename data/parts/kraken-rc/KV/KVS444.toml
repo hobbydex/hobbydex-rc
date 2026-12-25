@@ -5,3 +5,6 @@ name = "ShockBody"
 name_source = "manual"
 documents = ["doc/kraken-rc/kvs303-kvs301-kraken-rc-vesla-c1e-manual", "doc/kraken-rc/kvs303-manual"]
 category = "shock"
+fits = [
+  { kit = "kit/kraken-rc/vesla-5", releases = ["release/kraken-rc/KVS303", "release/kraken-rc/KVS304", "release/kraken-rc/KVS304Z32", "release/kraken-rc/KVS305"], type = "replaces", source = "doc/kraken-rc/kvs303-kvs301-kraken-rc-vesla-c1e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

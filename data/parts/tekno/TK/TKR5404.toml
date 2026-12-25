@@ -2,6 +2,11 @@ id = "part/tekno/TKR5404"
 brand = "brand/tekno"
 number = "TKR5404"
 name = "Differential Ring Gear (40t, rear, CNC, NT48)"
+seen_by = "2014-05-11"
+seen_by_source = "https://web.archive.org/web/20140511055919/http://www.teknorc.com:80/shop/tkr5404-differential-ring-gear-40t-rear-cnc-nt48/"
 name_source = "manual"
 documents = ["doc/tekno/nt48-3instructions-rev3", "doc/tekno/nt48-instructions"]
 category = "differential"
+fits = [
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nt48-3instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

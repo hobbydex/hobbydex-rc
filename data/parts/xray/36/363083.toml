@@ -6,3 +6,6 @@ name_source = "manual"
 documents = ["doc/xray/xt4-p1-manual", "doc/xray/xt4-p1-part-list", "doc/xray/xt4-p2-manual", "doc/xray/xt4-p2-part-list"]
 category = "chassis"
 material = "carbon"
+fits = [
+  { kit = "kit/xray/xt4", type = "replaces", source = "doc/xray/xt4-p1-manual", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

@@ -2,7 +2,14 @@ id = "part/kyosho/OTB247OR"
 brand = "brand/kyosho"
 number = "OTB247OR"
 name = "Body (Orange/Javelin)"
+seen_by = "2017-11-01"
+seen_by_source = "https://web.archive.org/web/20171101141536/http://rc.kyosho.com:80/en/otb247or.html"
 name_source = "manual"
 documents = ["doc/kyosho/30619c-30619-05-turbo-optima-im", "doc/kyosho/30619c-30619-05-turbo-optima-sp"]
 category = "body"
 color = "orange"
+fits = [
+  { kit = "kit/kyosho/javelin", type = "replaces", source = "doc/kyosho/30619c-30619-05-turbo-optima-im", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+scale = "1/10"
+range = "kyosho/otb247-colours"

@@ -2,7 +2,12 @@ id = "part/rc4wd/Z-S0182"
 brand = "brand/rc4wd"
 number = "Z-S0182"
 name = "Heavy Duty Metal Servo Arm for Futaba Type Servo (Black)"
+seen_by = "2014-02-14"
+seen_by_source = "https://web.archive.org/web/20140214172712/http://store.rc4wd.com/assets/images/z-s0182_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0027manual-v8"]
 category = "steering"
 color = "black"
+fits = [
+  { kit = "kit/rc4wd/bully-ii-moa", releases = ["release/rc4wd/Z-K0056", "release/rc4wd/Z-RTR0027"], type = "replaces", source = "doc/rc4wd/z-k0056-v2", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

@@ -2,7 +2,12 @@ id = "part/tekno/TKR6664"
 brand = "brand/tekno"
 number = "TKR6664"
 name = "Front Camber Link Plate (aluminum, EB410)"
+seen_by = "2019-07-17"
+seen_by_source = "https://web.archive.org/web/20190717094121/https://www.teknorc.com/shop/tkr6664-front-camber-link-plate-aluminum-eb410/"
 name_source = "manual"
 documents = ["doc/tekno/eb410instructions-rev2", "doc/tekno/et410instructions"]
 category = "suspension"
 material = "aluminium"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/eb410instructions-rev2", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

@@ -2,6 +2,11 @@ id = "part/rc4wd/Z-S0206"
 brand = "brand/rc4wd"
 number = "Z-S0206"
 name = "License Plate Bases"
+seen_by = "2014-04-08"
+seen_by_source = "https://web.archive.org/web/20140408144902/http://store.rc4wd.com/assets/images/z-s0206_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-k0072manual-v6"]
 category = "body-accessory"
+fits = [
+  { kit = "kit/rc4wd/gelande-ii", releases = ["release/rc4wd/Z-K0072"], type = "direct", source = "doc/rc4wd/z-k0072manual-v6", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

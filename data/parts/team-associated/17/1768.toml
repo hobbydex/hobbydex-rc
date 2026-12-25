@@ -5,3 +5,6 @@ name = "NTC3 Side-Exhaust Manifold, natural"
 name_source = "manual"
 documents = ["doc/team-associated/cat-ntc3"]
 category = "engine-fuel"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "replaces", source = "doc/team-associated/cat-ntc3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

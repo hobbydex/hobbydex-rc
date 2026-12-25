@@ -2,10 +2,17 @@ id = "part/hobbytech/XT-LI0741700"
 brand = "brand/hobbytech"
 number = "XT-LI0741700"
 name = "Batterie Li Ion 7.4V 1700mA 15C"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/revolst10", "doc/hobbytech/revolt-3-reference-guide"]
-category = "misc"
-category_source = "fallback"
+category = "battery"
 fits = [
   { kit = "kit/hobbytech/revolt-bx10", type = "direct", source = "doc/hobbytech/revolt-3-reference-guide" },
 ]
+cells = 2
+c_rating = 15
+
+[unstated]
+capacity = "doc/hobbytech/revolst10"
+connector = "doc/hobbytech/revolst10"

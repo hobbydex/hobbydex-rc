@@ -2,12 +2,16 @@ id = "part/amewi/002-TS203"
 brand = "brand/amewi"
 number = "002-TS203"
 name = "Button head screws M3x18mm hex socket"
+seen_by = "2024-10-07"
+seen_by_source = "https://web.archive.org/web/20241007091158/https://amewi.com/Rundkopfschrauben-M3x18mm-Innensechskant"
+gtin = "4260476352218"
 name_de = "Rundkopfschrauben M3x18mm Innensechskant"
 name_source = "manufacturer"
 links = [
   { site = "Amewi", url = "https://amewi.com/Rundkopfschrauben-M3x18mm-Innensechskant" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/amewi/buggy-hummerhead", type = "direct", source = "doc/amewi/parts-list-179" },
 ]
@@ -15,3 +19,4 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x18-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+color = "black"

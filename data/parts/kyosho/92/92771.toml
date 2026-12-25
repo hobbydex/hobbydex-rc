@@ -2,12 +2,18 @@ id = "part/kyosho/92771"
 brand = "brand/kyosho"
 number = "92771"
 name = "M-30 Includes 2pcs. Super -30 Racing Slick Tire M-30 Narrow Size"
+seen_by = "2004-12-04"
+seen_by_source = "https://web.archive.org/web/20041204142659/http://www.kyosho.com:80/manuals/30101-manual.pdf"
 name_source = "manual"
 documents = ["doc/kyosho/30101-kx-one-p"]
 category = "tire"
 pack_qty = 2
 pack_qty_basis = "name"
 
+mounting = "unmounted"
+fits = [
+  { kit = "kit/kyosho/pure-ten-kx-one", releases = ["release/kyosho/pure-ten-ep-kx-one"], type = "replaces", source = "doc/kyosho/30101-kx-one-m", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unchecked]
 size = "doc/kyosho/30101-kx-one-p"
 compound = "doc/kyosho/30101-kx-one-p"

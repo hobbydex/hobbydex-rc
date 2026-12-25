@@ -2,6 +2,11 @@ id = "part/hobbytech/HT-585010"
 brand = "brand/hobbytech"
 number = "HT-585010"
 name = "Shaft ball End- Spring mount"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/spiritevo-reference-guide-2018-web"]
 category = "chassis"
+fits = [
+  { kit = "kit/hobbytech/epx2-gt", releases = ["release/hobbytech/epx2-gt-rtr"], type = "replaces", source = "doc/hobbytech/epx2gt6s-explodedview", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

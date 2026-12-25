@@ -2,7 +2,15 @@ id = "part/hobbytech/HT-570720"
 brand = "brand/hobbytech"
 number = "HT-570720"
 name = "95/13mm Fully alum. adjustable shocks"
+seen_by = "2012"
+seen_by_source = "doc/hobbytech/bxrmt-notice-web"
 name_source = "manual"
 documents = ["doc/hobbytech/bxrmt-notice-web", "doc/hobbytech/bxrmt-reference-guide"]
 category = "shock"
 material = "aluminium"
+shock_part = "complete"
+fits = [
+  { kit = "kit/hobbytech/bxr-mt", releases = ["release/hobbytech/bxr-mt"], type = "replaces", source = "doc/hobbytech/bxrmt-notice-web", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hobbytech/bxr-mt-limited", releases = ["release/hobbytech/bxr-mt-limited"], type = "replaces", source = "doc/hobbytech/bxr-mt-limited-bxrmt-limited-vue-eclatee", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hobbytech/bxr-s1", type = "replaces", source = "doc/hobbytech/bxrmt-reference-guide", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

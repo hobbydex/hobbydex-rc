@@ -2,8 +2,13 @@ id = "part/yokomo/ZC-SS33"
 brand = "brand/yokomo"
 number = "ZC-SS33"
 name = "Set Screw M3x3"
+seen_by = "2009-01-06"
+seen_by_source = "https://web.archive.org/web/20090106171945/http://www.teamyokomo.com/jpn/download/catalog/catalog_2008.05.pdf"
 documents = ["doc/yokomo/bd11-manual"]
 notes = "Name as Yokomo prints it on the manual's step page, not in the store"
 name_ja = "M3x3 セットスクリュー"
 name_source = "manual"
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m3x3-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

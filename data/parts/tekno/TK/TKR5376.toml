@@ -2,7 +2,12 @@ id = "part/tekno/TKR5376"
 brand = "brand/tekno"
 number = "TKR5376"
 name = "Driveshaft (center, rear, steel, NB48)"
+seen_by = "2014-03-11"
+seen_by_source = "https://web.archive.org/web/20140311162902/http://www.teknorc.com:80/shop/tkr5042b-spindle-carriers-15-degrees-caster-left-and-right/"
 name_source = "manual"
 documents = ["doc/tekno/nb48-3-instructions-rev3", "doc/tekno/nb48-4instructions", "doc/tekno/nb48-instructions"]
 category = "drivetrain"
 material = "steel"
+fits = [
+  { kit = "kit/tekno/nb48", type = "replaces", source = "doc/tekno/nb48-3-instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

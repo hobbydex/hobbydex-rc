@@ -3,12 +3,31 @@ kit = "kit/kyosho/mini-z-mr-03"
 brand = "brand/kyosho"
 number = "32817WD"
 name = "Weider HSV-010 2010"
+gtin = "4548565179558"
 status = "released"
-seen_by = "2019-08"
-seen_by_source = "https://web.archive.org/web/20190819125353/https://rc.kyosho.com/en/32817wd.html"
+seen_by = "2017-11"
+seen_by_source = "https://web.archive.org/web/20171102201156/http://rc.kyosho.com/media/catalog/product/cache/1/small_image/500x375/9df78eab33525d08d6e5fb8d27136e95/3/2/32817wd_32817wd_pc1_m.jpg"
 depicts = { make = "Honda", model = "HSV-010" }
+dimensions = { length_mm = 166, width_mm = 76, height_mm = 46, wheelbase_mm = 98, track_front_mm = 65.5, track_rear_mm = 63, weight_g = 130, source = "https://rc.kyosho.com/en/32817wd.html" }
 notes = "Release year unknown"
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/mz410.html" },
 ]
 documents = ["doc/kyosho/32817wd-product-page"]
+contains = [
+  { part = "part/kyosho/MZ206B", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ404B", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ405", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ408-2", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ409", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ410", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ6BK", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ6BK-06", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ6BK-07", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ6BK-08", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ6BK-09", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ8-4", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZ9PB", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZN130-2", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+  { part = "part/kyosho/MZW2-30", role = "listed", source = "doc/kyosho/32817wd-product-page" },
+]

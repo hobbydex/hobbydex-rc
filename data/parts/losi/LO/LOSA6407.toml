@@ -5,3 +5,9 @@ name = "U-Joint Pins (solid) 2.5mm x 12mm"
 name_source = "manual"
 documents = ["doc/losi/losa0076-xxx-t-mf2-manual-pdf", "doc/losi/valkyrie-xxxt-mf2-0076-manual"]
 category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/2.5x12", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+
+[unstated]
+pack-count = "doc/losi/losa0076-xxx-t-mf2-manual-pdf"

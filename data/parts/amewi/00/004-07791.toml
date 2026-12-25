@@ -2,12 +2,15 @@ id = "part/amewi/004-07791"
 brand = "brand/amewi"
 number = "004-07791"
 name = "Motor pinion 11 teeth module 1.5"
+seen_by = "2024-06-25"
+seen_by_source = "https://web.archive.org/web/20240625062006/https://amewi.com/07791-Motorritzel-11-Zaehne-Modul-15"
 name_de = "07791 Motorritzel 11 Zähne Modul 1,5"
 name_source = "manufacturer"
 links = [
   { site = "Amewi", url = "https://amewi.com/07791-Motorritzel-11-Zaehne-Modul-15" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/amewi/buggy-pitbull-x-brushless", type = "direct", source = "doc/amewi/parts-list-155" },
 ]
@@ -18,5 +21,6 @@ module = 1.5
 equivalent_to = [
   { spec = "spec/pinion/mod1.5-11t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
+color = "black"
 [unchecked]
 bore = "https://amewi.com/07791-Motorritzel-11-Zaehne-Modul-15"

@@ -2,6 +2,12 @@ id = "part/tekno/TKR5510"
 brand = "brand/tekno"
 number = "TKR5510"
 name = "Battery Tray, Mud Guard (SCT410, left side)"
+seen_by = "2012-12-01"
+seen_by_source = "https://web.archive.org/web/20121201030734/http://www.teknorc.com:80/product-category/sct410-parts/"
 name_source = "manual"
 documents = ["doc/tekno/sct410-3-instructions", "doc/tekno/sct410instructions"]
 category = "bumper-guard"
+fits = [
+  { kit = "kit/tekno/sct410", type = "replaces", source = "doc/tekno/sct410-3-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+links = [ { site = "Tekno RC", url = "https://www.teknorc.com/shop/tkr5510-battery-tray-mud-guard-wnerf-bar-mounts-left-side/" } ]

@@ -2,7 +2,15 @@ id = "part/rc4wd/Z-S1231"
 brand = "brand/rc4wd"
 number = "Z-S1231"
 name = "Steel Socket Head Cap Screws M3 x 8mm"
+seen_by = "2014-09-11"
+seen_by_source = "https://web.archive.org/web/20140911100730/http://store.rc4wd.com/assets/images/z-s1231_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/carbon-assault-manual"]
 category = "screw"
 material = "steel"
+equivalent_to = [
+  { spec = "spec/screw/m3x8-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/rc4wd/carbon-assault-manual"

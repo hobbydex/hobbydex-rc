@@ -2,6 +2,32 @@ id = "part/xray/209065"
 brand = "brand/xray"
 number = "209065"
 name = "HUDY COMPACT CLEANING TOW"
+links = [
+  { site = "HUDY", url = "https://www.hudy.net/xhudy/products/proddesc.php?prod_id=428" },
+]
+pack_qty = 10
+pack_qty_basis = "page"
 name_source = "manual"
 documents = ["doc/xray/rx8-2016-part-list", "doc/xray/rx8-2017-part-list", "doc/xray/rx8e-p2-part-list", "doc/xray/t4-2017-part-list", "doc/xray/t4-2018-part-list", "doc/xray/x1-2016-part-list", "doc/xray/x1-2017-part-list", "doc/xray/x1-2018-part-list", "doc/xray/xb4-2017-part-list"]
 category = "tool"
+fits = [
+  { kit = "kit/xray/gtx8", releases = ["release/xray/350505", "release/xray/350505-C", "release/xray/350506", "release/xray/350506-C", "release/xray/gtx8-2018", "release/xray/gtx8-2019", "release/xray/gtx8-2020", "release/xray/gtx8-2022", "release/xray/gtx8-2023", "release/xray/gtx8-2024", "release/xray/gtx8-2027"], type = "direct", source = "doc/xray/gtx8-2027-part-list" },
+  { kit = "kit/xray/gtxe", releases = ["release/xray/gtxe-2018", "release/xray/gtxe-2022", "release/xray/gtxe-2023", "release/xray/gtxe-2024", "release/xray/gtxe-2027"], type = "direct", source = "doc/xray/gtxe-2027-part-list" },
+  { kit = "kit/xray/nt1", releases = ["release/xray/330012", "release/xray/nt1-2017", "release/xray/nt1-2018", "release/xray/nt1-2023", "release/xray/nt1-2027"], type = "direct", source = "doc/xray/nt1-2027-part-list" },
+  { kit = "kit/xray/rx8", releases = ["release/xray/340004", "release/xray/rx8-2017", "release/xray/rx8-2018", "release/xray/rx8-2023", "release/xray/rx8-2026"], type = "direct", source = "doc/xray/rx8-2026-part-list" },
+  { kit = "kit/xray/rx8e", releases = ["release/xray/rx8e-2023", "release/xray/rx8e-2026"], type = "direct", source = "doc/xray/rx8e-2026-part-list" },
+  { kit = "kit/xray/scx", releases = ["release/xray/scx-2021", "release/xray/scx-2023"], type = "direct", source = "doc/xray/scx-2023-part-list" },
+  { kit = "kit/xray/t4", releases = ["release/xray/300021", "release/xray/300022", "release/xray/300023", "release/xray/300024", "release/xray/300025", "release/xray/300026", "release/xray/300027", "release/xray/300028", "release/xray/300029", "release/xray/300030"], type = "direct", source = "doc/xray/t4-2021-part-list" },
+  { kit = "kit/xray/x1", releases = ["release/xray/370701", "release/xray/370710", "release/xray/370711", "release/xray/x1-2017", "release/xray/x1-2018", "release/xray/x1-2019", "release/xray/x1-2020", "release/xray/x1-2021", "release/xray/x1-2023", "release/xray/x1-2024", "release/xray/x1-2025"], type = "direct", source = "doc/xray/x1-2027-part-list" },
+  { kit = "kit/xray/x4", releases = ["release/xray/300032", "release/xray/300033", "release/xray/300034", "release/xray/300035", "release/xray/300036", "release/xray/300037", "release/xray/300038", "release/xray/300039", "release/xray/300040", "release/xray/300041", "release/xray/300042", "release/xray/300043", "release/xray/300044", "release/xray/300045", "release/xray/300046", "release/xray/x4-2022", "release/xray/x4-2026", "release/xray/x4-2027"], type = "direct", source = "doc/xray/x4-2027-part-list" },
+  { kit = "kit/xray/x4f", releases = ["release/xray/x4f-2023", "release/xray/x4f-2024", "release/xray/x4f-2025", "release/xray/x4f-2026", "release/xray/x4f-2027"], type = "direct", source = "doc/xray/x4f-2027-part-list" },
+  { kit = "kit/xray/x8", releases = ["release/xray/x8-2024", "release/xray/x8-2026"], type = "direct", source = "doc/xray/x8-2026-part-list" },
+  { kit = "kit/xray/xb2", releases = ["release/xray/320007", "release/xray/320008", "release/xray/320009", "release/xray/320010", "release/xray/320011", "release/xray/320012", "release/xray/320013", "release/xray/320014", "release/xray/320015", "release/xray/320016", "release/xray/320018", "release/xray/320019", "release/xray/320020", "release/xray/320021", "release/xray/320022", "release/xray/320023", "release/xray/xb2-2020"], type = "direct", source = "doc/xray/xb2-2027-part-list" },
+  { kit = "kit/xray/xb4", releases = ["release/xray/360002", "release/xray/360008", "release/xray/360009", "release/xray/360010", "release/xray/360011", "release/xray/360012", "release/xray/360013", "release/xray/360014", "release/xray/360015", "release/xray/360017", "release/xray/360018", "release/xray/360019", "release/xray/360020", "release/xray/360021", "release/xray/360022", "release/xray/xb4-2017", "release/xray/xb4-2018", "release/xray/xb4-2019", "release/xray/xb4-2020", "release/xray/xb4-2021", "release/xray/xb4-2022"], type = "direct", source = "doc/xray/xb4-2027-part-list" },
+  { kit = "kit/xray/xb8", releases = ["release/xray/350016-C", "release/xray/350018-C", "release/xray/350019-C", "release/xray/350020-C", "release/xray/350021-C", "release/xray/xb8-2015", "release/xray/xb8-2016", "release/xray/xb8-2017", "release/xray/xb8-2018", "release/xray/xb8-2019", "release/xray/xb8-2020", "release/xray/xb8-2021", "release/xray/xb8-2022", "release/xray/xb8-2023", "release/xray/xb8-2024", "release/xray/xb8-2025", "release/xray/xb8-2026"], type = "direct", source = "doc/xray/xb8-2026-part-list" },
+  { kit = "kit/xray/xb8e", releases = ["release/xray/xb8e-2016", "release/xray/xb8e-2017", "release/xray/xb8e-2018", "release/xray/xb8e-2019", "release/xray/xb8e-2020", "release/xray/xb8e-2021", "release/xray/xb8e-2022", "release/xray/xb8e-2023", "release/xray/xb8e-2024", "release/xray/xb8e-2025", "release/xray/xb8e-2026"], type = "direct", source = "doc/xray/xb8e-2026-part-list" },
+  { kit = "kit/xray/xt2", releases = ["release/xray/320204", "release/xray/320205", "release/xray/320206", "release/xray/320207", "release/xray/320208", "release/xray/320209", "release/xray/320210", "release/xray/320211", "release/xray/xt2-2017", "release/xray/xt2-2018", "release/xray/xt2-2021"], type = "direct", source = "doc/xray/xt2-2028-part-list" },
+  { kit = "kit/xray/xt4", releases = ["release/xray/xt4-2023", "release/xray/xt4-2025"], type = "direct", source = "doc/xray/xt4-2025-part-list" },
+  { kit = "kit/xray/xt8", releases = ["release/xray/xt8-2017", "release/xray/xt8-2022", "release/xray/xt8-2024"], type = "direct", source = "doc/xray/xt8-2024-part-list" },
+  { kit = "kit/xray/xt8e", releases = ["release/xray/xt8e-2018", "release/xray/xt8e-2022", "release/xray/xt8e-2024"], type = "direct", source = "doc/xray/xt8e-2024-part-list" },
+]

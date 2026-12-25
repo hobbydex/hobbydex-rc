@@ -2,9 +2,14 @@ id = "part/tekno/TKR5269"
 brand = "brand/tekno"
 number = "TKR5269"
 name = "Shock Tower (rear, 7075 CNC, gun metal ano, EB/NB48.3)"
+seen_by = "2015-07-04"
+seen_by_source = "https://web.archive.org/web/20150704215359/http://www.teknorc.com:80/shop/tkr5005-eb48-3-18th-competition-electric-buggy-kit/"
 name_source = "manual"
 documents = ["doc/tekno/eb48-3instructions", "doc/tekno/eb48-4instructions", "doc/tekno/nb48-3-instructions-rev3", "doc/tekno/nb48-4instructions"]
 category = "chassis"
 material = "aluminium"
 material_grade = "7075"
 color = "gun metal"
+fits = [
+  { kit = "kit/tekno/nb48-3", type = "replaces", source = "doc/tekno/eb48-3instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
