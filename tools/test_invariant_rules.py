@@ -140,6 +140,17 @@ class TitleLanguage(unittest.TestCase):
         self.assertNotIn("product_page", rules.OWN_LANGUAGE_FILES)
 
 
+class OwnNumber(unittest.TestCase):
+    """part-name-own-number."""
+
+    def test_led_by_own_number(self):
+        self.assertTrue(rules.led_by_own_number("amewi", "004-02107", "02107 Clutch bell"))
+        self.assertTrue(rules.led_by_own_number("sweep", "SWP-MN33PG", "SWP-MN33PG mini pre-glued tires"))
+        self.assertFalse(rules.led_by_own_number("amewi", "004-02107", "Clutch bell"))
+        self.assertFalse(rules.led_by_own_number("amewi", "004-02107", "004-02107"))
+        self.assertFalse(rules.led_by_own_number("toolkitrc", "ADP100", "ADP100 power supply"))
+
+
 class Brackets(unittest.TestCase):
     """name-unbalanced-bracket."""
 

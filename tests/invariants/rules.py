@@ -49,6 +49,24 @@ def is_body_set_doc(title, doc_id=""):
     return bool(BODY_SET_DOC.search((title or "") + " " + doc_id))
 
 
+# makers whose sites print the article number in front of a part's name (hobbydex-tools tools/names.py OWN_NUMBER_IN_FRONT)
+OWN_NUMBER_IN_FRONT = {
+    "3racing", "amewi", "atomic-rc", "cen", "fenix-racing", "gens-ace", "haiboxing", "hong-nor", "hot-racing", "koswork",
+    "lesu", "rcscrewz", "redcat", "reedy", "reflex-racing", "serpent", "spektrum", "superrad", "sweep", "t-works",
+    "team-titan", "tekno", "tractionhobby", "xbility",
+}
+
+
+def led_by_own_number(brand, number, name):
+    """True when the name repeats the part's own number in front of a word ("02107 Clutch bell" of 004-02107, where
+    "004-" is the shop's group). A name that is only the number is another gap (part-named-by-number)."""
+    lead, _, rest = (name or "").partition(" ")
+    if brand not in OWN_NUMBER_IN_FRONT or not re.search(r"\d", lead) or not re.search(r"[^\W\d_]{3}", rest):
+        return False
+    flat = [re.sub("[^a-z0-9]", "", x.lower()) for x in (lead, number, re.sub(r"^\d{3}-", "", number))]
+    return flat[0] in flat[1:]
+
+
 def unbalanced(s):
     """True when a name's brackets do not pair up (full-width brackets count): it was cut inside a bracket."""
     depth = 0
