@@ -7,3 +7,6 @@ seen_by_source = "https://web.archive.org/web/20101220164251/http://losi.com/Pro
 category = "chassis"
 documents = ["doc/losi/tlr0129-manual"]
 material = "carbon"
+fits = [
+  { kit = "kit/losi/ten-scte", type = "replaces", replaces = "part/losi/LOSB2170", source = "doc/losi/losb0127-losb0127-manual-english", notes = "Same part in another material (link_upgrades.py)" },
+]
