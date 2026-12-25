@@ -1,8 +1,12 @@
 id = "part/traxxas/6980"
 brand = "brand/traxxas"
 number = "6980"
-name = "6980"
+name = "Housings, differential/ 2.5x23mm CS (4)/ 6x8x2.5mm PB (1)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-motor-pod-assembly"]
+documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-motor-pod-assembly", "doc/traxxas/6907-parts-list"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+]

@@ -1,8 +1,12 @@
 id = "part/traxxas/6997"
 brand = "brand/traxxas"
 number = "6997"
-name = "6997"
+name = "Links, rear sway bar (2) (assembled with rod ends & hollow balls)."
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-rear-assembly"]
+documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-rear-assembly", "doc/traxxas/6907-parts-list"]
+fits = [
+  { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+]

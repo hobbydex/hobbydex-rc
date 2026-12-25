@@ -1,10 +1,15 @@
 id = "part/traxxas/4929X"
 brand = "brand/traxxas"
 number = "4929X"
-name = "4929X"
+name = "Bulkheads, rear (machined 6061-T6 aluminum) (blue)(l&r) (requires use of 4939X suspension pins)"
+name_source = "manual"
 seen_by = "2001-12-10"
 seen_by_source = "https://web.archive.org/web/20011210110315/http://www.traxxas.com:80/products/trx_charity.htm"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/39036-4-exploded-rear-assembly"]
+documents = ["doc/traxxas/39036-4-exploded-rear-assembly", "doc/traxxas/4908-parts-list", "doc/traxxas/4909-parts-list"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/traxxas/t-maxx", type = "direct", source = "doc/traxxas/4908-parts-list" },
+]
+color = "blue"
