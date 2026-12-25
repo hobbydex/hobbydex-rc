@@ -13,6 +13,10 @@ motor_type = "brushed"
 waterproof = true
 current_a = 40
 
+fits = [
+  { kit = "kit/fms/suzuki-jimny-lj10", type = "replaces", source = "doc/fms/store", notes = "The maker's product page lists 1:6 JIMNY (fmshobby.com)" },
+  { kit = "kit/fms/toyota-land-cruiser-fj40", type = "replaces", source = "doc/fms/store", notes = "The maker's product page lists 1:10 TOYOTA LAND CRUISER FJ40 (fmshobby.com)" },
+]
 [unstated]
 cells = "https://www.fmshobby.com/products/waterproof-40a-brushed-esc"
 connector = "https://www.fmshobby.com/products/waterproof-40a-brushed-esc"
