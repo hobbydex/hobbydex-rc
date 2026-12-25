@@ -1,0 +1,15 @@
+id = "part/igt8/IGT8HE008"
+brand = "brand/igt8"
+number = "IGT8HE008"
+name = "5x11x4mm Ball Bearing"
+category = "bearing"
+pack_qty = 8
+pack_qty_basis = "page"
+fits = [
+  { kit = "kit/igt8/gt-2017", type = "direct", source = "doc/igt8/gt-2017-manual" },
+]
+
+equivalent_to = [
+  { spec = "spec/bearing/5x11x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+documents = ["doc/igt8/gt-2017-manual"]

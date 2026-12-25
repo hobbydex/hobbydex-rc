@@ -1,0 +1,13 @@
+id = "part/tekno/TKR5253"
+brand = "brand/tekno"
+number = "TKR5253"
+name = "Aluminum Servo Horn (25t spline, Futaba/Pro-Tek/Savox Servos)"
+name_source = "manual"
+documents = ["doc/tekno/eb48-3instructions", "doc/tekno/eb48sl-instructions", "doc/tekno/sct410-3-instructions"]
+category = "steering"
+material = "aluminium"
+fits = [
+  { kit = "kit/tekno/eb48-3", type = "replaces", source = "doc/tekno/eb48-3instructions" },
+  { kit = "kit/tekno/eb48sl", type = "replaces", source = "doc/tekno/eb48sl-instructions" },
+  { kit = "kit/tekno/sct410-3", type = "replaces", source = "doc/tekno/sct410-3-instructions" },
+]

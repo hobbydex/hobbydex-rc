@@ -1,0 +1,20 @@
+id = "part/igt8/IGTEHC019"
+brand = "brand/igt8"
+number = "IGTEHC019"
+name = "19T Pinion Gear 5mm Mod 1"
+category = "pinion"
+teeth = 19
+module = 1.0
+fits = [
+  { kit = "kit/igt8/gte-evo", type = "direct", source = "doc/igt8/gte-evo-page" },
+  { kit = "kit/igt8/gte-2021", type = "direct", source = "doc/igt8/gte-2021-page" },
+]
+links = [
+  { site = "IGT8", url = "https://igt8.com/m/gteevo/" },
+]
+
+equivalent_to = [
+  { spec = "spec/pinion/mod1-19t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+[unstated]
+bore = "https://igt8.com/m/gteevo/"

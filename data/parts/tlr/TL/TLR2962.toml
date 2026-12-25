@@ -1,0 +1,11 @@
+id = "part/tlr/TLR2962"
+brand = "brand/tlr"
+number = "TLR2962"
+name = "Diff Service Kit, 22"
+name_source = "manual"
+documents = ["doc/tlr/tlr0023-parts-explosion", "doc/tlr/tlr0024-exploded-view", "doc/tlr/valkyrie-22sct-0024-exploded-view", "doc/tlr/valkyrie-22t-0023-exploded-view"]
+category = "differential"
+fits = [
+  { kit = "kit/tlr/22t", type = "direct", source = "doc/tlr/tlr0023-parts-explosion" },
+  { kit = "kit/tlr/22sct", type = "direct", source = "doc/tlr/tlr0024-exploded-view" },
+]

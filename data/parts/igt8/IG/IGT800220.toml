@@ -1,0 +1,24 @@
+id = "part/igt8/IGT800220"
+brand = "brand/igt8"
+number = "IGT800220"
+name = "23T pinion 2nd Gear for 0.8 Transmission"
+category = "pinion"
+teeth = 23
+module = 0.8
+fits = [
+  { kit = "kit/igt8/gt-evo", type = "direct", source = "doc/igt8/gt-evo-page" },
+  { kit = "kit/igt8/gt-2021", type = "direct", source = "doc/igt8/gt-2021-page" },
+  { kit = "kit/igt8/gt-2017", type = "direct", source = "doc/igt8/gt-2017-manual" },
+  { kit = "kit/igt8/gt-2019", type = "direct", source = "doc/igt8/gt-2019-exploded-view" },
+  { kit = "kit/igt8/gt-sym", type = "direct", source = "doc/igt8/gt-sym-exploded-view" },
+  { kit = "kit/igt8/gt-symf", type = "direct", source = "doc/igt8/gt-symf-exploded-view" },
+]
+links = [
+  { site = "IGT8", url = "https://igt8.com/m/gtnitroevo/" },
+]
+
+equivalent_to = [
+  { spec = "spec/pinion/mod0.8-23t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+[unstated]
+bore = "https://igt8.com/m/gtnitroevo/"

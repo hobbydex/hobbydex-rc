@@ -1,0 +1,15 @@
+id = "part/tekno/TKR5415C"
+brand = "brand/tekno"
+number = "TKR5415C"
+name = "Spur Gear (48t, steel, CNC, revised)"
+name_source = "manual"
+documents = ["doc/tekno/nb48-4instructions"]
+category = "spur-gear"
+material = "steel"
+fits = [
+  { kit = "kit/tekno/nb48-4", type = "direct", source = "doc/tekno/nb48-4instructions" },
+]
+teeth = 48
+
+[unchecked]
+pitch = "doc/tekno/nb48-4instructions"
