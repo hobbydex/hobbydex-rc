@@ -3,9 +3,10 @@ brand = "brand/traxxas"
 number = "2820"
 name = "2200mah 7.4v 2-Cell 25C LiPO Battery"
 name_source = "manual"
-documents = ["doc/traxxas/7105-7105-parts"]
+documents = ["doc/traxxas/7105-7105-parts", "doc/traxxas/7009-7009-parts"]
 fits = [
   { kit = "kit/traxxas/e-revo-1-16", type = "direct", source = "doc/traxxas/7105-7105-parts" },
+  { kit = "kit/traxxas/slash-1-16", type = "direct", source = "doc/traxxas/7009-7009-parts" },
 ]
 category = "battery"
 chemistry = "lipo"
