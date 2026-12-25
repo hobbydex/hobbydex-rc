@@ -1,0 +1,12 @@
+id = "part/losi/LOSA3515"
+brand = "brand/losi"
+number = "LOSA3515"
+name = "Center Differential 50T Spur Gear: 8B,8T"
+name_source = "manual"
+documents = ["doc/losi/los04000-los04000-manual-de", "doc/losi/los04000-los04000-manual-fr", "doc/losi/los04001-los04001-manual-de", "doc/losi/los04001-los04001-manual-en", "doc/losi/los04001-los04001-manual-fr", "doc/losi/tlr0805-parts-explosion"]
+category = "differential"
+fits = [
+  { kit = "kit/losi/8ight-gas", type = "replaces", source = "doc/losi/los04000-los04000-manual-de" },
+  { kit = "kit/losi/8ight-t-gas", type = "replaces", source = "doc/losi/los04001-los04001-manual-de" },
+  { kit = "kit/losi/8ight-t-2", type = "direct", source = "doc/losi/tlr0805-parts-explosion" },
+]

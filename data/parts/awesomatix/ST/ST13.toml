@@ -1,0 +1,14 @@
+id = "part/awesomatix/ST13"
+brand = "brand/awesomatix"
+number = "ST13"
+name = "Front Universal Bone"
+name_source = "manual"
+documents = ["doc/awesomatix/a700-manual", "doc/awesomatix/a700evo2-manual", "doc/awesomatix/a700l2-manual", "doc/awesomatix/a800-manual", "doc/awesomatix/a800x-manual"]
+category = "drivetrain"
+fits = [
+  { kit = "kit/awesomatix/a700", type = "direct", source = "doc/awesomatix/a700-manual" },
+  { kit = "kit/awesomatix/a700evo2", type = "direct", source = "doc/awesomatix/a700evo2-manual" },
+  { kit = "kit/awesomatix/a700l2", type = "direct", source = "doc/awesomatix/a700l2-manual" },
+  { kit = "kit/awesomatix/a800", type = "direct", source = "doc/awesomatix/a800-manual" },
+  { kit = "kit/awesomatix/a800x", type = "replaces", source = "doc/awesomatix/a800x-manual" },
+]

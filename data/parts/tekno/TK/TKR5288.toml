@@ -1,0 +1,13 @@
+id = "part/tekno/TKR5288"
+brand = "brand/tekno"
+number = "TKR5288"
+name = "Chassis (7075, black anodized, lightened)"
+name_source = "manual"
+documents = ["doc/tekno/eb48sl-instructions", "doc/tekno/mt410instructions", "doc/tekno/sct410-3-instructions"]
+category = "chassis"
+material = "aluminium"
+material_grade = "7075"
+fits = [
+  { kit = "kit/tekno/eb48sl", type = "direct", source = "doc/tekno/eb48sl-instructions" },
+  { kit = "kit/tekno/sct410-3", type = "direct", source = "doc/tekno/sct410-3-instructions" },
+]
