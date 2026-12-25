@@ -14,6 +14,11 @@ when a source stated it:
   category_source = "curated"; pack_qty with a stated pack_qty_basis (name, page,
   maker, distributor, owner, includes, photos); any field with a <field>_source beside it or a
   key in `sources`; equivalent_to rows that carry a source;
+- an equivalent_to row removed, with a source or without: a spec linker writes its rows without one and its --prune
+  takes them away when its rule reads the value no longer, so a rule that got worse shows here and nowhere else. No
+  loss: another spec of the same kind takes its place, the spec is retired with replaced_by, or the battery pack
+  states another chemistry, cell count, capacity or voltage now (SPEC_BASIS), or the row was read from the name
+  ("Hex size from the name") and the name no longer gives the numbers it gave;
 - a free-text value changed (name, notes, description, also the notes of a fit or link row) is a regression
   whatever its source, unless the old value was an importer placeholder (the number as name, or its digits without the letter prefix, or a note that is only
   "Named by its number only: ..." read-failure clauses), a note whose new text keeps the whole old text and adds to
@@ -80,6 +85,8 @@ FREE_TEXT = {"name", "notes", "note", "description", "name_de", "name_fr", "name
 # keys that name a row, in the order they are tried; rows are paired by them when their content changed
 IDENT_KEYS = ("url", "kit", "spec", "part", "release", "doc", "brand", "item", "site", "name", "text", "role", "relation")
 MISSING = object()
+# kind of spec -> the part's own facts its row is read from: a row goes with them when one of them changed
+SPEC_BASIS = {"battery": ("chemistry", "cells", "capacity_mah", "voltage")}
 
 
 def bound_end(v):
@@ -283,6 +290,10 @@ def field_sourced(rec, k, val=MISSING):
     return k in (rec.get("sources") or {})
 
 
+FROM_NAME = re.compile(r"\bfrom the name\b", re.I)   # an equivalent_to row a linker read from the name ("Hex size from the name")
+NUMBERS = re.compile(r"\d+(?:\.\d+)?")
+
+
 def element_sourced(rec, k, row):
     if k == "equivalent_to":
         return isinstance(row, dict) and "source" in row
@@ -474,7 +485,30 @@ class Check:
         reg = field_sourced(o, k, ov)
         self.event(kind, rid, k, "removed", ov, MISSING, reg, "stated field removed" if reg else "not stated")
 
+    def lost_spec(self, o, n, row):
+        """(regression, reason) for an equivalent_to row the head no longer has."""
+        spec = str(row.get("spec", ""))
+        family = spec.split("/")[1] if spec.count("/") >= 2 else spec
+        had = {r.get("spec") for r in o.get("equivalent_to", []) if isinstance(r, dict)}
+        for r in n.get("equivalent_to", []):
+            s = str(r.get("spec", "")) if isinstance(r, dict) else ""
+            if s not in had and s.startswith(f"spec/{family}/"):
+                return False, f"{s} took the place of {spec}"
+        if spec in self.retired_replaced():
+            return False, f"{spec} is listed in retired.toml with replaced_by"
+        moved = [f for f in SPEC_BASIS.get(family, ()) if f in o and f in n and canon(o[f]) != canon(n[f])]
+        if moved:
+            return False, f"{', '.join(moved)} of the part changed, which {spec} was read from"
+        was, now = (set(NUMBERS.findall(str(x.get("name", "")))) for x in (o, n))
+        if FROM_NAME.search(str(row.get("notes", ""))) and not was <= now:
+            return False, f"the name changed, which {spec} was read from"
+        return True, f"lost {spec}: no other {family} spec took its place and no fact it was read from changed"
+
     def removed_row(self, kind, rid, o, n, k, row):
+        if k == "equivalent_to" and isinstance(row, dict) and "source" not in row and "spec" in row:
+            reg, why = self.lost_spec(o, n, row)
+            self.event(kind, rid, k, "removed", row, MISSING, reg, why)
+            return
         if not element_sourced(o, k, row):
             self.event(kind, rid, k, "removed", row, MISSING, False, "not stated")
             return
