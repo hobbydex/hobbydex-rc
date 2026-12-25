@@ -2,12 +2,16 @@ id = "part/amewi/002-TS202"
 brand = "brand/amewi"
 number = "002-TS202"
 name = "Button head screws 3x12mm hex socket"
+seen_by = "2025-08-09"
+seen_by_source = "https://web.archive.org/web/20250809183432/https://amewi.com/Rundkopfschrauben-3x12mm-Innensechskant"
+gtin = "4260476352201"
 name_de = "Rundkopfschrauben 3x12mm Innensechskant"
 name_source = "manufacturer"
 links = [
   { site = "Amewi", url = "https://amewi.com/Rundkopfschrauben-3x12mm-Innensechskant" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/amewi/buggy-hummerhead", type = "direct", source = "doc/amewi/parts-list-179" },
 ]
@@ -15,3 +19,4 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x12-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+color = "silver"

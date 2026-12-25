@@ -2,8 +2,13 @@ id = "part/tekno/TKR6501"
 brand = "brand/tekno"
 number = "TKR6501"
 name = "Chassis (7075, 3mm, hard anodized, lightened, EB410)"
+seen_by = "2019-08-20"
+seen_by_source = "https://web.archive.org/web/20190820151319/https://www.teknorc.com/shop/tkr6581-shock-tower-set-fr-eb410/"
 name_source = "manual"
 documents = ["doc/tekno/eb410instructions-rev2"]
 category = "chassis"
 material = "aluminium"
 material_grade = "7075"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/eb410instructions-rev2", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

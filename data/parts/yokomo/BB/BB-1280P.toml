@@ -2,8 +2,13 @@ id = "part/yokomo/BB-1280P"
 brand = "brand/yokomo"
 number = "BB-1280P"
 name = "Bearing 8x12"
+seen_by = "2021-01-27"
+seen_by_source = "https://web.archive.org/web/20210127232007/https://teamyokomo.com/parts/BB-1280P/"
 documents = ["doc/yokomo/bd11-manual"]
 notes = "Name as Yokomo prints it on the manual's step page, not in the store"
 name_ja = "8x12 ベアリング"
 name_source = "manual"
 category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/8x12x3.5", match = "close", notes = "Width not stated in the name; 3.5 mm is the standard width of a 8x12 bearing (MR128)" },
+]

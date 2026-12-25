@@ -2,13 +2,17 @@ id = "part/losi/LOSB9916"
 brand = "brand/losi"
 number = "LOSB9916"
 name = "7.2V 3300mAh NiMH 6C Flat w/EC3"
+seen_by = "2011-11"
+seen_by_source = "doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual"
 name_source = "manual"
 documents = ["doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual", "doc/losi/valkyrie-xxx-scb-rtr-rockstar-0110-manual", "doc/losi/valkyrie-xxx-scb-rtr-stronghold-0107-manual"]
 category = "battery"
 chemistry = "nimh"
 voltage = 7.2
 
-[unchecked]
-cells = "doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual"
-capacity = "doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual"
-connector = "doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual"
+capacity_mah = 3300
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-3300mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 6
+connector = "EC3"

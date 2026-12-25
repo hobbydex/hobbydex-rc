@@ -2,12 +2,15 @@ id = "part/amewi/004-58045"
 brand = "brand/amewi"
 number = "004-58045"
 name = "Motor pinion 13 teeth module 0.4"
+seen_by = "2022-07-02"
+seen_by_source = "https://web.archive.org/web/20220702181347/https://amewi.com/Motorritzel-13-Zaehne-Modul-04"
 name_de = "Motorritzel 13 Zähne Modul 0,4"
 name_source = "manufacturer"
 links = [
   { site = "Amewi", url = "https://amewi.com/Motorritzel-13-Zaehne-Modul-04" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/amewi/monster-truck-minizi", type = "direct", source = "doc/amewi/parts-list-157" },
   { kit = "kit/amewi/buggy-beam", type = "direct", source = "doc/amewi/parts-list-158" },
@@ -20,5 +23,6 @@ module = 0.4
 equivalent_to = [
   { spec = "spec/pinion/mod0.4-13t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
+color = "gold"
 [unchecked]
 bore = "https://amewi.com/Motorritzel-13-Zaehne-Modul-04"

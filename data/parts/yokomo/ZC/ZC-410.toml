@@ -2,8 +2,16 @@ id = "part/yokomo/ZC-410"
 brand = "brand/yokomo"
 number = "ZC-410"
 name = "E-ring 2mm"
+seen_by = "2019-09-20"
+seen_by_source = "https://web.archive.org/web/20190920061554/https://teamyokomo.com/parts/ZC-410/"
 documents = ["doc/yokomo/bd11-manual"]
 notes = "Name as Yokomo prints it on the manual's step page, not in the store"
 name_ja = "E リング 2mm"
 name_source = "manual"
 category = "clip"
+equivalent_to = [
+  { spec = "spec/eclip/2mm", match = "functional", notes = "Shaft size from the name" },
+]
+
+[unstated]
+pack-count = "doc/yokomo/mrtc-bd10-bd10-exploded-view"

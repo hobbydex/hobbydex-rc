@@ -2,6 +2,11 @@ id = "part/rc4wd/Z-S0931"
 brand = "brand/rc4wd"
 number = "Z-S0931"
 name = "Gelande Spare Tire Cover fits 1.55, 1.7 and 1.9"
+seen_by = "2013-08-11"
+seen_by_source = "https://web.archive.org/web/20130811223926/http://store.rc4wd.com/assets/images/z-s0931_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0031manuals"]
 category = "scale-accessory"
+fits = [
+  { kit = "kit/rc4wd/gelande", type = "replaces", source = "doc/rc4wd/z-rtr0031manuals", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

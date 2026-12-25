@@ -2,12 +2,16 @@ id = "part/amewi/002-TS066"
 brand = "brand/amewi"
 number = "002-TS066"
 name = "Ball bearing 6x12x3mm"
+seen_by = "2024-06-19"
+seen_by_source = "https://web.archive.org/web/20240619080718/https://amewi.com/Kugellager--6x12x3mm"
+gtin = "4260476352119"
 name_de = "Kugellager 6x12x3mm"
 name_source = "manufacturer"
 links = [
   { site = "Amewi", url = "https://amewi.com/Kugellager--6x12x3mm" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/amewi/buggy-hummerhead", type = "direct", source = "doc/amewi/parts-list-179" },
 ]
@@ -16,3 +20,4 @@ category = "bearing"
 equivalent_to = [
   { spec = "spec/bearing/6x12x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+color = "silver"

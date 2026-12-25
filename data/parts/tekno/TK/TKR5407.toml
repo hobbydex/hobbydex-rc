@@ -2,8 +2,13 @@ id = "part/tekno/TKR5407"
 brand = "brand/tekno"
 number = "TKR5407"
 name = "Chassis (7075, 4mm, hard anodized, lightened, NT48.3)"
+seen_by = "2015-09-18"
+seen_by_source = "https://web.archive.org/web/20150918223501/http://www.teknorc.com:80/shop/tkr5406-nt48-3-18th-competition-nitro-truggy-kit/"
 name_source = "manual"
 documents = ["doc/tekno/nt48-3instructions-rev3"]
 category = "chassis"
 material = "aluminium"
 material_grade = "7075"
+fits = [
+  { kit = "kit/tekno/nt48-3", type = "replaces", source = "doc/tekno/nt48-3instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

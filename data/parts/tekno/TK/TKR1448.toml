@@ -2,9 +2,15 @@ id = "part/tekno/TKR1448"
 brand = "brand/tekno"
 number = "TKR1448"
 name = "M4x18mm Button Head Screws (black, 10pcs)"
+seen_by = "2013-12-20"
+seen_by_source = "https://web.archive.org/web/20131220211557/http://www.teknorc.com:80/product-category/et48-parts/"
 name_source = "manual"
 documents = ["doc/tekno/eb48-2instructions", "doc/tekno/eb48instructions-rev2", "doc/tekno/et48instructions", "doc/tekno/nb48-instructions", "doc/tekno/nt48-instructions"]
 category = "screw"
 pack_qty = 10
 pack_qty_basis = "name"
 color = "black"
+equivalent_to = [
+  { spec = "spec/screw/m4x18-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+finish = "black"

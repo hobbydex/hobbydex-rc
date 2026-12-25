@@ -2,7 +2,13 @@ id = "part/tekno/TKR5575X"
 brand = "brand/tekno"
 number = "TKR5575X"
 name = "Diff Coupler (SCT410, f/r, hardened steel, lightened)"
+seen_by = "2012-12-01"
+seen_by_source = "https://web.archive.org/web/20121201034855/http://www.teknorc.com:80/product-category/sct410-option-parts/"
 name_source = "manual"
 documents = ["doc/tekno/eb48sl-instructions", "doc/tekno/sct410-3-instructions", "doc/tekno/sct410instructions"]
 category = "differential"
 material = "steel"
+fits = [
+  { kit = "kit/tekno/sct410", type = "replaces", source = "doc/tekno/eb48sl-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+links = [ { site = "Tekno RC", url = "https://www.teknorc.com/shop/tkr5575x-diff-coupler-sct410-fr-hardened-steel-lightened/" } ]

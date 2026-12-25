@@ -2,6 +2,15 @@ id = "part/awesomatix/ST1201"
 brand = "brand/awesomatix"
 number = "ST1201"
 name = "3mm Ball Stud"
+seen_by = "2020"
+seen_by_source = "doc/awesomatix/a12-manual"
 name_source = "manual"
 documents = ["doc/awesomatix/a12-manual"]
 category = "ball-end"
+equivalent_to = [
+  { spec = "spec/ball-end/3mm-stud", match = "functional" },
+]
+ball_type = "stud"
+
+[unstated]
+pack-count = "doc/awesomatix/a12-manual"

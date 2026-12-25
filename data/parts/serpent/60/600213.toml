@@ -2,9 +2,16 @@ id = "part/serpent/600213"
 brand = "brand/serpent"
 number = "600213"
 name = "Shim 6x11.75x0.2"
+seen_by = "2010-12-01"
+seen_by_source = "https://web.archive.org/web/20101201000451/http://serpent.com/product/600213/"
+pack_qty = 10
+pack_qty_basis = "manual"
 name_source = "manual"
 documents = ["doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", "doc/serpent/600043-cobra-811gt-e-manual-23-07-lowres", "doc/serpent/600048-cobra-811gt-e-manual-23-07-lowres"]
 category = "washer-shim"
 fits = [
   { kit = "kit/serpent/cobra-gt", type = "direct", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres" },
+]
+equivalent_to = [
+  { spec = "spec/washer/6x11.75x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

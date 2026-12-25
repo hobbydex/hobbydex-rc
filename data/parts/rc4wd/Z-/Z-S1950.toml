@@ -2,6 +2,11 @@ id = "part/rc4wd/Z-S1950"
 brand = "brand/rc4wd"
 number = "Z-S1950"
 name = "Inner Fender Set for 1985 Toyota 4Runner Hard Body"
+seen_by = "2019-04-04"
+seen_by_source = "https://web.archive.org/web/20190404065157/https://store.rc4wd.com/assets/images/thumbnails/Z-S1950_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0063manual-v11"]
 category = "body"
+fits = [
+  { kit = "kit/rc4wd/trail-finder-2", releases = ["release/rc4wd/Z-RTR0063"], type = "replaces", source = "doc/rc4wd/z-rtr0063manual-v11", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

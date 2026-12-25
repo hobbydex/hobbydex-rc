@@ -2,6 +2,15 @@ id = "part/awesomatix/A800R"
 brand = "brand/awesomatix"
 number = "A800R"
 name = "Stickers Sheet"
+seen_by = "2023"
+seen_by_source = "doc/awesomatix/a800r-manual"
 name_source = "manual"
 documents = ["doc/awesomatix/a800r-manual"]
 category = "decal"
+links = [ { site = "Awesomatix", url = "https://shop.awesomatix.com/index.php?productID=1719" } ]
+weight_g = 1050
+fits = [
+  { kit = "kit/awesomatix/a800fxr", releases = ["release/awesomatix/A800FXR"], type = "direct", source = "doc/awesomatix/a800fxr-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/awesomatix/a800r", releases = ["release/awesomatix/A800-R", "release/awesomatix/A800-RA"], type = "direct", source = "doc/awesomatix/a800r-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/awesomatix/a800rr", releases = ["release/awesomatix/A800-RRA", "release/awesomatix/A800-RRC"], type = "direct", source = "doc/awesomatix/a800rr-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
