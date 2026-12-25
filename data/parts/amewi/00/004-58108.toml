@@ -18,5 +18,6 @@ fits = [
 ]
 category = "bearing"
 
-[unchecked]
-size = "https://amewi.com/58108-Gleitlager-4x8x3mm-4-Stueck"
+equivalent_to = [
+  { spec = "spec/bearing/4x8x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
