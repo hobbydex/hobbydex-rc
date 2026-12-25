@@ -1,8 +1,14 @@
 id = "part/traxxas/6915"
 brand = "brand/traxxas"
 number = "6915"
-name = "6915"
+name = "Body mounts, front (latch)/ 3x15mm BCS"
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-body-assembly"]
+documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-body-assembly", "doc/traxxas/6907-parts-list"]
+fits = [
+  { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+]
