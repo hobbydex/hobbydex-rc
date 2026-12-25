@@ -276,6 +276,18 @@ class Removals(unittest.TestCase):
         head = self.part('')
         self.assertEqual([f for f, _ in self.regs(self.check(base, head))], ["equivalent_to"])
 
+    def test_a_row_read_from_an_unchanged_name_is_a_regression_when_removed(self):
+        hexrow = '{ spec = "spec/wheel-hex/%dmm", match = "exact", notes = "Hex size from the name" }'
+        base = self.part('equivalent_to = [ %s ]\n' % (hexrow % 12))
+        self.assertEqual([f for f, _ in self.regs(self.check(base, self.part('')))], ["equivalent_to"])
+        # another size of the same kind of spec takes its place: a correction, no loss
+        self.assertEqual(self.regs(self.check(base, self.part('equivalent_to = [ %s ]\n' % (hexrow % 17)))), [])
+
+    def test_a_row_read_from_a_name_that_changed_is_no_regression_when_removed(self):
+        row = {"spec": "spec/wheel-hex/12mm", "match": "exact", "notes": "Hex size from the name"}
+        self.assertFalse(rc.lost_name_link({"name": "Hex 12mm"}, {"name": "Wheel nut"}, "equivalent_to", row))
+        self.assertTrue(rc.lost_name_link({"name": "Hex 12mm"}, {"name": "Hex 12mm"}, "equivalent_to", row))
+
     def test_removed_fits_row_is_a_regression(self):
         row = '{ kit = "kit/a/k", type = "fits", source = "doc/a/m" }'
         base = self.part('fits = [ %s ]\n' % row)
