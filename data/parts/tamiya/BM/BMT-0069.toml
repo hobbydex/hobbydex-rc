@@ -7,5 +7,6 @@ name_ja = "ボールベアリング(6φ×13×5)"
 documents = ["doc/tamiya/rcscrapyard-bmt-931-k4-racing-42001-manual", "doc/tamiya/rcscrapyard-bmt-931-k2-racing-42002-manual"]
 category = "bearing"
 
-[unchecked]
-size = "doc/tamiya/rcscrapyard-bmt-931-k4-racing-42001-manual"
+equivalent_to = [
+  { spec = "spec/bearing/6x13x5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -2,6 +2,8 @@ id = "part/kyosho/BRG017O"
 brand = "brand/kyosho"
 number = "BRG017O"
 name = "Open Bearing (20x25x4)"
+seen_by = "2010"
+seen_by_source = "doc/kyosho/30850-ultima-sc-r-m"
 name_source = "manual"
 documents = ["doc/kyosho/30850-ultima-sc-r-m", "doc/kyosho/30850-ultima-sc-r-p"]
 category = "bearing"
@@ -9,5 +11,7 @@ fits = [
   { kit = "kit/kyosho/ultima-sc", type = "direct", source = "doc/kyosho/30850-ultima-sc-r-m" },
 ]
 
-[unchecked]
-size = "doc/kyosho/30850-ultima-sc-r-m"
+equivalent_to = [
+  { spec = "spec/bearing/20x25x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "open"

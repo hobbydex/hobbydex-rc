@@ -2,7 +2,12 @@ id = "part/hobbytech/STR-094"
 brand = "brand/hobbytech"
 number = "STR-094"
 name = "Plastic servo mount"
+seen_by = "2012-09"
+seen_by_source = "doc/hobbytech/spiritevo-manual-web"
 name_source = "manual"
 documents = ["doc/hobbytech/noticespiritrtr", "doc/hobbytech/spiritevo-manual-web"]
 category = "chassis"
 material = "plastic"
+fits = [
+  { kit = "kit/hobbytech/epx2-buggy", releases = ["release/hobbytech/epx2-buggy-rtr"], type = "replaces", source = "doc/hobbytech/noticeepx2buggy-web", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

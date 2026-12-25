@@ -2,6 +2,11 @@ id = "part/jq-products/JQE0101"
 brand = "brand/jq-products"
 number = "JQE0101"
 name = "eCar Left Sideguard and Batterytray"
+seen_by = "2020-06-05"
+seen_by_source = "https://stories.jqracing.com/wp-sitemap-posts-page-1.xml"
 name_source = "manufacturer"
 category = "bumper-guard"
 documents = ["doc/jq-products/retail-parts-list-2019"]
+fits = [
+  { kit = "kit/jq-products/the-ecar-grey-edition", releases = ["release/jq-products/JQE0777G"], type = "replaces", source = "doc/jq-products/grey-edition-ecar-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

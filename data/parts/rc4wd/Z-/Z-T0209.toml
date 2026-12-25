@@ -2,10 +2,18 @@ id = "part/rc4wd/Z-T0209"
 brand = "brand/rc4wd"
 number = "Z-T0209"
 name = "Michelin Cross Grip 2.2\" Scale Tires"
+seen_by = "2021-08-09"
+seen_by_source = "https://web.archive.org/web/20210809065709/https://store.rc4wd.com/assets/images/thumbnails/Z-T0209_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0047manual-v11"]
 category = "tire"
 
+wheel_size = "2.2\""
+mounting = "unmounted"
+universal = true
+universal_basis = "size"
+fits = [
+  { kit = "kit/rc4wd/gelande-ii", releases = ["release/rc4wd/Z-RTR0047"], type = "replaces", source = "doc/rc4wd/z-rtr0047manual-v11", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unchecked]
-size = "doc/rc4wd/z-rtr0047manual-v11"
 compound = "doc/rc4wd/z-rtr0047manual-v11"

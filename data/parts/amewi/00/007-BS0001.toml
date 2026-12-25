@@ -2,16 +2,25 @@ id = "part/amewi/007-BS0001"
 brand = "brand/amewi"
 number = "007-BS0001"
 name = "Ball bearing set Spirit"
+seen_by = "2024-04-22"
+seen_by_source = "https://web.archive.org/web/20240422213201/https://amewi.com/BS0001-Kugellager-Set-Spirit"
 name_de = "BS0001 Kugellager Set Spirit"
 name_source = "manufacturer"
 links = [
   { site = "Amewi", url = "https://amewi.com/BS0001-Kugellager-Set-Spirit" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/amewi/crawler-spirit", type = "direct", source = "doc/amewi/parts-list-149" },
 ]
 category = "bearing"
 
-[unchecked]
-size = "https://amewi.com/BS0001-Kugellager-Set-Spirit"
+color = "silver"
+includes = [
+  { spec = "spec/bearing/5x11x4" },
+  { spec = "spec/bearing/10x15x4" },
+  { spec = "spec/bearing/5x10x4" },
+  { spec = "spec/bearing/6x10x3" },
+]
+includes_qty = "unstated"

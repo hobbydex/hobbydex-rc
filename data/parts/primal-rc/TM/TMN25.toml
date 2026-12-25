@@ -9,3 +9,9 @@ material = "plastic"
 fits = [
   { kit = "kit/primal-rc/ram-1500", type = "replaces", source = "doc/primal-rc/ram-1500-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/nut/m2.5-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/primal-rc/ram-1500-manual"

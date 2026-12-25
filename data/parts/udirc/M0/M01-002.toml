@@ -5,3 +5,9 @@ name = "Hexagon socket head cap tapping screw (ø2.6×8mm HB)"
 name_source = "manual"
 documents = ["doc/udirc/rc01002pstrd00-ud1002p-guide-env1"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m2.6x8-socket-cap-hex-tapping", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/udirc/rc01002pstrd00-ud1002p-guide-env1"

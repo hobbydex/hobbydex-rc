@@ -2,6 +2,12 @@ id = "part/rc4wd/Z-S1600"
 brand = "brand/rc4wd"
 number = "Z-S1600"
 name = "Ballistic Fabrications D44 Axle Cover"
+seen_by = "2016-01-28"
+seen_by_source = "https://web.archive.org/web/20160128215728/http://store.rc4wd.com/assets/images/z-s1600_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/carbon-assault-manual", "doc/rc4wd/z-rtr0042manual-v4"]
 category = "drivetrain"
+fits = [
+  { kit = "kit/rc4wd/c2x", releases = ["release/rc4wd/Z-RTR0042"], type = "replaces", source = "doc/rc4wd/z-rtr0042manual-v4", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/rc4wd/carbon-assault", releases = ["release/rc4wd/Z-S2006"], type = "replaces", source = "doc/rc4wd/carbon-assault-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

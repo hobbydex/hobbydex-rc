@@ -2,9 +2,14 @@ id = "part/lrp/50626"
 brand = "brand/lrp"
 number = "50626"
 name = "Aluminium Endcover with cooling fins"
+seen_by = "2013"
+seen_by_source = "doc/lrp/50834-de-manual"
 name_source = "manual"
 documents = ["doc/lrp/50834-de-manual", "doc/lrp/50844-de-manual", "doc/lrp/50854-de-manual", "doc/lrp/50864-de-manual"]
 name_de = "Aluminium Endcover mit Kühlfinnen"
-category = "misc"
-category_source = "fallback"
+category = "motor"
+motor_type = "brushless"
 material = "aluminium"
+
+[unstated]
+can = "doc/lrp/50834-de-manual"

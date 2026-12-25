@@ -2,11 +2,16 @@ id = "part/losi/LOS212005"
 brand = "brand/losi"
 number = "LOS212005"
 name = "Pinion Gear 10T, 1/8\" Shaft: Mini 8IGHT"
+seen_by = "2016-04-23"
+seen_by_source = "https://web.archive.org/web/20160423051849/http://losi.com/ProdInfo/LOS/100/LOS212005-100.jpg"
 name_source = "manual"
 documents = ["doc/losi/los01000-slipsheet-multi"]
 category = "pinion"
 teeth = 10
 bore_mm = 3.17
 
+fits = [
+  { kit = "kit/losi/mini-8ight", type = "replaces", source = "doc/losi/los01000-slipsheet-multi", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
 [unchecked]
 pitch = "doc/losi/los01000-slipsheet-multi"

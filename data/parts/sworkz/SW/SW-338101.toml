@@ -2,9 +2,14 @@ id = "part/sworkz/SW-338101"
 brand = "brand/sworkz"
 number = "SW-338101"
 name = "S35-GT2 Series Aluminum Rear Upper Arm Linkage Holder (2PC)"
+seen_by = "2021-05-13"
+seen_by_source = "https://web.archive.org/web/20210513062622/http://sworkz.com/news/sw-338101-s35-gt2-series-aluminum-rear-upper-arm-linkage-holder-2pc.html"
 name_source = "manual"
 documents = ["doc/sworkz/sw-910037f-s35-gt2-2-fte-manual"]
 category = "suspension"
 material = "aluminium"
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/sworkz/s35-gt2", type = "replaces", source = "doc/sworkz/sw-910037f-s35-gt2-2-fte-manual", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

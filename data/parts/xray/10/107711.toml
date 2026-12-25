@@ -2,6 +2,13 @@ id = "part/xray/107711"
 brand = "brand/xray"
 number = "107711"
 name = "CHASSIS DROOP GAUGE -3 TO 10 MM FOR 1/8 CARS (20 MM)"
+links = [
+  { site = "HUDY", url = "https://www.hudy.net/xhudy/products/proddesc.php?prod_id=154" },
+]
 name_source = "manual"
 documents = ["doc/xray/rx8-2016-part-list", "doc/xray/rx8-2017-part-list", "doc/xray/rx8-2018-part-list", "doc/xray/rx8-2023-part-list", "doc/xray/rx8-2026-part-list", "doc/xray/rx8-p2-part-list", "doc/xray/rx8-p3-part-list", "doc/xray/rx8e-2023-part-list", "doc/xray/rx8e-2026-part-list", "doc/xray/rx8e-p2-part-list"]
 category = "tool"
+fits = [
+  { kit = "kit/xray/rx8", releases = ["release/xray/340004", "release/xray/rx8-2017", "release/xray/rx8-2018", "release/xray/rx8-2023", "release/xray/rx8-2026"], type = "direct", source = "doc/xray/rx8-2026-part-list" },
+  { kit = "kit/xray/rx8e", releases = ["release/xray/rx8e-2023", "release/xray/rx8e-2026"], type = "direct", source = "doc/xray/rx8e-2026-part-list" },
+]

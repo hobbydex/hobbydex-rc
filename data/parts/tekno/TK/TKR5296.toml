@@ -2,6 +2,11 @@ id = "part/tekno/TKR5296"
 brand = "brand/tekno"
 number = "TKR5296"
 name = "Universal Driveshaft (center, front, 90.5mm, NB/NT48.3)"
+seen_by = "2017-07-02"
+seen_by_source = "https://web.archive.org/web/20170702124429/http://www.teknorc.com/shop/tkr5296-universal-driveshaft-center-front-90-5mm-nb48nb48-3nt48nt48-3/"
 name_source = "manual"
 documents = ["doc/tekno/nb48-4instructions"]
 category = "drivetrain"
+fits = [
+  { kit = "kit/tekno/nt48-3", type = "replaces", source = "doc/tekno/nb48-4instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

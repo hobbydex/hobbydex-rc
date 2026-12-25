@@ -2,8 +2,13 @@ id = "part/jq-products/JQH0029"
 brand = "brand/jq-products"
 number = "JQH0029"
 name = "M4 Nyloc Nut"
+seen_by = "2020-06-05"
+seen_by_source = "https://stories.jqracing.com/wp-sitemap-posts-page-1.xml"
 name_source = "manufacturer"
 category = "nut"
 documents = ["doc/jq-products/retail-parts-list-2019"]
 pack_qty = 10
 pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/nut/m4-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]

@@ -2,6 +2,11 @@ id = "part/tekno/TKR5447"
 brand = "brand/tekno"
 number = "TKR5447"
 name = "Complete Center Differential (48t, NT48)"
+seen_by = "2015-09-25"
+seen_by_source = "https://web.archive.org/web/20150925003807/http://www.teknorc.com/tekno5/wp-content/uploads/2014/07/TKR5447_As-190x190.jpg"
 name_source = "manual"
 documents = ["doc/tekno/nt48-instructions"]
 category = "differential"
+fits = [
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nt48-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
