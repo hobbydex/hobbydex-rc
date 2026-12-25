@@ -2,11 +2,19 @@ id = "part/rc4wd/Z-W1776"
 brand = "brand/rc4wd"
 number = "Z-W1776"
 name = "Stocker 1.9\" Deep Dish Beadlock Wheels (250th Commemorative Edition)"
+pack_qty = 4
+pack_qty_basis = "page"
 announced = "2026-12-23"
 announced_source = "https://www.rccaraction.com/pit-lane/rc4wd-stocker-1-9-deep-dish-beadlock-wheels-250th-commemorative-edition"
 links = [
   { site = "RC4WD", url = "https://store.rc4wd.com/rc4wd-stocker-19-deep-dish-beadlock-wheels-usa-250th-edition.html" },
   { site = "RC Car Action", url = "https://www.rccaraction.com/pit-lane/rc4wd-stocker-1-9-deep-dish-beadlock-wheels-250th-commemorative-edition", kind = "press" },
+]
+material = "aluminium"
+width_mm = 31.8
+offset_mm = -7.6
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", source = "doc/rc4wd/store", notes = "Hex size from the product page" },
 ]
 category = "wheel"
 wheel_size = "1.9\""
