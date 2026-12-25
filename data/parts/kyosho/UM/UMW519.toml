@@ -10,4 +10,8 @@ gtin = "4548565178636"
 category = "suspension"
 documents = ["doc/kyosho/umw519-sp-front-hinge-pin-brace", "doc/kyosho/umw519-product-page"]
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/umw519.html" } ]
-
+fits = [
+  { kit = "kit/kyosho/ultima-rb5", type = "replaces", source = "doc/kyosho/umw519-product-page", notes = "The product title names the RB5" },
+  { kit = "kit/kyosho/ultima-rt5", type = "replaces", source = "doc/kyosho/umw519-product-page", notes = "The product title names the RT5" },
+  { kit = "kit/kyosho/ultima-sc", type = "replaces", source = "doc/kyosho/umw519-product-page", notes = "The product title names the SC" },
+]
