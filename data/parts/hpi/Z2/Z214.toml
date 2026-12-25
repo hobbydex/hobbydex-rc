@@ -9,13 +9,10 @@ links = [
 ]
 fits = [
   { kit = "kit/hpi/nitro-mt", type = "direct", source = "doc/hpi/part-pages" },
+  { kit = "kit/hpi/super-nitro-rs4", type = "direct", source = "doc/hpi/part-pages" },
 ]
 name_source = "manufacturer"
 category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
-]
-fits = [
-  { kit = "kit/hpi/super-nitro-rs4", type = "direct", source = "doc/hpi/part-pages" },
-  { kit = "kit/hpi/nitro-mt", type = "direct", source = "doc/hpi/part-pages" },
 ]
