@@ -2,7 +2,12 @@ id = "part/tekno/TKR6665"
 brand = "brand/tekno"
 number = "TKR6665"
 name = "Rear Camber Link Plate (aluminum, EB410)"
+seen_by = "2019-08-23"
+seen_by_source = "https://web.archive.org/web/20190823054759/https://www.teknorc.com/shop/tkr6665-rear-camber-link-plate-aluminum-eb410/"
 name_source = "manual"
 documents = ["doc/tekno/et410instructions"]
 category = "suspension"
 material = "aluminium"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/et410instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

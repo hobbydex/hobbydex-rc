@@ -2,6 +2,11 @@ id = "part/tekno/TKR5440"
 brand = "brand/tekno"
 number = "TKR5440"
 name = "Fuel Tank (w/ clunk, NT48)"
+seen_by = "2014-05-11"
+seen_by_source = "https://web.archive.org/web/20140511060010/http://www.teknorc.com:80/shop/tkr5440-fuel-tank-w-clunk-fuel-line-clips-nt48/"
 name_source = "manual"
 documents = ["doc/tekno/nt48-instructions"]
 category = "engine-fuel"
+fits = [
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nt48-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

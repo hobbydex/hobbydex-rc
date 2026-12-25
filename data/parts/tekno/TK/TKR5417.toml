@@ -2,6 +2,11 @@ id = "part/tekno/TKR5417"
 brand = "brand/tekno"
 number = "TKR5417"
 name = "Decal Sheet (NT48.3)"
+seen_by = "2016-03-08"
+seen_by_source = "https://web.archive.org/web/20160308054357/http://www.teknorc.com:80/shop/tkr5417-decalsticker-sheet-nt48-3/"
 name_source = "manual"
 documents = ["doc/tekno/nt48-3instructions-rev3"]
 category = "decal"
+fits = [
+  { kit = "kit/tekno/nt48-3", type = "direct", source = "doc/tekno/nt48-3instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

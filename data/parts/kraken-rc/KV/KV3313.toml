@@ -9,5 +9,9 @@ fits = [
   { kit = "kit/kraken-rc/vekta-5", type = "direct", source = "doc/kraken-rc/kv7701-manual" },
 ]
 
-[unchecked]
-size = "doc/kraken-rc/kt7710-kraken-rc-vekta-artr-owners-manual"
+equivalent_to = [
+  { spec = "spec/bearing/10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+
+[unstated]
+pack-count = "doc/kraken-rc/kt7710-kraken-rc-vekta-artr-owners-manual"

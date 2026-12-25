@@ -2,6 +2,8 @@ id = "part/tlr/TLR2975"
 brand = "brand/tlr"
 number = "TLR2975"
 name = "Rear Wheel Nut, 22, M4"
+seen_by = "2011-09"
+seen_by_source = "doc/tlr/tlr0023-parts-explosion"
 name_source = "manual"
 pack_qty = 6
 pack_qty_basis = "manual"
@@ -9,4 +11,7 @@ documents = ["doc/tlr/tlr0023-parts-explosion", "doc/tlr/valkyrie-22-rtr-0122-ma
 category = "nut"
 fits = [
   { kit = "kit/tlr/22t", type = "direct", source = "doc/tlr/tlr0023-parts-explosion" },
+]
+equivalent_to = [
+  { spec = "spec/nut/m4-wheel", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
 ]

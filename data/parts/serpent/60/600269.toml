@@ -2,6 +2,8 @@ id = "part/serpent/600269"
 brand = "brand/serpent"
 number = "600269"
 name = "Track rod M5x46 titanium"
+seen_by = "2012-08-30"
+seen_by_source = "https://web.archive.org/web/20120830131218/http://www.serpent.com:80/product/600269/"
 name_source = "manual"
 pack_qty = 2
 pack_qty_basis = "manual"
@@ -10,4 +12,5 @@ category = "steering"
 material = "titanium"
 fits = [
   { kit = "kit/serpent/cobra-gt", type = "replaces", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres" },
+  { kit = "kit/serpent/cobra-gt", type = "replaces", replaces = "part/serpent/600187", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", notes = "Same part in another material (link_upgrades.py)" },
 ]

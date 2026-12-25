@@ -2,13 +2,17 @@ id = "part/hobbytech/CA-353"
 brand = "brand/hobbytech"
 number = "CA-353"
 name = "1/10 brushless motor, size 3650, 3400kv"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/over-d10-rtr-guide-de-refs"]
 name_fr = "Moteur Brushless 1/10 taille 3650 3400kv"
+can = "3650"
 notes = "English translated by Hobbydex from the maker's French name (name_fr)"
 category = "motor"
 
-[unchecked]
-type = "doc/hobbytech/over-d10-rtr-guide-de-refs"
-winding = "doc/hobbytech/over-d10-rtr-guide-de-refs"
-can = "doc/hobbytech/over-d10-rtr-guide-de-refs"
+motor_type = "brushless"
+kv = 3400
+
+[unstated]
+sensored = "doc/hobbytech/over-d10-rtr-guide-de-refs"

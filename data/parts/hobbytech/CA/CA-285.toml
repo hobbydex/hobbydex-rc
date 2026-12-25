@@ -2,8 +2,13 @@ id = "part/hobbytech/CA-285"
 brand = "brand/hobbytech"
 number = "CA-285"
 name = "SPIRIT NXT EP body orange/white"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/notice-spirit-nxt-ep", "doc/hobbytech/nxtep-liste-de-refs"]
 name_fr = "Carrosserie SPIRIT NXT EP orange/blanc"
 notes = "English translated by Hobbydex from the maker's French name (name_fr)"
 category = "body"
+fits = [
+  { kit = "kit/hobbytech/epx2-buggy", releases = ["release/hobbytech/epx2-buggy-rtr"], type = "replaces", source = "doc/hobbytech/noticeepx2buggy-web", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

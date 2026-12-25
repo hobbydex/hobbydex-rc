@@ -2,6 +2,12 @@ id = "part/tekno/TKR5482"
 brand = "brand/tekno"
 number = "TKR5482"
 name = "Sway Bar (front, 2.5mm, ET48, NT48)"
+seen_by = "2019-07-19"
+seen_by_source = "https://web.archive.org/web/20190719235455/https://www.teknorc.com/shop/tkr5482-sway-bar-front-2-5mm-et48-nt48/"
 name_source = "manual"
 documents = ["doc/tekno/et48-3instructions", "doc/tekno/et48instructions", "doc/tekno/mt410instructions", "doc/tekno/nt48-3instructions-rev3", "doc/tekno/nt48-instructions"]
 category = "suspension"
+fits = [
+  { kit = "kit/tekno/et48", type = "replaces", source = "doc/tekno/et48-3instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/et48-3instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

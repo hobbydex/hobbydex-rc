@@ -2,6 +2,8 @@ id = "part/team-associated/27300"
 brand = "brand/team-associated"
 number = "27300"
 name = "Zappers LiPo 100C 6000mAh 7.6V 280g"
+seen_by = "2016-06-05"
+seen_by_source = "https://web.archive.org/web/20160605195245/https://www.teamassociated.com/pictures/products/27300/27300_sm.jpg"
 name_source = "manual"
 documents = ["doc/team-associated/rc8b3-1e-manual-7-19-2019-2", "doc/team-associated/rc8b3-1e-manual-7-19-2019"]
 category = "battery"
@@ -9,7 +11,13 @@ chemistry = "lipo"
 cells = 2
 voltage = 7.6
 
+balance_connector = "JST-XH"
+balance_connector_basis = "maker"
+capacity_mah = 6000
+weight_g = 280
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-6000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+c_rating = 100
 [unchecked]
-capacity = "doc/team-associated/rc8b3-1e-manual-7-19-2019-2"
-c-rating = "doc/team-associated/rc8b3-1e-manual-7-19-2019-2"
 connector = "doc/team-associated/rc8b3-1e-manual-7-19-2019-2"

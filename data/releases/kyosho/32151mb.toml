@@ -3,8 +3,10 @@ kit = "kit/kyosho/mini-z-ma-020"
 brand = "brand/kyosho"
 number = "32151MB"
 name = "MINI-Z AWD +D EVO SUBARU BRZ Metallic Blue"
+gtin = "4548565232031"
 status = "released"
 depicts = { make = "Subaru", model = "BRZ" }
+dimensions = { width_mm = { min = 65, max = 72 }, height_mm = 43, weight_g = 120, source = "https://rc.kyosho.com/en/32151mb.html" }
 notes = "Release year unknown"
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/md205b.html" },
@@ -14,3 +16,25 @@ documents = ["doc/kyosho/32151mb-product-page"]
 year = 2013
 released = "2013-11"
 released_source = "https://rc.kyosho.com/en/32151mb.html"
+contains = [
+  { part = "part/kyosho/BRG410", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD003BK", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD006B", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD007", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD008B", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD009P", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD011", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD014", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD202B", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD203", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD205B", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MD212", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MDW100-02", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MDW100-03", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MDW100-04", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MDW100-05", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MDW100-06", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MZ8-1", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MZ8-3", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+  { part = "part/kyosho/MZ8-4", role = "listed", source = "doc/kyosho/32151mb-product-page" },
+]

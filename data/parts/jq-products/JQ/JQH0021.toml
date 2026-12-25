@@ -2,8 +2,13 @@ id = "part/jq-products/JQH0021"
 brand = "brand/jq-products"
 number = "JQH0021"
 name = "3x12mm Cap Head Screw"
+seen_by = "2020-06-05"
+seen_by_source = "https://stories.jqracing.com/wp-sitemap-posts-page-1.xml"
 name_source = "manufacturer"
 category = "screw"
 documents = ["doc/jq-products/retail-parts-list-2019"]
 pack_qty = 10
 pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/screw/m3x12-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

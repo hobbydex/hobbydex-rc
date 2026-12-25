@@ -2,6 +2,12 @@ id = "part/tekno/TKR5499"
 brand = "brand/tekno"
 number = "TKR5499"
 name = "Sway Bar (rear, 2.9mm, EB.3/NB.3/SL/SCT.3, ET48, NT48)"
+seen_by = "2015-12-26"
+seen_by_source = "https://web.archive.org/web/20151226054052/http://www.teknorc.com:80/shop/tkr5499-sway-bar-rear-2-9mm-eb-3nb-3slsct-3etnt/"
 name_source = "manual"
 documents = ["doc/tekno/eb48-4instructions", "doc/tekno/mt410instructions", "doc/tekno/nb48-4instructions"]
 category = "suspension"
+fits = [
+  { kit = "kit/tekno/et48", type = "replaces", source = "doc/tekno/eb48-4instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/eb48-4instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

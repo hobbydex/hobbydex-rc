@@ -2,13 +2,21 @@ id = "part/team-associated/27111"
 brand = "brand/team-associated"
 number = "27111"
 name = "1514MG Digital HV Metal Gear Servo, 15kg"
+status = "discontinued"
+seen_by = "2019-07-19"
+seen_by_source = "https://web.archive.org/web/20190719033441/https://www.associatedelectrics.com/teamassociated/parts/details/27111"
 name_source = "manual"
 documents = ["doc/team-associated/5-series-manual-2020", "doc/team-associated/70016-5-series-manual-2020", "doc/team-associated/90040c-5-series-manual-2020", "doc/team-associated/rc10sc6-1-manual-8-27-2018", "doc/team-associated/rc10t6-1-manual-8-27-2018"]
 category = "servo"
 torque_kgcm = 15
 
+links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/reedy-1514mg-digital-hv-metal-gear-servo-15kg/" } ]
+performance = [
+  { voltage = 6, torque_kgcm = 14, speed_s = 0.16, source = "doc/team-associated/store" },
+  { voltage = 7.4, torque_kgcm = 15, speed_s = 0.14, source = "doc/team-associated/store" },
+]
+voltage = 7.4
+speed_s = 0.14
 [unchecked]
-speed = "doc/team-associated/5-series-manual-2020"
-voltage = "doc/team-associated/5-series-manual-2020"
 voltage-range = "doc/team-associated/5-series-manual-2020"
 size = "doc/team-associated/5-series-manual-2020"

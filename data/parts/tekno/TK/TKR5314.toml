@@ -2,6 +2,14 @@ id = "part/tekno/TKR5314"
 brand = "brand/tekno"
 number = "TKR5314"
 name = "Brake Pad Set (4pcs, NB48, NT48)"
+seen_by = "2014-05-11"
+seen_by_source = "https://web.archive.org/web/20140511055847/http://www.teknorc.com:80/shop/tkr5314-brake-pad-set-4pcs-nb48-nt48/"
+pack_qty = 4
+pack_qty_basis = "name"
 name_source = "manual"
 documents = ["doc/tekno/nb48-instructions", "doc/tekno/nt48-instructions"]
 category = "drivetrain"
+fits = [
+  { kit = "kit/tekno/nb48", type = "replaces", source = "doc/tekno/nb48-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nb48-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

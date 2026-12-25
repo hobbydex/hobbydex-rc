@@ -3,10 +3,12 @@ kit = "kit/kyosho/mini-z-mr-03"
 brand = "brand/kyosho"
 number = "32765OR"
 name = "MR-03VE McLaren 12C GT3 2013 Orange"
+gtin = "4548565262786"
 status = "released"
 power = "brushless"
 power_source = "doc/kyosho/32765or-product-page"
 depicts = { make = "McLaren", model = "12C GT3" }
+dimensions = { length_mm = { min = 124, max = 133 }, width_mm = { min = 65, max = 76 }, height_mm = { min = 34, max = 35 }, wheelbase_mm = { min = 86, max = 106 }, weight_g = 135, source = "https://rc.kyosho.com/en/32765or.html" }
 notes = "Release year unknown"
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/mz502.html" },
@@ -16,3 +18,17 @@ documents = ["doc/kyosho/32765or-product-page"]
 year = 2015
 released = "2015-03"
 released_source = "https://rc.kyosho.com/en/32765or.html"
+contains = [
+  { part = "part/kyosho/MZ206B", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZ207", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZ404B", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZ405", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZ409", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZ502", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZ503", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZ6BK", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZN163", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZN163-2", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZP226OR", role = "listed", source = "doc/kyosho/32765or-product-page" },
+  { part = "part/kyosho/MZW501", role = "listed", source = "doc/kyosho/32765or-product-page" },
+]

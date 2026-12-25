@@ -2,6 +2,8 @@ id = "part/losi/LOSB9861"
 brand = "brand/losi"
 number = "LOSB9861"
 name = "7.4V 5000mAh 2-Cell LiPo, 20C"
+seen_by = "2008-11-15"
+seen_by_source = "https://web.archive.org/web/20081115170604/http://www.losi.com/ProdInfo/LOS/100/LOSB9861-100.jpg"
 name_source = "manual"
 documents = ["doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual", "doc/losi/valkyrie-xxx-scb-rtr-rockstar-0110-manual", "doc/losi/valkyrie-xxx-scb-rtr-stronghold-0107-manual"]
 category = "battery"
@@ -9,7 +11,12 @@ chemistry = "lipo"
 cells = 2
 voltage = 7.4
 
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+capacity_mah = 5000
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+c_rating = 20
 [unchecked]
-capacity = "doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual"
-c-rating = "doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual"
 connector = "doc/losi/valkyrie-xxx-scb-rtr-readylift-0112-manual"

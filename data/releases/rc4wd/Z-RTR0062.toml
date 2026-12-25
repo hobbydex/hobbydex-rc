@@ -4,11 +4,12 @@ brand = "brand/rc4wd"
 number = "Z-RTR0062"
 name = "Trail Finder 2 \"LWB\" RTR W/ Chevrolet K10 Scottsdale Hard Body Set"
 status = "discontinued"
+depicts = { make = "Chevrolet", model = "K10 Scottsdale" }
 announced = "2023-08-04"
 announced_source = "https://www.bigsquidrc.com/rc4wd-trail-finder-2-lwb-rtr-with-chevrolet-k10-scottsdale-hard-body-set/"
 notes = "Release year unknown"
 provenance = "no longer listed in the RC4WD store; read from the archived product page"
-documents = ["doc/rc4wd/Z-RTR0062-page", "doc/rc4wd/z-rtr0062-v16"]
+documents = ["doc/rc4wd/Z-RTR0062-page", "doc/rc4wd/z-rtr0062-v16", "doc/rc4wd/youtube-C0OtgJIQIDc", "doc/rc4wd/youtube-JWp_J7kw9CY", "doc/rc4wd/youtube-d9qu4JAvQmM", "doc/rc4wd/youtube-j8CnSnU8uDU"]
 links = [
   { site = "RC4WD (archived)", url = "https://web.archive.org/web/20230925070525/https://store.rc4wd.com/rc4wd-trail-finder-2-lwb-rtr-w-chevrolet-k10-scottsdale-hard-body-set.html", kind = "archive" },
   { site = "Big Squid RC", url = "https://www.bigsquidrc.com/rc4wd-trail-finder-2-lwb-rtr-with-chevrolet-k10-scottsdale-hard-body-set/", kind = "press" },
@@ -144,3 +145,5 @@ contains = [
   { part = "part/rc4wd/Z-S0485", role = "option", source = "doc/rc4wd/Z-RTR0062-page" },
 ]
 kind = "rtr"
+power = "brushed"
+power_source = "part/rc4wd/Z-E0004"

@@ -4,11 +4,12 @@ brand = "brand/rc4wd"
 number = "Z-RTR0055"
 name = "Trail Finder 2 RTR w/Chevrolet Blazer Body Set (Rust Bucket Edition)"
 status = "discontinued"
-seen_by = "2022-05-17"
-seen_by_source = "https://web.archive.org/web/20220517100325/https://store.rc4wd.com/rc4wd-trail-finder-2-rtr-wchevrolet-blazer-body-set-rust-bucket-edition.html"
+announced = "2022-02-16"
+announced_source = "https://www.youtube.com/watch?v=RwDSqCSWG_E"
+depicts = { make = "Chevrolet", model = "Blazer" }
 notes = "Release year unknown"
 provenance = "no longer listed in the RC4WD store; read from the archived product page"
-documents = ["doc/rc4wd/Z-RTR0055-page", "doc/rc4wd/z-rtr0055manual-v7"]
+documents = ["doc/rc4wd/Z-RTR0055-page", "doc/rc4wd/z-rtr0055manual-v7", "doc/rc4wd/youtube-RwDSqCSWG_E"]
 links = [
   { site = "RC4WD (archived)", url = "https://web.archive.org/web/20220517100325/https://store.rc4wd.com/rc4wd-trail-finder-2-rtr-wchevrolet-blazer-body-set-rust-bucket-edition.html", kind = "archive" },
 ]
@@ -142,3 +143,5 @@ contains = [
   { part = "part/rc4wd/Z-G0059", role = "option", source = "doc/rc4wd/Z-RTR0055-page" },
 ]
 kind = "rtr"
+power = "brushed"
+power_source = "part/rc4wd/Z-E0004"

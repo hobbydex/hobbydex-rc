@@ -2,7 +2,13 @@ id = "part/tekno/TKR5377"
 brand = "brand/tekno"
 number = "TKR5377"
 name = "Driveshaft (center, front, steel, NB48, NT48)"
+seen_by = "2013-12-20"
+seen_by_source = "https://web.archive.org/web/20131220211534/http://www.teknorc.com:80/product-category/nt48-parts/"
 name_source = "manual"
 documents = ["doc/tekno/nb48-3-instructions-rev3", "doc/tekno/nb48-4instructions", "doc/tekno/nb48-instructions", "doc/tekno/nt48-3instructions-rev3", "doc/tekno/nt48-instructions"]
 category = "drivetrain"
 material = "steel"
+fits = [
+  { kit = "kit/tekno/nb48", type = "replaces", source = "doc/tekno/nb48-3-instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nb48-3-instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

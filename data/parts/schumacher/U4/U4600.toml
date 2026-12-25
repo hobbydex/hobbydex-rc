@@ -2,9 +2,14 @@ id = "part/schumacher/U4600"
 brand = "brand/schumacher"
 number = "U4600"
 name = "Titanium Pro Pin; 2.5mmx21.25mm Front (pr)"
+seen_by = "2014-12-31"
+seen_by_source = "https://web.archive.org/web/20141231112404/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Mi5evo/U4600.html"
 name_source = "manual"
 documents = ["doc/schumacher/mi5evo-manual"]
 category = "pin"
 material = "titanium"
 pack_qty = 2
 pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/pin/2.5x21.25", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

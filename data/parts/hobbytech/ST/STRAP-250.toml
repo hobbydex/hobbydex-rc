@@ -2,8 +2,13 @@ id = "part/hobbytech/STRAP-250"
 brand = "brand/hobbytech"
 number = "STRAP-250"
 name = "250 mm Lipo Strap (2 pieces)"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/notice-crx2-guide-de-refs", "doc/hobbytech/notice-crx2-web-1"]
 category = "chassis"
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/hobbytech/crx2-1", type = "replaces", source = "doc/hobbytech/notice-crx2-guide-de-refs", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

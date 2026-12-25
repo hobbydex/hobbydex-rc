@@ -2,8 +2,13 @@ id = "part/schumacher/U8348"
 brand = "brand/schumacher"
 number = "U8348"
 name = "C/F Side Link Mount - Icon 2 (pr)"
+seen_by = "2023-06-07"
+seen_by_source = "https://www.racing-cars.com/sitemap_0.xml"
 name_source = "manual"
 documents = ["doc/schumacher/icon2-manual"]
 category = "chassis"
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/schumacher/icon-2", type = "replaces", source = "doc/schumacher/icon2-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
