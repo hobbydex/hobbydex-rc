@@ -46,7 +46,8 @@ def is_service_pack(name):
 
 
 def is_body_set_doc(title, doc_id=""):
-    return bool(BODY_SET_DOC.search((title or "") + " " + doc_id))
+    title = re.sub(r"\bw/.*?\bbody set\b", " ", title or "", flags=re.I)   # a truck sold "w/D90 Body Set" (RC4WD Z-RTR0031)
+    return bool(BODY_SET_DOC.search(title + " " + doc_id))
 
 
 # makers whose sites print the article number in front of a part's name (hobbydex-tools tools/names.py OWN_NUMBER_IN_FRONT)

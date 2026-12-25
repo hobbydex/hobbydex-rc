@@ -114,6 +114,7 @@ class BodySet(unittest.TestCase):
         self.assertTrue(rules.is_body_set_doc("Tamiya 51578 body parts set: assembly manual", "doc/tamiya/spb-51578-manual"))
 
     def test_whole_car_manual_naming_its_body(self):
+        self.assertFalse(rules.is_body_set_doc("RC4WD Gelande II RTR Truck Kit w/D90 Body Set instruction manual", "doc/rc4wd/z-rtr0031manuals"))
         self.assertFalse(rules.is_body_set_doc("Tamiya 47481 Super Avante (Painted Body) (TD4 Chassis): instruction manual", "doc/tamiya/47481-manual-de"))
         self.assertFalse(rules.is_body_set_doc("Carson 1:5 Chassis 100% RTR incl. Porsche Body: instruction manual", "doc/carson/x"))
         self.assertFalse(rules.is_body_set_doc("1/9 GP 4WD KIT DRX wo/Body: parts list", "doc/kyosho/31047-drx-parts-list-v01"))
