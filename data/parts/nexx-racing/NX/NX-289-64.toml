@@ -4,7 +4,11 @@ number = "NX-289-64"
 name = "Clutch Set"
 seen_by = "2022-09-26"
 seen_by_source = "https://nexxracing.com/wp-sitemap-posts-product-1.xml"
-category = "engine-fuel"
+category = "drivetrain"
 links = [
   { site = "Nexx Racing", url = "https://nexxracing.com/product/nx-289-64-nexx-racing-clutch-set/" },
+]
+applies_to = "NexxBike Jaguar"
+fits = [
+  { kit = "kit/nexx-racing/nexxbike-jaguar", type = "replaces", source = "doc/nexx-racing/product-pages-nexxracing-com", notes = "Listed for the Nexx Racing NexxBike Jaguar (link_car_kits.py)" },
 ]
