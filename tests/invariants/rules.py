@@ -480,7 +480,7 @@ def walk_strings(v):
 
 
 # release-editions-not-grouped: colour, livery and named editions of one kit that share no `range`. The word lists
-# and the edition, number and race-number rules are copied from hobbydex-tools tools/link_release_ranges.py (and the
+# and the edition, number and race-number rules are copied from hobbydex-tools tools/data/linkers/release_ranges.toml (and the
 # colour words from its tools/data/name_words.toml), the linker that writes the ranges; keep them in step.
 EDITION_WORD = re.compile(r"[^\W_]+(?:[.][^\W_]+)*")
 EDITION_RANGE_STOP = {
