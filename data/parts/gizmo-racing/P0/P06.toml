@@ -1,0 +1,20 @@
+id = "part/gizmo-racing/P06"
+brand = "brand/gizmo-racing"
+number = "P06"
+name = "Downstop Collar"
+name_source = "manufacturer"
+category = "suspension"
+category_source = "curated"
+notes = "Listed on the maker's GZ1 and GZ2andGenesis parts pages."
+rebrand_of = [
+  { part = "part/awesomatix/P06", notes = "Awesomatix sells it under the same number and name" },
+]
+links = [
+  { site = "Gizmo Racing USA", url = "https://gizmoracingusa.com/?product=gizmo-p06-gz1-downstop-collar-5-pcs" },
+]
+pack_qty = 5
+pack_qty_basis = "name"
+fits = [
+  { kit = "kit/gizmo-racing/gz1-2017", type = "direct", source = "doc/gizmo-racing/gz1-2017-manual" },
+  { kit = "kit/gizmo-racing/gz2", type = "direct", source = "doc/gizmo-racing/gz2-2018-manual" },
+]
