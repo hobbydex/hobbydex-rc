@@ -11,5 +11,8 @@ name_source = "manufacturer"
 pack_qty = 10
 pack_qty_basis = "name"
 
+equivalent_to = [
+  { spec = "spec/screw/m3x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
 [sources]
 name = "https://www.horizonhobby.com/m3-x-8mm--button-head-screw-%2810%29-vtr235106"

@@ -2,10 +2,15 @@ id = "part/losi/LOSA6504"
 brand = "brand/losi"
 number = "LOSA6504"
 name = "Hinge Pins 4 x21mm, Titanium (4) 8B, 8T"
+seen_by = "2011-01"
+seen_by_source = "doc/losi/tlr0805-parts-explosion"
 name_source = "manual"
 documents = ["doc/losi/tlr0805-parts-explosion"]
 category = "pin"
 material = "titanium"
 fits = [
   { kit = "kit/losi/8ight-t-2", type = "direct", source = "doc/losi/tlr0805-parts-explosion" },
+]
+equivalent_to = [
+  { spec = "spec/pin/4x21", match = "close", notes = "Hinge or pivot pin: may have E-clip grooves or a threaded end; check the part" },
 ]

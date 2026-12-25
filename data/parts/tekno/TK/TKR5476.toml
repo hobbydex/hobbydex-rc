@@ -2,7 +2,12 @@ id = "part/tekno/TKR5476"
 brand = "brand/tekno"
 number = "TKR5476"
 name = "Driveshaft (center, rear, steel, NT48)"
+seen_by = "2017-07-02"
+seen_by_source = "https://web.archive.org/web/20170702083329/http://www.teknorc.com/shop/tkr5476-driveshaft-center-rear-steel-nt48/"
 name_source = "manual"
 documents = ["doc/tekno/nt48-3instructions-rev3", "doc/tekno/nt48-instructions"]
 category = "drivetrain"
 material = "steel"
+fits = [
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nt48-3instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

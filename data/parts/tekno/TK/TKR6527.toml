@@ -2,8 +2,13 @@ id = "part/tekno/TKR6527"
 brand = "brand/tekno"
 number = "TKR6527"
 name = "Shock Standoffs (EB410, 2pcs)"
+seen_by = "2018-02-03"
+seen_by_source = "https://web.archive.org/web/20180203053152/https://www.teknorc.com/shop/tkr6500-eb410-110th-4wd-competition-electric-buggy-kit/"
 name_source = "manual"
 documents = ["doc/tekno/et410instructions"]
 category = "shock"
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/et410instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

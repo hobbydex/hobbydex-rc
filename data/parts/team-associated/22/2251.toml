@@ -6,3 +6,9 @@ name_source = "manual"
 documents = ["doc/team-associated/cat-ntc3"]
 category = "rod-end"
 color = "gray"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "replaces", source = "doc/team-associated/cat-ntc3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+
+[unstated]
+pack-count = "doc/team-associated/cat-ntc3"

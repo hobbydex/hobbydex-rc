@@ -2,7 +2,13 @@ id = "part/hobbytech/REV-SL050"
 brand = "brand/hobbytech"
 number = "REV-SL050"
 name = "DB8SL Orange Body"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/db8sl-referenceguide", "doc/hobbytech/notice-db8sl-web-fr"]
 category = "body"
 color = "orange"
+fits = [
+  { kit = "kit/hobbytech/db8sl", type = "replaces", source = "doc/hobbytech/db8sl-referenceguide", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+scale = "1/8"

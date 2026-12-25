@@ -2,6 +2,11 @@ id = "part/tekno/TKR5647"
 brand = "brand/tekno"
 number = "TKR5647"
 name = "Complete Center Differential (SCT410)"
+seen_by = "2013-08-31"
+seen_by_source = "https://web.archive.org/web/20130831122738/http://www.teknorc.com:80/shop/tkr5647-complete-center-differential-sct410/"
 name_source = "manual"
 documents = ["doc/tekno/eb48sl-instructions", "doc/tekno/sct410-3-instructions", "doc/tekno/sct410instructions"]
 category = "differential"
+fits = [
+  { kit = "kit/tekno/sct410", type = "replaces", source = "doc/tekno/eb48sl-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

@@ -11,5 +11,8 @@ name_source = "manufacturer"
 pack_qty = 10
 pack_qty_basis = "name"
 
+equivalent_to = [
+  { spec = "spec/nut/m4-flanged-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
 [sources]
 name = "https://www.horizonhobby.com/m4-nylock-flanged-nut-%2810%29-vtr236025"

@@ -2,7 +2,12 @@ id = "part/schumacher/U8342"
 brand = "brand/schumacher"
 number = "U8342"
 name = "Steel Geardiff Axle - Icon 2"
+seen_by = "2023-06-07"
+seen_by_source = "https://www.racing-cars.com/sitemap_0.xml"
 name_source = "manual"
 documents = ["doc/schumacher/icon2-manual"]
 category = "differential"
 material = "steel"
+fits = [
+  { kit = "kit/schumacher/icon-2", type = "replaces", source = "doc/schumacher/icon2-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

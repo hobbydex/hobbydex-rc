@@ -2,6 +2,14 @@ id = "part/xray/109351"
 brand = "brand/xray"
 number = "109351"
 name = "SET-UP STATION & SET-UP TOOLS"
+links = [
+  { site = "HUDY", url = "https://www.hudy.net/xhudy/products/proddesc.php?prod_id=1122" },
+]
 name_source = "manual"
 documents = ["doc/xray/x4-2024-manual", "doc/xray/x4-2025-manual", "doc/xray/x4-2026-manual", "doc/xray/x4-2027-manual"]
 category = "tool"
+fits = [
+  { kit = "kit/xray/nt1", releases = ["release/xray/nt1-2027"], type = "direct", source = "doc/xray/nt1-2027-part-list" },
+  { kit = "kit/xray/x4", releases = ["release/xray/300038", "release/xray/300039", "release/xray/300040", "release/xray/300041", "release/xray/300042", "release/xray/300043", "release/xray/300044", "release/xray/300045", "release/xray/300046", "release/xray/x4-2026", "release/xray/x4-2027"], type = "direct", source = "doc/xray/x4-2027-part-list" },
+  { kit = "kit/xray/x4f", releases = ["release/xray/x4f-2025", "release/xray/x4f-2026", "release/xray/x4f-2027"], type = "direct", source = "doc/xray/x4f-2027-part-list" },
+]

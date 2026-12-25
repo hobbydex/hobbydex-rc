@@ -2,9 +2,15 @@ id = "part/tekno/TKR5210X"
 brand = "brand/tekno"
 number = "TKR5210X"
 name = "Center Diff Motor Mount (7075, lightened, gun metal ano)"
+seen_by = "2012-12-01"
+seen_by_source = "https://web.archive.org/web/20121201030734/http://www.teknorc.com:80/product-category/sct410-parts/"
 name_source = "manual"
 documents = ["doc/tekno/sct410instructions"]
 category = "chassis"
 material = "aluminium"
 material_grade = "7075"
 color = "gun metal"
+links = [ { site = "Tekno RC", url = "https://www.teknorc.com/shop/tkr5210x-center-diff-motor-mount-7075-gun-metal-anodized-lightened/" } ]
+fits = [
+  { kit = "kit/tekno/eb48-2", releases = ["release/tekno/eb48-2"], type = "replaces", source = "doc/tekno/eb48-2instructions", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

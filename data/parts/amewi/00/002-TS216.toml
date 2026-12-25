@@ -2,12 +2,16 @@ id = "part/amewi/002-TS216"
 brand = "brand/amewi"
 number = "002-TS216"
 name = "Countersunk screws M3x10mm hex socket"
+seen_by = "2024-08-10"
+seen_by_source = "https://web.archive.org/web/20240810040331/https://amewi.com/Senkkopfschrauben-M3x10mm-Innensechskant"
+gtin = "4260476352348"
 name_de = "Senkkopfschrauben M3x10mm Innensechskant"
 name_source = "manufacturer"
 links = [
   { site = "Amewi", url = "https://amewi.com/Senkkopfschrauben-M3x10mm-Innensechskant" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/amewi/buggy-hummerhead", type = "direct", source = "doc/amewi/parts-list-179" },
 ]
@@ -15,3 +19,4 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x10-countersunk-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+color = "black"

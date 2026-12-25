@@ -13,3 +13,6 @@ vehicle = "buggy"
 position = "rear"
 color = "white"
 documents = ["doc/hb-racing/d216-instruction-manual", "doc/hb-racing/d413-instruction-manual", "doc/hb-racing/d418-instruction-manual"]
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for D216 are 12 mm" },
+]
