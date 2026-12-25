@@ -11,3 +11,8 @@ fits = [
   { kit = "kit/bmt/801gt-ep", type = "direct" },
 ]
 documents = ["doc/bmt/801-buggy-manual", "doc/bmt/801gt-manual"]
+equivalent_to = [
+  { spec = "spec/ball-end/5.8mm-through-hole", match = "functional" },
+]
+ball_mm = 5.8
+ball_type = "through-hole"

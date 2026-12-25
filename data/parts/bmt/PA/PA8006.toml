@@ -13,3 +13,6 @@ fits = [
   { kit = "kit/bmt/802gtx-ep", type = "direct" },
 ]
 documents = ["doc/bmt/801-buggy-manual", "doc/bmt/801gt-manual", "doc/bmt/802gtx-ep-manual", "doc/bmt/802gtx-manual"]
+equivalent_to = [
+  { spec = "spec/washer/6.1x13.9x0.15", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
