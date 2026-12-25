@@ -4,13 +4,15 @@ brand = "brand/losi"
 number = "LOSB0024"
 name = "1/5 5IVE-T 4WD Offroad Truck Roller"
 kind = "roller"
+power = "gas"
+power_source = "part/losi/LOSB5015"
 status = "discontinued"
-seen_by = "2013-06"
-seen_by_source = "https://web.archive.org/web/20130610030622/http://www.horizonhobby.com:80/products/LOSB0024?cm_mmc=BrandSiteReferral-_-LOS-_-ProductPage-_-LOSB0024"
+announced = "2011-09-07"
+announced_source = "https://www.youtube.com/watch?v=Qem7R1x7Ruc"
 links = [
   { site = "Losi", url = "https://web.archive.org/web/20220702091300/https://www.losi.com/default/product/1-5-5ive-t-4wd-offroad-truck-roller/LOSB0024.html", kind = "archive" },
 ]
-documents = ["doc/losi/losb0024-losb0024-manual"]
+documents = ["doc/losi/losb0024-product-page", "doc/losi/losb0024-losb0024-manual"]
 contains = [
   { part = "part/losi/LOSA5222", role = "listed", source = "doc/losi/losb0024-losb0024-manual" },
   { part = "part/losi/LOSA5223", role = "listed", source = "doc/losi/losb0024-losb0024-manual" },
@@ -177,4 +179,6 @@ contains = [
   { part = "part/losi/LOSB8103", role = "kit", source = "doc/losi/losb0024-losb0024-manual" },
   { part = "part/losi/LOSB8104", role = "kit", source = "doc/losi/losb0024-losb0024-manual" },
   { part = "part/losi/LOSB8255", role = "kit", source = "doc/losi/losb0024-losb0024-manual" },
+  { part = "part/losi/LOSB2078F", role = "listed", source = "doc/losi/losb0024-losb0024-manual" },
+  { part = "part/losi/LOSB5975", role = "listed", source = "doc/losi/losb0024-losb0024-manual" },
 ]
