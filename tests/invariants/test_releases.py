@@ -275,7 +275,7 @@ def edition_pairs(db, unnumbered=False):
 def test_release_editions_not_grouped(ratchet, db):
     """Colour, livery and named editions of one kit that came to market together share a `range`: releases of one
     brand, kit, kind and scale whose names differ only in a colour clause (also two with no item number), an "<X>
-    Edition" or a race-number livery, with close item numbers and dates (month precision) at most 90 days apart (365 for race-number liveries). Run hobbydex-tools
+    Edition" or a race-number livery, with close item numbers and dates (month precision) at most 90 days apart (365 for race-number liveries). Start hobbydex-link run
     link_release_ranges.py for the brand, or give the pair one range. Re-releases (a reissue word, a rerelease-of or
     supersedes link) never count; pairs far apart in time are a person's call, not this check's."""
     found = collections.defaultdict(list)
