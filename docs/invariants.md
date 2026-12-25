@@ -84,6 +84,12 @@ row notes name the car at another scale than the kit's ("1/24 4WD Temper" on the
 hobbydex-tools, and the record writers they share, refuse such a fit by the same ratio and the same name rule
 (tools/scale_class.py).
 
+Marker sources (`test_required_facts.py`, hard): `marker-cites-a-sitemap` fails an `unstated` or `unchecked` marker whose
+source is a sitemap file.
+
+Motor specs (`test_hardware.py`, hard): `motor-spec-of-another-type` fails a brushless motor linked to a brushed motor's
+spec, and the reverse.
+
 Wheel offsets (`test_hardware.py`, hard): `offset-is-the-rim-size` fails a wheel whose `offset_mm` is the rim width or
 diameter its name gives before the offset ("W=26mm Offset 3.5mm", "Rim 20mm OFFSET 3").
 
