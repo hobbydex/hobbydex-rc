@@ -2,6 +2,7 @@ id = "part/amewi/002-E025"
 brand = "brand/amewi"
 number = "002-E025"
 name = "Brushless Motor 540 3000KV"
+can = "540"
 links = [
   { site = "Amewi", url = "https://amewi.com/Brushless-Motor-540-3000KV" },
 ]
@@ -10,7 +11,9 @@ fits = [
 ]
 category = "motor"
 
-[unchecked]
-type = "https://amewi.com/Brushless-Motor-540-3000KV"
-winding = "https://amewi.com/Brushless-Motor-540-3000KV"
-can = "https://amewi.com/Brushless-Motor-540-3000KV"
+motor_type = "brushless"
+range = "amewi/brushless-motor-540"
+kv = 3000
+
+[unstated]
+sensored = "https://amewi.com/Brushless-Motor-540-3000KV"
