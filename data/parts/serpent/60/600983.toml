@@ -2,8 +2,14 @@ id = "part/serpent/600983"
 brand = "brand/serpent"
 number = "600983"
 name = "Shock extension bracket rear V2 (2) 811 GT"
+seen_by = "2017-09-02"
+seen_by_source = "https://web.archive.org/web/20170902164735/http://www.serpent.com:80/product/600983/"
 name_source = "manual"
 documents = ["doc/serpent/600050-cobra-gt-3-1-manual-v1"]
 category = "shock"
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/serpent/cobra-gt", releases = ["release/serpent/600050"], type = "replaces", source = "doc/serpent/600050-cobra-gt-3-1-manual-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/serpent/cobra-gt-e", releases = ["release/serpent/600051"], type = "replaces", source = "doc/serpent/600051-gte-3-1-manualv1-lr", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

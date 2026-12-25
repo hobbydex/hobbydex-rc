@@ -2,6 +2,12 @@ id = "part/tlr/TLR4404"
 brand = "brand/tlr"
 number = "TLR4404"
 name = "Hardware Kit, GenIII Radio"
+seen_by = "2014-08-17"
+seen_by_source = "https://web.archive.org/web/20140817031657/http://www.tlracing.com/ProdInfo/TLR/100/TLR4404-100.jpg"
 name_source = "manual"
 documents = ["doc/tlr/tlr04000-parts-explosion"]
 category = "hardware-set"
+fits = [
+  { kit = "kit/tlr/8ight", releases = ["release/tlr/tlr04000"], type = "direct", source = "doc/tlr/tlr04000-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/tlr/8ight-t", releases = ["release/tlr/tlr04001"], type = "direct", source = "doc/tlr/tlr04001-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

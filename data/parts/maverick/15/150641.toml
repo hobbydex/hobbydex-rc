@@ -5,3 +5,7 @@ name = "Painted Body Phantom Flux XT"
 name_source = "manual"
 documents = ["doc/maverick/maverick-phantom-manual-v2-12092023", "doc/maverick/maverick-phantom-v2-ev"]
 category = "body"
+fits = [
+  { kit = "kit/maverick/phantom-mt", releases = ["release/maverick/150603"], type = "replaces", source = "doc/maverick/maverick-phantom-manual-v2-12092023", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/maverick/phantom-xt", releases = ["release/maverick/150600"], type = "replaces", source = "doc/maverick/maverick-phantom-manual-v2-12092023", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

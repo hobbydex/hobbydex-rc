@@ -8,3 +8,9 @@ category = "pin"
 fits = [
   { kit = "kit/lc-racing/emb-tgh", type = "direct", source = "doc/lc-racing/emb-tgh-truggy-exploded-view" },
 ]
+equivalent_to = [
+  { spec = "spec/pin/1.2x5", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+
+[unstated]
+pack-count = "doc/lc-racing/emb-tgh-truggy-exploded-view"

@@ -8,3 +8,6 @@ pack_qty = 10
 pack_qty_basis = "manual"
 documents = ["doc/tamiya/rcscrapyard-bmt-931-k4-racing-42001-manual", "doc/tamiya/rcscrapyard-bmt-931-k2-racing-42002-manual"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m3x18-button-jis", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

@@ -2,11 +2,16 @@ id = "part/tekno/TKR5415"
 brand = "brand/tekno"
 number = "TKR5415"
 name = "Spur Gear (48t, steel, CNC, NT48)"
+seen_by = "2017-07-02"
+seen_by_source = "https://web.archive.org/web/20170702132804/http://www.teknorc.com/shop/tkr5415c-spur-gear-48t-steel-cnc-lightened/"
 name_source = "manual"
 documents = ["doc/tekno/nt48-instructions"]
 category = "spur-gear"
 material = "steel"
 teeth = 48
 
+fits = [
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nt48-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
 [unchecked]
 pitch = "doc/tekno/nt48-instructions"

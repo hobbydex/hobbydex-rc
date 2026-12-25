@@ -1,0 +1,17 @@
+id = "part/destiny/D10110"
+brand = "brand/destiny"
+number = "D10110"
+name = "M3x12 Roundhead Screw"
+name_source = "manufacturer"
+category = "screw"
+fits = [
+  { kit = "kit/destiny/dty-10", type = "direct" },
+]
+links = [
+  { site = "Destiny", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1628", kind = "maker" },
+]
+pack_qty = 10
+pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/screw/m3x12-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

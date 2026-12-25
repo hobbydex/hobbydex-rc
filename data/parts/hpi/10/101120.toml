@@ -2,6 +2,13 @@ id = "part/hpi/101120"
 brand = "brand/hpi"
 number = "101120"
 name = "14T Clutch Bell"
+seen_by = "2012-11-15"
+seen_by_source = "https://web.archive.org/web/20121115164728/http://www.hpiracing.com/products/en/101120/"
 name_source = "manual"
 documents = ["doc/hpi/101870-bullet-30-glb-m-v1", "doc/hpi/115517-bullet-30-glb-m-v1"]
 category = "gear"
+fits = [
+  { kit = "kit/hpi/bullet-mt", releases = ["release/hpi/107006", "release/hpi/110661"], type = "replaces", source = "doc/hpi/101870-bullet-30-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hpi/bullet-st", releases = ["release/hpi/107004", "release/hpi/110660"], type = "replaces", source = "doc/hpi/101870-bullet-30-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hpi/trophy-buggy", releases = ["release/hpi/107012"], type = "replaces", source = "doc/hpi/101873-trophy-35-buggy-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

@@ -2,6 +2,11 @@ id = "part/tekno/TKR5448"
 brand = "brand/tekno"
 number = "TKR5448"
 name = "Complete Rear Differential (NT48)"
+seen_by = "2019-08-18"
+seen_by_source = "https://web.archive.org/web/20190818182537/https://www.teknorc.com/shop/tkr5448-complete-rear-differential-nt48/"
 name_source = "manual"
 documents = ["doc/tekno/nt48-3instructions-rev3", "doc/tekno/nt48-instructions"]
 category = "differential"
+fits = [
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nt48-3instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

@@ -2,6 +2,12 @@ id = "part/schumacher/U8341"
 brand = "brand/schumacher"
 number = "U8341"
 name = "Gear Diff Spur Gear 60T 48dp - Icon 2"
+seen_by = "2023-06-07"
+seen_by_source = "https://www.racing-cars.com/sitemap_0.xml"
 name_source = "manual"
 documents = ["doc/schumacher/icon2-manual"]
 category = "differential"
+fits = [
+  { kit = "kit/schumacher/atom-3", releases = ["release/schumacher/k202", "release/schumacher/k207"], type = "replaces", source = "doc/schumacher/atom3-exploded-diagram", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/schumacher/icon-2", type = "replaces", source = "doc/schumacher/icon2-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

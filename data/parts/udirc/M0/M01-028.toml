@@ -5,3 +5,9 @@ name = "Hex socket round head machine screw (Ø5×25mm PM)"
 name_source = "manual"
 documents = ["doc/udirc/rc01002pstrd00-ud1002p-guide-env1"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m5x25-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/udirc/rc01002pstrd00-ud1002p-guide-env1"

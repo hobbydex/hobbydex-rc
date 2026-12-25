@@ -2,7 +2,15 @@ id = "part/tekno/TKR5345S"
 brand = "brand/tekno"
 number = "TKR5345S"
 name = "Brake Disc Set (steel, NB48, NT48, 2pcs)"
+seen_by = "2015-09-24"
+seen_by_source = "https://web.archive.org/web/20150924221846/http://www.teknorc.com/tekno5/wp-content/uploads/2014/01/TKR5345s-190x190.jpg"
+pack_qty = 2
+pack_qty_basis = "name"
 name_source = "manual"
 documents = ["doc/tekno/nb48-instructions", "doc/tekno/nt48-instructions"]
 category = "drivetrain"
 material = "steel"
+fits = [
+  { kit = "kit/tekno/nb48", type = "replaces", source = "doc/tekno/nb48-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nb48-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

@@ -2,6 +2,11 @@ id = "part/hobbytech/REV-SL049"
 brand = "brand/hobbytech"
 number = "REV-SL049"
 name = "DB8SL body rear axle mount"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/db8sl-referenceguide", "doc/hobbytech/notice-db8sl-web-fr"]
 category = "chassis"
+fits = [
+  { kit = "kit/hobbytech/db8sl", type = "replaces", source = "doc/hobbytech/db8sl-referenceguide", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

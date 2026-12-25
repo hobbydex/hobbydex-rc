@@ -2,6 +2,11 @@ id = "part/hobbytech/REV-BX030"
 brand = "brand/hobbytech"
 number = "REV-BX030"
 name = "BXR.MT Rear drive cup"
+seen_by = "2012"
+seen_by_source = "doc/hobbytech/bxrmt-notice-web"
 name_source = "manual"
 documents = ["doc/hobbytech/bxrmt-notice-web", "doc/hobbytech/bxrmt-reference-guide"]
 category = "drivetrain"
+fits = [
+  { kit = "kit/hobbytech/bxr-mt", type = "replaces", source = "doc/hobbytech/bxrmt-notice-web", notes = "Listed for the Hobbytech BXR.MT (link_car_kits.py)" },
+]

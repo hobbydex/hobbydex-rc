@@ -2,6 +2,12 @@ id = "part/hpi/101274"
 brand = "brand/hpi"
 number = "101274"
 name = "Roto-Start Back Plate (Bullet 3.0)"
+seen_by = "2012-04-29"
+seen_by_source = "https://web.archive.org/web/20120429173911/http://www.hpiracing.com:80/press/101274.html"
 name_source = "manual"
 documents = ["doc/hpi/101870-bullet-30-glb-m-v1", "doc/hpi/115517-bullet-30-glb-m-v1"]
 category = "chassis"
+fits = [
+  { kit = "kit/hpi/bullet-mt", releases = ["release/hpi/107006", "release/hpi/110661"], type = "replaces", source = "doc/hpi/101870-bullet-30-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hpi/bullet-st", releases = ["release/hpi/107004", "release/hpi/110660"], type = "replaces", source = "doc/hpi/101870-bullet-30-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
