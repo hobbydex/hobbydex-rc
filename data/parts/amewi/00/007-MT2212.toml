@@ -4,6 +4,8 @@ number = "007-MT2212"
 name = "Brushed motor 540 70T crawler"
 name_de = "Elektromotor 540 brushed 70T Crawler"
 name_source = "manufacturer"
+turns = 70
+can = "540"
 links = [
   { site = "Amewi", url = "https://amewi.com/Elektromotor-540-brushed-70T-Crawler" },
 ]
@@ -14,7 +16,7 @@ fits = [
 ]
 category = "motor"
 
-[unchecked]
-type = "https://amewi.com/Elektromotor-540-brushed-70T-Crawler"
-winding = "https://amewi.com/Elektromotor-540-brushed-70T-Crawler"
-can = "https://amewi.com/Elektromotor-540-brushed-70T-Crawler"
+motor_type = "brushed"
+equivalent_to = [
+  { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
+]

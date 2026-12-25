@@ -2,6 +2,7 @@ id = "part/amewi/009-ET1055"
 brand = "brand/amewi"
 number = "009-ET1055"
 name = "Brushless Motor 3660 2500KV"
+can = "3660"
 links = [
   { site = "Amewi", url = "https://amewi.com/Brushless-Motor-3660-2500KV" },
 ]
@@ -10,7 +11,9 @@ fits = [
 ]
 category = "motor"
 
-[unchecked]
-type = "https://amewi.com/Brushless-Motor-3660-2500KV"
-winding = "https://amewi.com/Brushless-Motor-3660-2500KV"
-can = "https://amewi.com/Brushless-Motor-3660-2500KV"
+motor_type = "brushless"
+range = "amewi/brushless-motor-3660"
+kv = 2500
+
+[unstated]
+sensored = "https://amewi.com/Brushless-Motor-3660-2500KV"
