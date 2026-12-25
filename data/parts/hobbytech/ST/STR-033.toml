@@ -2,6 +2,12 @@ id = "part/hobbytech/STR-033"
 brand = "brand/hobbytech"
 number = "STR-033"
 name = "Front / Rear lower arm"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/noticespiritrtr", "doc/hobbytech/spiritevo-reference-guide-2018-web"]
 category = "suspension"
+fits = [
+  { kit = "kit/hobbytech/epx2-buggy", releases = ["release/hobbytech/epx2-buggy-rtr"], type = "replaces", source = "doc/hobbytech/epx2buggy-referenceguide", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hobbytech/epx2-gt", releases = ["release/hobbytech/epx2-gt-rtr"], type = "replaces", source = "doc/hobbytech/epx2gt6s-explodedview", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

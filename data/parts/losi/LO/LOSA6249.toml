@@ -2,6 +2,11 @@ id = "part/losi/LOSA6249"
 brand = "brand/losi"
 number = "LOSA6249"
 name = "4-40 X 3/32\" SET SCREW"
+seen_by = "2008-11-16"
+seen_by_source = "https://web.archive.org/web/20081116043423/http://www.losi.com/ProdInfo/LOS/100/LOSA6249-100.jpg"
 name_source = "manual"
 documents = ["doc/losi/losa0076-xxx-t-mf2-manual-pdf", "doc/losi/losa0804-partsexplosion", "doc/losi/valkyrie-xxxt-mf2-0076-manual"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/unc-4-40x3-32in-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

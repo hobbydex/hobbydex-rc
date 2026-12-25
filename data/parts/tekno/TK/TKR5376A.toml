@@ -2,7 +2,12 @@ id = "part/tekno/TKR5376A"
 brand = "brand/tekno"
 number = "TKR5376A"
 name = "Driveshaft (center, rear, aluminum, NB48)"
+seen_by = "2017-07-02"
+seen_by_source = "https://web.archive.org/web/20170702113030/http://www.teknorc.com/shop/tkr5376a-driveshaft-center-rear-aluminum-nb48/"
 name_source = "manual"
 documents = ["doc/tekno/nb48-3-instructions-rev3", "doc/tekno/nb48-4instructions", "doc/tekno/nb48-instructions"]
 category = "drivetrain"
 material = "aluminium"
+fits = [
+  { kit = "kit/tekno/nb48", type = "replaces", source = "doc/tekno/nb48-3-instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

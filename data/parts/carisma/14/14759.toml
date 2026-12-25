@@ -2,6 +2,13 @@ id = "part/carisma/14759"
 brand = "brand/carisma"
 number = "14759"
 name = "GT14B Charger(Internation version)"
+seen_by = "2010"
+seen_by_source = "doc/carisma/cml-gt14b-manual"
 name_source = "manual"
 documents = ["doc/carisma/cml-gt14b-manual"]
 category = "charger"
+fits = [
+  { kit = "kit/carisma/gt14b", type = "direct", source = "doc/carisma/cml-gt14b-manual", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+charges = ["lipo", "life", "nimh"]
+charger_source = "doc/carisma/cml-gt14b-manual"

@@ -2,6 +2,8 @@ id = "part/hobbytech/STRAP-280"
 brand = "brand/hobbytech"
 number = "STRAP-280"
 name = "280 mm Lipo Strape BLACK color (2 pieces)"
+seen_by = "2021-09"
+seen_by_source = "doc/hobbytech/notice-nxt-evo-rr-2-0"
 name_source = "manual"
 documents = ["doc/hobbytech/notice-nxt-evo-rr-2-0", "doc/hobbytech/notice-nxt-evo-rr-race-roller-ep-guide-ref", "doc/hobbytech/notice-nxt-evo-rr-race-roller-ep-web", "doc/hobbytech/notice-nxt-evo-rr-web", "doc/hobbytech/notice-spiritx-nxt-ep-rr20-web", "doc/hobbytech/notice-spiritx-nxt-ep-rr21-gt8-web", "doc/hobbytech/notice-spiritx-nxt-ep-rr21-web", "doc/hobbytech/nxt-evo-rr-2-0-guide-de-refs", "doc/hobbytech/nxt-evo-rr-guide-de-refs"]
 category = "chassis"
@@ -11,3 +13,7 @@ chemistry = "lipo"
 color = "black"
 
 category_source = "curated"
+fits = [
+  { kit = "kit/hobbytech/nxt-rr-ep-race", releases = ["release/hobbytech/nxt-rr-ep-race"], type = "replaces", source = "doc/hobbytech/notice-nxt-evo-rr-race-roller-ep-guide-ref", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hobbytech/spirit-nxte-rr20", releases = ["release/hobbytech/nxt-rr-2020"], type = "replaces", source = "doc/hobbytech/notice-spiritx-nxt-ep-rr20-web", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

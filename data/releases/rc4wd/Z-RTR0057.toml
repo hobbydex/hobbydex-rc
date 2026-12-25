@@ -4,11 +4,12 @@ brand = "brand/rc4wd"
 number = "Z-RTR0057"
 name = "Trail Finder 2 \"LWB\" RTR w/ 1987 Toyota XtraCab Hard Body Set"
 status = "discontinued"
+depicts = { make = "Toyota", model = "Xtracab", year = 1987 }
 announced = "2021-08-24"
 announced_source = "https://www.bigsquidrc.com/rc4wd-trail-finder-2-lwb-rtr-w-1987-toyota-xtracab-hard-body/"
 notes = "Release year unknown"
 provenance = "no longer listed in the RC4WD store; read from the archived product page"
-documents = ["doc/rc4wd/Z-RTR0057-page", "doc/rc4wd/z-rtr0057manual-v10"]
+documents = ["doc/rc4wd/Z-RTR0057-page", "doc/rc4wd/z-rtr0057manual-v10", "doc/rc4wd/youtube-bRupg88Gp8A"]
 links = [
   { site = "RC4WD (archived)", url = "https://web.archive.org/web/20211019172218/https://store.rc4wd.com/rc4wd-trail-finder-2-lwb-with-1987-toyota-xtracab-body-set.html", kind = "archive" },
   { site = "Big Squid RC", url = "https://www.bigsquidrc.com/rc4wd-trail-finder-2-lwb-rtr-w-1987-toyota-xtracab-hard-body/", kind = "press" },
@@ -152,3 +153,5 @@ contains = [
   { part = "part/rc4wd/Z-T0188", role = "option", source = "doc/rc4wd/Z-RTR0057-page" },
 ]
 kind = "rtr"
+power = "brushed"
+power_source = "part/rc4wd/Z-E0004"

@@ -2,7 +2,12 @@ id = "part/serpent/500245"
 brand = "brand/serpent"
 number = "500245"
 name = "Suspension bracket rr fr brass SRX2 RM"
+seen_by = "2013-11-07"
+seen_by_source = "https://web.archive.org/web/20131107081838/http://www.serpent.com/product/500245/"
 name_source = "manual"
 documents = ["doc/serpent/500005-spyder-sct-rtr-manual-french-v1-lr", "doc/serpent/500005-spyder-sct-rtr-manual-german-v1-lr", "doc/serpent/500005-spyder-sct-rtr-manual-spanish-v1-lr", "doc/serpent/500005-spyder-sct-rtr-manual-v1-0-lr"]
 category = "suspension"
 material = "brass"
+fits = [
+  { kit = "kit/serpent/spyder-sct", releases = ["release/serpent/500005"], type = "replaces", source = "doc/serpent/500005-spyder-sct-rtr-manual-french-v1-lr", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

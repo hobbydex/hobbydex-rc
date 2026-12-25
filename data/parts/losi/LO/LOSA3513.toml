@@ -2,9 +2,15 @@ id = "part/losi/LOSA3513"
 brand = "brand/losi"
 number = "LOSA3513"
 name = "Rear Ring Gear, 43T/10T Pinion Set"
+seen_by = "2010-02-05"
+seen_by_source = "https://web.archive.org/web/20100205213236/http://losi.com/ProdInfo/LOS/100/LOSA3513-100.jpg"
 name_source = "manual"
 documents = ["doc/losi/tlr0805-parts-explosion"]
 category = "differential"
 fits = [
   { kit = "kit/losi/8ight-t-2", type = "direct", source = "doc/losi/tlr0805-parts-explosion" },
+]
+includes = [
+  { spec = "spec/ring-pinion/ring-43t", qty = 1, notes = "Teeth parsed from the manufacturer's description" },
+  { spec = "spec/ring-pinion/pinion-10t", qty = 1, notes = "Teeth parsed from the manufacturer's description" },
 ]

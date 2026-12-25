@@ -2,8 +2,13 @@ id = "part/yokomo/YS-450A"
 brand = "brand/yokomo"
 number = "YS-450A"
 name = "Shock Oil #450"
+seen_by = "2020-06-05"
+seen_by_source = "https://web.archive.org/web/20200605231651/https://teamyokomo.com/parts/YS-450A/"
 documents = ["doc/yokomo/bd11-manual"]
 notes = "Name as Yokomo prints it on the manual's step page, not in the store"
 name_ja = "ショックオイル #450"
 name_source = "manual"
 category = "oil-grease"
+equivalent_to = [
+  { spec = "spec/oil/silicone-450cst", match = "functional", notes = "Viscosity number #450 as the brand states it, on the cSt scale; measuring temperature not given" },
+]

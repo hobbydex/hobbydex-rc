@@ -3,11 +3,13 @@ kit = "kit/kyosho/mini-z-mr-03"
 brand = "brand/kyosho"
 number = "32229W"
 name = "HONDA NSX Type R White"
+gtin = "4548565262274"
 kind = "rtr"
 power = "brushed"
 power_source = "doc/kyosho/32229w-product-page"
 status = "released"
 depicts = { make = "Honda", model = "NSX Type R" }
+dimensions = { length_mm = { min = 124, max = 133 }, width_mm = { min = 65, max = 76 }, height_mm = { min = 34, max = 35 }, wheelbase_mm = { min = 86, max = 106 }, weight_g = 135, source = "https://rc.kyosho.com/en/32229w.html" }
 notes = "Release year unknown"
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/mzn131.html" },
@@ -17,3 +19,14 @@ documents = ["doc/kyosho/32229w-product-page"]
 year = 2014
 released = "2014-12"
 released_source = "https://rc.kyosho.com/en/32229w.html"
+contains = [
+  { part = "part/kyosho/MZ206B", role = "listed", source = "doc/kyosho/32229w-product-page" },
+  { part = "part/kyosho/MZ207", role = "listed", source = "doc/kyosho/32229w-product-page" },
+  { part = "part/kyosho/MZ404B", role = "listed", source = "doc/kyosho/32229w-product-page" },
+  { part = "part/kyosho/MZ405", role = "listed", source = "doc/kyosho/32229w-product-page" },
+  { part = "part/kyosho/MZ409", role = "listed", source = "doc/kyosho/32229w-product-page" },
+  { part = "part/kyosho/MZ6BK", role = "listed", source = "doc/kyosho/32229w-product-page" },
+  { part = "part/kyosho/MZ9PB", role = "listed", source = "doc/kyosho/32229w-product-page" },
+  { part = "part/kyosho/MZN131", role = "listed", source = "doc/kyosho/32229w-product-page" },
+  { part = "part/kyosho/MZN131-2", role = "listed", source = "doc/kyosho/32229w-product-page" },
+]

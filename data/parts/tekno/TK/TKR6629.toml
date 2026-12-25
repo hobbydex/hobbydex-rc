@@ -2,9 +2,15 @@ id = "part/tekno/TKR6629"
 brand = "brand/tekno"
 number = "TKR6629"
 name = "Steering Posts (steel, EB410, 2pcs)"
+seen_by = "2019-07-17"
+seen_by_source = "https://web.archive.org/web/20190717094034/https://www.teknorc.com/shop/tkr6629-steering-posts-steel-eb410-2pcs/"
 name_source = "manual"
 documents = ["doc/tekno/eb410instructions-rev2", "doc/tekno/et410instructions"]
 category = "steering"
 material = "steel"
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/eb410instructions-rev2", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+links = [ { site = "Tekno RC", url = "https://www.teknorc.com/shop/tkr6629-steering-posts-steel-eb410-2pcs/" } ]

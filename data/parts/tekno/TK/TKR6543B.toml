@@ -2,8 +2,13 @@ id = "part/tekno/TKR6543B"
 brand = "brand/tekno"
 number = "TKR6543B"
 name = "Hinge Pin Brace (CNC, 7075, D Block for diff riser, EB410)"
+seen_by = "2019-07-19"
+seen_by_source = "https://web.archive.org/web/20190719235519/https://www.teknorc.com/shop/tkr6688-universal-driveshaft-set-rear-69mm-eb410-2pcs/"
 name_source = "manual"
 documents = ["doc/tekno/eb410instructions-rev2"]
 category = "suspension"
 material = "aluminium"
 material_grade = "7075"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/eb410instructions-rev2", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
