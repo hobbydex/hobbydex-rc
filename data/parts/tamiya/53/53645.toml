@@ -15,6 +15,9 @@ fits = [
   { kit = "kit/tamiya/tb-03", releases = ["release/tamiya/84205"], type = "direct", source = "doc/tamiya/53645-product-page-ja" },
   { kit = "kit/tamiya/trf502", releases = ["release/tamiya/42183"], type = "direct", source = "doc/tamiya/53645-product-page-ja" },
   { kit = "kit/tamiya/ta04", type = "replaces", source = "doc/tamiya/asiatees" },
+  { kit = "kit/tamiya/tb-evolution-iv", type = "replaces", replaces = "part/tamiya/19805673", source = "doc/tamiya/58331-parts-list-usa", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/tamiya/tb-evolution-5", type = "replaces", replaces = "part/tamiya/53644", source = "doc/tamiya/58371-parts-list-usa", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/tamiya/tb-evolution-iv-ms", type = "replaces", replaces = "part/tamiya/53644", source = "doc/tamiya/49353-parts-list-usa", notes = "Same part in another material (link_upgrades.py)" },
 ]
 documents = ["doc/tamiya/58425-manual-de", "doc/tamiya/53645-product-page-ja"]
 links = [{ site = "Tamiya", url = "https://www.tamiya.com/japan/products/53645/index.html" }, { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/15153-53645", kind = "fan-site" }]
