@@ -13,3 +13,7 @@ equivalent_to = [
   { spec = "spec/pinion/48dp-15t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
 bore_mm = 2.3
+documents = ["doc/traxxas/7005-7005-parts-1"]
+fits = [
+  { kit = "kit/traxxas/slash-1-16", type = "direct", source = "doc/traxxas/7005-7005-parts-1" },
+]
