@@ -99,6 +99,9 @@ the release's own ("ARRMA VENDETTA 4X4 3S BLX" on the 2005 Duratrax Vendetta); a
 (its `page`) and that dates nothing passes. The video dating of hobbydex-tools refuses such a title. The lines are
 `SMALL_LINES` in `tests/invariants/rules.py`.
 
+Video model years (`test_releases.py`, hard): `video-of-another-model-year` fails a video document whose title names one
+model year of a car ("X12'21 Exclusive Pre-Release") and that lists a release named for another ("X12'22").
+
 Vehicle models (`test_kits.py`, hard): `depicts-model-listing-text` fails a release or part whose `depicts.model`
 holds shop listing text instead of the real vehicle's model: a dealer's "serie <item number>", an item number, a
 percentage, a size in mm, a body material (ABS, hard plastic, Lexan), the RC platform or chassis code it is sold on
