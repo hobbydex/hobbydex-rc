@@ -1,0 +1,13 @@
+id = "part/tekno/TKR5188"
+brand = "brand/tekno"
+number = "TKR5188"
+name = "Rod Ends (6.8mm, M4 thread, SCT/SL, 8pcs)"
+name_source = "manual"
+documents = ["doc/tekno/eb48sl-instructions", "doc/tekno/sct410-3-instructions"]
+category = "rod-end"
+fits = [
+  { kit = "kit/tekno/eb48sl", type = "direct", source = "doc/tekno/eb48sl-instructions" },
+  { kit = "kit/tekno/sct410-3", type = "direct", source = "doc/tekno/sct410-3-instructions" },
+]
+pack_qty = 8
+pack_qty_basis = "name"

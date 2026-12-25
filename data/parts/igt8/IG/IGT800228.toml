@@ -1,0 +1,20 @@
+id = "part/igt8/IGT800228"
+brand = "brand/igt8"
+number = "IGT800228"
+name = "22T pinion 2nd Gear for 0.8 Transmission"
+category = "pinion"
+teeth = 22
+module = 0.8
+fits = [
+  { kit = "kit/igt8/gt-evo", type = "direct", source = "doc/igt8/gt-evo-page" },
+  { kit = "kit/igt8/gt-2021", type = "direct", source = "doc/igt8/gt-2021-page" },
+]
+links = [
+  { site = "IGT8", url = "https://igt8.com/m/gtnitroevo/" },
+]
+
+equivalent_to = [
+  { spec = "spec/pinion/mod0.8-22t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+[unstated]
+bore = "https://igt8.com/m/gtnitroevo/"

@@ -1,0 +1,19 @@
+id = "part/hobbytech/KN-184225"
+brand = "brand/hobbytech"
+number = "KN-184225"
+name = "25T pinion gear alloy steel 48dp ø3,175mm"
+name_source = "manual"
+documents = ["doc/hobbytech/kit-over-d10-notice-web"]
+category = "pinion"
+fits = [
+  { kit = "kit/hobbytech/over-d10", type = "direct", source = "doc/hobbytech/kit-over-d10-notice-web" },
+]
+teeth = 25
+pitch_dp = 48
+material = "steel"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-25t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unchecked]
+bore = "doc/hobbytech/kit-over-d10-notice-web"
