@@ -5,11 +5,13 @@ name = "P30 DC Smart Charger (GDT112)"
 seen_by = "2026-08-13"
 seen_by_source = "https://web.archive.org/web/20260813033736/https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KGDT112"
 name_source = "manufacturer"
+notes = "LiHV packs up to 7 cells, lead (Pb) up to 12"
 gtin = "4946649038942"
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KGDT112" },
 ]
 category = "charger"
 charges = ["lipo", "lihv", "life", "liion", "nimh", "nicd", "pb"]
-nimh_cells = [1, 10]
+lipo_cells = [1, 8]
+nimh_cells = [1, 16]
 charger_source = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KGDT112"

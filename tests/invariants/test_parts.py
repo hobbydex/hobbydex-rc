@@ -4,7 +4,7 @@ import collections, json, os, re, tomllib
 from snapshot import RC
 from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
                    PLUG_FIELDS, plug_specs, scale_divisor, scaled_name_scales, servo_name_gaps, small_line, stated_part_scales, spec_dump_problem,
-                   SPEC_RADIO_UNITS, tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
+                   SPEC_RADIO_UNITS, led_by_own_number, tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
 
 
 def test_name_unbalanced_bracket(ratchet, db):
@@ -31,6 +31,15 @@ def test_part_name_led_by_number_suffix(hard, db):
         if m and f"{number}-{m[1]}" in numbers:
             out.append((pid, f"name {name!r} belongs to {number}-{m[1]}"))
     hard(out, name="part-name-led-by-number-suffix")
+
+
+def test_part_name_own_number(hard, db):
+    """A part's name does not start with the part's own number ("02107 Clutch bell" of 004-02107): the site prints the
+    number beside the name. Held for the makers whose sites print it there; for others the number can be the model name."""
+    rows = db.execute("""SELECT id, json_extract(data, '$.number'), json_extract(data, '$.name') FROM records
+        WHERE kind = 'part'""").fetchall()
+    hard([(pid, f"name {name!r}") for pid, number, name in rows if led_by_own_number(pid.split("/")[1], number or "", name)],
+         name="part-name-own-number")
 
 
 def test_part_notes_spec_dump(hard, db):
