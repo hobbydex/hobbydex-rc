@@ -1,8 +1,14 @@
 id = "part/traxxas/6975"
 brand = "brand/traxxas"
 number = "6975"
-name = "6975"
+name = "Tires & wheels, assembled, glued (5-spoke chrome wheels, tires, foam inserts) (front)"
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-front-assembly"]
+documents = ["doc/traxxas/69087-4-exploded-69077-4-funny-car-tsm-exploded-views-180529-69077-4-front-assembly", "doc/traxxas/6907-parts-list"]
+fits = [
+  { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+]

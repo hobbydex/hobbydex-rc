@@ -7,6 +7,7 @@ seen_by_source = "https://web.archive.org/web/20221006030203/https://www.fmshobb
 name_source = "dealer"
 links = [
   { site = "AsiaTees", url = "https://www.asiatees.com/display?ROC-Hobby-SCALER-Parts-Hop-Ups-Upgrades&brand=ROC%20Hobby&model=SCALER&id=170251&pid=1", kind = "dealer" },
+  { site = "beez2b", url = "https://www.beez2b.com/en/cat/13412-rocc1041-ROCC1041-5404039215391", kind = "dealer" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
@@ -14,4 +15,12 @@ category = "wheel"
 position = "front"
 fits = [
   { kit = "kit/roc-hobby/1941-mb", type = "direct", source = "doc/fms/store", notes = "Named for the 1:6 1941 MB Scaler on FMS's part page" },
+  { kit = "kit/roc-hobby/1941-mb", type = "replaces", source = "doc/roc-hobby/dealer-store", notes = "Car named in the part's name or product page (link_car_names.py)" },
 ]
+gtin = "5404039215391"
+scale = "1/6"
+vehicle = "crawler"
+universal = true
+universal_basis = "size"
+former_names = ["1/6 1941 MB SCALER - FRONT WHEEL COVER(1 Pair)"]
+numbers = ["ROCC1041"]
