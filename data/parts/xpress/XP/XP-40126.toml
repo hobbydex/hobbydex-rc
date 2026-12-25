@@ -8,5 +8,8 @@ documents = ["doc/xpress/xpress-xp-90039-mf1-manual"]
 category = "bearing"
 name_source = "manufacturer"
 
+equivalent_to = [
+  { spec = "spec/bearing/flanged-3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
 [sources]
 name = "https://www.rc-xpress.com/xpress-flanged-bearing-3x6x2-5mm-xp-40126-00107461"

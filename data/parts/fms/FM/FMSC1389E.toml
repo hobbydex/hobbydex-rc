@@ -1,0 +1,25 @@
+id = "part/fms/FMSC1389E"
+brand = "brand/fms"
+number = "FMSC1389E"
+name = "Batería LIPO 2S 7.4 V 380 mAh sin PCM"
+seen_by = "2026-12-25"
+seen_by_source = "https://www.fmshobby.com/es/products/lipo-battery-2s-7-4v-380mah-without-pcm"
+first_seen = "2026-12-25"
+listed_as = ["C1389E"]
+links = [
+  { site = "FMS", url = "https://www.fmshobby.com/es/products/lipo-battery-2s-7-4v-380mah-without-pcm" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-380mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 380
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.fmshobby.com/es/products/lipo-battery-2s-7-4v-380mah-without-pcm"
+connector = "https://www.fmshobby.com/es/products/lipo-battery-2s-7-4v-380mah-without-pcm"
