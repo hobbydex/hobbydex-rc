@@ -13,13 +13,16 @@ fits = [
   { kit = "kit/mugen/mtx5", type = "direct", source = "doc/mugen/mtx-5-part-list" },
   { kit = "kit/mugen/mtx4", type = "direct", source = "doc/mugen/mtx4-r-part-list", notes = "Also listed by doc/mugen/mtx-4-part-list" },
 ]
-category = "pin"
+category = "suspension"
+pack_qty = 8
+pack_qty_basis = "manual"
+includes = [
+  { part = "part/mugen/H0254", qty = 2 },
+]
+notes = "Flanged cups that seat the king pin ball in the upright; the parts lists draw 8 of them with 2 H0254 washers in one bag"
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/KING-PIN-BALL-CUP/H0144" },
 ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
 applies_to = "MRX-6X, MTX-7, MTX-7R"
-
-[unstated]
-pack-count = "https://www.mugenshop.eu/en/KING-PIN-BALL-CUP/H0144"
