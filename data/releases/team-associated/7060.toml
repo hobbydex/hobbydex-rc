@@ -7,6 +7,10 @@ kind = "kit"
 power = "nitro"
 power_source = "kit"
 status = "discontinued"
-announced = "2025-01-01"
-announced_source = "https://www.youtube.com/watch?v=qgU0TSIecUM"
-documents = ["doc/team-associated/youtube-qgU0TSIecUM"]
+documents = ["doc/team-associated/youtube-qgU0TSIecUM", "doc/team-associated/info-ftgt"]
+needs = [
+  { item = "radio", source = "doc/team-associated/info-ftgt" },
+  { item = "battery", source = "doc/team-associated/info-ftgt" },
+  { item = "engine", source = "doc/team-associated/info-ftgt" },
+  { item = "fuel", source = "doc/team-associated/info-ftgt" },
+]
