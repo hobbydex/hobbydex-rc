@@ -9,10 +9,15 @@ pack_qty_basis = "manual"
 name_source = "manual"
 fits = [
   { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+  { kit = "kit/arc/r10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r12", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
 ]
 documents = ["doc/arc/r8-5-manual"]
 category = "pin"
 equivalent_to = [
   { spec = "spec/pin/2x9.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
 ]
-links = [ { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R106101" } ]
+links = [{ site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R106101", kind = "maker" }]
