@@ -438,3 +438,14 @@ def test_video_of_another_model_year(hard, db):
             if got and not got & want:
                 rows.append((did, f"{title!r} lists {rid} ({names[rid]})"))
     hard(rows, name="video-of-another-model-year")
+
+
+def test_fan_page_of_a_longer_number(hard):
+    """The RC Scrapyard page a release links or takes its year from is not the page of a longer item number:
+    hpi-cup-racer-datsun-510-100595.htm is not a page of HPI 10059."""
+    hard("""SELECT r.id AS record, 'page of another number: ' || t.value AS problem
+        FROM records r, json_tree(r.data) t
+        WHERE r.kind = 'release' AND t.type = 'text' AND t.value LIKE 'https://www.rcscrapyard.net/%'
+          AND length(json_extract(r.data, '$.number')) >= 5
+          AND lower(t.value) REGEXP ('-' || lower(json_extract(r.data, '$.number')) || '[0-9]')""",
+         name="fan-page-longer-number")
