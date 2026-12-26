@@ -10,9 +10,16 @@ documents = ["doc/reedy/cml-distribution-spares"]
 turns = 15
 links = [
   { site = "Associated Electrics", url = "https://www.associatedelectrics.com/reedy/parts/details/27467" },
+  { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/reedy-sport-550-15t-3-slot-brushed-motor/" },
 ]
 category = "motor"
 motor_type = "brushed"
 equivalent_to = [
   { spec = "spec/motor/brushed-550-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
 ]
+category_source = "curated"
+lipo_cells = [2, 2]
+diameter_mm = 36
+length_mm = 60
+shaft_mm = 3.15
+weight_g = 199
