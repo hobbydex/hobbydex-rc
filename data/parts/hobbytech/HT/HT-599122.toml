@@ -9,3 +9,6 @@ documents = ["doc/hobbytech/notice-nxt-xr-guide-de-ref", "doc/hobbytech/notice-n
 category = "shock"
 shock_part = "piston"
 bore_mm = 15
+fits = [
+  { kit = "kit/hobbytech/nxt-xr", releases = ["release/hobbytech/nxt-xr"], type = "replaces", source = "doc/hobbytech/notice-nxt-xr-guide-de-ref", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
