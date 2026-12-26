@@ -463,8 +463,9 @@ def servo_plugs(p):
 
 
 def servo_named(p):
-    """The one servo plug a part's name gives (Futaba, or a Futaba servo; JR, Hitec or universal), else None."""
-    n = p.get("name", "")
+    """The one servo plug a part's name gives (Futaba, or a Futaba servo; JR, Hitec or universal), else None. A radio
+    the part is for ("6.6v fits Futaba 10PX") names no plug."""
+    n = re.sub(r"\bfits? futaba \d+[A-Z]+\b", "", p.get("name", ""), flags=re.I)
     fut = bool(re.search(r"futaba|\bJ[- ]?plug", n, re.I)) or (p.get("brand") == "brand/futaba" and p.get("category") == "servo")
     jr = bool(re.search(r"\bJR\b|hitec|universal", n, re.I))
     return "Futaba" if fut and not jr else "JR" if jr and not fut else None

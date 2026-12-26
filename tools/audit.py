@@ -339,6 +339,25 @@ def horizon_gone_items(tools):
     return {n[:-len(suffix)] for n in os.listdir(d) if n.endswith(suffix)} if os.path.isdir(d) else set()
 
 
+def no_car_table(tools_dir):
+    """{document id: reason} of hobbydex-tools tools/data/manual_no_car.tsv: manual records that belong to no car or part
+    (a charger, a body, a boat). Empty without the file; a row without a reason is an error (rust/hobbydex-audit
+    manuals.rs no_car_table reads the same)."""
+    path = os.path.join(tools_dir, "tools", "data", "manual_no_car.tsv")
+    if not os.path.isfile(path):
+        return {}
+    out = {}
+    with open(path, encoding="utf-8") as fh:
+        for line in fh.read().splitlines():
+            if not line or line.startswith("#"):
+                continue
+            cols = line.split("\t")
+            if len(cols) < 2 or not cols[1]:
+                raise ValueError(f"{path}: no reason in row {line!r}")
+            out[cols[0]] = cols[1]
+    return out
+
+
 def tamiya_static_non_rc(rel_path, tamiya_numbers):
     """True when a cached tamiya-de file (rel_path relative to cache/) is a static kit, paint or tool: its item number
     is in TAMIYA_STATIC and no Tamiya release or part of the data has that number, so no release can take the manual."""
@@ -635,6 +654,7 @@ def main():
         # docs/schema.md "kits")
         on_part = {dd for p in parts for dd in p.get("documents", [])}
         linked_docs = set(doc_rels) | on_part | {d["id"] for d in docs.values() if d.get("kits")}
+        no_car, no_car_counts = no_car_table(os.path.abspath(args.tools)), collections.Counter()
         # the crawl queue maps each cached file to the URL it came from
         url_of = {}
         crawl = os.environ.get("HOBBYDEX_CRAWL_DB") or os.path.join(tools["cache"], "crawl.db")   # the daily audit's copy
@@ -704,6 +724,9 @@ def main():
                 continue
             stem = re.sub(r"(?i)\.pdf$", "", name)
             if not any(d["id"] in linked_docs for d in ds):
+                if why := next((no_car[d["id"]] for d in ds if d["id"] in no_car), None):
+                    no_car_counts[why] += 1   # a record that belongs to no car or part: counted by its reason
+                    continue
                 # the linker leaves a file with no kind word alone; only a file named as a non-manual is not a gap
                 if not ds and tamiya_static_non_rc(rel_path, tamiya_numbers):
                     not_rc += 1
@@ -730,7 +753,9 @@ def main():
                      f"{via_archive} cached PDFs are the file a linked archive document's listing page gives (counted as linked); "
                      f"{truncated} PDFs the crawl set aside as cut short (.truncated-<date>.pdf) are left out, {truncated_no_full} of "
                      f"them with no complete copy cached (fetch again); {archive_maker_held} RC Scrapyard scans of a release that "
-                     f"lists the maker's manual are left out (the maker wins)")
+                     f"lists the maker's manual are left out (the maker wins)"
+                     + (f"; files of records that belong to no car (tools/data/manual_no_car.tsv) are left out: "
+                        + ", ".join(f"{n} {why}" for why, n in sorted(no_car_counts.items())) if no_car_counts else ""))
         # keep the list ids as paths; url points at the brand
         res = results["manual-unlinked"]
         res["examples"] = [{"id": u, "url": SITE + "/rc/brands/" + u.split("/")[1] + "/"} for u in unlinked[:args.examples]]
