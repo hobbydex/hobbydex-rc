@@ -1,10 +1,13 @@
 id = "part/himoto/82828"
 brand = "brand/himoto"
 number = "82828"
-name = "82828"
-category = "misc"
-category_source = "fallback"
-documents = ["doc/himoto/option-parts"]
+name = "Tyres"
+name_source = "manual"
+category = "tire"
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/exo-16", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mini-interceptor", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]

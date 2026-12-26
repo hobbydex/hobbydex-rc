@@ -1,0 +1,13 @@
+id = "part/himoto/85763"
+brand = "brand/himoto"
+number = "85763"
+name = "Bearings 16*8*5"
+name_source = "manual"
+category = "bearing"
+pack_qty = 8
+pack_qty_basis = "manual"
+documents = ["doc/himoto/rxb-rxt-rst-1"]
+fits = [
+  { kit = "kit/himoto/rxb-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+  { kit = "kit/himoto/rxt-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+]

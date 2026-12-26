@@ -1,0 +1,11 @@
+id = "part/himoto/HI903-108"
+brand = "brand/himoto"
+number = "HI903-108"
+name = "Spur Gear (39T)"
+name_source = "manual"
+category = "spur-gear"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905"]
+fits = [
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+]

@@ -1,0 +1,16 @@
+id = "part/himoto/HI903-092"
+brand = "brand/himoto"
+number = "HI903-092"
+name = "Washer 4.2*8*0.2"
+name_source = "manual"
+category = "washer-shim"
+pack_qty = 12
+pack_qty_basis = "manual"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905", "doc/himoto/bs904"]
+fits = [
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mtr-3", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxb-3", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxt-2s", type = "direct", source = "doc/himoto/bs904" },
+]

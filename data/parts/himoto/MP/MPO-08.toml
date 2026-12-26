@@ -1,0 +1,14 @@
+id = "part/himoto/MPO-08"
+brand = "brand/himoto"
+number = "MPO-08"
+name = "Steel Brake Disk"
+name_source = "manual"
+category = "drivetrain"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905", "doc/himoto/bs904"]
+fits = [
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mtr-3", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxb-3", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxt-2s", type = "direct", source = "doc/himoto/bs904" },
+]
