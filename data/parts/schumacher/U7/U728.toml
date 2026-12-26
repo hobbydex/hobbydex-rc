@@ -4,12 +4,17 @@ number = "U728"
 name = "Rose Joints M3 - Short (pk 4)"
 seen_by = "2015-01-29"
 seen_by_source = "https://web.archive.org/web/20150129042043/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/CAT_K1_Aero/U728.html"
-notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
+notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording. Schumacher's older manuals print it as U728B"
 name_source = "ocr"
-documents = ["doc/schumacher/cat-k1-aero-manual"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/bosscat-manual"]
 pack_qty = 4
 pack_qty_basis = "name"
 category = "drivetrain"
 links = [
   { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20150129042043/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/CAT_K1_Aero/U728.html", kind = "archive" },
 ]
+former_numbers = ["U728B"]
+former_ids = ["part/schumacher/U728B"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Bosscat_manual.pdf"

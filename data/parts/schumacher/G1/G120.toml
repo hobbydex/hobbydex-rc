@@ -4,9 +4,18 @@ number = "G120"
 name = "Pure Silicone Shock Oil - 120w"
 seen_by = "2010-02-05"
 seen_by_source = "https://web.archive.org/web/20100205043025/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Rascal/templateid/12/searchbox7/Shock_and_Diff_Oil.html"
-documents = ["doc/schumacher/explodedmenace"]
+documents = ["doc/schumacher/explodedmenace", "doc/schumacher/sst-sport-manual"]
 category = "oil-grease"
 fits = [
   { kit = "kit/schumacher/menace21", type = "direct", source = "doc/schumacher/explodedmenace", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/xtr3eexplodedweb", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/big6-electric", type = "direct", source = "doc/schumacher/lotus-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/big6-nitro", type = "direct", source = "doc/schumacher/big6-nitro-exploded", notes = "Shown on the car's exploded diagram" },
 ]
 name_source = "manufacturer"
+former_numbers = ["G120A"]
+former_ids = ["part/schumacher/G120A"]
+notes = "Schumacher's older manuals print it as G120A"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/SST_Sport_Manual.pdf"

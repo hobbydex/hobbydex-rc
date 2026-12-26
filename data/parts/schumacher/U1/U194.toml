@@ -11,6 +11,12 @@ seen_by_source = "https://web.archive.org/web/20160520013517/http://www.racing-c
 fits = [
   { kit = "kit/schumacher/bosscat", type = "direct", source = "doc/schumacher/bosscat-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/bosscat-spares-archive"]
+documents = ["doc/schumacher/bosscat-spares-archive", "doc/schumacher/bosscat-manual"]
 category = "gear"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/bosscat/hi-torque-drive-belts-pr-u194" } ]
+former_numbers = ["U194F"]
+former_ids = ["part/schumacher/U194F"]
+notes = "Schumacher's older manuals print it as U194F"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Bosscat_manual.pdf"
