@@ -1,0 +1,19 @@
+id = "part/himoto/HI903-088"
+brand = "brand/himoto"
+number = "HI903-088"
+name = "E-Clip 4*0.6mm"
+name_source = "manual"
+category = "clip"
+pack_qty = 12
+pack_qty_basis = "manual"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905", "doc/himoto/bs904"]
+fits = [
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mtr-3", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxb-3", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxt-2s", type = "direct", source = "doc/himoto/bs904" },
+]
+equivalent_to = [
+  { spec = "spec/eclip/4mm-0.6", match = "functional", notes = "Shaft size from the name; the clip's thickness is the spec's" },
+]

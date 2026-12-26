@@ -1,0 +1,15 @@
+id = "part/himoto/02094"
+brand = "brand/himoto"
+number = "02094"
+name = "M3*28 Cap Head Screw"
+name_source = "manual"
+category = "screw"
+pack_qty = 4
+pack_qty_basis = "manual"
+documents = ["doc/himoto/manual-1-10-truck-truggy-atv"]
+fits = [
+  { kit = "kit/himoto/mamba-xr1", type = "direct", source = "doc/himoto/manual-1-10-truck-truggy-atv" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x28-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
