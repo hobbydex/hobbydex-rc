@@ -3,13 +3,15 @@ kit = "kit/hpi/micro-rs4"
 brand = "brand/hpi"
 number = "619"
 name = "Micro RS4 Sport - Lamborghini Murcielago"
+kind = "arr"
 status = "discontinued"
-seen_by = "2006-11-10"
-seen_by_source = "https://web.archive.org/web/20061110065450/http://www.hpiracing.com:80/press/index2.php"
+announced = "2006-08-16"
+announced_source = "https://web.archive.org/web/20091117103208/http://www.hpiracing.com:80/press/index3.php"
+sources = { kind = "https://web.archive.org/web/20091117103208/http://www.hpiracing.com:80/press/index3.php" }
 documents = ["doc/hpi/619-kit-page", "doc/hpi/12600-micro-rs4-glb-m-v1", "doc/hpi/i638-micro-rs4-sport-glb-u-v1"]
 depicts = { make = "Lamborghini", model = "Murcielago", wikidata = "Q216757", wikipedia = "Lamborghini Murciélago" }
-notes = "Release year unknown; HPI's pages state none"
 links = [
+  { site = "HPI Racing (Internet Archive)", url = "https://web.archive.org/web/20091117103208/http://www.hpiracing.com:80/press/index3.php", kind = "archive" },
   { site = "HPI Racing (Internet Archive)", url = "https://web.archive.org/web/20061110065450/http://www.hpiracing.com:80/press/index2.php", kind = "archive" },
   { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/hpi-micro-rs4-sport-lamborghini-murcielago.htm", kind = "fan-site" },
 ]
@@ -104,9 +106,7 @@ contains = [
   { part = "part/hpi/73435", role = "listed", source = "doc/hpi/i638-micro-rs4-sport-glb-u-v1" },
   { part = "part/hpi/73436", role = "listed", source = "doc/hpi/i638-micro-rs4-sport-glb-u-v1" },
   { part = "part/hpi/9059", role = "listed", source = "doc/hpi/i638-micro-rs4-sport-glb-u-v1" },
-  { part = "part/hpi/01283", role = "listed", source = "doc/hpi/12600-micro-rs4-glb-m-v1" },
   { part = "part/hpi/229400", role = "listed", source = "doc/hpi/12600-micro-rs4-glb-m-v1" },
-  { part = "part/hpi/2360", role = "listed", source = "doc/hpi/12600-micro-rs4-glb-m-v1" },
   { part = "part/hpi/72236", role = "listed", source = "doc/hpi/12600-micro-rs4-glb-m-v1" },
   { part = "part/hpi/7340", role = "listed", source = "doc/hpi/12600-micro-rs4-glb-m-v1" },
   { part = "part/hpi/92618", role = "listed", source = "doc/hpi/12600-micro-rs4-glb-m-v1" },

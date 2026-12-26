@@ -1,17 +1,20 @@
 id = "release/schumacher/mi2"
 kit = "kit/schumacher/mi2"
 brand = "brand/schumacher"
-name = "Mi2"
-sources = { name = "https://www.racing-cars.com/technical-information-mi2" }
+name = "Mi2 S1"
+number = "K046"
+sources = { name = "https://www.racing-cars.com/technical-information-mi2", kind = "https://web.archive.org/web/20040405012433/http://www.racing-cars.com:80/mi2.asp" }
 kind = "kit"
 status = "discontinued"
-seen_by = "2004-04"
-seen_by_source = "https://web.archive.org/web/20040405012433/http://www.racing-cars.com:80/mi2.asp"
+announced = "2003-10-24"
+announced_source = "https://web.archive.org/web/20031209120358/http://www.racing-cars.com:80/newsdetails.asp?itemId=NP57"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20031209120358/http://www.racing-cars.com:80/newsdetails.asp?itemId=NP57", kind = "archive" },
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20040405012433/http://www.racing-cars.com:80/mi2.asp", kind = "archive" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-mi2" },
 ]
 documents = ["doc/schumacher/mi2-exploded", "doc/schumacher/mi2-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/U2135", role = "listed", source = "doc/schumacher/mi2-exploded" },
   { part = "part/schumacher/U2721", role = "listed", source = "doc/schumacher/mi2-exploded" },
