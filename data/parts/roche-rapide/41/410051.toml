@@ -8,5 +8,12 @@ name_source = "manufacturer"
 category = "washer-shim"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023342/https://www.rocherc.com/index.php?route=product/manufacturer/info&manufacturer_id=14", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1241" },
 ]
 color = "black"
+applies_to = "Roche Rapide P12 EVO, Roche Rapide P12 EVO2, Roche Rapide P12-2017"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-2017", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+]

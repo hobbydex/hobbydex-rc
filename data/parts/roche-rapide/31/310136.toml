@@ -8,5 +8,10 @@ name_source = "manufacturer"
 category = "shock"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20250723160753/https://www.rocherc.com/index.php?route=product/search&tag=Rapide&sort=p.model&order=ASC&limit=25&page=17", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1046" },
 ]
 shock_part = "complete"
+applies_to = "Roche Rapide P10 WGTR"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
+]

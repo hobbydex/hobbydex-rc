@@ -8,4 +8,9 @@ name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260518121016/https://www.rocherc.com/index.php?route=product/product&product_id=1714&tag=Pan+Car&page=6", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1714" },
+]
+applies_to = "Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
 ]

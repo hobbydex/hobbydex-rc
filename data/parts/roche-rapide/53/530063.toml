@@ -8,10 +8,16 @@ name_source = "manufacturer"
 category = "nut"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108090233/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=27", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1008" },
 ]
 pack_qty = 5
 pack_qty_basis = "name"
 material = "steel"
 equivalent_to = [
   { spec = "spec/nut/m4-flanged-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+applies_to = "Roche Rapide P10 WGTR, Roche Rapide P10W EVO2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10w-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
 ]

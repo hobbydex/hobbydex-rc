@@ -8,6 +8,12 @@ name_source = "manufacturer"
 category = "rod-end"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023342/https://www.rocherc.com/index.php?route=product/manufacturer/info&manufacturer_id=14", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1269" },
 ]
 material = "plastic"
 ball_mm = 4.8
+applies_to = "Roche Rapide F1 EVO3, Roche Rapide P10W3"
+fits = [
+  { kit = "kit/roche-rapide/rapide-f1-evo3", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w3", type = "direct", source = "doc/roche-rapide/shop" },
+]

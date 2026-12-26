@@ -8,6 +8,14 @@ name_source = "manufacturer"
 category = "shock-spring"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023342/https://www.rocherc.com/index.php?route=product/manufacturer/info&manufacturer_id=14", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=449" },
 ]
 rate = "soft"
 free_length_mm = 20
+applies_to = "Roche Rapide F1 EVO, Roche Rapide F1 EVO2, Roche Rapide F1-2016, Roche Rapide P10W EVO"
+fits = [
+  { kit = "kit/roche-rapide/rapide-f1-2016", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-f1-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-f1-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+]
