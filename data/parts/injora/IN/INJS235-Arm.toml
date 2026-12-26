@@ -8,3 +8,14 @@ links = [
 category = "servo"
 
 torque_kgcm = 35
+performance = [
+  { voltage = 6, torque_kgcm = 25, speed_s = 0.1, source = "doc/injora/store" },
+  { voltage = 8.4, torque_kgcm = 35, speed_s = 0.07, source = "doc/injora/store" },
+]
+voltage = 8.4
+speed_s = 0.07
+dimensions_mm = [40.5, 20, 37.5]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40.5x20x37.5 mm); spline not stated; check the mounting holes" },
+]
+voltage_range = "4.8V - 8.4V"

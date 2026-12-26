@@ -12,3 +12,15 @@ links = [
   { site = "Injora", url = "https://www.injora.com/products/injora-injs15-15kg-waterproof-coreless-high-torque-servo-with-mount-horn-for-1-18-trx4m?variant=48323308224770" },
 ]
 category = "servo"
+performance = [
+  { voltage = 6, torque_kgcm = 15.2, torque_ozin = 211.28, speed_s = 0.091, source = "doc/injora/store" },
+  { voltage = 7.4, torque_kgcm = 17.7, torque_ozin = 246.03, speed_s = 0.073, source = "doc/injora/store" },
+]
+voltage = 7.4
+torque_kgcm = 17.7
+speed_s = 0.073
+dimensions_mm = [23, 12, 27.5]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (23x12x27.5 mm); spline not stated; check the mounting holes" },
+]
+voltage_range = "6.0V - 7.4V"
