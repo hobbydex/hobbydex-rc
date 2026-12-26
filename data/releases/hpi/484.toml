@@ -2,17 +2,19 @@ id = "release/hpi/484"
 kit = "kit/hpi/super-nitro-rs4"
 brand = "brand/hpi"
 number = "484"
-name = "Super Nitro RS4"
+name = "Super Nitro RS4 - Toyota GT-One TS020"
+kind = "kit"
 status = "discontinued"
-seen_by = "1999"
-seen_by_source = "https://www.rcscrapyard.net/hpi-super-nitro-rs4-toyota-gt-one-484.htm"
+announced = "1999-11-12"
+announced_source = "https://web.archive.org/web/20010215104101/http://www.hpiracing.com:80/press/pr484.htm"
+sources = { kind = "https://web.archive.org/web/20010215104101/http://www.hpiracing.com:80/press/pr484.htm" }
 power = "nitro"
 power_source = "name"
 links = [
+  { site = "HPI Racing (Internet Archive)", url = "https://web.archive.org/web/20010215104101/http://www.hpiracing.com:80/press/pr484.htm", kind = "archive" },
   { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/hpi-super-nitro-rs4-toyota-gt-one-484.htm", kind = "fan-site" },
   { site = "HPI Racing", url = "https://web.archive.org/web/20230921110851/https://www.hpiracing.com/en/kit/484", kind = "archive" },
 ]
-notes = "Release year unknown; HPI's pages state none"
 documents = ["doc/hpi/484-kit-page", "doc/hpi/rcscrapyard-super-nitro-rs4-dodge-viper-gts-r-481-manual"]
 contains = [
   { part = "part/hpi/1615", role = "kit", source = "doc/hpi/484-kit-page" },
