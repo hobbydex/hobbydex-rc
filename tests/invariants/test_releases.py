@@ -155,6 +155,21 @@ def test_release_no_contents(ratchet):
         WHERE kind = 'release' AND NOT truthy(json_extract(data, '$.contains'))""", blocking=False)
 
 
+def test_announced_long_after_print(ratchet):
+    """No announced day more than a year after the print of a manual, exploded view or parts list that lists only this
+    release (a print that states only a year counts as its December): the date is of a later video or post, or the
+    sheet is of an older car. Remove the date, or put the sheet on the car it belongs to."""
+    months = "CAST(substr({0}, 1, 4) AS INTEGER) * 12 + CASE WHEN length({0}) >= 7 THEN CAST(substr({0}, 6, 2) AS INTEGER) ELSE 12 END"
+    ratchet("announced-long-after-print", f"""SELECT r AS record, 'announced ' || a || ', ' || d || ' is printed ' || p AS problem FROM (
+          SELECT rel.id AS r, doc.id AS d, CAST(json_extract(rel.data, '$.announced') AS TEXT) AS a,
+            CAST(json_extract(doc.data, '$.printed') AS TEXT) AS p
+          FROM records AS doc JOIN records AS rel ON rel.id = json_extract(doc.data, '$.releases[0]')
+          WHERE doc.kind = 'doc' AND json_extract(doc.data, '$.kind') IN ('manual', 'exploded_view', 'part_list')
+            AND truthy(json_extract(doc.data, '$.printed')) AND json_array_length(doc.data, '$.releases') = 1
+            AND truthy(json_extract(rel.data, '$.announced')))
+        WHERE {months.format('a')} - ({months.format('p')}) > 12 GROUP BY r""")
+
+
 def test_announced_video_is_linked(hard, db):
     """A release dated by a YouTube video (announced_source) is listed by that video's document (kind video), so the
     site can embed it; a Short or a video that names the model only in hashtags dates nothing. A video whose document
