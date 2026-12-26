@@ -5,7 +5,11 @@ name = "204-8mm Rubber Belt"
 name_source = "manual"
 fits = [
   { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+  { kit = "kit/arc/r8-1", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-2", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-3", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-4", type = "direct", source = "doc/arc/part-lists" },
 ]
 documents = ["doc/arc/r8-5-manual"]
 category = "gear"
-links = [ { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R824001" } ]
+links = [{ site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R824001", kind = "maker" }]

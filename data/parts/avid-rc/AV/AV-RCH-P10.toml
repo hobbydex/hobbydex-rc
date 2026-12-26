@@ -14,6 +14,10 @@ category = "bearing"
 category_source = "curated"
 lubricant = "grease"
 applies_to = "Roche Rapide P10 (also Rapide P10W, Rapide P10W Evo)"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10w", type = "direct", source = "doc/avid-rc/flexkit", notes = "Listed for the Rapide P10W (link_car_kits.py)" },
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/avid-rc/flexkit", notes = "Listed for the Rapide P10W Evo (link_car_kits.py)" },
+]
 notes = "Each size can be ordered as one of: Metal, Ceramic Metal, Ceramic Metal | Aura, Revolution, Rubber, Ceramic Revolution (Avid's Flex Kit builder)."
 links = [
   { site = "Avid RC", url = "https://www.avidrc.com/flexkit/2783/Rapide-P10" },
