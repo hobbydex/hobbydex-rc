@@ -4,6 +4,9 @@ kit = "kit/himoto/emxt-1"
 name = "EMXT-1"
 number = "HI2101"
 kind = "rtr"
+power = "brushed"
+power_source = "curated"
+sources = { power = "http://www.himotoracing.site/?details=overview&information=1&searchscale=1%3A10&searchtype=ELECTRIC&searchproduct=TRUCK&searchterm=&product=TRUCK&type=ELECTRIC&ref_no=truck_e001&item_no=HI2101&submit=Specification" }
 status = "released"
 seen_by = "2020-08-05"
 seen_by_source = "https://web.archive.org/web/20200805070809/http://www.himotoracing.site/?searchscale=1:18&searchtype=ELECTRIC&searchproduct=TRUCK&submit=Search"
@@ -81,7 +84,6 @@ contains = [
   { part = "part/himoto/03018", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/03019", role = "option", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/03300", role = "listed", source = "doc/himoto/1-10-ep-model" },
-  { part = "part/himoto/03307", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/04004", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/06002", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/06003", role = "listed", source = "doc/himoto/1-10-ep-model" },
