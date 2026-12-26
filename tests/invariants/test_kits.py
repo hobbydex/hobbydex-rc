@@ -24,9 +24,10 @@ def test_platform_year_name(ratchet, db):
 
 def test_platform_no_release(ratchet):
     """Platforms with no release: add the platform's releases, or retire the platform if it is not a product.
+    A family label (`family = true`) takes no release and is not counted.
     Reported, not blocking: parts importers add the kits their fits rows name before any release is known."""
     ratchet("platform-no-release", """SELECT id AS record, 'no release' AS problem FROM records
-        WHERE kind = 'kit' AND id NOT IN (SELECT json_extract(data, '$.kit') FROM records
+        WHERE kind = 'kit' AND NOT truthy(json_extract(data, '$.family')) AND id NOT IN (SELECT json_extract(data, '$.kit') FROM records
           WHERE kind = 'release' AND json_extract(data, '$.kit') IS NOT NULL)""", blocking=False)
 
 
