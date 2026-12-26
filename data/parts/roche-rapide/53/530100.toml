@@ -8,10 +8,15 @@ name_source = "manufacturer"
 category = "washer-shim"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260421040705/https://www.rocherc.com/index.php?route=product/category&path=74&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1690" },
 ]
 pack_qty = 10
 pack_qty_basis = "name"
 material = "steel"
 equivalent_to = [
   { spec = "spec/washer/5x7x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
 ]

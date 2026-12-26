@@ -8,8 +8,11 @@ name_source = "manufacturer"
 category = "chassis"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20211203232633/http://www.rocherc.com/index.php?route=product/search&search=+Pan+Car&page=11", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=848" },
 ]
 material = "carbon"
 fits = [
   { kit = "kit/roche-rapide/rapide-p10-evo", type = "replaces", source = "doc/roche-rapide/shop", notes = "Listed for the Roche Rapide Rapide P10 EVO (link_car_kits.py)" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
 ]
+applies_to = "Roche Rapide P10 WGTR"

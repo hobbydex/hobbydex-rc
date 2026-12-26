@@ -8,6 +8,7 @@ name_source = "manufacturer"
 category = "ball-end"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103535/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1210" },
 ]
 pack_qty = 6
 pack_qty_basis = "name"
@@ -17,3 +18,8 @@ equivalent_to = [
 material = "aluminium"
 ball_mm = 4.8
 ball_type = "stud"
+applies_to = "Roche Rapide P12 EVO2, Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+]
