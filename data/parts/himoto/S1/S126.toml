@@ -1,0 +1,15 @@
+id = "part/himoto/S126"
+brand = "brand/himoto"
+number = "S126"
+name = "Cap Head Screw 3*33.5"
+name_source = "manual"
+category = "screw"
+pack_qty = 12
+pack_qty_basis = "manual"
+documents = ["doc/himoto/1018-1028-1058"]
+fits = [
+  { kit = "kit/himoto/megae-2wd-buggy", type = "direct", source = "doc/himoto/1018-1028-1058" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x33.5-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
