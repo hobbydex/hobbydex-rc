@@ -13,3 +13,6 @@ fits = [
   { kit = "kit/himoto/mini-mamba-xt1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
   { kit = "kit/himoto/mini-rattler-rb1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
+equivalent_to = [
+  { spec = "spec/bearing/10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

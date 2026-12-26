@@ -14,3 +14,6 @@ fits = [
   { kit = "kit/himoto/megae-mt10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
   { kit = "kit/himoto/megae-xt10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
 ]
+equivalent_to = [
+  { spec = "spec/screw/m3x18.5-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

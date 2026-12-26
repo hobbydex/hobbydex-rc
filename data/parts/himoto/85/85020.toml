@@ -10,3 +10,6 @@ documents = ["doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/mini-rattler-rb1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
+equivalent_to = [
+  { spec = "spec/screw/m3x12-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

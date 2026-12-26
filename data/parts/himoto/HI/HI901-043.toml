@@ -10,3 +10,6 @@ documents = ["doc/himoto/manual-truck-megap-mini"]
 fits = [
   { kit = "kit/himoto/megap-mini-m", type = "direct", source = "doc/himoto/manual-truck-megap-mini" },
 ]
+equivalent_to = [
+  { spec = "spec/pin/1.5x8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

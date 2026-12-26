@@ -14,3 +14,6 @@ fits = [
   { kit = "kit/himoto/megap-mxb-3", type = "direct", source = "doc/himoto/bs905" },
   { kit = "kit/himoto/megap-mxt-2s", type = "direct", source = "doc/himoto/bs904" },
 ]
+equivalent_to = [
+  { spec = "spec/screw/m3x8-button-phillips", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

@@ -10,3 +10,6 @@ documents = ["doc/himoto/manual-truck-megap-mini"]
 fits = [
   { kit = "kit/himoto/megap-mini-m", type = "direct", source = "doc/himoto/manual-truck-megap-mini" },
 ]
+equivalent_to = [
+  { spec = "spec/bearing/6x10x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
