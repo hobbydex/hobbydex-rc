@@ -1,19 +1,24 @@
 id = "release/schumacher/fusion21"
 kit = "kit/schumacher/fusion21"
 brand = "brand/schumacher"
-name = "Fusion21"
+name = "Fusion21 - BMW M3"
+number = "K028H"
 sources = { name = "https://www.racing-cars.com/technical-information-fusion-21" }
 kind = "kit"
 power = "nitro"
 power_source = "kit"
 status = "discontinued"
-seen_by = "2005-11"
-seen_by_source = "https://web.archive.org/web/20051125145227/http://www.racing-cars.com:80/images/k028_Fusion21_Chassis_FTQRtL.jpg"
+released = "2002-08-29"
+released_source = "https://web.archive.org/web/20021022113505/http://www.racing-cars.com:80/newsdetails.asp?itemId=NW58"
+announced = "2002-05-10"
+announced_source = "https://web.archive.org/web/20020603230002/http://www.racing-cars.com:80/newsdetails.asp?itemId=NP32"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20021022113505/http://www.racing-cars.com:80/newsdetails.asp?itemId=NW58", kind = "archive" },
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20020603230002/http://www.racing-cars.com:80/newsdetails.asp?itemId=NP32", kind = "archive" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-fusion-21" },
 ]
 documents = ["doc/schumacher/fusion-21-manual", "doc/schumacher/fusionexplodedweb"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/G507", role = "listed", source = "doc/schumacher/fusion-21-manual" },
   { part = "part/schumacher/G563", role = "listed", source = "doc/schumacher/fusion-21-manual" },

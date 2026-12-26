@@ -1,17 +1,20 @@
 id = "release/schumacher/mi5-evo"
 kit = "kit/schumacher/mi5-evo"
 brand = "brand/schumacher"
-name = "Mi5 evo"
+name = "Mi5 evo Pro C/F kit"
+number = "K148"
 kind = "kit"
+sources = { kind = "https://web.archive.org/web/20141231102227/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=696&templateid=69&sortname1=partno" }
 status = "discontinued"
 announced = "2014-06-10"
 announced_source = "https://www.bigsquidrc.com/schumacher-mi5evo-110-touring-car/"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20141231102227/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=696&templateid=69&sortname1=partno", kind = "archive" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-mi5evo" },
   { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-mi5evo-110-touring-car/", kind = "press" },
 ]
 documents = ["doc/schumacher/mi5evo-exploded-iss1", "doc/schumacher/mi5evo-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/U5120", role = "listed", source = "doc/schumacher/mi5evo-exploded-iss1" },
   { part = "part/schumacher/CR024", role = "listed", source = "doc/schumacher/mi5evo-manual" },
