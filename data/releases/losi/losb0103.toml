@@ -11,3 +11,7 @@ links = [
   { site = "Losi", url = "https://web.archive.org/web/20220809224821/https://www.losi.com/default/product/1-10-highroller-lifted-truck-rtr/LOSB0103.html", kind = "archive" },
 ]
 documents = ["doc/losi/losb0103-product-page", "doc/losi/losb0103-losb0103-manual"]
+contains = [
+  { part = "part/losi/LOSA4004", role = "listed", source = "doc/losi/losb0103-losb0103-manual" },
+  { part = "part/losi/LOSA6350", role = "listed", source = "doc/losi/losb0103-losb0103-manual" },
+]

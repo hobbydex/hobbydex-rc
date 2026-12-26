@@ -13,3 +13,8 @@ links = [
   { site = "Losi", url = "https://web.archive.org/web/20220701205225/https://www.losi.com/default/product/1-5-mini-wrc-4wd-rally-car-rtr-with-avc-technology/LOS05000.html", kind = "archive" },
 ]
 documents = ["doc/losi/los05000-product-page", "doc/losi/los05000-los05000-manual", "doc/losi/los05000-los05000-setup-sheet-blank", "doc/losi/los05000-los05000-setup-sheet-filled"]
+contains = [
+  { part = "part/losi/LOSB0884", role = "listed", source = "doc/losi/los05000-los05000-manual" },
+  { part = "part/losi/LOSB0886", role = "listed", source = "doc/losi/los05000-los05000-manual" },
+  { part = "part/losi/LOSR5017", role = "listed", source = "doc/losi/los05000-los05000-manual" },
+]
