@@ -288,6 +288,20 @@ def test_release_editions_not_grouped(ratchet, db):
                                              for rid, ps in sorted(found.items())])
 
 
+def test_dormant_brand_released(hard):
+    """No release with status released of a dormant brand whose own site no longer works (no website, or one with a
+    website_archive) and that no other brand continues (continued_as): nobody sells it new, so it is discontinued
+    (docs/schema.md, launched and ended). A release that a successor still sells names that shop's page in sources.status;
+    a brand that sells again gets its status and website corrected."""
+    hard("""SELECT r.id AS record, 'released, but ' || b.id || ' is dormant and its own site is gone: discontinued' AS problem
+        FROM records r JOIN records b ON b.kind = 'brand' AND b.id = json_extract(r.data, '$.brand')
+        WHERE r.kind = 'release' AND json_extract(r.data, '$.status') = 'released'
+            AND json_extract(r.data, '$.sources.status') IS NULL
+            AND json_extract(b.data, '$.status') = 'dormant' AND json_extract(b.data, '$.continued_as') IS NULL
+            AND (json_extract(b.data, '$.website') IS NULL OR json_extract(b.data, '$.website_archive') IS NOT NULL)
+        ORDER BY r.id""")
+
+
 def test_release_editions_review(ratchet, db):
     """Releases that read as colours or editions of one kit by name and item number but did not come to market
     together (dates more than 90 days apart, 365 for race-number liveries, or a year only) and share no range: decide "same range" (give both
