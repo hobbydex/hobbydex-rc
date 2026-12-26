@@ -6,13 +6,24 @@ gtin = "784695274822"
 seen_by = "2023-10-20"
 seen_by_source = "https://web.archive.org/web/20231020005447/https://www.associatedelectrics.com/reedy/parts/details/27482/"
 numbers = ["AS27482"]
-documents = ["doc/reedy/cml-distribution-spares"]
+documents = ["doc/reedy/cml-distribution-spares", "doc/reedy/sp5-manual-online"]
 can = "540"
 links = [
   { site = "Associated Electrics", url = "https://www.associatedelectrics.com/reedy/parts/details/27482/" },
+  { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/sonic-540-sp5-10-5t-brushless-motor/" },
 ]
 category = "motor"
 motor_type = "brushless"
 range = "reedy/sonic-540-sp5-brushless-competition-motor"
 turns = 10.5
 sensored = true
+category_source = "curated"
+lipo_cells = [1, 2]
+diameter_mm = 35.9
+length_mm = 52.5
+shaft_mm = 3.15
+weight_g = 147
+equivalent_to = [
+  { spec = "spec/motor/brushless-3653-3.175mm", match = "functional", notes = "Derived from Reedy's dimensions (diameter 35.9 mm, length 52.5 mm, shaft 3.175 mm)" },
+]
+notes = "Bearings (Reedy's specifications): 1/8 x 3/8 x 5/32 (x1), 1/8 x 5/16 x 9/64 (x1)"
