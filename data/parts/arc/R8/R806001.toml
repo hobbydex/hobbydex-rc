@@ -1,0 +1,21 @@
+id = "part/arc/R806001"
+brand = "brand/arc"
+number = "R806001"
+name = "3x6x2.5 Flange Ball Bearing (2)"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r12", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-1", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R806001", kind = "maker" },
+]
+pack_qty = 2
+pack_qty_basis = "name"
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/flanged-3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -9,6 +9,14 @@ pack_qty_basis = "manual"
 name_source = "manual"
 fits = [
   { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+  { kit = "kit/arc/r10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r12", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-2", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-3", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-4", type = "direct", source = "doc/arc/part-lists" },
 ]
 documents = ["doc/arc/r8-5-manual"]
 category = "o-ring-seal"
@@ -16,4 +24,4 @@ category_source = "curated"
 equivalent_to = [
   { spec = "spec/o-ring/5x2", match = "functional" },
 ]
-links = [ { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R104006" } ]
+links = [{ site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R104006", kind = "maker" }]
