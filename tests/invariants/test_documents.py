@@ -37,6 +37,16 @@ def test_doc_placeholder_title(ratchet, db):
     ratchet("doc-placeholder-title", [(d, f"title {t!r}") for d, t in rows if placeholder_title(t)])
 
 
+def test_manual_shared_through_unknown_kit(hard):
+    """Releases of a catch-all kit (kit/<brand>/unknown-...) share no chassis: a manual listed by a fan site goes to the
+    one release it is for, never to the others of that kit."""
+    hard("""SELECT d.id AS record, count(*) || ' releases of ' || json_extract(r.data, '$.kit') || ' share it' AS problem
+        FROM records d, json_each(d.data, '$.releases') e JOIN records r ON r.id = e.value AND r.kind = 'release'
+        WHERE d.kind = 'doc' AND json_extract(d.data, '$.publisher') = 'company/rcscrapyard'
+          AND json_extract(r.data, '$.kit') LIKE 'kit/%/unknown%'
+        GROUP BY d.id, json_extract(r.data, '$.kit') HAVING count(*) > 1""", name="manual-shared-through-unknown-kit")
+
+
 def test_horizon_doc_no_page(ratchet):
     """A document of a Horizon Hobby brand names the maker page that lists it (page). A product_page or owner_report
     is itself the page, a video has none, and a catalog is a site-level record."""
