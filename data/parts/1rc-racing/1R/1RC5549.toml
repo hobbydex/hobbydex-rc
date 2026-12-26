@@ -7,15 +7,15 @@ pack_qty = 4
 pack_qty_basis = "manual"
 documents = ["doc/1rc-racing/900-0024"]
 category = "tire"
-fits = [
-  { kit = "kit/1rc-racing/1-18-asphalt-modified", type = "replaces", source = "doc/1rc-racing/900-0024", notes = "Car named in the part's name or product page (link_car_names.py)" },
-]
 color = "black"
 
 scale = "1/18"
 position = "front-rear"
 universal = true
 universal_basis = "size"
+fits = [
+  { kit = "kit/1rc-racing/1-18-asphalt-modified", releases = ["release/1rc-racing/1rc1130", "release/1rc-racing/1rc1131"], type = "replaces", source = "doc/1rc-racing/900-0024", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unchecked]
 size = "doc/1rc-racing/900-0024"
 compound = "doc/1rc-racing/900-0024"
