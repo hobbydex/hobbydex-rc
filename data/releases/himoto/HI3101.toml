@@ -4,6 +4,9 @@ kit = "kit/himoto/zmotoz3"
 name = "ZMOTOZ3"
 number = "HI3101"
 kind = "rtr"
+power = "brushed"
+power_source = "curated"
+sources = { power = "http://www.himotoracing.site/?details=overview&information=1&searchscale=1%3A10&searchtype=ELECTRIC&searchproduct=BUGGY&searchterm=&product=BUGGY&type=ELECTRIC&ref_no=buggy_e001&item_no=HI3101&submit=Specification" }
 status = "released"
 announced = "2011-04-07"
 announced_source = "https://www.youtube.com/watch?v=0FMNuuQBkdw"
@@ -81,7 +84,6 @@ contains = [
   { part = "part/himoto/03018", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/03019", role = "option", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/03300", role = "listed", source = "doc/himoto/1-10-ep-model" },
-  { part = "part/himoto/03307", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/04004", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/06002", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/06003", role = "listed", source = "doc/himoto/1-10-ep-model" },
