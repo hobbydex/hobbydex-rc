@@ -13,5 +13,7 @@ links = [
   { site = "Mayako", url = "https://shop.mayako.com/MYB0165MXP-5x10x4mm-Metal-Shielded-Ball-Bearing-–-MXP-High-Performance-en", kind = "maker" },
 ]
 
-[unstated]
-size = "https://shop.mayako.com/MYB0165MXP-5x10x4mm-Metal-Shielded-Ball-Bearing-–-MXP-High-Performance-en"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "metal"
