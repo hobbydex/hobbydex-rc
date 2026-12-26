@@ -18,5 +18,8 @@ mounting = "unmounted"
 name_source = "dealer"
 gtin = "4946649045940"
 compound = "KM40"
+fits = [
+  { kit = "kit/kawada/m500gt3", releases = ["release/kawada/m5103"], type = "replaces", source = "doc/kawada/manual-m5103", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unchecked]
 size = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=TUB4040"

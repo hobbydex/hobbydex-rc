@@ -20,5 +20,8 @@ universal = true
 universal_basis = "size"
 
 compound = "L-Rubber 35°"
+fits = [
+  { kit = "kit/kawada/m300rsx", releases = ["release/kawada/m311", "release/kawada/m315"], type = "replaces", source = "doc/kawada/manual-m311", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unstated]
 size = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RS50S"

@@ -9,3 +9,6 @@ category = "body"
 gtin = "5051294220037"
 thickness_mm = 0.5
 thickness_basis = "name"
+fits = [
+  { kit = "kit/schumacher/cat-pbr", releases = ["release/schumacher/cat-pbr-h", "release/schumacher/k235"], type = "replaces", source = "doc/schumacher/cat-pbr-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

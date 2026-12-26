@@ -7,6 +7,9 @@ pack_qty = 4
 pack_qty_basis = "manual"
 documents = ["doc/1rc-racing/900-0024"]
 category = "tire"
+fits = [
+  { kit = "kit/1rc-racing/1-18-asphalt-modified", type = "replaces", source = "doc/1rc-racing/900-0024", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
 color = "black"
 
 scale = "1/18"

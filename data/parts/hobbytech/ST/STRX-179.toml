@@ -7,3 +7,6 @@ seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/notice-nxt-xr-guide-de-ref", "doc/hobbytech/notice-nxt-xr-web"]
 category = "chassis"
+fits = [
+  { kit = "kit/hobbytech/nxt-xr", type = "replaces", source = "doc/hobbytech/notice-nxt-xr-guide-de-ref", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
