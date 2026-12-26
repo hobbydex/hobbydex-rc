@@ -11,3 +11,7 @@ fits = [
   { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
 ]
 color = "black"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for M210FWD 210 mm are 12 mm" },
+]
+documents = ["doc/carten/m210-manual", "doc/carten/m210fwd-manual"]

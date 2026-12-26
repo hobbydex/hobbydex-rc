@@ -13,3 +13,7 @@ fits = [
   { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
   { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/screw/m3x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+documents = ["doc/carten/t410-manual", "doc/carten/t410-rally-manual", "doc/carten/t410d-manual"]

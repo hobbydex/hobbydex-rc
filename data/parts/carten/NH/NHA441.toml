@@ -12,3 +12,7 @@ fits = [
   { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
   { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/bearing/5x8x2.5", match = "close", notes = "A plain bushing, 5x8x2.5; the ball bearing of that size replaces it" },
+]
+documents = ["doc/carten/t410-manual", "doc/carten/t410-rally-manual", "doc/carten/t410fwd-manual"]

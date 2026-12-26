@@ -14,3 +14,8 @@ fits = [
   { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
   { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/washer/3x6x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+material = "aluminium"
+documents = ["doc/carten/m210fwd-manual", "doc/carten/t410-manual", "doc/carten/t410-rally-manual"]
