@@ -8,6 +8,11 @@ name_source = "manufacturer"
 category = "body-accessory"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610034803/https://www.rocherc.com/index.php?route=product/search&tag=Pan%20Car&page=6", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1045" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
+applies_to = "Roche Rapide P10 WGTR"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
+]

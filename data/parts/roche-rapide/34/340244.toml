@@ -8,8 +8,15 @@ name_source = "manufacturer"
 category = "rod-end"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023342/https://www.rocherc.com/index.php?route=product/manufacturer/info&manufacturer_id=14", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1221" },
 ]
 pack_qty = 4
 pack_qty_basis = "name"
 material = "plastic"
 ball_mm = 4.3
+applies_to = "Roche Rapide P12 EVO2, Roche Rapide P12V, Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
+]

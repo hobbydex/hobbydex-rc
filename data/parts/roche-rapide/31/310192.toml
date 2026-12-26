@@ -8,8 +8,10 @@ name_source = "manufacturer"
 category = "chassis"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20250723160753/https://www.rocherc.com/index.php?route=product/search&tag=Rapide&sort=p.model&order=ASC&limit=25&page=17", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=878" },
 ]
 material = "aluminium"
 fits = [
   { kit = "kit/roche-rapide/rapide-p12-evo", type = "replaces", source = "doc/roche-rapide/shop", notes = "Listed for the Roche Rapide Rapide P12 EVO (link_car_kits.py)" },
 ]
+applies_to = "Roche Rapide P12 EVO"

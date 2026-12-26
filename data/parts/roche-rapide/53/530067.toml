@@ -9,9 +9,11 @@ category = "screw"
 applies_to = "Roche Rapide P12"
 fits = [
   { kit = "kit/roche-rapide/rapide-p12", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10", type = "direct", source = "doc/roche-rapide/shop" },
 ]
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260421040705/https://www.rocherc.com/index.php?route=product/category&path=74&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1225" },
 ]
 equivalent_to = [
   { spec = "spec/screw/m3x4-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

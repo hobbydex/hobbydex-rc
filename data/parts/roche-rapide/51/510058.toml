@@ -8,7 +8,13 @@ name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260518115031/https://www.rocherc.com/index.php?route=product/product&product_id=895&tag=Pan+Car&page=6", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=895" },
 ]
 pack_qty = 6
 pack_qty_basis = "name"
 color = "black"
+applies_to = "Roche Rapide P12 EVO, Roche Rapide P12-2017"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-2017", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "direct", source = "doc/roche-rapide/shop" },
+]

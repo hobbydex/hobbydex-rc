@@ -8,9 +8,14 @@ name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610034803/https://www.rocherc.com/index.php?route=product/search&tag=Pan%20Car&page=6", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=196" },
 ]
 pack_qty = 10
 pack_qty_basis = "name"
 equivalent_to = [
   { spec = "spec/screw/m2.5x8-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+applies_to = "Roche Rapide P10 WGTR"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
 ]
