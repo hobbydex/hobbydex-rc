@@ -12,5 +12,6 @@ links = [
   { site = "RTRC", url = "https://rtrc-onlines.com/en/produit/rtav3-options-en/rta-v3-spare-parts/ball-bearing-set-3x6x2-5mm-rta-v3-rt007-v3-1/", kind = "maker" },
 ]
 
-[unchecked]
-size = "https://rtrc-onlines.com/en/produit/rtav3-options-en/rta-v3-spare-parts/ball-bearing-set-3x6x2-5mm-rta-v3-rt007-v3-1/"
+equivalent_to = [
+  { spec = "spec/bearing/3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
