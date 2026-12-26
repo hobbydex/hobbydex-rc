@@ -6,3 +6,7 @@ name_source = "manual"
 documents = ["doc/sworkz/sw-910027-s35-3e-manual-20170713"]
 category = "shock"
 shock_part = "shaft"
+fits = [
+  { kit = "kit/sworkz/s35-2e", releases = ["release/sworkz/SW-910024"], type = "replaces", source = "doc/sworkz/s35-2e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/sworkz/s35-3e", releases = ["release/sworkz/SW-910027"], type = "replaces", source = "doc/sworkz/sw-910027-s35-3e-manual-20170713", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
