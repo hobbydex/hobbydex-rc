@@ -4,6 +4,9 @@ kit = "kit/himoto/eamba-xr1"
 name = "EAMBA-XR1"
 number = "HI2111"
 kind = "rtr"
+power = "brushed"
+power_source = "curated"
+sources = { power = "http://www.himotoracing.site/?details=overview&information=1&searchscale=1%3A10&searchtype=ELECTRIC&searchproduct=TRUGGY&searchterm=&product=TRUGGY&type=ELECTRIC&ref_no=truggy_e001&item_no=HI2111&submit=Specification" }
 status = "released"
 seen_by = "2009"
 seen_by_source = "https://www.rcscrapyard.net/himoto-eamba-xr-1.htm"
@@ -82,7 +85,6 @@ contains = [
   { part = "part/himoto/03018", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/03019", role = "option", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/03300", role = "listed", source = "doc/himoto/1-10-ep-model" },
-  { part = "part/himoto/03307", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/04004", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/06002", role = "listed", source = "doc/himoto/1-10-ep-model" },
   { part = "part/himoto/06003", role = "listed", source = "doc/himoto/1-10-ep-model" },
