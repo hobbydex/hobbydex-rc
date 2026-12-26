@@ -836,7 +836,8 @@ sensored; a battery chemistry, cells, capacity, C rating and connector; an ESC c
 connector; a tyre rim size and compound; a wheel rim size, hex and offset; a pinion teeth, pitch and bore; a spur gear
 teeth and pitch; a bearing its size spec; a complete shock its length. Each fact is one or more fields of the part (or
 of a spec it is `equivalent_to`), or a link to a spec of a kind. Parts that are accessories of the category (a servo
-case, a motor rotor: the file's `exclude_name`) carry none.
+case, a motor rotor: the file's `exclude_name`) carry none; a servo sold with its horn or mount is the item itself
+(`include_name`).
 
 `unstated` (optional, part) records a required fact the part's source does not state: a table of fact id to the https
 page or the doc id that was read (an http page only on the part's brand's own website when the brand is

@@ -14,3 +14,14 @@ links = [
 ]
 category = "servo"
 torque_kgcm = 7
+performance = [
+  { voltage = 6, torque_kgcm = 6, torque_ozin = 83.3, speed_s = 0.09, source = "doc/injora/store" },
+  { voltage = 8.4, torque_kgcm = 7, torque_ozin = 97.2, speed_s = 0.06, source = "doc/injora/store" },
+]
+voltage = 8.4
+speed_s = 0.06
+dimensions_mm = [23, 13, 25.8]
+equivalent_to = [
+  { spec = "spec/servo/micro-25t", match = "close", basis = "dimensions", source = "doc/injora/store", notes = "Size class from the case dimensions (23x13x25.8 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]
+voltage_range = "4.8V - 8.4V"

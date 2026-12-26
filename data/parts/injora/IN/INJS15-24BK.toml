@@ -19,3 +19,8 @@ performance = [
 voltage = 7.4
 torque_kgcm = 17.7
 speed_s = 0.073
+dimensions_mm = [23, 12, 27.5]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (23x12x27.5 mm); spline not stated; check the mounting holes" },
+]
+voltage_range = "6.0V - 7.4V"

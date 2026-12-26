@@ -11,6 +11,7 @@ import required_facts as rf  # noqa: E402
 REG = rf.parse(tomllib.loads('''
 [servo]
 exclude_name = '(?i)\\b(case|horns?)\\b'
+include_name = '(?i)\\bservo with\\b'
 facts = [
   { fact = "torque", label = "Torque", any = ["torque_kgcm"] },
   { fact = "size", label = "Size spec", any = ["spec/servo/"] },
@@ -125,6 +126,8 @@ class Facts(unittest.TestCase):
         # a servo case is out of the servo category's scope (exclude_name)
         c = {"category": "servo", "name": "Servo case", "unstated": {"torque": PAGE}}
         self.assertEqual(rf.drop_stale(c, REG, {}), ["torque"])
+        # a servo sold with a horn is the item itself (include_name)
+        self.assertEqual(rf.missing({"category": "servo", "name": "Servo with horn"}, REG, {}), ["torque", "size"])
 
     def test_unchecked_is_marked_but_not_unstated(self):
         p = {"category": "servo", "name": "Servo 1"}

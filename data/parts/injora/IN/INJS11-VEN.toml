@@ -14,3 +14,16 @@ links = [
   { site = "Injora", url = "https://www.injora.com/products/injora-injs11-high-voltage-coreless-servo-with-aluminum-horn-for-1-18-hpi-venture18?variant=48323276865794" },
 ]
 category = "servo"
+performance = [
+  { voltage = 6, torque_kgcm = 8, torque_ozin = 111, speed_s = 0.106, source = "doc/injora/store" },
+  { voltage = 7.4, torque_kgcm = 9.5, torque_ozin = 132, speed_s = 0.085, source = "doc/injora/store" },
+  { voltage = 8.4, torque_kgcm = 11, torque_ozin = 153, speed_s = 0.074, source = "doc/injora/store" },
+]
+voltage = 8.4
+torque_kgcm = 11
+speed_s = 0.074
+dimensions_mm = [32, 12, 27]
+equivalent_to = [
+  { spec = "spec/servo/mini", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (32x12x27 mm); spline not stated; check the mounting holes" },
+]
+voltage_range = "6.0V - 8.4V"
