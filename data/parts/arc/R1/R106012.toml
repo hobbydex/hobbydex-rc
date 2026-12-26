@@ -1,0 +1,21 @@
+id = "part/arc/R106012"
+brand = "brand/arc"
+number = "R106012"
+name = "Low Friction Ball Bearing 5x10x4"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/r10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r12", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R106012", kind = "maker" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -7,10 +7,18 @@ pack_qty_basis = "manual"
 name_source = "manual"
 fits = [
   { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+  { kit = "kit/arc/r10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-1", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-2", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-3", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-4", type = "direct", source = "doc/arc/part-lists" },
 ]
 documents = ["doc/arc/r8-5-manual"]
 category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m2x5-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
-links = [ { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R105101" } ]
+links = [{ site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R105101", kind = "maker" }]
