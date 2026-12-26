@@ -1,0 +1,22 @@
+id = "part/arc/R106105"
+brand = "brand/arc"
+number = "R106105"
+name = "1.5x8mm Pin"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/r10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r12", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a11", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R106105", kind = "maker" },
+]
+pack_qty = 10
+pack_qty_basis = "name"
+category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/1.5x8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
