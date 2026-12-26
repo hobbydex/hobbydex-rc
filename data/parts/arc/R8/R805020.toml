@@ -1,0 +1,21 @@
+id = "part/arc/R805020"
+brand = "brand/arc"
+number = "R805020"
+name = "3x8x1mm Steel Shim (6)"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8s", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-3", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-4", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R805020", kind = "maker" },
+]
+pack_qty = 6
+pack_qty_basis = "name"
+category = "washer-shim"
+equivalent_to = [
+  { spec = "spec/washer/3x8x1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+material = "steel"

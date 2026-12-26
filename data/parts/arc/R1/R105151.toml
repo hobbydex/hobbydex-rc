@@ -1,0 +1,22 @@
+id = "part/arc/R105151"
+brand = "brand/arc"
+number = "R105151"
+name = "4mm Nylon Nut (4)"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r12", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a11", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R105151", kind = "maker" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "nut"
+equivalent_to = [
+  { spec = "spec/nut/m4-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "plastic"
