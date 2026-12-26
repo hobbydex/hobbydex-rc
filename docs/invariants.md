@@ -50,7 +50,7 @@ its count in baseline.toml (the run names it).
 Contents of another car (`test_releases.py`, ratchet): `contents-of-another-car` lists a release whose contents come
 only from papers that name another car of its platform by item number or model (an RD1.0 with the RD2.0 manual) and
 not this one. Read the paper: give the car its own, or list the paper in `tests/invariants/reviewed-papers.toml` with
-what states that it covers the car. A paper that names no item number or model of the platform is not seen.
+the cars it covers and what states that. A paper that names no item number or model of the platform is not seen.
 
 Own numbers (`test_parts.py`, hard): `part-name-own-number` fails a part whose name starts with its own number ("02107 Clutch bell" of 004-02107), for the makers of `rules.OWN_NUMBER_IN_FRONT`.
 

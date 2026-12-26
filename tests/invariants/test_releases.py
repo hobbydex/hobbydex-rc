@@ -469,7 +469,7 @@ def test_fan_page_of_a_longer_number(hard):
 PAPERS = ("manual", "part_list", "exploded_view")
 MODEL = re.compile(r"(?<![a-z0-9])[a-z]{1,4}[- ]?\d+(?:\.\d+)?[a-z0-9]*", re.I)
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "reviewed-papers.toml"), "rb") as _f:
-    REVIEWED_PAPERS = {r["document"] for r in tomllib.load(_f)["reviewed"]}
+    REVIEWED_PAPERS = {(r["document"], c) for r in tomllib.load(_f)["reviewed"] for c in r["releases"]}
 
 
 def _key(text):
@@ -477,8 +477,8 @@ def _key(text):
 
 
 def _models(text):
-    """The model words of a name or title (RD2.0, YZ-4SF, B6.1), "TT-01 Type-E" read as TT-01E."""
-    return {_key(m) for m in MODEL.findall(re.sub(r"(?i)\s*type[- ]([a-z])\b", r"\1", text))}
+    """The model words of a name or title (RD2.0, YZ-4SF, B6.1), "TT-01 Type-E" read as TT-01E, RC10B6.1 as B6.1."""
+    return {re.sub(r"^rc10(?=[a-z])", "", _key(m)) for m in MODEL.findall(re.sub(r"(?i)\s*type[- ]([a-z])\b", r"\1", text))}
 
 
 def _paper_words(doc_id, doc):
@@ -504,14 +504,14 @@ def test_contents_of_another_car(ratchet, db):
 
     def names(d, r):
         n = number(r)
-        return bool(n and (n in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
+        return bool(n and (n in words(d) or re.fullmatch(r"[a-z]+\d{4,}", n) and n.lstrip("abcdefghijklmnopqrstuvwxyz") in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
                     or models(d) & named(r))
 
     for r, car in cars.items():
         platform[car.get("kit")].append(r)
     rows = []
     for r, papers in sources.items():
-        if r not in cars or any(d not in docs or docs[d].get("kind") not in PAPERS or d in REVIEWED_PAPERS
+        if r not in cars or any(d not in docs or docs[d].get("kind") not in PAPERS or (d, r) in REVIEWED_PAPERS
                                 or names(d, r) for d in papers):
             continue
         printed, titled = set().union(*map(words, papers)), set().union(*map(models, papers))
