@@ -1,17 +1,20 @@
 id = "release/schumacher/cat-l1-evo"
 kit = "kit/schumacher/cat-l1-evo"
 brand = "brand/schumacher"
+number = "K183"
 name = "CAT L1 EVO"
 kind = "kit"
 status = "discontinued"
 announced = "2019-12-13"
 announced_source = "https://www.redrc.net/2019/12/schumacher-cat-l1-evo-4wd-buggy-kit/"
+sources = { number = "https://www.bigsquidrc.com/schumacher-cat-l1-evo-race-buggy-kit/" }
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-cat-l1-evo-race-buggy-kit/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-cat-l1-evo" },
   { site = "Red RC", url = "https://www.redrc.net/2019/12/schumacher-cat-l1-evo-4wd-buggy-kit/", kind = "press" },
 ]
 documents = ["doc/schumacher/cat-l1-evo-exploded", "doc/schumacher/cat-l1-evo-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR007", role = "listed", source = "doc/schumacher/cat-l1-evo-manual" },
   { part = "part/schumacher/CR009", role = "listed", source = "doc/schumacher/cat-l1-evo-manual" },
