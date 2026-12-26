@@ -1,18 +1,20 @@
 id = "release/schumacher/mi6evo"
 kit = "kit/schumacher/mi6evo"
 brand = "brand/schumacher"
-name = "Mi6evo"
-sources = { name = "https://www.racing-cars.com/technical-information-mi6evo" }
+name = "Mi6evo Pro kit"
+number = "K175"
+sources = { name = "https://www.racing-cars.com/technical-information-mi6evo", kind = "https://web.archive.org/web/20180309214641/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=1021&templateid=69&sortname1=partno" }
 kind = "kit"
 status = "discontinued"
 announced = "2017-01-30"
 announced_source = "https://www.redrc.net/2017/01/schmacher-mi6evo-110th-touring-car-kit/"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20180309214641/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=1021&templateid=69&sortname1=partno", kind = "archive" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-mi6evo" },
   { site = "Red RC", url = "https://www.redrc.net/2017/01/schmacher-mi6evo-110th-touring-car-kit/", kind = "press" },
 ]
 documents = ["doc/schumacher/mi6evo-exploded", "doc/schumacher/mi6evo-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR024", role = "option", source = "doc/schumacher/mi6evo-manual" },
   { part = "part/schumacher/U1544", role = "option", source = "doc/schumacher/mi6evo-manual" },

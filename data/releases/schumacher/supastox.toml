@@ -1,16 +1,18 @@
 id = "release/schumacher/supastox"
 kit = "kit/schumacher/supastox"
 brand = "brand/schumacher"
-name = "Supastox"
+name = "SupaStox 4 cell/1S"
+number = "K131"
 kind = "kit"
 status = "discontinued"
 seen_by = "2011-11"
 seen_by_source = "https://web.archive.org/web/20111127192534/http://www.racing-cars.com:80/sp/category/Manufacturer/subcategory/Contact_RC/templateid/12/searchbox7/1-12_Foams;_Supastox-Mardave.html"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20160204110032/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=546&templateid=69&sortname1=partno", kind = "archive" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-supastox" },
 ]
 documents = ["doc/schumacher/supastox-exploded", "doc/schumacher/supastox-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR044", role = "listed", source = "doc/schumacher/supastox-manual" },
   { part = "part/schumacher/U1042", role = "listed", source = "doc/schumacher/supastox-manual" },
