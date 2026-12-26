@@ -1,0 +1,24 @@
+id = "part/fms/FMSE1147"
+brand = "brand/fms"
+number = "FMSE1147"
+name = "1:18 Colorado 7.4V 1050mAh Lipo Battery"
+seen_by = "2026-10"
+seen_by_source = "https://web.archive.org/web/20261011134009/https://www.fmshobby.com/sitemap_products_1.xml"
+listed_as = ["E1147"]
+links = [
+  { site = "FMS", url = "https://www.fmshobby.com/products/1-18-colorado-7-4v-1050mah-lipo-battery" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-1050mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 1050
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+
+[unchecked]
+c-rating = "https://www.fmshobby.com/products/1-18-colorado-7-4v-1050mah-lipo-battery"
+connector = "https://www.fmshobby.com/products/1-18-colorado-7-4v-1050mah-lipo-battery"
