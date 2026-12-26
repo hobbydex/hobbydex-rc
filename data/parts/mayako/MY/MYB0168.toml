@@ -13,5 +13,6 @@ links = [
   { site = "Mayako", url = "https://shop.mayako.com/MYB0168-13x19x4mm-Ball-Bearing-for-Mayako-MX8-22-en", kind = "maker" },
 ]
 
-[unstated]
-size = "https://shop.mayako.com/MYB0168-13x19x4mm-Ball-Bearing-for-Mayako-MX8-22-en"
+equivalent_to = [
+  { spec = "spec/bearing/13x19x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
