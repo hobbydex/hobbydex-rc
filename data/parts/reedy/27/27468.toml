@@ -9,6 +9,7 @@ numbers = ["AS27468"]
 documents = ["doc/reedy/cml-distribution-spares"]
 links = [
   { site = "Associated Electrics", url = "https://www.associatedelectrics.com/reedy/parts/details/27468" },
+  { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/reedy-680-sl4-2100kv-sensorless-brushless-motor/" },
 ]
 category = "motor"
 motor_connector = "4mm bullet"
@@ -16,3 +17,12 @@ scales = ["1/8"]
 kv = 2100
 motor_type = "brushless"
 sensored = false
+category_source = "curated"
+lipo_cells = [3, 6]
+diameter_mm = 41.2
+length_mm = 68
+shaft_mm = 5
+weight_g = 338
+equivalent_to = [
+  { spec = "spec/motor/brushless-4168-5mm", match = "functional", notes = "Derived from Reedy's dimensions (diameter 41.2 mm, length 68 mm, shaft 5 mm)" },
+]
