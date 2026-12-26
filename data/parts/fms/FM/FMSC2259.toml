@@ -19,5 +19,9 @@ balance_connector = "JST-XH"
 balance_connector_basis = "convention"
 voltage = 7.4
 
+fits = [
+  { kit = "kit/fms/fcx18ii", type = "direct", source = "doc/fms/store", notes = "The maker's product page lists FCX18II LC80 BRUSHED, FCX18II F-100 BRUSHED, FCX18II F-100 BRUSHLESS, FCX18II BRONCO BRUSHED (fmshobby.com)" },
+  { kit = "kit/fms/fcx18", type = "direct", source = "doc/fms/store", notes = "The maker's product page lists FCX18 HUMMER EV, FCX18 K10, FCX18 LAND CRUISER 80, FCX18 LC80 BRUSHLESS, FCX18 SIERRA (fmshobby.com)" },
+]
 [unstated]
 connector = "https://www.fmshobby.com/products/fms-lipo-battery-2s-7-4v-900mah"
