@@ -3,11 +3,16 @@ brand = "brand/fms"
 number = "FMSC3942V3"
 name = "FCX10 BL 3541 1800KV Brushless Motor V3 For FCX10 LC80 Brushless V3"
 listed_as = ["C3942V3"]
+can = "3541"
 links = [
   { site = "FMS", url = "https://www.fmshobby.com/products/fcx10-bl-3541-1800kv-brushless-motor-v3" },
 ]
 category = "motor"
+motor_type = "brushless"
 kv = 1800
 fits = [
   { kit = "kit/fms/fcx10", type = "replaces", source = "doc/fms/store", notes = "The maker's product page lists FCX10 LC80 BRUSHLESS (fmshobby.com)" },
 ]
+
+[unchecked]
+sensored = "https://www.fmshobby.com/products/fcx10-bl-3541-1800kv-brushless-motor-v3"
