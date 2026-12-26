@@ -14,7 +14,11 @@ links = [
   { site = "Associated Electrics", url = "https://www.associatedelectrics.com/element/cars_and_trucks/Knightrunner_blue/RTR/" },
 ]
 color = "blue"
-documents = ["doc/element-rc/40115-page", "doc/element-rc/27201-324s-rtr-charger-manual", "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list", "doc/element-rc/pressrelease-041922-40115-enduro-knightrunner-blue", "doc/element-rc/lipo-safety-instructions-and-warnings", "doc/element-rc/reedy-esc-sc480x-manual-online-r2", "doc/element-rc/videos-rtrs-kits", "doc/element-rc/a-team-apps", "doc/element-rc/xp130-dvc-manual-wphotos", "doc/element-rc/manual-enduro-knightrunner-rtr-blue", "doc/element-rc/youtube-LkA1E_u-tMs"]
+documents = ["doc/element-rc/40115-page", "doc/element-rc/27201-324s-rtr-charger-manual", "doc/element-rc/pressrelease-041922-40115-enduro-knightrunner-blue", "doc/element-rc/lipo-safety-instructions-and-warnings", "doc/element-rc/reedy-esc-sc480x-manual-online-r2", "doc/element-rc/videos-rtrs-kits", "doc/element-rc/a-team-apps", "doc/element-rc/xp130-dvc-manual-wphotos", "doc/element-rc/manual-enduro-knightrunner-rtr-blue", "doc/element-rc/youtube-LkA1E_u-tMs"]
+needs = [
+  { item = "battery", source = "doc/element-rc/40115-page", note = "Radio-controlled car battery pack (#758 Reedy 7.4V 2S LiPo Battery)" },
+  { item = "charger", source = "doc/element-rc/40115-page", note = "Radio control battery charger (#27201 Reedy Compact Balance Charger)" },
+]
 contains = [
   { part = "part/team-associated/1336", role = "kit", qty = 1, step = "Gate 04 Gearbox Build", source = "doc/element-rc/manual-enduro-knightrunner-rtr-blue" },
   { part = "part/team-associated/1596", role = "kit", qty = 1, step = "Gate 01 Rear Driveshaft Build", source = "doc/element-rc/manual-enduro-knightrunner-rtr-blue" },
@@ -119,21 +123,6 @@ contains = [
   { part = "part/team-associated/91560", role = "kit", qty = 4, step = "Gate 01 Front Gearbox Build; Gate 04 Front Suspension Build; Gate 02 Gearbox Build; Gate 01 Rear Axle Build; Gate 02 Rear Axle Build", source = "doc/element-rc/manual-enduro-knightrunner-rtr-blue" },
   { part = "part/team-associated/91563", role = "kit", qty = 4, step = "Gate 04 Front Suspension Build; Gate 02 Gearbox Build", source = "doc/element-rc/manual-enduro-knightrunner-rtr-blue" },
   { part = "part/team-associated/91568", role = "kit", qty = 4, step = "Gate 02 Steering Build", source = "doc/element-rc/manual-enduro-knightrunner-rtr-blue" },
-  { part = "part/element-rc/42300", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42302", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42304", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42307", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42315", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42316", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42321", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42322", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42325", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/element-rc/42330", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/team-associated/42332", role = "listed", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
-  { part = "part/team-associated/41092", role = "kit", step = "Gate 02 Steering Build; Gate 03 Steering Build; Gate 04 Shock Build", qty = 10, source = "doc/element-rc/manual-enduro-knightrunner-rtr-blue" },
+  { part = "part/team-associated/41092", role = "kit", qty = 10, step = "Gate 02 Steering Build; Gate 03 Steering Build; Gate 04 Shock Build", source = "doc/element-rc/manual-enduro-knightrunner-rtr-blue" },
   { part = "part/element-rc/42102", role = "kit", source = "doc/element-rc/manual-enduro-knightrunner-rtr-blue" },
-]
-needs = [
-  { item = "battery", source = "doc/element-rc/40115-page", note = "Radio-controlled car battery pack (#758 Reedy 7.4V 2S LiPo Battery)" },
-  { item = "charger", source = "doc/element-rc/40115-page", note = "Radio control battery charger (#27201 Reedy Compact Balance Charger)" },
 ]
