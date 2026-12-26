@@ -1,0 +1,22 @@
+id = "part/himoto/H001"
+brand = "brand/himoto"
+number = "H001"
+name = "4.8*4.9mm Ball Stud"
+name_source = "manual"
+category = "ball-end"
+pack_qty = 8
+pack_qty_basis = "manual"
+documents = ["doc/himoto/1018-1028-1058", "doc/himoto/manual-3178-3188-3198"]
+fits = [
+  { kit = "kit/himoto/megae-2wd-buggy", type = "direct", source = "doc/himoto/1018-1028-1058" },
+  { kit = "kit/himoto/megae-2wd-sc-truck", type = "direct", source = "doc/himoto/1018-1028-1058" },
+  { kit = "kit/himoto/megae-2wd-truggy", type = "direct", source = "doc/himoto/1018-1028-1058" },
+  { kit = "kit/himoto/megae-mt10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+  { kit = "kit/himoto/megae-xb10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+  { kit = "kit/himoto/megae-xt10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+]
+equivalent_to = [
+  { spec = "spec/ball-end/4.9mm-stud", match = "functional" },
+]
+ball_mm = 4.8
+ball_type = "stud"

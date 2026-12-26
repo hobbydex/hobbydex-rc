@@ -1,0 +1,20 @@
+id = "part/himoto/HI903-001"
+brand = "brand/himoto"
+number = "HI903-001"
+name = "Tyre Unit (White)"
+name_source = "manual"
+category = "tire"
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905"]
+color = "white"
+fits = [
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mtr-3", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxb-3", type = "direct", source = "doc/himoto/bs905" },
+]
+
+[unstated]
+size = "doc/himoto/bs903"
+compound = "doc/himoto/bs903"

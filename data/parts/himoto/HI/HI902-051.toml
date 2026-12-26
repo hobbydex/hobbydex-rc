@@ -1,0 +1,20 @@
+id = "part/himoto/HI902-051"
+brand = "brand/himoto"
+number = "HI902-051"
+name = "B-Head Cross Screw BT3*10mm"
+name_source = "manual"
+category = "screw"
+pack_qty = 12
+pack_qty_basis = "manual"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905", "doc/himoto/bs904", "doc/himoto/manual-truck-megap-mini"]
+fits = [
+  { kit = "kit/himoto/megap-mini-m", type = "direct", source = "doc/himoto/manual-truck-megap-mini" },
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mtr-3", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxb-3", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxt-2s", type = "direct", source = "doc/himoto/bs904" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x10-button-phillips", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

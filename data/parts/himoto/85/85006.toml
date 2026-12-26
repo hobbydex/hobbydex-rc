@@ -4,9 +4,10 @@ number = "85006"
 name = "Front Tires"
 name_source = "ocr"
 category = "tire"
-documents = ["doc/himoto/option-parts"]
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/exb-16", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mini-rattler-rb1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
 position = "front"
 mounting = "unmounted"
