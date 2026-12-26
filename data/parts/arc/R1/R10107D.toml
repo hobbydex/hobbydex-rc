@@ -7,7 +7,11 @@ seen_by_source = "https://web.archive.org/web/20190719053612/http://www.arc-rc.c
 name_source = "manual"
 fits = [
   { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+  { kit = "kit/arc/r10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r12", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a11", type = "direct", source = "doc/arc/part-lists" },
 ]
 documents = ["doc/arc/r8-5-manual"]
 category = "ball-end"
-links = [ { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R10107D" } ]
+links = [{ site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R10107D", kind = "maker" }]

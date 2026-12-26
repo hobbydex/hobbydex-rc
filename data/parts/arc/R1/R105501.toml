@@ -1,0 +1,20 @@
+id = "part/arc/R105501"
+brand = "brand/arc"
+number = "R105501"
+name = "E-Clip 2mm"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/r10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-1", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-2", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R105501", kind = "maker" },
+]
+pack_qty = 10
+pack_qty_basis = "name"
+category = "clip"
+equivalent_to = [
+  { spec = "spec/eclip/2mm", match = "functional", notes = "Shaft size from the name" },
+]
