@@ -1,16 +1,19 @@
 id = "release/schumacher/cougar-kf"
 kit = "kit/schumacher/cougar-kf"
 brand = "brand/schumacher"
-name = "Cougar KF"
+name = "Cougar KF C/F kit"
+number = "K143"
 kind = "kit"
+sources = { kind = "https://web.archive.org/web/20131216171825/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=677&templateid=69&sortname1=partno" }
 status = "discontinued"
 announced = "2013-11-05"
 announced_source = "https://www.youtube.com/watch?v=uUOKTqJRIhA"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20131216171825/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=677&templateid=69&sortname1=partno", kind = "archive" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-cougar-kf" },
 ]
 documents = ["doc/schumacher/kf-exploded", "doc/schumacher/kf-manual", "doc/schumacher/youtube-uUOKTqJRIhA"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/U3770", role = "listed", source = "doc/schumacher/kf-exploded" },
   { part = "part/schumacher/U3771", role = "listed", source = "doc/schumacher/kf-exploded" },
