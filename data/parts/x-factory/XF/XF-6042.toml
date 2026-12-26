@@ -6,3 +6,6 @@ name_source = "manual"
 documents = ["doc/x-factory/k030-manual"]
 category = "screw"
 fits = [{ kit = "kit/x-factory/x-6-cubed", type = "direct", source = "doc/x-factory/k030-manual" }]
+equivalent_to = [
+  { spec = "spec/screw/unc-4-40x3-8in-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
