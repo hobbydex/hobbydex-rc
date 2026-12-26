@@ -9,3 +9,7 @@ links = [
   { site = "Traxxas", url = "https://traxxas.com/3195x-22-tooth-machined-top-drive-gear" },
 ]
 category = "gear"
+fits = [
+  { kit = "kit/traxxas/bandit", releases = ["release/traxxas/2406", "release/traxxas/2410", "release/traxxas/2410A"], type = "replaces", source = "doc/traxxas/2406-050915-2406-2410-bandit-parts-0", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/traxxas/rustler-2wd", releases = ["release/traxxas/3706", "release/traxxas/3710"], type = "replaces", source = "doc/traxxas/3706-050915-3706-3710-parts-0", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
