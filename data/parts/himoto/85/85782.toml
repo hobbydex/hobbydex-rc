@@ -1,0 +1,13 @@
+id = "part/himoto/85782"
+brand = "brand/himoto"
+number = "85782"
+name = "Differential Seals"
+name_source = "manual"
+category = "o-ring-seal"
+pack_qty = 6
+pack_qty_basis = "manual"
+documents = ["doc/himoto/rxb-rxt-rst-1"]
+fits = [
+  { kit = "kit/himoto/rxb-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+  { kit = "kit/himoto/rxt-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+]

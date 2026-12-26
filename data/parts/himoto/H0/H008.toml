@@ -1,0 +1,17 @@
+id = "part/himoto/H008"
+brand = "brand/himoto"
+number = "H008"
+name = "Ball Bearing 5*10*4mm"
+name_source = "manual"
+category = "bearing"
+pack_qty = 6
+pack_qty_basis = "manual"
+documents = ["doc/himoto/1018-1028-1058"]
+fits = [
+  { kit = "kit/himoto/megae-2wd-buggy", type = "direct", source = "doc/himoto/1018-1028-1058" },
+  { kit = "kit/himoto/megae-2wd-sc-truck", type = "direct", source = "doc/himoto/1018-1028-1058" },
+  { kit = "kit/himoto/megae-2wd-truggy", type = "direct", source = "doc/himoto/1018-1028-1058" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

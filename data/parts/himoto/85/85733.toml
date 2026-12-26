@@ -1,0 +1,11 @@
+id = "part/himoto/85733"
+brand = "brand/himoto"
+number = "85733"
+name = "Battery/Receiver Box"
+name_source = "manual"
+category = "chassis"
+documents = ["doc/himoto/rxb-rxt-rst-1"]
+fits = [
+  { kit = "kit/himoto/rxb-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+  { kit = "kit/himoto/rxt-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+]

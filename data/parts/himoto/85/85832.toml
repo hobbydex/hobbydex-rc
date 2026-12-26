@@ -1,0 +1,16 @@
+id = "part/himoto/85832"
+brand = "brand/himoto"
+number = "85832"
+name = "Set Screws M3*3"
+name_source = "manual"
+category = "screw"
+pack_qty = 12
+pack_qty_basis = "manual"
+documents = ["doc/himoto/rxb-rxt-rst-1"]
+fits = [
+  { kit = "kit/himoto/rxb-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+  { kit = "kit/himoto/rxt-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x3-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

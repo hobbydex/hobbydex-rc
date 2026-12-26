@@ -1,0 +1,17 @@
+id = "part/himoto/H153"
+brand = "brand/himoto"
+number = "H153"
+name = "E-Clip (2mm)"
+name_source = "manual"
+category = "clip"
+pack_qty = 8
+pack_qty_basis = "manual"
+documents = ["doc/himoto/manual-3178-3188-3198"]
+fits = [
+  { kit = "kit/himoto/megae-mt10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+  { kit = "kit/himoto/megae-xb10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+  { kit = "kit/himoto/megae-xt10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+]
+equivalent_to = [
+  { spec = "spec/eclip/2mm", match = "functional", notes = "Shaft size from the name" },
+]
