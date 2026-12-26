@@ -1,0 +1,19 @@
+id = "part/himoto/HI903-061"
+brand = "brand/himoto"
+number = "HI903-061"
+name = "Rear Suspension Arm Pin-Short 3*34.5mm"
+name_source = "manual"
+category = "pin"
+pack_qty = 4
+pack_qty_basis = "manual"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905", "doc/himoto/bs904"]
+fits = [
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mtr-3", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxb-3", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxt-2s", type = "direct", source = "doc/himoto/bs904" },
+]
+equivalent_to = [
+  { spec = "spec/pin/3x34.5", match = "close", notes = "Hinge or pivot pin: may have E-clip grooves or a threaded end; check the part" },
+]

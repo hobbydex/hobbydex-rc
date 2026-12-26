@@ -1,0 +1,15 @@
+id = "part/himoto/85020"
+brand = "brand/himoto"
+number = "85020"
+name = "Cap Head Mechanical Screws 3*12"
+name_source = "manual"
+category = "screw"
+pack_qty = 4
+pack_qty_basis = "manual"
+documents = ["doc/himoto/manual-1-16-gp"]
+fits = [
+  { kit = "kit/himoto/mini-rattler-rb1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x12-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

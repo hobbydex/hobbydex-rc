@@ -4,7 +4,7 @@ number = "85008"
 name = "Shock Pivots"
 name_source = "ocr"
 category = "shock"
-documents = ["doc/himoto/option-parts"]
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/edc-16", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/edt-16", type = "direct", source = "doc/himoto/option-parts" },
@@ -13,6 +13,8 @@ fits = [
   { kit = "kit/himoto/exo-16", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/exr-16", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/ext-16", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mini-mamba-xt1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
+  { kit = "kit/himoto/mini-rattler-rb1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
   { kit = "kit/himoto/sct-16", type = "direct", source = "doc/himoto/option-parts" },
 ]
 shock_part = "complete"
