@@ -1,15 +1,19 @@
 id = "release/mugen/mbx-6tr"
 kit = "kit/mugen/mbx6t"
 brand = "brand/mugen"
+number = "E0087"
 name = "MBX-6TR 1/8th Scale Gas Powered AWD Racing Truggy"
-sources = { name = "http://www.mugenseiki.com/partlist.htm" }
+sources = { name = "http://www.mugenseiki.com/partlist.htm", number = "https://www.rcscrapyard.net/mugen-mbx6-tr.htm" }
 kind = "kit"
 power = "nitro"
 power_source = "kit"
 status = "discontinued"
 seen_by = "2012-09"
 seen_by_source = "https://web.archive.org/web/20120907055935/http://www.mugenseiki.com:80/images/mbx-6tr/mbx-6tr_partsl_e.pdf"
-documents = ["doc/mugen/mbx-6tr-part-list", "doc/mugen/mbx-6tr-part-list-ja"]
+documents = ["doc/mugen/mbx-6tr-part-list", "doc/mugen/mbx-6tr-part-list-ja", "doc/mugen/rcscrapyard-mbx-6tr-e0087-manual"]
+links = [
+  { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/mugen-mbx6-tr.htm", kind = "fan-site" },
+]
 contains = [
   { part = "part/mugen/B0104", role = "kit", source = "doc/mugen/mbx-6tr-part-list" },
   { part = "part/mugen/E0104-B", role = "kit", source = "doc/mugen/mbx-6tr-part-list", listed_in = "doc/mugen/mbx-6tr-part-list-ja" },
