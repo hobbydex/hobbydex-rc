@@ -17,4 +17,5 @@ applies_to = "Roche Rapide P12V, Roche Rapide P12V2"
 fits = [
   { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
   { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v3", releases = ["release/roche-rapide/151028"], type = "replaces", source = "doc/roche-rapide/151028-p12v3-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
 ]
