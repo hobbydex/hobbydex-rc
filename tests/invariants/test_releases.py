@@ -1,5 +1,5 @@
 """Releases: names, dates and categories (the data-only checks of the daily audit, under their audit names)."""
-import collections, json, os, re, tomllib
+import collections, functools, json, os, re, tomllib
 
 from rules import HW, LIVERY_MARKET_DAYS, MARKET_DAYS, complete_diff, edition_pair, market_bucket, is_body_set_doc, is_service_pack, norm_name, number_relation, same_product_record
 from snapshot import RC
@@ -464,3 +464,61 @@ def test_fan_page_of_a_longer_number(hard):
           AND length(json_extract(r.data, '$.number')) >= 5
           AND lower(t.value) REGEXP ('-' || lower(json_extract(r.data, '$.number')) || '[0-9]')""",
          name="fan-page-longer-number")
+
+
+PAPERS = ("manual", "part_list", "exploded_view")
+MODEL = re.compile(r"(?<![a-z0-9])[a-z]{1,4}[- ]?\d+(?:\.\d+)?[a-z0-9]*", re.I)
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "reviewed-papers.toml"), "rb") as _f:
+    REVIEWED_PAPERS = {(r["document"], c) for r in tomllib.load(_f)["reviewed"] for c in r["releases"]}
+
+
+def _key(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def _models(text):
+    """The model words of a name or title (RD2.0, YZ-4SF, B6.1), "TT-01 Type-E" read as TT-01E, RC10B6.1 as B6.1."""
+    return {re.sub(r"^rc10(?=[a-z])", "", _key(m)) for m in MODEL.findall(re.sub(r"(?i)\s*type[- ]([a-z])\b", r"\1", text))}
+
+
+def _paper_words(doc_id, doc):
+    text = " ".join([doc.get("title") or "", os.path.splitext(doc.get("file") or "")[0].replace("_", " "),
+                     re.sub(r"[-_]", " ", doc_id.rsplit("/", 1)[-1])])
+    return {_key(w) for w in re.findall(r"[A-Za-z0-9-]+", text)}
+
+
+def test_contents_of_another_car(ratchet, db):
+    """A release whose contents come only from papers that name another car of its platform (by item number or model)
+    and not this one: read the paper, then take the car's own, or list the paper in reviewed-papers.toml with what
+    states that it covers the platform's cars. A wrong parts list is worse than none."""
+    docs = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'doc'")}
+    cars = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'release'")}
+    sources, platform = collections.defaultdict(set), collections.defaultdict(list)
+    for owner, src in db.execute("""SELECT DISTINCT owner, json_extract(row, '$.source') FROM list_rows
+            WHERE field = 'contains' AND json_extract(row, '$.role') IN ('kit', 'listed')"""):
+        sources[owner].add(src)
+    words = functools.cache(lambda d: _paper_words(d, docs[d]))
+    models = functools.cache(lambda d: _models(docs[d].get("title") or ""))
+    number = functools.cache(lambda r: _key(str(cars[r].get("number") or "")))
+    named = functools.cache(lambda r: _models(cars[r].get("name") or ""))
+
+    def names(d, r):
+        n = number(r)
+        return bool(n and (n in words(d) or re.fullmatch(r"[a-z]+\d{4,}", n) and n.lstrip("abcdefghijklmnopqrstuvwxyz") in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
+                    or models(d) & named(r))
+
+    for r, car in cars.items():
+        platform[car.get("kit")].append(r)
+    rows = []
+    for r, papers in sources.items():
+        if r not in cars or any(d not in docs or docs[d].get("kind") not in PAPERS or (d, r) in REVIEWED_PAPERS
+                                or names(d, r) for d in papers):
+            continue
+        printed, titled = set().union(*map(words, papers)), set().union(*map(models, papers))
+        other = next((x for x in platform[cars[r].get("kit")] if x != r and (
+            len(number(x)) >= 4 and number(x) in printed
+            or named(r) and named(x) & titled - named(r)
+            and not any(a.startswith(b) or b.startswith(a) for a in titled for b in named(r)))), None)
+        if other:
+            rows.append((r, f"contents only from {', '.join(sorted(papers))}, a paper of {other}"))
+    ratchet("contents-of-another-car", rows)
