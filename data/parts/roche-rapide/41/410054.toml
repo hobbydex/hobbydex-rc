@@ -8,5 +8,10 @@ name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610034803/https://www.rocherc.com/index.php?route=product/search&tag=Pan%20Car&page=6", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1671" },
 ]
 material = "aluminium"
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
+]

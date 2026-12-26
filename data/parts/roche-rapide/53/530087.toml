@@ -8,6 +8,12 @@ name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023945/https://www.rocherc.com/index.php?route=product/product&product_id=1417&tag=Pan+Car&page=6", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1417" },
 ]
 pack_qty = 6
 pack_qty_basis = "name"
+applies_to = "Roche Rapide P10W3, Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w3", type = "direct", source = "doc/roche-rapide/shop" },
+]

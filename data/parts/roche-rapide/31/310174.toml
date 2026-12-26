@@ -8,7 +8,12 @@ name_source = "manufacturer"
 category = "shock"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108100043/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=9", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=799" },
 ]
 shock_part = "shaft"
 shaft_mm = 3
 length_mm = 24
+applies_to = "Roche Rapide P10W EVO"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/roche-rapide/shop" },
+]

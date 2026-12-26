@@ -8,10 +8,13 @@ name_source = "manufacturer"
 category = "shock-spring"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095709/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=5", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1347" },
 ]
 color = "black"
 range = "roche-rapide/springs-c-rate-springs"
 rate = "medium soft"
+applies_to = "Roche Rapide P12V"
 fits = [
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
   { kit = "kit/roche-rapide/rapide-p12v3", releases = ["release/roche-rapide/151028"], type = "replaces", source = "doc/roche-rapide/151028-p12v3-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
 ]
