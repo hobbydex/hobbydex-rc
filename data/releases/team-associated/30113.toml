@@ -3,14 +3,15 @@ kit = "kit/team-associated/apex"
 brand = "brand/team-associated"
 number = "30113"
 name = "APEX Scion Racing FR-S Brushless Ready-To-Run"
+gtin = "784695301139"
 kind = "rtr"
 power = "brushless"
 power_source = "name"
 status = "discontinued"
-seen_by = "2014-08"
-seen_by_source = "https://web.archive.org/web/20140828213004/http://teamassociated.com/pictures/news/articles/1436/30113.30115_sm.jpg"
+announced = "2014-07-24"
+announced_source = "https://web.archive.org/web/20201027172901/https://www.associatedelectrics.com/news/latest_products/1431-NEW_Apex_Scion_Racing_FR-S_GReddy/"
 dimensions = { length_mm = 438, width_mm = 190, weight_g = 1760, source = "https://www.associatedelectrics.com/teamassociated/cars_and_trucks/Apex_Scion/RTR/" }
-documents = ["doc/team-associated/30113-page", "doc/team-associated/youtube-rsLSddudVMk", "doc/team-associated/apex-lexus-and-scion-manual"]
+documents = ["doc/team-associated/30113-page", "doc/team-associated/youtube-rsLSddudVMk", "doc/team-associated/apex-lexus-and-scion-manual", "doc/team-associated/news-2014-07-24-new-apex-scion-racing-fr-s-greddy"]
 contains = [
   { part = "part/team-associated/1596", role = "listed", source = "doc/team-associated/apex-lexus-and-scion-manual" },
   { part = "part/team-associated/21173", role = "listed", source = "doc/team-associated/apex-lexus-and-scion-manual" },
@@ -91,4 +92,7 @@ contains = [
   { part = "part/team-associated/31438", role = "listed", source = "doc/team-associated/apex-lexus-and-scion-manual" },
   { part = "part/team-associated/3900", role = "listed", source = "doc/team-associated/apex-lexus-and-scion-manual" },
   { part = "part/team-associated/31446", role = "listed", source = "doc/team-associated/apex-lexus-and-scion-manual" },
+]
+links = [
+  { site = "Associated Electrics", url = "https://www.associatedelectrics.com/teamassociated/cars_and_trucks/Apex_Scion/RTR/" },
 ]

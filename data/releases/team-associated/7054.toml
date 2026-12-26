@@ -3,12 +3,13 @@ kit = "kit/team-associated/sc10"
 brand = "brand/team-associated"
 number = "7054"
 name = "SC10 Race-Spec Ready-To-Run"
+gtin = "784695070547"
 kind = "rtr"
 status = "discontinued"
-seen_by = "2015-10"
-seen_by_source = "https://web.archive.org/web/20151017032548/http://www.amainhobbies.com:80/rc-cars-trucks/team-associated-sc10rs-rtr-brushless-2wd-short-course-truck-w-2.4ghz-toyota-racing-asc7054/p265127"
+announced = "2013-07-26"
+announced_source = "https://web.archive.org/web/20201027170902/https://www.associatedelectrics.com/news/latest_products/1187-NEW_SC10RS_RTR_with_Toyota_Racing_Body/"
 dimensions = { length_mm = 550, width_mm = 293, weight_g = 2080, source = "https://www.associatedelectrics.com/teamassociated/cars_and_trucks/SC10/RTR/" }
-documents = ["doc/team-associated/7028-page", "doc/team-associated/gear-ratios", "doc/team-associated/sc10kitrtr-manual", "doc/team-associated/7028-29215-29216-xp2g-xp3g-manual", "doc/team-associated/7028c-page", "doc/team-associated/youtube-0uTFwVBgGi4", "doc/team-associated/youtube-jXH3K6ZrYfQ"]
+documents = ["doc/team-associated/7028-page", "doc/team-associated/gear-ratios", "doc/team-associated/sc10kitrtr-manual", "doc/team-associated/7028-29215-29216-xp2g-xp3g-manual", "doc/team-associated/7028c-page", "doc/team-associated/youtube-0uTFwVBgGi4", "doc/team-associated/youtube-jXH3K6ZrYfQ", "doc/team-associated/news-2013-07-26-new-sc10rs-rtr-with-toyota-racing-body"]
 contains = [
   { part = "part/team-associated/1504", role = "listed", source = "doc/team-associated/sc10kitrtr-manual" },
   { part = "part/team-associated/1561", role = "listed", source = "doc/team-associated/sc10kitrtr-manual" },
@@ -145,4 +146,7 @@ contains = [
   { part = "part/team-associated/9835", role = "listed", source = "doc/team-associated/sc10kitrtr-manual" },
   { part = "part/team-associated/9836", role = "listed", source = "doc/team-associated/sc10kitrtr-manual" },
   { part = "part/team-associated/SC200", role = "listed", source = "doc/team-associated/sc10kitrtr-manual" },
+]
+links = [
+  { site = "Associated Electrics", url = "https://www.associatedelectrics.com/teamassociated/cars_and_trucks/SC10/RTR_combo/" },
 ]
