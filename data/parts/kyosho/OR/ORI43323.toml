@@ -1,10 +1,14 @@
 id = "part/kyosho/ORI43323"
 brand = "brand/kyosho"
 number = "ORI43323"
-name = "ORI43323"
+name = "Team ORION Logo Decal Set"
+name_source = "manual"
 seen_by = "2014-06"
 seen_by_source = "doc/kyosho/30046-lazer-zx6-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30046-lazer-zx6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30046-lazer-zx6-im", "doc/kyosho/30887-mm01-fo-xx-ve-spop", "doc/kyosho/34251-fo-xx-ve-spop"]
+category = "decal"
+numbers = ["43323"]
+former_ids = ["part/kyosho/43323"]
+fits = [
+  { kit = "kit/kyosho/fo-xx-ve", type = "direct", source = "doc/kyosho/30887-mm01-fo-xx-ve-spop" },
+]

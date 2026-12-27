@@ -1,10 +1,20 @@
 id = "part/kyosho/ORI28231"
 brand = "brand/kyosho"
 number = "ORI28231"
-name = "ORI28231"
+name = "Vortex VST PRO Modified 13.5"
+name_source = "manual"
 seen_by = "2012-02"
 seen_by_source = "doc/kyosho/30025-tf6sp-t01-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30025-tf6sp-t01-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30025-tf6sp-t01-im", "doc/kyosho/30422-t02-plazma-ra-spop"]
+category = "motor"
+motor_type = "brushless"
+numbers = ["28231"]
+former_ids = ["part/kyosho/28231"]
+fits = [
+  { kit = "kit/kyosho/plazma-ra", type = "replaces", source = "doc/kyosho/30422-t02-plazma-ra-spop" },
+]
+
+[unstated]
+winding = "doc/kyosho/30422-t02-plazma-ra-spop"
+can = "doc/kyosho/30422-t02-plazma-ra-spop"
+sensored = "doc/kyosho/30422-t02-plazma-ra-spop"
