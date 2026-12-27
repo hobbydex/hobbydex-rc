@@ -1,0 +1,21 @@
+id = "part/carten/NBA297"
+brand = "brand/carten"
+number = "NBA297"
+name = "Bearing 5x8x2.5"
+name_source = "manual"
+category = "bearing"
+pack_qty = 2
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/m210", type = "direct", source = "doc/carten/m210-manual" },
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+  { kit = "kit/carten/t410", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410r", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/5x8x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+documents = ["doc/carten/m210-manual", "doc/carten/m210fwd-manual", "doc/carten/t410-manual"]
