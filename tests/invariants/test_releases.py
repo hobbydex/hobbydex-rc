@@ -38,6 +38,14 @@ def test_tamiya_part_as_release(hard, db):
     hard(rows, name="tamiya-part-as-release")
 
 
+def test_tamiya_car_as_part(hard):
+    """A Tamiya item number is a car or a part, never both: no part stands beside a release of its number, also not by
+    a row in data/release-twins.toml."""
+    hard("""SELECT p.id AS record, 'the same number as ' || r.id AS problem FROM records p JOIN records r
+        ON r.kind = 'release' AND r.id = 'release/tamiya/' || json_extract(p.data, '$.number')
+        WHERE p.kind = 'part' AND p.id LIKE 'part/tamiya/%'""", name="tamiya-car-as-part")
+
+
 def test_service_pack_in_box(ratchet, db):
     """No Traxxas service, rebuild or upgrade pack as a kit row of a release's contains: such a pack is not in the box
     (role option or listed)."""
