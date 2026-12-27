@@ -2,18 +2,19 @@ id = "release/yokomo/dp-uf86a"
 kit = "kit/yokomo/drift-package"
 brand = "brand/yokomo"
 number = "DP-UF86A"
-name = "Drift Package (DP-UF86A)"
+name = "Drift Package Team UP GARAGE FALKEN 86"
 kind = "kit"
 status = "discontinued"
-seen_by = "2017-06-14"
-seen_by_source = "https://web.archive.org/web/20170614031516/http://teamyokomo.com/download/catalog/catalog_2016_16P.pdf"
+depicts = { make = "Toyota", model = "86" }
+announced = "2014-04-11"
+announced_source = "https://web.archive.org/web/20140625083113/http://teamyokomo.com/news/order_sheet/14/140411_dp_uf86.pdf"
 links = [
   { site = "Yokomo", url = "https://www.teamyokomo.com/products/dp-uf86a" },
 ]
-notes = "The store lists only the item number for this kit (no title, tags or status)"
+notes = "Yokomo's catalogues print DP-UF86 up to 2015 and DP-UF86A from 2016"
 contains = [
   { part = "part/yokomo/SD-008HG", role = "listed", source = "doc/yokomo/drift-package-type-b-manual" },
   { part = "part/yokomo/SD-501SAS", role = "listed", source = "doc/yokomo/drift-package-type-b-manual" },
   { part = "part/yokomo/YS-8Y", role = "listed", source = "doc/yokomo/drift-package-type-b-manual" },
 ]
-documents = ["doc/yokomo/dp-uf86a-product-page", "doc/yokomo/drift-package-type-b-manual"]
+documents = ["doc/yokomo/dp-uf86a-product-page", "doc/yokomo/drift-package-type-b-manual", "doc/yokomo/2014-yokomo-catalog"]
