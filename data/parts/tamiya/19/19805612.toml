@@ -2,12 +2,12 @@ id = "part/tamiya/19805612"
 brand = "brand/tamiya"
 number = "19805612"
 name = "3x10mm Cap Screw"
-seen_by = "2012-05-20"
-seen_by_source = "https://web.archive.org/web/20120520162334/http://www.tamiyausa.com/pdf/manuals/58509ml.pdf"
+seen_by = "2003-03-19"
+seen_by_source = "https://web.archive.org/web/20030319095552/http://www.tamiyausa.com:80/pdf/58267.pdf"
 gtin = "4950344956128"
 pack_qty = 5
 pack_qty_basis = "page"
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording. Finish black, checked by hand against the product image on Tamiya's site."
+notes = "Finish black, checked by hand against the product image on Tamiya's site."
 equivalent_to = [
   { spec = "spec/screw/m3x10-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
@@ -19,4 +19,7 @@ links = [
   { site = "Tamiya USA", url = "https://www.tamiyausa.com/shop/7-digit-spare-parts/rc-3x10mm-cap-screw-44020/", kind = "maker" },
   { site = "wetronic.nl", url = "https://wetronic.nl/tamiya-19805612-inbusschroef-3x10mm-5st_nl", kind = "dealer" },
 ]
-name_source = "ocr"
+name_source = "manual"
+numbers = ["9805612"]
+former_ids = ["part/tamiya/9805612"]
+documents = ["doc/tamiya/tg10mk1longsus-manual"]
