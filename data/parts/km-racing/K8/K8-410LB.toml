@@ -1,0 +1,18 @@
+id = "part/km-racing/K8-410LB"
+brand = "brand/km-racing"
+number = "K8-410LB"
+name = "Alum. 2 Speed Shaft Stand L with Bearing Bushing (Blue)"
+name_source = "manufacturer"
+seen_by = "2014-08"
+seen_by_source = "doc/km-racing/k8-spare-parts-2014-08"
+category = "chassis"
+documents = ["doc/km-racing/k8-spare-parts-2014-08"]
+includes = [
+  { part = "part/km-racing/K8-410LB", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-587", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+fits = [
+  { kit = "kit/km-racing/k8", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+color = "blue"
+material = "aluminium"
