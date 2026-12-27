@@ -3,11 +3,13 @@ brand = "brand/traxxas"
 number = "2942"
 name = "Battery, Series 3 Power Cell (NiMH, 6-C flat, 7.2V)"
 name_source = "manual"
-documents = ["doc/traxxas/3608-090820-2408-parts-0", "doc/traxxas/3708-090820-3708-parts-0", "doc/traxxas/5605-5603-parts"]
+documents = ["doc/traxxas/3608-090820-2408-parts-0", "doc/traxxas/3708-090820-3708-parts-0", "doc/traxxas/5605-5603-parts", "doc/traxxas/6407-parts-list", "doc/traxxas/6807-parts-list"]
 fits = [
   { kit = "kit/traxxas/bandit", type = "direct", source = "doc/traxxas/3608-090820-2408-parts-0" },
   { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3708-090820-3708-parts-0" },
   { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+  { kit = "kit/traxxas/xo-1", type = "direct", source = "doc/traxxas/6407-parts-list" },
+  { kit = "kit/traxxas/slash-4x4", type = "direct", source = "doc/traxxas/6807-parts-list" },
 ]
 category = "battery"
 chemistry = "nimh"
