@@ -8,3 +8,7 @@ material = "steel"
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/89812-8-sc-steel-center-drive-shaft" },
 ]
+fits = [
+  { kit = "kit/hobao/hyper-vs", releases = ["release/hobao/hb-vs-c30bu", "release/hobao/hb-vs-c30r", "release/hobao/hbvs", "release/hobao/hbvs-c21b", "release/hobao/hbvs-c21r", "release/hobao/vs"], type = "replaces", source = "doc/hobao/hyper-vs-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hobao/hyper-vse", releases = ["release/hobao/hb-vse", "release/hobao/hb-vse-c120bu", "release/hobao/hb-vse-c120r", "release/hobao/hb-vse-c150bu", "release/hobao/hb-vse-c150r"], type = "replaces", source = "doc/hobao/hyper-vs-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

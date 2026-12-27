@@ -6,3 +6,9 @@ pack_qty = 2
 pack_qty_basis = "name"
 name_source = "manual"
 category = "ball-end"
+equivalent_to = [
+  { spec = "spec/ball-end/5.5mm-stud", match = "functional" },
+]
+documents = ["doc/schumacher/catpb-manual"]
+ball_mm = 5.5
+ball_type = "stud"

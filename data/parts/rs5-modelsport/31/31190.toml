@@ -2,6 +2,8 @@ id = "part/rs5-modelsport/31190"
 brand = "brand/rs5-modelsport"
 number = "31190"
 name = "Wheel bearing 8x19x6"
+seen_by = "2019-04-10"
+seen_by_source = "https://web.archive.org/web/20190410042727/http://rs5-modelsport.com/images/stories/all_part_pictures/30000/31190.jpg"
 name_source = "manufacturer"
 category = "bearing"
 fits = [
@@ -25,5 +27,8 @@ links = [
 pack_qty = 2
 pack_qty_basis = "name"
 
-[unstated]
-size = "https://www.rs5-modelsport.com/index.php?id_product=31190&rewrite=31190&controller=product"
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/bearing/8x19x6", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

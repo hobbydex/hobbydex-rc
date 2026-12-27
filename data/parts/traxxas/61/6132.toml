@@ -2,9 +2,15 @@ id = "part/traxxas/6132"
 brand = "brand/traxxas"
 number = "6132"
 name = "Spacers, plastic, 5x10x2 (Monster Buggy front arms)"
+seen_by = "2007"
+seen_by_source = "doc/traxxas/legacy-monster-buggy-parts-list"
 name_source = "manual"
 documents = ["doc/traxxas/legacy-monster-buggy-parts-list"]
 fits = [
   { kit = "kit/traxxas/monster-buggy", type = "direct", source = "doc/traxxas/legacy-monster-buggy-parts-list" },
 ]
 category = "washer-shim"
+material = "plastic"
+equivalent_to = [
+  { spec = "spec/washer/5x10x2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

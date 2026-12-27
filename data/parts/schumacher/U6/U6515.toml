@@ -11,7 +11,7 @@ name_source = "manufacturer"
 category = "tire"
 color = "green"
 position = "front"
-documents = ["doc/schumacher/cat2000-classic-manual", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive"]
+documents = ["doc/schumacher/cat2000-classic-manual", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/bosscat-manual"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/mini-spike-2-front-tyres-green-2-2-pr-u6515" } ]
 mounting = "unmounted"
 fits = [
@@ -23,3 +23,8 @@ fits = [
 ]
 wheel_size = "2.2\""
 compound = "Green"
+notes = "Schumacher's older manuals print it as U6515J"
+former_numbers = ["U6515J"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Bosscat_manual.pdf"

@@ -4,5 +4,11 @@ number = "87027-1"
 name = "Wheel hub pin 2.5x16.8mm (4)"
 name_source = "manufacturer"
 category = "pin"
+category_source = "curated"
 documents = ["doc/hobao/cml-hyper-7-tq2-buggy-complete-kit-parts-reference", "doc/hobao/cml-hyper-sse-parts-list", "doc/hobao/cml-hb-vste-c150gn-instruction-manual"]
 links = [ { site = "HoBao", url = "https://hobaorc.myshopify.com/products/87027-1-wheel-hub-pin-2-5x16-8mm-4-pcs" } ]
+pack_qty = 4
+pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/pin/2.5x16.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

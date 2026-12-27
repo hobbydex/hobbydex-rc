@@ -7,3 +7,6 @@ pack_qty = 2
 pack_qty_basis = "manual"
 documents = ["doc/serpent/903004-old-4089"]
 category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

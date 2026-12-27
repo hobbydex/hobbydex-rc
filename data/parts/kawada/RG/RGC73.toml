@@ -2,6 +2,8 @@ id = "part/kawada/RGC73"
 brand = "brand/kawada"
 number = "RGC73"
 name = "Plastic Parts \"F\" for M300GT2&SR"
+seen_by = "2026-07-21"
+seen_by_source = "https://web.archive.org/web/20260721075804/https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RGC73"
 name_source = "manufacturer"
 gtin = "4946649046466"
 category = "parts-tree"
@@ -9,3 +11,8 @@ category_source = "curated"
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RGC73" },
 ]
+fits = [
+  { kit = "kit/kawada/m300gt2", type = "replaces", source = "doc/kawada/product-list", notes = "Listed for the M300GT2&SR" },
+  { kit = "kit/kawada/m300sr", type = "replaces", source = "doc/kawada/product-list", notes = "Listed for the M300GT2&SR" },
+]
+material = "plastic"
