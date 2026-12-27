@@ -23,6 +23,57 @@ class Repointed(unittest.TestCase):
         self.assertIsNone(rc.repointed(self.old, rows, {"part/arrma/ARA330200": "part/arrma/ARAC9074"}))
 
 
+class Folded(unittest.TestCase):
+    """A contains row folded into the part's row of another paper."""
+    en = {"part": "part/losi/LOS1", "role": "kit", "source": "doc/losi/x-manual-en"}
+    de = {"part": "part/losi/LOS1", "role": "kit", "source": "doc/losi/x-manual-de"}
+    docs = ["doc/losi/x-manual-en", "doc/losi/x-manual-de"]
+
+    def into(self, old, new, docs=None):
+        """The reason of each removed row, by the check itself: (source, regression)."""
+        rec = {"id": "release/losi/x", "contains": old, "documents": self.docs}
+        ck = rc.Check.__new__(rc.Check)
+        ck.events, ck.counts = [], None
+        ck.count = lambda *a, **k: None
+        ck.event = lambda kind, rid, k, change, o, n, reg, why: ck.events.append((o["source"], reg))
+        ck.supersedes_map = dict
+        ck.derived_upgrades = dict
+        ck.list_diff("release", rec["id"], rec, dict(rec, contains=new, documents=self.docs if docs is None else docs), "contains", old, new)
+        return ck.events
+
+    def test_other_language_is_folded(self):
+        self.assertEqual(self.into([self.de, self.en], [self.en]), [(self.de["source"], False)])
+
+    def test_the_row_that_stays_may_gain_the_listing(self):
+        old = [dict(self.de, listed_in="doc/losi/shop"), self.en]
+        self.assertFalse(any(reg for _, reg in self.into(old, [dict(self.en, listed_in="doc/losi/shop")])))
+
+    def test_listed_beside_option_is_folded(self):
+        option = dict(self.en, role="option")
+        self.assertEqual(self.into([dict(self.de, role="listed"), option], [option]), [(self.de["source"], False)])
+
+    def test_a_loss_stays_a_loss(self):
+        other = dict(self.en, part="part/losi/LOS2")
+        for name, old, new, docs in (
+                ("no other row", [self.de, other], [other], None),
+                ("the paper left the record", [self.de, self.en], [self.en], [self.en["source"]]),
+                ("another count", [dict(self.de, qty=2), dict(self.en, qty=1)], [dict(self.en, qty=1)], None),
+                ("the count is lost", [dict(self.de, qty=2), self.en], [self.en], None),
+                ("a note is lost", [dict(self.de, notes="Rear only"), self.en], [self.en], None),
+                ("kit beside option", [self.de, dict(self.en, role="option")], [dict(self.en, role="option")], None),
+                ("one step of the same paper", [dict(self.de, step="A"), dict(self.de, step="B"), self.en], [dict(self.de, step="A"), self.en], None)):
+            with self.subTest(name):
+                self.assertEqual(self.into(old, new, docs), [(self.de["source"], True)])
+
+    def test_a_paper_that_counts_in_one_of_its_steps_is_no_fold(self):
+        old = [dict(self.de, step="A", qty=2), dict(self.de, step="B"), self.en]
+        self.assertEqual(self.into(old, [self.en]), [(self.de["source"], True)] * 2)
+
+    def test_a_role_that_changes_is_no_fold(self):
+        events = self.into([dict(self.de, role="listed")], [dict(self.en, role="option")])
+        self.assertEqual(events, [(self.de["source"], True)])
+
+
 class SeenBy(unittest.TestCase):
     """seen_by is the first day the maker had an item on its pages: an earlier capture lowers it (no loss), a later date does not."""
 
