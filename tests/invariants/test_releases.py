@@ -585,11 +585,14 @@ def test_contents_of_another_car(ratchet, db):
 
 
 # Numbers in the makers' own addresses, printed on nearly every manual, that are numbers of real parts too: the address
-# and the platforms the part is for.
+# and the platforms the part is for. A list, as the data holds no printed lines; "Portal drive" and OCR noise ("ME 51604")
+# read like addresses too.
 ADDRESS_NUMBERS = {
     "part/hpi/92610": ("Foothill Ranch, CA 92610", set()),
+    "part/hpi/92618": ("Irvine, CA 92618", set()),
     "part/team-associated/92630": ("Lake Forest, CA 92630", {"rc10b7", "rc10b71", "rc10sc7", "rc10t7"}),
     "part/team-associated/21062": ("21062 Bake Parkway", {"rc18b", "rc18t"}),
+    "part/traxxas/6250": ("6250 Traxxas Way", {"trx-4m"}),
 }
 
 
