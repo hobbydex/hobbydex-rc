@@ -10,6 +10,10 @@ category = "tire"
 color = "white"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/narrow-spoked-wheels-white/" } ]
 
+fits = [
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20100", "release/team-associated/20102", "release/team-associated/20103"] },
+]
 [unstated]
 compound = "https://60years.associatedelectrics.com/narrow-spoked-wheels-white/"
 size = "https://60years.associatedelectrics.com/narrow-spoked-wheels-white/"
