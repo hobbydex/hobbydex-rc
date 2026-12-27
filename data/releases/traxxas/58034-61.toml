@@ -13,7 +13,6 @@ dimensions = { length_mm = 578, width_mm = 296, height_mm = 214, wheelbase_mm = 
 notes = "Traxxas publishes no parts list for this model; contents are the part numbers on its exploded views, read by OCR (three engines voting). Numbers other Traxxas parts lists confirm are in the box (or options when marked opt.); numbers only OCR has seen stay listed."
 documents = ["doc/traxxas/58034-61-exploded-chassis-assembly", "doc/traxxas/58034-61-exploded-front-assembly", "doc/traxxas/58034-61-exploded-rear-assembly", "doc/traxxas/58034-61-exploded-tire-chart", "doc/traxxas/58034-61-exploded-transmission-assembly", "doc/traxxas/58034-61-product-page"]
 contains = [
-  { part = "part/traxxas/10576", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/1633", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/1654", role = "kit", source = "doc/traxxas/58034-61-exploded-rear-assembly" },
   { part = "part/traxxas/1654X", role = "kit", source = "doc/traxxas/58034-61-exploded-rear-assembly" },
@@ -28,6 +27,7 @@ contains = [
   { part = "part/traxxas/1914R", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/1926", role = "kit", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
   { part = "part/traxxas/1935", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
+  { part = "part/traxxas/1942", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/1951", role = "kit", source = "doc/traxxas/58034-61-exploded-rear-assembly" },
   { part = "part/traxxas/1953", role = "option", source = "doc/traxxas/58034-61-exploded-rear-assembly" },
   { part = "part/traxxas/1985", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
@@ -68,7 +68,6 @@ contains = [
   { part = "part/traxxas/2592", role = "kit", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
   { part = "part/traxxas/2593", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/2640", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
-  { part = "part/traxxas/2649", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/2656", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/2656T", role = "option", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/2742", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
@@ -103,7 +102,6 @@ contains = [
   { part = "part/traxxas/3638", role = "kit", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
   { part = "part/traxxas/3639", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/3640", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
-  { part = "part/traxxas/3642", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/3642X", role = "kit", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
   { part = "part/traxxas/3644", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
   { part = "part/traxxas/3646", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
@@ -165,7 +163,6 @@ contains = [
   { part = "part/traxxas/5556", role = "kit", source = "doc/traxxas/58034-61-exploded-transmission-assembly" },
   { part = "part/traxxas/5624", role = "kit", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
   { part = "part/traxxas/5625", role = "listed", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
-  { part = "part/traxxas/5652", role = "kit", source = "doc/traxxas/58034-61-exploded-transmission-assembly" },
   { part = "part/traxxas/5822", role = "kit", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
   { part = "part/traxxas/5822A", role = "option", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
   { part = "part/traxxas/5823", role = "kit", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
@@ -242,12 +239,5 @@ contains = [
   { part = "part/traxxas/6874R", role = "kit", source = "doc/traxxas/58034-61-exploded-tire-chart" },
   { part = "part/traxxas/6875", role = "kit", source = "doc/traxxas/58034-61-exploded-tire-chart" },
   { part = "part/traxxas/6876", role = "kit", source = "doc/traxxas/58034-61-exploded-tire-chart" },
-  { part = "part/traxxas/8260", role = "kit", source = "doc/traxxas/58034-61-exploded-chassis-assembly" },
-  { part = "part/traxxas/8260X", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
-  { part = "part/traxxas/8261", role = "kit", source = "doc/traxxas/58034-61-exploded-transmission-assembly" },
-  { part = "part/traxxas/8360", role = "kit", source = "doc/traxxas/58034-61-exploded-rear-assembly" },
   { part = "part/traxxas/8361", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
-  { part = "part/traxxas/8525", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
-  { part = "part/traxxas/9545", role = "kit", source = "doc/traxxas/58034-61-exploded-front-assembly" },
-  { part = "part/traxxas/9579", role = "kit", source = "doc/traxxas/58034-61-exploded-rear-assembly" },
 ]
