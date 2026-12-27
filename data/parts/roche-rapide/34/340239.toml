@@ -8,4 +8,9 @@ name_source = "manufacturer"
 category = "nut"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20250724231606/https://www.rocherc.com/index.php?route=product/product&path=81_152&product_id=1218&sort=rating&order=ASC&limit=20", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1218" },
+]
+applies_to = "Roche Rapide P12 EVO2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
 ]
