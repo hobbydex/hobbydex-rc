@@ -18,5 +18,8 @@ cells = 2
 c_rating = 85
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
+fits = [
+  { kit = "kit/team-associated/rb10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/90031", "release/team-associated/90031C", "release/team-associated/90032", "release/team-associated/90032C"] },
+]
 [unstated]
 connector = "https://60years.associatedelectrics.com/zappers-sg4-5500mah-85c-7-6v-ulp-stick/"

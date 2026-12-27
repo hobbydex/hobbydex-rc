@@ -11,3 +11,8 @@ links = [
 equivalent_to = [
   { spec = "spec/connector/bullet-4mm", match = "functional" },
 ]
+fits = [
+  { kit = "kit/team-associated/apex-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20113"] },
+  { kit = "kit/team-associated/reflex-18", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20112"] },
+]
