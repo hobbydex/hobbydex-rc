@@ -1,18 +1,21 @@
 id = "part/tamiya/42221"
 brand = "brand/tamiya"
 number = "42221"
-name = "W Cardan Cross Joint Set"
+name = "Cross Joint for Double Cardan Joint Shaft (2PCS.)"
+status = "available"
 seen_by = "2013-03-16"
 seen_by_source = "https://web.archive.org/web/20130316022050/http://www.tamiya.com:80/japan/products/product_info_ex.html?col=&products_id=42221"
 gtin = "4950344422210"
-ocr_names = ["1.6x9mm Shaft", "Double Cardan Cross Joint Set", "W Cardan Cross Joint, Axle Ring"]
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
+ocr_names = ["1.6x9mm Shaft", "Double Cardan Cross Joint Set", "W Cardan Cross Joint Set", "W Cardan Cross Joint, Axle Ring"]
+notes = "Tamiya classes it as a regular product, made continuously"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/18998-42221", kind = "fan-site" },
   { site = "Tamiya", url = "https://www.tamiya.com/japan/products/42221/index.html" },
 ]
-name_source = "ocr"
+name_source = "manufacturer"
 category = "drivetrain"
+includes = [{ part = "part/tamiya/19803336", source = "doc/tamiya/tamico-dealer-parts" }]
+includes_qty = "unstated"
 fits = [
   { kit = "kit/tamiya/xm-01", type = "direct", source = "doc/tamiya/42221-product-page-ja" },
   { kit = "kit/tamiya/tt-02-type-s", releases = ["release/tamiya/58720"], type = "direct", source = "doc/tamiya/42221-product-page-ja" },
@@ -32,4 +35,4 @@ fits = [
   { kit = "kit/tamiya/trf421", releases = ["release/tamiya/42391"], type = "direct", source = "doc/tamiya/42221-product-page-ja" },
   { kit = "kit/tamiya/trf417", type = "replaces", source = "doc/tamiya/asiatees" },
 ]
-documents = ["doc/tamiya/42221-product-page-ja"]
+documents = ["doc/tamiya/42221-product-page-ja", "doc/tamiya/product-classes", "doc/tamiya/tamico-dealer-parts"]
