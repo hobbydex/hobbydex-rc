@@ -2,8 +2,8 @@ id = "part/tamiya/13545010"
 brand = "brand/tamiya"
 number = "13545010"
 name = "20T Gear"
-seen_by = "2013-09-09"
-seen_by_source = "https://web.archive.org/web/20130909013551/http://www.tamiyausa.com:80/pdf/manuals/56325ml.pdf"
+seen_by = "2004-08-20"
+seen_by_source = "https://web.archive.org/web/20040820214704/http://www.tamiyausa.com:80/product/rcpss.php?command=kits&part_id=3545010"
 notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
 name_source = "ocr"
 category = "gear"
@@ -11,4 +11,11 @@ links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/9604-13545010", kind = "fan-site" },
   { site = "Tamiya USA", url = "https://www.tamiyausa.com/shop/7-digit-spare-parts/rc-20t-gear-563075630556304/", kind = "maker" },
   { site = "tamico.de", url = "https://tamico.de/Tamiya-13545010-20T-Gear-for-56301", kind = "dealer" },
+  { site = "AsiaTees", url = "https://www.asiatees.com/display?Tamiya-1/14-Truck-(King-Hauler)-Parts-Hop-Ups-Upgrades&brand=Tamiya&model=1/14%20Truck%20(King%20Hauler)&id=74546&pid=1", kind = "dealer" },
+]
+applies_to = "1/14 Truck (King Hauler)"
+numbers = ["3545010"]
+former_ids = ["part/tamiya/3545010"]
+fits = [
+  { kit = "kit/tamiya/king-hauler", type = "replaces", source = "doc/tamiya/asiatees" },
 ]
