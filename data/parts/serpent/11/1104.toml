@@ -7,3 +7,6 @@ pack_qty = 4
 pack_qty_basis = "manual"
 documents = ["doc/serpent/903004-old-4089"]
 category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/2.5x15.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

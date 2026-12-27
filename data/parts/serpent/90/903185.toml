@@ -2,6 +2,8 @@ id = "part/serpent/903185"
 brand = "brand/serpent"
 number = "903185"
 name = "shim 4x9x1 black RCS"
+seen_by = "2007-11-12"
+seen_by_source = "https://web.archive.org/web/20071112051156/http://www.serpent.com:80/product/903185/"
 name_source = "manual"
 pack_qty = 12
 pack_qty_basis = "manual"
@@ -12,3 +14,6 @@ fits = [
 ]
 category = "washer-shim"
 color = "black"
+equivalent_to = [
+  { spec = "spec/washer/4x9x1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

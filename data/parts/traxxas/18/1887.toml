@@ -2,6 +2,8 @@ id = "part/traxxas/1887"
 brand = "brand/traxxas"
 number = "1887"
 name = "Pinion gear (12-tooth) (32-pitch)"
+seen_by = "1990-09"
+seen_by_source = "doc/traxxas/legacy-bullet-parts-list"
 name_source = "manual"
 documents = ["doc/traxxas/legacy-bullet-parts-list", "doc/traxxas/legacy-sledgehammer-1802-1806-parts-list"]
 fits = [
@@ -14,3 +16,6 @@ pitch_dp = 32
 equivalent_to = [
   { spec = "spec/pinion/32dp-12t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
+
+[unstated]
+bore = "doc/traxxas/legacy-bullet-parts-list"

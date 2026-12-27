@@ -7,3 +7,7 @@ seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/spiritevo-reference-guide-2018-web"]
 category = "body"
+fits = [
+  { kit = "kit/hobbytech/spirit", type = "replaces", source = "doc/hobbytech/spiritevo-reference-guide-2018-web", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+scale = "1/8"

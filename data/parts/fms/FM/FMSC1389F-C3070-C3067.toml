@@ -2,15 +2,20 @@ id = "part/fms/FMSC1389F-C3070-C3067"
 brand = "brand/fms"
 number = "FMSC1389F-C3070-C3067"
 name = "High Speed Motor Set"
-seen_by = "2026-10"
-seen_by_source = "https://web.archive.org/web/20261011134009/https://www.fmshobby.com/sitemap_products_1.xml"
+seen_by = "2024-03-02"
+seen_by_source = "https://web.archive.org/web/20240302074834/https://www.fmshobby.com/products/fcx24-high-speed-motor-set"
 listed_as = ["C1389F-C3070-C3067"]
 links = [
   { site = "FMS", url = "https://www.fmshobby.com/products/fcx24-high-speed-motor-set" },
 ]
 category = "motor"
 
+fits = [
+  { kit = "kit/fms/fcx24", type = "replaces", source = "doc/fms/store", notes = "The maker's product page lists 1:24 SMASHER, 1:24 POWER WAGON, 1:24 K5 BLAZER (fmshobby.com)" },
+]
 [unchecked]
 type = "https://www.fmshobby.com/products/fcx24-high-speed-motor-set"
-winding = "https://www.fmshobby.com/products/fcx24-high-speed-motor-set"
+
+[unstated]
 can = "https://www.fmshobby.com/products/fcx24-high-speed-motor-set"
+winding = "https://www.fmshobby.com/products/fcx24-high-speed-motor-set"

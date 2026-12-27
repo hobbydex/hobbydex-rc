@@ -21,5 +21,9 @@ voltage = 6
 speed_s = 0.09
 torque_kgcm = 8
 
+dimensions_mm = [40.9, 25.8, 20]
+equivalent_to = [
+  { spec = "spec/servo/low-profile-25t", match = "close", basis = "maker", source = "doc/schumacher/racing-cars-shop", notes = "Size class low-profile stated by the maker; 25T spline stated on the maker's page; check the mounting holes" },
+]
 [unstated]
 voltage-range = "https://www.racing-cars.com/radio-gear/servos/core-rc-9009lp-low-profile-servo-8kg-09-sec-cr495"
