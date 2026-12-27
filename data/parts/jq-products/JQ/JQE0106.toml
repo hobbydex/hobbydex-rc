@@ -10,4 +10,6 @@ documents = ["doc/jq-products/retail-parts-list-2019"]
 material = "steel"
 fits = [
   { kit = "kit/jq-products/the-ecar-grey-edition", releases = ["release/jq-products/JQE0777G"], type = "replaces", source = "doc/jq-products/grey-edition-ecar-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/jq-products/the-car-white-edition", releases = ["release/jq-products/JQB0677"], type = "replaces", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/jq-products/the-ecar-black-edition", releases = ["release/jq-products/JQE0777"], type = "replaces", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
 ]

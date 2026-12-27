@@ -2,6 +2,8 @@ id = "part/kawada/RGT54"
 brand = "brand/kawada"
 number = "RGT54"
 name = "Plastic Parts \"W\" for M300GT"
+seen_by = "2008-01-02"
+seen_by_source = "https://web.archive.org/web/20080102015544/http://www.kawadamodel.co.jp:80/cargo/goodsprev.cgi?gno=RGT54"
 name_source = "manufacturer"
 gtin = "4946649021975"
 category = "parts-tree"
@@ -9,3 +11,7 @@ category_source = "curated"
 links = [
   { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RGT54" },
 ]
+fits = [
+  { kit = "kit/kawada/m300gt", type = "replaces", source = "doc/kawada/product-list", notes = "Listed for the Kawada M300GT (link_car_kits.py)" },
+]
+material = "plastic"

@@ -14,3 +14,9 @@ scale = "1/8"
 vehicle = "buggy"
 mounting = "unmounted"
 compound = "Blue"
+fits = [
+  { kit = "kit/hpi/apache-c1", releases = ["release/hpi/107108", "release/hpi/107109"], type = "replaces", source = "doc/hpi/107510-apache-c1-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hpi/apache-sc", releases = ["release/hpi/107104", "release/hpi/107105"], type = "replaces", source = "doc/hpi/107431-apache-sc-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hpi/d8s", releases = ["release/hpi/106118"], type = "replaces", source = "doc/hpi/115878-vol02-hpi-d8s-rtr-060115", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hpi/vorza-buggy", releases = ["release/hpi/101850"], type = "replaces", source = "doc/hpi/115870-vol04-vorza-flux-hp-rtr-061015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
