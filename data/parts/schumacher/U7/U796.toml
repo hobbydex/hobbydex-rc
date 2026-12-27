@@ -15,6 +15,14 @@ fits = [
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/rascal", type = "direct", source = "doc/schumacher/rascal-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded", notes = "Shown on the car's exploded diagram" },
 ]
-documents = ["doc/schumacher/mi3-spares-archive", "doc/schumacher/fusion-28-turbo-spares-archive", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/fusion28-spares-archive", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/rascal-spares-archive"]
+documents = ["doc/schumacher/mi3-spares-archive", "doc/schumacher/fusion-28-turbo-spares-archive", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/fusion28-spares-archive", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/rascal-spares-archive", "doc/schumacher/bosscat-manual"]
 category = "turnbuckle"
+former_numbers = ["U796R"]
+former_ids = ["part/schumacher/U796R"]
+notes = "Schumacher's older manuals print it as U796R"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Bosscat_manual.pdf"
