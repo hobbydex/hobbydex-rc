@@ -2,18 +2,19 @@ id = "release/yokomo/dp-ty180a"
 kit = "kit/yokomo/drift-package"
 brand = "brand/yokomo"
 number = "DP-TY180A"
-name = "Drift Package (DP-TY180A)"
+name = "Drift Package Team TOYOTIRES DRIFT with GP SPORTS 180SX"
 kind = "kit"
 status = "discontinued"
-seen_by = "2017-06-14"
-seen_by_source = "https://web.archive.org/web/20170614031516/http://teamyokomo.com/download/catalog/catalog_2016_16P.pdf"
+depicts = { make = "Nissan", model = "180SX" }
+seen_by = "2012"
+seen_by_source = "doc/yokomo/2012-yokomo-catalog"
 links = [
   { site = "Yokomo", url = "https://www.teamyokomo.com/products/dp-ty180a" },
 ]
-notes = "The store lists only the item number for this kit (no title, tags or status)"
+notes = "Yokomo's catalogues print DP-TY180 up to 2015 and DP-TY180A from 2016"
 contains = [
   { part = "part/yokomo/SD-008HG", role = "listed", source = "doc/yokomo/drift-package-type-b-manual" },
   { part = "part/yokomo/SD-501SAS", role = "listed", source = "doc/yokomo/drift-package-type-b-manual" },
   { part = "part/yokomo/YS-8Y", role = "listed", source = "doc/yokomo/drift-package-type-b-manual" },
 ]
-documents = ["doc/yokomo/dp-ty180a-product-page", "doc/yokomo/drift-package-type-b-manual"]
+documents = ["doc/yokomo/dp-ty180a-product-page", "doc/yokomo/drift-package-type-b-manual", "doc/yokomo/2012-yokomo-catalog"]
