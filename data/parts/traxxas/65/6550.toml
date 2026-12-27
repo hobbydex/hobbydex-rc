@@ -3,8 +3,9 @@ brand = "brand/traxxas"
 number = "6550"
 name = "Telemetry expander, TQi radio system"
 name_source = "manual"
-documents = ["doc/traxxas/7009-7009-parts"]
+documents = ["doc/traxxas/7009-7009-parts", "doc/traxxas/6407-parts-list"]
 fits = [
   { kit = "kit/traxxas/slash-1-16", type = "direct", source = "doc/traxxas/7009-7009-parts" },
+  { kit = "kit/traxxas/xo-1", type = "direct", source = "doc/traxxas/6407-parts-list" },
 ]
 category = "radio"
