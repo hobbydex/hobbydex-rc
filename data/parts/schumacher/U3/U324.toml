@@ -11,4 +11,10 @@ fits = [
   { kit = "kit/schumacher/cat-se", type = "direct", source = "doc/schumacher/cat-se-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/cat3000", type = "direct", source = "doc/schumacher/cat3000-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/cat-se-spares-archive", "doc/schumacher/cat3000-spares-archive"]
+documents = ["doc/schumacher/cat-se-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/bosscat-manual"]
+former_numbers = ["U324G"]
+former_ids = ["part/schumacher/U324G"]
+notes = "Schumacher's older manuals print it as U324G"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Bosscat_manual.pdf"

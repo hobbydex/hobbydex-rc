@@ -2,15 +2,22 @@ id = "part/schumacher/G030"
 brand = "brand/schumacher"
 number = "G030"
 name = "Pure Silicone Shock Oil - 30w"
-notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
+notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording. Schumacher's older manuals print it as G030T"
 name_source = "ocr"
-documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/mi5-spares-archive"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/mi5-spares-archive", "doc/schumacher/big6-nitro-exploded"]
 category = "oil-grease"
 fits = [
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi5", type = "direct", source = "doc/schumacher/mi5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/xtr3eexplodedweb", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/big6-nitro", type = "direct", source = "doc/schumacher/big6-nitro-exploded", notes = "Shown on the car's exploded diagram" },
 ]
 seen_by = "2010-01-30"
 seen_by_source = "https://web.archive.org/web/20100130022810/http://www.racing-cars.com/scp/Old_Cars_and_Parts/search.asp?subcatid=193&templateid=69&sortname1=partno"
 viscosity_wt = 30
+former_numbers = ["G030T"]
+former_ids = ["part/schumacher/G030T"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/Big6_Nitro_exploded.pdf"
