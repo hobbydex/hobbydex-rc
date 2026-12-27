@@ -3,5 +3,8 @@ brand = "brand/traxxas"
 number = "4063"
 name = "Air filter inserts, 3-stage (3 sets)"
 name_source = "manual"
-documents = ["doc/traxxas/legacy-trx-12-parts-list"]
+documents = ["doc/traxxas/legacy-trx-12-parts-list", "doc/traxxas/4110-050131-4110-4104-nsstampede-parts-0"]
 category = "engine-fuel"
+fits = [
+  { kit = "kit/traxxas/nitro-stampede", type = "direct", source = "doc/traxxas/4110-050131-4110-4104-nsstampede-parts-0" },
+]

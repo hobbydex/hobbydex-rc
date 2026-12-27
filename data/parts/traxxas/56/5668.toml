@@ -2,6 +2,8 @@ id = "part/traxxas/5668"
 brand = "brand/traxxas"
 number = "5668"
 name = "Shift Linkage with Hardware"
+pack_qty = 2
+pack_qty_basis = "manual"
 seen_by = "2026-07-11"
 seen_by_source = "https://web.archive.org/web/20260711120331/https://traxxas.com/5668-shift-linkage-with-hardware"
 gtin = "020334566805"
@@ -11,3 +13,7 @@ links = [
   { site = "Traxxas", url = "https://traxxas.com/5668-shift-linkage-with-hardware" },
 ]
 category = "suspension"
+documents = ["doc/traxxas/5605-5603-parts"]
+fits = [
+  { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+]

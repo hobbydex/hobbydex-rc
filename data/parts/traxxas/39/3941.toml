@@ -1,8 +1,12 @@
 id = "part/traxxas/3941"
 brand = "brand/traxxas"
 number = "3941"
-name = "3941"
+name = "Steering drag link (4x72mm turnbuckle) (1)/ rod ends (2)/ hollow balls (2)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/39036-4-exploded-chassis-assembly", "doc/traxxas/39086-4-exploded-chassis-assembly"]
+documents = ["doc/traxxas/39036-4-exploded-chassis-assembly", "doc/traxxas/39086-4-exploded-chassis-assembly", "doc/traxxas/3905-3905-parts-071016"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/traxxas/e-maxx", type = "direct", source = "doc/traxxas/3905-3905-parts-071016" },
+]
