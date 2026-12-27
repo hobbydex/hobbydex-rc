@@ -326,6 +326,54 @@ def test_tamiya_number_twin(hard, db):
     hard(rows, name="tamiya-number-twin")
 
 
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "near-number-folds.toml"), "rb") as _f:
+    NEAR_FOLDS = tomllib.load(_f)["folds"]
+
+# names that every car's list has under a number of its own
+COMMON_NAME = re.compile(
+    r"(?i)^(?:(?:front|rear|upper|lower|left|right|main|inner|outer|\d+|[a-z]{1,2}) )*(?:[a-z]{1,2}\d? parts?|parts? [a-z]{1,2}|"
+    r"body(?: (?:set|shell|parts))?|chassis(?: setting guide)?|deck|(?:screw|metal(?: parts)?|press(?: parts)?|gear|parts?|decal|"
+    r"hardware) bag(?: [a-z])?|(?:masking )?(?:stickers?|decals?|seal)|instructions?(?: manual)?|(?:operation |instruction )?manual|"
+    r"wheels?|ty?i?res?|screws?|shaft|spring|spacer|washer|gears?)$")
+
+
+def near_number(a, b):
+    """Two numbers of one length that differ in one or two places, not only in the first (Tamiya's leading 0 or 1)."""
+    a, b = a.lower(), b.lower()
+    return len(a) == len(b) and 1 <= sum(x != y for x, y in zip(a, b)) <= 2 and a[1:] != b[1:]
+
+
+def common_name(name):
+    return bool(COMMON_NAME.match(re.sub(r"\s*[(,].*$", "", name or "").strip()))
+
+
+def test_near_number_fold(hard, db):
+    """A number folded into a part (its former_ids, or replaced_by in retired.toml) one or two figures off is a misreading only
+    when something other than the name shows it: every car has its own Body, H Parts, Screw Bag B and Instructions. Look at the
+    page that prints the number: when it prints the fold's number, the two are different parts (data/confirmed-distinct.toml);
+    when it prints the other one, say so in near-number-folds.toml. A number in the part's `numbers` is no misreading."""
+    parts = {}
+    folds = set()
+    for pid, number, name, former, numbers in db.execute("""SELECT id, json_extract(data, '$.number'), json_extract(data, '$.name'),
+            json_extract(data, '$.former_ids'), json_extract(data, '$.numbers') FROM records WHERE kind = 'part'"""):
+        parts[pid] = (str(number or ""), name, json.loads(numbers or "[]"))
+        folds |= {(old, pid) for old in json.loads(former or "[]")}
+    with open(os.path.join(RC, "data", "retired.toml"), "rb") as fh:
+        folds |= {(r["id"], r["replaced_by"]) for r in tomllib.load(fh).get("retired", []) if isinstance(r.get("replaced_by"), str)}
+    rows, seen = [], set()
+    for old, pid in sorted(folds):
+        if pid not in parts or not old.startswith(pid.rsplit("/", 1)[0] + "/"):
+            continue
+        number, name, numbers = parts[pid]
+        was = old.rsplit("/", 1)[1]
+        if near_number(was, number) and common_name(name) and was not in numbers:
+            seen.add(old)
+            if not NEAR_FOLDS.get(old):
+                rows.append((pid, f"{old} is folded into it by the name {name!r} alone: look at the page that prints it"))
+    rows += [(old, "is no such fold any more: remove its row from near-number-folds.toml") for old in sorted(set(NEAR_FOLDS) - seen)]
+    hard(rows, name="near-number-fold")
+
+
 PAGE_STEM = re.compile(r"/([^/?#]+?)(?:\.(?:html?|php|aspx))?/?(?:[?#].*)?$")
 
 

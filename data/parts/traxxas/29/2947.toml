@@ -3,9 +3,10 @@ brand = "brand/traxxas"
 number = "2947"
 name = "Balance board-XH"
 name_source = "manual"
-documents = ["doc/traxxas/6907-parts-list"]
+documents = ["doc/traxxas/6907-parts-list", "doc/traxxas/6407-parts-list"]
 fits = [
   { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+  { kit = "kit/traxxas/xo-1", type = "direct", source = "doc/traxxas/6407-parts-list" },
 ]
 category = "misc"
 category_source = "fallback"

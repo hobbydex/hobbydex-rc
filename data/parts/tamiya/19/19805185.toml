@@ -2,8 +2,8 @@ id = "part/tamiya/19805185"
 brand = "brand/tamiya"
 number = "19805185"
 name = "850 Metal Bearing"
-seen_by = "2013-01-27"
-seen_by_source = "https://web.archive.org/web/20130127213138/http://www.tamiyausa.com/pdf/manuals/58525ml.pdf"
+seen_by = "2003-03-19"
+seen_by_source = "https://web.archive.org/web/20030319100542/http://www.tamiyausa.com:80/pdf/57602.pdf"
 gtin = "4950344851850"
 pack_qty = 2
 pack_qty_basis = "page"
@@ -14,6 +14,7 @@ links = [
   { site = "tamico.de", url = "https://tamico.de/Tamiya-19805185-850-Metal-Bearing2", kind = "dealer" },
   { site = "wetronic.nl", url = "https://wetronic.nl/tamiya-19805185-bronzen-lagers-850-2st-5x8x2-5mm_nl", kind = "dealer" },
   { site = "Tamiya USA", url = "https://www.tamiyausa.com/shop/7-digit-spare-parts/rc-metal-b-bag-850-2pc-58058/", kind = "maker" },
+  { site = "RCJaz", url = "https://www.rcjaz.com/tamiya-9805185-trf419-precision-metal-bearings-p-90070027.html", kind = "dealer" },
 ]
 category = "bearing"
 equivalent_to = [
@@ -21,3 +22,9 @@ equivalent_to = [
 ]
 material = "brass"
 name_source = "ocr"
+numbers = ["9805185"]
+former_ids = ["part/tamiya/9805185"]
+documents = ["doc/tamiya/57605-manual-de"]
+fits = [
+  { kit = "kit/tamiya/trf419", type = "family", source = "doc/tamiya/57605-manual-de", notes = "The part names only the trf419 family (link_car_kits.py)" },
+]
