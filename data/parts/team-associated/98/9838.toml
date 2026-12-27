@@ -9,6 +9,11 @@ links = [ { site = "Associated Electrics", url = "https://60years.associatedelec
 name_source = "manufacturer"
 vehicle = "short-course"
 
+fits = [
+  { kit = "kit/team-associated/prolite-4x4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7038", "release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
+]
 [unstated]
 hex = "https://60years.associatedelectrics.com/sc10-kmc-tm-wheels-body-painted/"
 offset = "https://60years.associatedelectrics.com/sc10-kmc-tm-wheels-body-painted/"

@@ -1,10 +1,24 @@
 id = "part/kyosho/ORI14184"
 brand = "brand/kyosho"
 number = "ORI14184"
-name = "ORI14184"
+name = "TS RocketSports Lipo3500IBS 7.4V/25C/STD"
 seen_by = "2012-08"
 seen_by_source = "doc/kyosho/30068-t03-ultima-rb6-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30068-t03-ultima-rb6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30068-t03-ultima-rb6-im", "doc/kyosho/30962-plazma-lm-spop"]
+category = "battery"
+name_source = "ocr"
+category_source = "llm"
+voltage = 7.4
+chemistry = "lipo"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+c_rating = 25
+cells = 2
+numbers = ["14184"]
+former_ids = ["part/kyosho/14184"]
+fits = [
+  { kit = "kit/kyosho/plazma-lm", type = "replaces", source = "doc/kyosho/30962-plazma-lm-spop" },
+]
+
+[unstated]
+connector = "doc/kyosho/30962-plazma-lm-spop"

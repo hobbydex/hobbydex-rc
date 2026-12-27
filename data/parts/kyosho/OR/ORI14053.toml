@@ -1,10 +1,22 @@
 id = "part/kyosho/ORI14053"
 brand = "brand/kyosho"
 number = "ORI14053"
-name = "ORI14053"
+name = "Carbon Pro WTS 4000mAh 90C 7.4V (Tubes)"
+name_source = "manual"
 seen_by = "2012-08"
 seen_by_source = "doc/kyosho/30068-t03-ultima-rb6-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30068-t03-ultima-rb6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30068-t03-ultima-rb6-im", "doc/kyosho/30962-plazma-lm-spop"]
+category = "battery"
+voltage = 7.4
+material = "carbon"
+c_rating = 90
+capacity_mah = 4000
+cells = 2
+numbers = ["14053"]
+former_ids = ["part/kyosho/14053"]
+fits = [
+  { kit = "kit/kyosho/plazma-lm", type = "direct", source = "doc/kyosho/30962-plazma-lm-spop" },
+]
+
+[unstated]
+chemistry = "doc/kyosho/30962-plazma-lm-spop"

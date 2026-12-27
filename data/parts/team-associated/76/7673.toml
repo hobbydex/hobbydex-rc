@@ -12,6 +12,14 @@ pack_qty_basis = "manual"
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060"] },
+  { kit = "kit/team-associated/rc10gt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7056", "release/team-associated/7060", "release/team-associated/7061", "release/team-associated/7065", "release/team-associated/7068", "release/team-associated/7076", "release/team-associated/7090", "release/team-associated/7091"] },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8020"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc12l3", type = "direct", source = "doc/team-associated/store", car = "RC12L3O" },
+  { kit = "kit/team-associated/tc4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30103"] },
 ]
 equivalent_to = [
   { spec = "spec/screw/unc-4-40x5-16in-countersunk-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

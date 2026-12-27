@@ -2,14 +2,21 @@ id = "release/hpi/101580"
 kit = "kit/hpi/switch"
 brand = "brand/hpi"
 number = "101580"
+numbers = ["32710", "101581"]
 name = "RTR Switch w/ Abarth"
 kind = "rtr"
 status = "discontinued"
-seen_by = "2013-09-06"
-seen_by_source = "https://web.archive.org/web/20130906233233/http://www.hpiracing.com/en/instructions"
+announced = "2009-10-21"
+announced_source = "https://web.archive.org/web/20091117103208/http://www.hpiracing.com:80/press/index3.php"
 dimensions = { length_mm = 285, width_mm = 164, height_mm = 65, weight_g = 1080, source = "https://www.hpiracing.com/en/kit/101580" }
 documents = ["doc/hpi/101580-kit-page"]
-notes = "Release year unknown; HPI's pages state none; With an EU 2-pin plug this car was 101581"
+notes = "In the USA HPI sold this car as 32710 and with an EU 2-pin plug as 101581"
+depicts = { make = "Fiat", model = "Abarth 500" }
+links = [
+  { site = "HPI Racing (Internet Archive)", url = "https://web.archive.org/web/20091117103208/http://www.hpiracing.com:80/press/index3.php", kind = "archive" },
+  { site = "HPI Racing (Internet Archive)", url = "https://web.archive.org/web/20100214151200/http://www.hpiracing.com:80/press/index2.php", kind = "archive" },
+  { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/hpi-switch.htm", kind = "fan-site" },
+]
 contains = [
   { part = "part/hpi/1148", role = "kit", source = "doc/hpi/101580-kit-page" },
   { part = "part/hpi/38401", role = "kit", source = "doc/hpi/101580-kit-page" },
