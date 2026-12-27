@@ -11,5 +11,10 @@ links = [{ site = "Associated Electrics", url = "https://www.teamassociated.com/
 name_source = "manufacturer"
 material = "steel"
 
+fits = [
+  { kit = "kit/team-associated/rc18lm", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20100", "release/team-associated/20102"] },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20111"] },
+]
 [unstated]
 pack-count = "https://www.teamassociated.com/parts/details/21052/"
