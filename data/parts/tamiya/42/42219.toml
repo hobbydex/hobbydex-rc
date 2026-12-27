@@ -1,13 +1,14 @@
 id = "part/tamiya/42219"
 brand = "brand/tamiya"
 number = "42219"
-name = "W Cardan Joint Pipe"
+name = "Joint Casing for Double Cardan Joint Shaft (2PCS.)"
+status = "available"
 seen_by = "2013-03-16"
 seen_by_source = "https://web.archive.org/web/20130316022044/http://www.tamiya.com:80/japan/products/product_info_ex.html?col=&products_id=42219"
 gtin = "4950344422197"
-ocr_names = ["Double Cardan Joint Pipe"]
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
-name_source = "ocr"
+ocr_names = ["Double Cardan Joint Pipe", "W Cardan Joint Pipe"]
+notes = "Tamiya classes it as a regular product, made continuously"
+name_source = "manufacturer"
 category = "drivetrain"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/19000-42219", kind = "fan-site" },
@@ -31,4 +32,4 @@ fits = [
   { kit = "kit/tamiya/xv-02", type = "direct", source = "doc/tamiya/42219-product-page-ja" },
   { kit = "kit/tamiya/trf421", releases = ["release/tamiya/42391"], type = "direct", source = "doc/tamiya/42219-product-page-ja" },
 ]
-documents = ["doc/tamiya/42219-product-page-ja"]
+documents = ["doc/tamiya/42219-product-page-ja", "doc/tamiya/product-classes"]
