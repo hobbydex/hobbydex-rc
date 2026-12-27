@@ -1,10 +1,16 @@
 id = "part/kyosho/ORI65150"
 brand = "brand/kyosho"
 number = "ORI65150"
-name = "ORI65150"
+name = "Digital Setup Box"
+name_source = "manual"
 seen_by = "2011-09"
 seen_by_source = "doc/kyosho/30067-t01-ultimarb5-sp2-wc-ltd-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30067-t01-ultimarb5-sp2-wc-ltd-im"]
+documents = ["doc/kyosho/30067-t01-ultimarb5-sp2-wc-ltd-im", "doc/kyosho/30845t1-spop", "doc/kyosho/30879-mm01-spop"]
 category = "misc"
 category_source = "fallback"
+numbers = ["65150"]
+former_ids = ["part/kyosho/65150"]
+fits = [
+  { kit = "kit/kyosho/dbx", type = "replaces", source = "doc/kyosho/30845t1-spop" },
+  { kit = "kit/kyosho/drx", type = "replaces", source = "doc/kyosho/30879-mm01-spop" },
+]

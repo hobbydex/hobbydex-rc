@@ -1,10 +1,22 @@
 id = "part/kyosho/ORI14115"
 brand = "brand/kyosho"
 number = "ORI14115"
-name = "ORI14115"
+name = "Sport Power LiPo 4000 (7.4V / 25C / S Plug)"
+name_source = "manual"
 seen_by = "2009-08"
 seen_by_source = "doc/kyosho/30875-inferno-ve-im-m"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30875-inferno-ve-im-m"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30875-inferno-ve-im-m", "doc/kyosho/30895-inferno-mp9e-p"]
+category = "battery"
+connector = "Kyosho S-plug"
+voltage = 7.4
+chemistry = "lipo"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+c_rating = 25
+capacity_mah = 4000
+cells = 2
+numbers = ["14115"]
+former_ids = ["part/kyosho/14115"]
+fits = [
+  { kit = "kit/kyosho/inferno-mp9e", type = "direct", source = "doc/kyosho/30895-inferno-mp9e-p" },
+]
