@@ -1,0 +1,17 @@
+id = "part/carten/NBA262"
+brand = "brand/carten"
+number = "NBA262"
+name = "8 Spoke Wheel +1mm (Black)"
+name_source = "manual"
+category = "wheel"
+pack_qty = 4
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/m210", type = "direct", source = "doc/carten/m210-manual" },
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+]
+color = "black"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for M210FWD 210 mm are 12 mm" },
+]
+documents = ["doc/carten/m210-manual", "doc/carten/m210fwd-manual"]

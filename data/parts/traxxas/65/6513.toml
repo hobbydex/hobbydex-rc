@@ -3,9 +3,10 @@ brand = "brand/traxxas"
 number = "6513"
 name = "Transmitter, TQi 2.4GHz high output, 2-channel (transmitter only)"
 name_source = "manual"
-documents = ["doc/traxxas/7009-7009-parts"]
+documents = ["doc/traxxas/7009-7009-parts", "doc/traxxas/5605-5603-parts"]
 fits = [
   { kit = "kit/traxxas/slash-1-16", type = "direct", source = "doc/traxxas/7009-7009-parts" },
+  { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
 ]
 category = "radio"
 protocol = "TQi"
