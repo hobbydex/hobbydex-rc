@@ -65,6 +65,10 @@ class Folded(unittest.TestCase):
             with self.subTest(name):
                 self.assertEqual(self.into(old, new, docs), [(self.de["source"], True)])
 
+    def test_a_paper_that_counts_in_one_of_its_steps_is_no_fold(self):
+        old = [dict(self.de, step="A", qty=2), dict(self.de, step="B"), self.en]
+        self.assertEqual(self.into(old, [self.en]), [(self.de["source"], True)] * 2)
+
     def test_a_role_that_changes_is_no_fold(self):
         events = self.into([dict(self.de, role="listed")], [dict(self.en, role="option")])
         self.assertEqual(events, [(self.de["source"], True)])

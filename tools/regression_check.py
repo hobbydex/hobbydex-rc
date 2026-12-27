@@ -724,8 +724,9 @@ def folded_into(row, old_rows, new_rows, documents):
 
 
 def _qty(rows):
-    """The count one paper gives for a part over its rows; None when a row states none."""
-    return sum(x["qty"] for x in rows) if rows and all("qty" in x for x in rows) else None
+    """The count one paper gives for a part over its rows; None when no row states one."""
+    counts = [x["qty"] for x in rows if "qty" in x]
+    return sum(counts) if counts else None
 
 
 PROVENANCE = {"source", "sources"}
