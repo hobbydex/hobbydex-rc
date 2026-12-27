@@ -1,0 +1,16 @@
+id = "part/carten/BCH0325"
+brand = "brand/carten"
+number = "BCH0325"
+name = "Grade 12.9 Steel Screw Cap Head M3x25 (Black Nickel)"
+name_source = "manual"
+category = "screw"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+color = "black"
+equivalent_to = [
+  { spec = "spec/screw/m3x25-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "steel"
+finish = "black"
+documents = ["doc/carten/t410d-manual"]

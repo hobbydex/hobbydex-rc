@@ -1,0 +1,15 @@
+id = "part/carten/GSS0308"
+brand = "brand/carten"
+number = "GSS0308"
+name = "Grade 12.9 Steel Set Screw M3x8 (Gold Coating)"
+name_source = "manual"
+category = "screw"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+color = "gold"
+equivalent_to = [
+  { spec = "spec/screw/m3x8-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "steel"
+documents = ["doc/carten/t410d-manual"]
