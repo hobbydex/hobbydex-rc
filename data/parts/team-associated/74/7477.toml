@@ -7,3 +7,9 @@ documents = ["doc/team-associated/valkyrie-sc10-rs-race-spec-rtr-7046-7047-7048-
 category = "body"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/v2-1-02-threaded-bodies/" } ]
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/team-associated/gt2", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7022", "release/team-associated/7024"] },
+  { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
+]

@@ -14,6 +14,14 @@ links = [
 ]
 fits = [
   { kit = "kit/team-associated/rc10b84", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/apex2", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30123", "release/team-associated/30123C", "release/team-associated/30124", "release/team-associated/30124C", "release/team-associated/30126", "release/team-associated/30126C", "release/team-associated/30127", "release/team-associated/30127C", "release/team-associated/30128", "release/team-associated/30128C", "release/team-associated/30136", "release/team-associated/30137"] },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+  { kit = "kit/team-associated/rc12r6", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80916", "release/team-associated/80936", "release/team-associated/80940"] },
+  { kit = "kit/team-associated/rc8b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80945", "release/team-associated/80945RWB", "release/team-associated/80946"] },
+  { kit = "kit/team-associated/rc8b41", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80950"] },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80944"] },
+  { kit = "kit/team-associated/rc8t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80948"] },
 ]
 equivalent_to = [
   { spec = "spec/screw/m3x10-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

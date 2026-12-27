@@ -12,6 +12,9 @@ links = [
 ]
 fits = [
   { kit = "kit/team-associated/reflex-14b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4019"] },
+  { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30121"] },
 ]
 equivalent_to = [
   { spec = "spec/screw/m3x8-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

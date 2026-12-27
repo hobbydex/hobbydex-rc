@@ -8,3 +8,7 @@ gtin = "784695046092"
 documents = ["doc/team-associated/rc12r5-2-manual-and-catalog-7-16-2012"]
 category = "differential"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc12r5-thrust-cone-brushless/" } ]
+fits = [
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8022"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4018", "release/team-associated/4019"] },
+]
