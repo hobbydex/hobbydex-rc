@@ -584,6 +584,30 @@ def test_contents_of_another_car(ratchet, db):
     ratchet("contents-of-another-car", rows)
 
 
+# Numbers in the makers' own addresses, printed on nearly every manual, that are numbers of real parts too: the address
+# and the platforms the part is for.
+ADDRESS_NUMBERS = {
+    "part/hpi/92610": ("Foothill Ranch, CA 92610", set()),
+    "part/team-associated/92630": ("Lake Forest, CA 92630", {"rc10b7", "rc10b71", "rc10sc7", "rc10t7"}),
+    "part/team-associated/21062": ("21062 Bake Parkway", {"rc18b", "rc18t"}),
+}
+
+
+def test_address_number_as_part(hard, db):
+    """A line of the maker's address is no part of the car: the ZIP code of "Lake Forest, CA 92630" is also the number
+    of the RC10B7.1's steering block arms, and stood on 18 other cars. Neither `contains` nor `fits` takes such a number
+    outside the part's own platforms."""
+    marks = ",".join("?" * len(ADDRESS_NUMBERS))
+    held = db.execute(f"""SELECT l.owner, json_extract(l.row, '$.part'), json_extract(r.data, '$.kit') FROM list_rows l
+        JOIN records r ON r.id = l.owner WHERE l.field = 'contains' AND json_extract(l.row, '$.part') IN ({marks})""",
+                      list(ADDRESS_NUMBERS)).fetchall()
+    held += db.execute(f"""SELECT owner, owner, json_extract(row, '$.kit') FROM list_rows
+        WHERE field = 'fits' AND owner IN ({marks})""", list(ADDRESS_NUMBERS)).fetchall()
+    hard([(owner, f"{part} on {kit}: the maker's address there is \"{ADDRESS_NUMBERS[part][0]}\"")
+          for owner, part, kit in held if (kit or "").split("/")[-1] not in ADDRESS_NUMBERS[part][1]],
+         name="address-number-as-part")
+
+
 def test_miniz_body_as_release(hard):
     """Kyosho's MZ numbers (MZP, MZN, MZG, MZB...) are Mini-Z bodies and parts: "a spare body set and cannot be run".
     Such an item is held under data/parts/kyosho, never as a release."""
