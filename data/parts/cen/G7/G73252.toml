@@ -5,7 +5,8 @@ name = "Pinion Gear 32P 12T (sintered metal, w/set screw)"
 links = [
   { site = "CEN Racing", url = "https://www.cenracingusa.com/products/g73252-pinion-gear-32p-12t-sintered-metal-w-set-screw" },
 ]
-category = "screw"
+category = "pinion"
 
-[unstated]
-pack-count = "https://www.cenracingusa.com/products/g73252-pinion-gear-32p-12t-sintered-metal-w-set-screw"
+equivalent_to = [
+  { spec = "spec/pinion/32dp-12t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
