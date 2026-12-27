@@ -1,16 +1,10 @@
 id = "part/hobao/40001"
 brand = "brand/hobao"
 number = "40001"
-name = "Washer 5x8x0.2mm"
-notes = "Name read from a HoBao drawing label"
-category = "washer-shim"
-equivalent_to = [
-  { spec = "spec/washer/5x8x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
-]
+name = "Bevel gear"
+name_source = "manufacturer"
+category = "differential"
 documents = ["doc/hobao/cml-h2-buggy-complete-kit-parts-reference"]
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/40001-bevel-gear" },
 ]
-
-[unstated]
-pack-count = "https://hobaorc.myshopify.com/products/40001-bevel-gear"
