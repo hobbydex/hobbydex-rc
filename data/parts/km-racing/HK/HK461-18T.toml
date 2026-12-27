@@ -1,0 +1,16 @@
+id = "part/km-racing/HK461-18T"
+brand = "brand/km-racing"
+number = "HK461-18T"
+name = "Alum. Rear Side Pulley 18T"
+name_source = "manufacturer"
+seen_by = "2012-08"
+seen_by_source = "doc/km-racing/h-k1-optional-parts-2012-08"
+category = "gear"
+documents = ["doc/km-racing/h-k1-optional-parts-2012-08", "doc/km-racing/h-k1-evolution-ii-meen-version-optional-parts-2015-02"]
+fits = [
+  { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+  { kit = "kit/km-racing/h-k1-evolution-ii", type = "direct", source = "doc/km-racing/h-k1-evolution-ii-meen-version-optional-parts-2015-02" },
+  { kit = "kit/km-racing/h-k1-meen-version", type = "direct", source = "doc/km-racing/h-k1-evolution-ii-meen-version-optional-parts-2015-02" },
+]
+teeth = 18
+material = "aluminium"

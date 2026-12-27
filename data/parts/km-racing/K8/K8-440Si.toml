@@ -1,0 +1,20 @@
+id = "part/km-racing/K8-440Si"
+brand = "brand/km-racing"
+number = "K8-440Si"
+name = "Alum. Centre Mount with Bearing Bushing (Silver)"
+name_source = "manufacturer"
+seen_by = "2014-08"
+seen_by_source = "doc/km-racing/k8-spare-parts-2014-08"
+category = "bearing"
+documents = ["doc/km-racing/k8-spare-parts-2014-08"]
+includes = [
+  { part = "part/km-racing/K8-440Si", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-582", qty = 2, source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+fits = [
+  { kit = "kit/km-racing/k8", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+pack_qty = 3
+pack_qty_basis = "includes"
+color = "silver"
+material = "aluminium"

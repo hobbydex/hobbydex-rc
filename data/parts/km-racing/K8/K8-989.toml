@@ -1,0 +1,17 @@
+id = "part/km-racing/K8-989"
+brand = "brand/km-racing"
+number = "K8-989"
+name = "Washer 18x12x0.5mm"
+name_source = "manufacturer"
+seen_by = "2014-08"
+seen_by_source = "doc/km-racing/k8-spare-parts-2014-08"
+category = "washer-shim"
+documents = ["doc/km-racing/k8-spare-parts-2014-08"]
+pack_qty = 10
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/km-racing/k8", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+equivalent_to = [
+  { spec = "spec/washer/12x18x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

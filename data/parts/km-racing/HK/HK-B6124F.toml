@@ -1,0 +1,17 @@
+id = "part/km-racing/HK-B6124F"
+brand = "brand/km-racing"
+number = "HK-B6124F"
+name = "H-K1 Flange Bearing 6x12x4"
+name_source = "manufacturer"
+seen_by = "2014-08"
+seen_by_source = "doc/km-racing/k8-spare-parts-2014-08"
+category = "bearing"
+documents = ["doc/km-racing/k8-spare-parts-2014-08"]
+pack_qty = 4
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/km-racing/k8", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/flanged-6x12x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

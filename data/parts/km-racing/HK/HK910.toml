@@ -1,0 +1,24 @@
+id = "part/km-racing/HK910"
+brand = "brand/km-racing"
+number = "HK910"
+name = "H-K1 Set Screw Set"
+name_source = "manufacturer"
+seen_by = "2011-08"
+seen_by_source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08"
+category = "screw"
+documents = ["doc/km-racing/h-k1-evolution-spare-parts-2011-08", "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07", "doc/km-racing/h-k1-meen-version-spare-parts-2015-02"]
+includes = [
+  { part = "part/km-racing/HK911", qty = 15, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK912", qty = 5, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK913", qty = 15, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK914", qty = 5, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK915", qty = 5, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK916", qty = 5, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+]
+fits = [
+  { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+  { kit = "kit/km-racing/h-k1-evolution-ii", type = "direct", source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { kit = "kit/km-racing/h-k1-meen-version", type = "direct", source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+]
+pack_qty = 50
+pack_qty_basis = "includes"
