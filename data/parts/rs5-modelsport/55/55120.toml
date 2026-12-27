@@ -2,6 +2,8 @@ id = "part/rs5-modelsport/55120"
 brand = "brand/rs5-modelsport"
 number = "55120"
 name = "Differencial bearing 15x24x7"
+seen_by = "2019-04-10"
+seen_by_source = "https://web.archive.org/web/20190410081125/http://rs5-modelsport.com/images/stories/all_part_pictures/50000/55120.jpg"
 name_source = "manufacturer"
 category = "bearing"
 fits = [
@@ -18,5 +20,8 @@ links = [
 pack_qty = 2
 pack_qty_basis = "name"
 
-[unstated]
-size = "https://www.rs5-modelsport.com/index.php?id_product=55120&rewrite=55120&controller=product"
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/bearing/15x24x7", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

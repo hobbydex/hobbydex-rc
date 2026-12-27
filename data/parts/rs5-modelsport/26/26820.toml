@@ -2,6 +2,8 @@ id = "part/rs5-modelsport/26820"
 brand = "brand/rs5-modelsport"
 number = "26820"
 name = "Layshaft bearing 10x19x7"
+seen_by = "2019-04-10"
+seen_by_source = "https://web.archive.org/web/20190410045700/http://rs5-modelsport.com/images/stories/all_part_pictures/20000/26820.jpg"
 name_source = "manufacturer"
 category = "bearing"
 category_source = "curated"
@@ -29,5 +31,8 @@ links = [
 pack_qty = 2
 pack_qty_basis = "name"
 
-[unstated]
-size = "https://www.rs5-modelsport.com/index.php?id_product=26820&rewrite=26820&controller=product"
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/bearing/10x19x7", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
