@@ -2,7 +2,7 @@
 import collections, datetime, json, os, re, tomllib
 
 from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, SPACED_SCALE, brand_research_wording, record_research_wording, walk_strings, without_own_website
-
+from snapshot import RC
 
 
 def test_part_has_category(hard):
@@ -53,6 +53,28 @@ def test_number_used_twice_covers_its_own_pair_only():
     assert [r[0] for r in number_rows({**pair, ("brand/b", "2"): {"part/b/2", "part/b/x"}}, named)] == ["part/b/2"]
     assert len(number_rows({("brand/b", "1"): {"part/b/1", "part/b/1-bumper", "part/b/3"}}, named)) == 2
     assert "remove the row" in number_rows({("brand/b", "1"): {"part/b/1"}}, named)[0][1]
+
+
+def retired_rows(rows):
+    """The ids that stand more than once in the rows of retired.toml, with their count and successors."""
+    held = collections.defaultdict(list)
+    for r in rows:
+        held[r["id"]].append(r.get("replaced_by"))
+    return [(i, f"stands {len(to)} times in data/retired.toml (replaced_by {', '.join(sorted({str(t) for t in to}))}): keep one entry")
+            for i, to in sorted(held.items()) if len(to) > 1]
+
+
+def test_retired_once(hard):
+    """One entry per id in data/retired.toml: two branches that retire one record, or a union merge, leave it twice."""
+    with open(os.path.join(RC, "data", "retired.toml"), "rb") as fh:
+        hard(retired_rows(tomllib.load(fh).get("retired", [])), name="retired-once")
+
+
+def test_retired_rows_finds_the_double_only():
+    one, two = {"id": "part/b/1", "replaced_by": "part/b/2"}, {"id": "part/b/3"}
+    assert retired_rows([one, two]) == []
+    assert [r[0] for r in retired_rows([one, two, one])] == ["part/b/1"]
+    assert "part/b/2, part/b/4" in retired_rows([one, {"id": "part/b/1", "replaced_by": "part/b/4"}])[0][1]
 
 
 def test_release_has_kit(hard):

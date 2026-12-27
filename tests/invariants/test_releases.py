@@ -1,5 +1,5 @@
 """Releases: names, dates and categories (the data-only checks of the daily audit, under their audit names)."""
-import collections, functools, json, os, re, tomllib
+import collections, functools, glob, json, os, pathlib, re, tomllib
 
 from rules import HW, LIVERY_MARKET_DAYS, MARKET_DAYS, complete_diff, edition_pair, market_bucket, is_body_set_doc, is_service_pack, norm_name, number_relation, same_product_record
 from snapshot import RC
@@ -11,6 +11,24 @@ def test_date_marker_question(hard):
     hard("""SELECT id AS record, 'has a *_doubt field' AS problem FROM records WHERE kind = 'release'
         AND (json_type(data, '$.year_doubt') IS NOT NULL OR json_type(data, '$.released_doubt') IS NOT NULL
           OR json_type(data, '$.announced_doubt') IS NOT NULL)""", name="date-marker-question")
+
+
+def broken_numbers(root):
+    """The release files under root whose `numbers` list goes on over the next line."""
+    return [f for f in sorted(glob.glob(os.path.join(root, "data", "releases", "*", "*.toml")))
+            if re.search(r"(?m)^numbers\s*=\s*\[[^\]\n]*$", pathlib.Path(f).read_text(encoding="utf-8"))]
+
+
+def test_release_numbers_on_one_line(hard):
+    """A release's `numbers` stand on one line: hobbydex-tools looks a number up in the files line by line (launch_leads.py)."""
+    hard([("release/" + "/".join(f[:-len(".toml")].split(os.sep)[-2:]), "numbers goes on over more lines: write it on one") for f in broken_numbers(RC)])
+
+
+def test_release_numbers_on_one_line_finds_a_broken_list(tmp_path):
+    for name, text in {"a": 'numbers = ["1", "2"]\n', "b": 'numbers = [\n  "1",\n]\n', "c": 'numbers = ["1",\n  "2"]\n'}.items():
+        (tmp_path / "data" / "releases" / "x").mkdir(parents=True, exist_ok=True)
+        (tmp_path / "data" / "releases" / "x" / f"{name}.toml").write_text(text)
+    assert [os.path.basename(f) for f in broken_numbers(str(tmp_path))] == ["b.toml", "c.toml"]
 
 
 def test_duplicate_release_name(hard, db):
