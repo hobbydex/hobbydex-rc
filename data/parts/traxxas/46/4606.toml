@@ -5,9 +5,12 @@ name = "Ball bearings (5x8x2.5mm) (8) (for wheels only)"
 seen_by = "2002"
 seen_by_source = "doc/traxxas/legacy-street-sport-4210-parts-list"
 name_source = "manual"
-documents = ["doc/traxxas/legacy-street-sport-4210-parts-list"]
+documents = ["doc/traxxas/legacy-street-sport-4210-parts-list", "doc/traxxas/2406-050915-2406-2410-bandit-parts-0", "doc/traxxas/3606-071119-3606-parts-0", "doc/traxxas/3706-050915-3706-3710-parts-0"]
 fits = [
   { kit = "kit/traxxas/street-sport", type = "direct", source = "doc/traxxas/legacy-street-sport-4210-parts-list" },
+  { kit = "kit/traxxas/bandit", type = "direct", source = "doc/traxxas/2406-050915-2406-2410-bandit-parts-0" },
+  { kit = "kit/traxxas/stampede-2wd", type = "direct", source = "doc/traxxas/3606-071119-3606-parts-0" },
+  { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3706-050915-3706-3710-parts-0" },
 ]
 pack_qty = 8
 pack_qty_basis = "name"
