@@ -1,7 +1,7 @@
 id = "part/km-racing/HK-B10154F"
 brand = "brand/km-racing"
 number = "HK-B10154F"
-name = "H-K1 Flange Bearing 10Ч15Ч4"
+name = "H-K1 Flange Bearing 10x15x4"
 name_source = "manufacturer"
 seen_by = "2014-08"
 seen_by_source = "doc/km-racing/k8-spare-parts-2014-08"
@@ -11,4 +11,7 @@ pack_qty = 2
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/km-racing/k8", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/flanged-10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
