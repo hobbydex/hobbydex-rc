@@ -10,10 +10,15 @@ links = [
 ]
 fits = [
   { kit = "kit/kyosho/tf-5", type = "direct", source = "doc/kyosho/30822t02f-tf5-readyset-p" },
+  { kit = "kit/kyosho/inferno-mp10e", releases = ["release/kyosho/34110", "release/kyosho/34116"], type = "direct", source = "doc/kyosho/96645-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp9", releases = ["release/kyosho/33011", "release/kyosho/33013", "release/kyosho/33021c"], type = "direct", source = "doc/kyosho/96645-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp9e", releases = ["release/kyosho/34111c"], type = "direct", source = "doc/kyosho/96645-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo-3-0", releases = ["release/kyosho/33012t3", "release/kyosho/33012t4"], type = "direct", source = "doc/kyosho/96645-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 category = "washer-shim"
 color = "silver"
 provenance = "Colour read from the maker's product photo"
 
+documents = ["doc/kyosho/96645-product-page"]
 [unstated]
 pack-count = "https://rc.kyosho.com/en/96645.html"

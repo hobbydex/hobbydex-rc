@@ -10,10 +10,20 @@ pack_qty_basis = "manual"
 notes = "Name from Tamiya's manual listing (customer-service.tamiya.de)"
 links = [
   { site = "Tamiya customer service", url = "https://customer-service.tamiya.de/en/service/manuals/", kind = "maker" },
-  { site = "AsiaTees", url = "https://www.asiatees.com/display?Tamiya-TRF417-Parts-Hop-Ups-Upgrades&brand=Tamiya&model=TRF417&id=62176&pid=1", kind = "dealer" },
 ]
 category = "drivetrain"
-documents = ["doc/tamiya/42216-double-kardan-44mm"]
+documents = ["doc/tamiya/42216-double-kardan-44mm", "doc/tamiya/42216-product-page-ja"]
 fits = [
   { kit = "kit/tamiya/trf417", type = "replaces", source = "doc/tamiya/asiatees" },
+  { kit = "kit/tamiya/ff-04", releases = ["release/tamiya/84394", "release/tamiya/84422"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/ff-03", releases = ["release/tamiya/58463"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/ta08", releases = ["release/tamiya/58693"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/ta07", releases = ["release/tamiya/42326", "release/tamiya/58636"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/ta06", releases = ["release/tamiya/84352"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/tb-evo-6", releases = ["release/tamiya/84427"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/tb-04", releases = ["release/tamiya/84339"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/tb-03", releases = ["release/tamiya/84205"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/trf420x", releases = ["release/tamiya/42345"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/trf419", releases = ["release/tamiya/42301", "release/tamiya/42311", "release/tamiya/42316"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
+  { kit = "kit/tamiya/tt-02", releases = ["release/tamiya/47439"], type = "direct", source = "doc/tamiya/42216-product-page-ja" },
 ]
