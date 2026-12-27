@@ -3,6 +3,9 @@ brand = "brand/tamiya"
 number = "7800716"
 name = "Body (w/o Sticker) (B15)"
 documents = ["doc/tamiya/46015-manual-de"]
+fits = [
+  { kit = "kit/tamiya/b15", type = "family", source = "doc/tamiya/46015-manual-de", notes = "The part names only the b15 family (link_car_kits.py)" },
+]
 notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording. The card prints 7 digits and no source settles the leading 0 or 1 of its 8-digit code (tamiya.de article numbers, the data), so the number is kept as printed"
 name_source = "ocr"
 category = "body"
