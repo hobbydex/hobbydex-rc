@@ -1,18 +1,20 @@
 id = "release/schumacher/top-cat"
 kit = "kit/schumacher/top-cat"
 brand = "brand/schumacher"
+number = "K178"
 name = "TOP CAT"
 kind = "kit"
 status = "discontinued"
 announced = "2018-11-23"
 announced_source = "https://www.bigsquidrc.com/schumacher-top-cat-classic-buggy-re-release/"
+sources = { number = "https://www.bigsquidrc.com/schumacher-top-cat-classic-buggy-re-release/" }
 links = [
   { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-top-cat-classic-buggy-re-release/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-top-cat" },
   { site = "Schumacher (Wayback Machine)", url = "https://web.archive.org/web/20190112205041/http://www.racing-cars.com/scp/New_Cars_and_Parts/TOP_CAT.html", kind = "archive" },
 ]
 documents = ["doc/schumacher/top-cat-manual", "doc/schumacher/topcat-explode"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR007", role = "listed", source = "doc/schumacher/top-cat-manual" },
   { part = "part/schumacher/CR009", role = "listed", source = "doc/schumacher/top-cat-manual" },
