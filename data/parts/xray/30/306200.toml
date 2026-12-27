@@ -16,5 +16,6 @@ fits = [
   { kit = "kit/xray/t1", car = "T1M", type = "replaces", source = "doc/xray/portal-795" },
   { kit = "kit/xray/t2", releases = ["release/xray/300102"], type = "replaces", source = "doc/xray/portal-2913" },
   { kit = "kit/xray/t3", releases = ["release/xray/300015", "release/xray/300016", "release/xray/300103"], type = "replaces", source = "doc/xray/portal-3315" },
+  { kit = "kit/xray/t2", type = "replaces", replaces = "part/xray/306210", source = "doc/xray/portal-2913", notes = "Same part in another material (link_upgrades.py)" },
 ]
 material = "aluminium"

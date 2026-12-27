@@ -2,15 +2,21 @@ id = "part/hpi/3854"
 brand = "brand/hpi"
 number = "3854"
 name = "Vintage Stock Car Wheel 26mm Black (0mm Offset)"
+seen_by = "2013-12-19"
+seen_by_source = "https://web.archive.org/web/20131219094846/http://www.hpiracing.com:80/en/part/3854"
 name_source = "manual"
 documents = ["doc/hpi/12026-sprint-2-sport-glb-m-v1"]
 category = "wheel"
 fits = [
   { kit = "kit/hpi/sprint-2", type = "replaces", source = "doc/hpi/12026-sprint-2-sport-glb-m-v1" },
+  { kit = "kit/hpi/rs4-sport-3", type = "direct", source = "doc/hpi/part-pages" },
 ]
 color = "black"
 
 offset_mm = 0
+links = [
+  { site = "HPI Racing", url = "https://www.hpiracing.com/en/part/3854" },
+]
 [unchecked]
 size = "doc/hpi/12026-sprint-2-sport-glb-m-v1"
 hex = "doc/hpi/12026-sprint-2-sport-glb-m-v1"

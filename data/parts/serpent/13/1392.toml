@@ -7,3 +7,6 @@ pack_qty = 2
 pack_qty_basis = "manual"
 documents = ["doc/serpent/903004-old-4089"]
 category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/15x24x5", match = "close", notes = "Width not stated in the name; 5 mm is the standard width of a 15x24 bearing (6802)" },
+]

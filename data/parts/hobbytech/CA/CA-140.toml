@@ -2,6 +2,11 @@ id = "part/hobbytech/CA-140"
 brand = "brand/hobbytech"
 number = "CA-140"
 name = "Lexan®"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/notice-rogue-terra-guide-de-r-f", "doc/hobbytech/notice-rogue-terra-web"]
 category = "body-accessory"
+fits = [
+  { kit = "kit/hobbytech/rogt", releases = ["release/hobbytech/rogt-or-rtr", "release/hobbytech/rogt-ye-rtr"], type = "replaces", source = "doc/hobbytech/notice-rogue-terra-brushed-web", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
