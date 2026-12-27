@@ -1,0 +1,15 @@
+id = "part/carten/NHA549"
+brand = "brand/carten"
+number = "NHA549"
+name = "Washer (3x5x0.5mm)"
+name_source = "manual"
+category = "washer-shim"
+pack_qty = 10
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/washer/3x5x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+documents = ["doc/carten/t410d-manual"]
