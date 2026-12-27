@@ -6,6 +6,9 @@ seen_by = "2010-07-02"
 seen_by_source = "https://web.archive.org/web/20100702090503/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Mi4LP_Pro_CF/u3774.html"
 name_source = "manual"
 documents = ["doc/schumacher/mi4cxl-manual"]
+fits = [
+  { kit = "kit/schumacher/mi4", type = "family", source = "doc/schumacher/mi4cxl-manual", notes = "The part names only the mi4 family (link_car_kits.py)" },
+]
 category = "steering"
 links = [
   { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20100702090503/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Mi4LP_Pro_CF/u3774.html", kind = "archive" },
