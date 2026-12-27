@@ -11,6 +11,8 @@ documents = ["doc/team-associated/30114d-apex-lexus-and-scion-manual"]
 links = [ { site = "Associated Electrics", url = "https://www.teamassociated.com/parts/details/31441/" } ]
 fits = [
   { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/apex", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30112"] },
+  { kit = "kit/team-associated/tc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30109"] },
 ]
 equivalent_to = [
   { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },

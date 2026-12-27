@@ -12,6 +12,12 @@ category = "bearing"
 color = "silver"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/nomad-db8", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80900", "release/team-associated/80905", "release/team-associated/80907", "release/team-associated/80908", "release/team-associated/80908C"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80911", "release/team-associated/80911-25", "release/team-associated/80911-28"] },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store" },
+]
 [unstated]
 size = "https://60years.associatedelectrics.com/ft-drivetrain-bearing-set/"
 pack-count = "https://60years.associatedelectrics.com/ft-drivetrain-bearing-set/"
