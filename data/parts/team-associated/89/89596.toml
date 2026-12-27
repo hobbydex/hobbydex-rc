@@ -15,5 +15,11 @@ equivalent_to = [
   { spec = "spec/pinion/mod1-21t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
 
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80901", "release/team-associated/80901-25", "release/team-associated/80901-28", "release/team-associated/80904", "release/team-associated/80907", "release/team-associated/80908", "release/team-associated/80908C"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80911", "release/team-associated/80911-25", "release/team-associated/80911-28"] },
+  { kit = "kit/team-associated/rival", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80931", "release/team-associated/80931-25", "release/team-associated/80931-28", "release/team-associated/80932", "release/team-associated/80933", "release/team-associated/80934"] },
+]
 [unstated]
 bore = "https://60years.associatedelectrics.com/pinion-21t-mod-1-p/"

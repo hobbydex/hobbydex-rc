@@ -12,6 +12,10 @@ links = [
 fits = [
   { kit = "kit/team-associated/rc10-custom-race-car-6x6", type = "direct", source = "doc/team-associated/store" },
   { kit = "kit/team-associated/rc10-pickup-truck", type = "direct", source = "doc/team-associated/40015-page" },
+  { kit = "kit/element-rc/enduro", type = "direct", source = "doc/team-associated/store", releases = ["release/element-rc/40102", "release/element-rc/40110", "release/element-rc/40111", "release/element-rc/40111C", "release/element-rc/40113", "release/element-rc/40113C", "release/element-rc/40114", "release/element-rc/40115", "release/element-rc/40115C", "release/element-rc/40135"] },
+  { kit = "kit/team-associated/apex2", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30123", "release/team-associated/30123C", "release/team-associated/30124", "release/team-associated/30124C", "release/team-associated/30126", "release/team-associated/30126C", "release/team-associated/30127", "release/team-associated/30127C", "release/team-associated/30128", "release/team-associated/30128C", "release/team-associated/30136", "release/team-associated/30137"] },
+  { kit = "kit/team-associated/mt12", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/40007C", "release/team-associated/40008C"] },
+  { kit = "kit/team-associated/rival-mt10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20517C"] },
 ]
 equivalent_to = [
   { spec = "spec/screw/m2.5x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
