@@ -39,11 +39,9 @@ def test_contains_kit_and_listed(ratchet):
     """No part both in the box (role kit) and "also listed" (role listed) for one release: the in-box row says it all,
     so a writer that learns a part is in the box writes the kit row in place of the listed one (Rlaarlo's standard
     parts, hobbydex-tools tools/import_rlaarlo.py)."""
-    ratchet("contains-kit-and-listed", """SELECT k.owner AS record, 'contains ' || json_extract(k.row, '$.part') || ' in the box and also listed' AS problem
-        FROM list_rows k JOIN list_rows l ON l.owner = k.owner AND l.field = 'contains'
-          AND json_extract(l.row, '$.part') = json_extract(k.row, '$.part') AND json_extract(l.row, '$.role') = 'listed'
-        WHERE k.field = 'contains' AND json_extract(k.row, '$.role') = 'kit'
-        GROUP BY k.owner, json_extract(k.row, '$.part')""")
+    ratchet("contains-kit-and-listed", """SELECT owner AS record, 'contains ' || json_extract(row, '$.part') || ' in the box and also listed' AS problem
+        FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.role') IN ('kit', 'listed')
+        GROUP BY owner, json_extract(row, '$.part') HAVING count(DISTINCT json_extract(row, '$.role')) = 2""")
 
 
 def test_contains_row_unique(ratchet):

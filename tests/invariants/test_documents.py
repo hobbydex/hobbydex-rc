@@ -40,11 +40,13 @@ def test_doc_placeholder_title(ratchet, db):
 def test_manual_shared_through_unknown_kit(hard):
     """Releases of a catch-all kit (kit/<brand>/unknown-...) share no chassis: a manual listed by a fan site goes to the
     one release it is for, never to the others of that kit."""
-    hard("""SELECT d.id AS record, count(*) || ' releases of ' || json_extract(r.data, '$.kit') || ' share it' AS problem
-        FROM records d, json_each(d.data, '$.releases') e JOIN records r ON r.id = e.value AND r.kind = 'release'
-        WHERE d.kind = 'doc' AND json_extract(d.data, '$.publisher') = 'company/rcscrapyard'
-          AND json_extract(r.data, '$.kit') LIKE 'kit/%/unknown%'
-        GROUP BY d.id, json_extract(r.data, '$.kit') HAVING count(*) > 1""", name="manual-shared-through-unknown-kit")
+    # both sides first: a planner that joins the release by its kind reads every release for every listed row
+    hard("""WITH unknown AS MATERIALIZED (SELECT id, json_extract(data, '$.kit') AS kit FROM records
+            WHERE kind = 'release' AND json_extract(data, '$.kit') LIKE 'kit/%/unknown%'),
+          listed AS MATERIALIZED (SELECT d.id AS doc, e.value AS release FROM records d, json_each(d.data, '$.releases') e
+            WHERE d.kind = 'doc' AND json_extract(d.data, '$.publisher') = 'company/rcscrapyard')
+        SELECT doc AS record, count(*) || ' releases of ' || kit || ' share it' AS problem
+        FROM listed JOIN unknown ON unknown.id = listed.release GROUP BY doc, kit HAVING count(*) > 1""", name="manual-shared-through-unknown-kit")
 
 
 def test_horizon_doc_no_page(ratchet):
