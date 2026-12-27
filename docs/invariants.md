@@ -60,6 +60,8 @@ Tamiya's two number forms (`test_parts.py`, hard): `tamiya-number-twin` fails a 
 19805629. The pairs held before 2026-12-27 are listed in `tests/invariants/tamiya-number-twins.toml`, which only gets shorter.
 
 Retired records (`test_records.py`, hard): `retired-once` fails an id with more than one entry in `data/retired.toml`.
+Blurred numbers (`test_parts.py`, hard): `tamiya-number-blurred-eight` fails a Tamiya part whose 8-digit number begins 1960
+or 1990. No such number exists; the card prints 1980.
 
 Folds by a near number (`test_parts.py`, hard): `near-number-fold` fails a number folded into a part one or two figures off
 (`former_ids`, or `replaced_by` in `data/retired.toml`) when the name is one every car has (Body, H Parts, Screw Bag B,
