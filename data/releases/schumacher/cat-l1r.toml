@@ -1,16 +1,19 @@
 id = "release/schumacher/cat-l1r"
 kit = "kit/schumacher/cat-l1r"
 brand = "brand/schumacher"
+number = "K201"
 name = "CAT L1R"
 kind = "kit"
 status = "discontinued"
 announced = "2022-12-16"
 announced_source = "https://www.youtube.com/watch?v=zFcfHHREkiA"
+sources = { number = "https://www.bigsquidrc.com/schumacher-1-10-cat-l1r-4wd-race-buggy-kit/" }
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-1-10-cat-l1r-4wd-race-buggy-kit/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-cat-l1r" },
 ]
 documents = ["doc/schumacher/catl1r-exploded-diagram-v2", "doc/schumacher/catl1r-instruction-manual-v2", "doc/schumacher/youtube-zFcfHHREkiA"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR024", role = "listed", source = "doc/schumacher/catl1r-instruction-manual-v2" },
   { part = "part/schumacher/CR035", role = "listed", source = "doc/schumacher/catl1r-instruction-manual-v2" },
