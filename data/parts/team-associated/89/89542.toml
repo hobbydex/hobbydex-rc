@@ -12,6 +12,8 @@ category = "shock-spring"
 color = "green"
 fits = [
   { kit = "kit/team-associated/rc8", type = "replaces", source = "doc/team-associated/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/team-associated/nomad-db8", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80933", "release/team-associated/80934"] },
 ]
 rate_lb_in = 4
 range = "team-associated/rc-ft-springs-rate-springs"
