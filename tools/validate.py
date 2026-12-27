@@ -420,6 +420,8 @@ def check_release_twins(docs, ids, errors):
         if kind == "release":
             # the part a release is: its brand and number, or the part of its id (a number a brand prints with a prefix)
             pids = {release_own_part(d), "part/" + d["id"][len("release/"):]} - {None}
+            if isinstance(d.get("numbers"), list) and str(d.get("brand", "")).startswith("brand/"):
+                pids |= {f"part/{d['brand'][len('brand/'):]}/{n}" for n in d["numbers"] if isinstance(n, str)}
             for pid in pids:
                 own.setdefault(pid, path)
             for row in d.get("contains", []) or []:
@@ -2182,6 +2184,26 @@ def main():
             other = claimed.setdefault((d.get("brand"), n.upper()), d.get("id"))
             if other != d.get("id"):
                 errors.append(f"{path}: number {n} is also {other}: one record per part")
+    # numbers of a release: the other numbers the same car is sold under (docs/schema.md "numbers of a release")
+    sold = {}
+    for path, kind, d in docs:
+        if kind == "release" and d.get("number"):
+            sold.setdefault((d.get("brand"), str(d["number"]).upper()), d.get("id"))
+    for path, kind, d in docs:
+        if kind != "release" or "numbers" not in d:
+            continue
+        nums = d["numbers"]
+        if not isinstance(nums, list) or not nums or not all(isinstance(n, str) and re.match(r"^[A-Za-z0-9][A-Za-z0-9.+\-]*$", n) for n in nums):
+            errors.append(f"{path}: numbers should be a non-empty list of item numbers")
+            continue
+        if not d.get("number"):
+            errors.append(f"{path}: numbers needs number, the one the release is known by")
+        if len({n.upper() for n in nums}) != len(nums) or str(d.get("number", "")).upper() in {n.upper() for n in nums}:
+            errors.append(f"{path}: numbers repeats a number or the release's own number")
+        for n in nums:
+            other = sold.setdefault((d.get("brand"), n.upper()), d.get("id"))
+            if other != d.get("id"):
+                errors.append(f"{path}: number {n} is also {other}: a number names one release")
     counts = {}
     for _, kind, _ in docs:
         counts[kind] = counts.get(kind, 0) + 1

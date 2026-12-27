@@ -326,6 +326,14 @@ def test_tamiya_number_twin(hard, db):
     hard(rows, name="tamiya-number-twin")
 
 
+def test_tamiya_number_blurred_eight(hard, db):
+    """No Tamiya number begins 1960 or 1990: it is a 1980 number whose 8 was read as 6 or 9. Take the printed number."""
+    hard([(pid, f"no Tamiya number begins {number[:4]}: look for 1980{number[4:]} on the card") for pid, number in db.execute(
+        """SELECT id, json_extract(data, '$.number') FROM records WHERE kind = 'part' AND id LIKE 'part/tamiya/%'
+           AND (json_extract(data, '$.number') LIKE '1960____' OR json_extract(data, '$.number') LIKE '1990____')""")],
+        name="tamiya-number-blurred-eight")
+
+
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "near-number-folds.toml"), "rb") as _f:
     NEAR_FOLDS = tomllib.load(_f)["folds"]
 

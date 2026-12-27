@@ -244,6 +244,13 @@ re-release. Keyed by manufacturer item number when there is one, otherwise by a
 slug (`xb4-2013`, `xb8e-2021`). `status` is
 announced | released | discontinued. A release whose `released` (or `year`) is still to come is `announced`, never `released`: validate.py checks it at year, month and day precision. Nothing flips the status by hand when the day passes: the site shows an announced release as released once the last day of its `released` period is over (hobbydex src/lib/data.ts statusOf, computed at build time by the daily deploy); the TOML is corrected on the next import. `name` does not repeat the brand: the site prints the brand in front, so "Hosim 16207 RTR" is stored as "16207 RTR" (validate.py checks it).
 
+`numbers` (optional): the other item numbers the same car is sold under, when the maker or its importer gives it a second one (Kyosho 30551R-B is KYOD49 in the USA). Only from a paper or page that says it is the same car: the same box in another country, a list that prints both numbers, a car the maker sells on unchanged under a new number. A colour, a build or another content is a release of its own; a version that differs only in the battery pack, the charger, the plug or the country is not: its number goes in `numbers`, and `notes` says what differs (58034-5 is 58034-1 with an AC charger). `number` is the one the maker's own list prints. No number names two releases of a brand, and none of them is a part (validate.py checks). `notes` says who uses which number. The list stands on one line.
+
+```toml
+number = "30551R-B"
+numbers = ["KYOD49"]
+```
+
 `kind` (optional: left out when no source states the build) is the build the buyer gets, one of kit | rtr | arr | roller | print:
 
 - `kit`: built by the buyer; the electronics are usually bought separately.
