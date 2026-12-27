@@ -1,5 +1,5 @@
 """Fields a record may not leave empty (NOT NULL), and the known gaps that may only shrink."""
-import datetime, json, re
+import collections, datetime, json, os, re, tomllib
 
 from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, SPACED_SCALE, brand_research_wording, record_research_wording, walk_strings, without_own_website
 
@@ -20,15 +20,25 @@ def test_part_has_number(hard):
           AND coalesce(json_extract(b.data, '$.item_numbers'), 1) != 0""")
 
 
-def test_part_number_unique(hard):
-    """No two parts of one brand under one number (a number, or one of numbers)."""
-    hard("""WITH n AS (
-          SELECT id, json_extract(data, '$.brand') AS brand, json_extract(data, '$.number') AS num FROM records
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "numbers-used-twice.toml"), "rb") as _f:
+    USED_TWICE = {tuple(sorted(r["parts"])): r["number"] for r in tomllib.load(_f)["numbers"]}
+
+
+def test_part_number_unique(hard, db):
+    """No two parts of one brand under one number (a number, or one of numbers). A number that the maker printed for two
+    different parts has its records in numbers-used-twice.toml, with the papers; a pair that is gone leaves that list."""
+    held = collections.defaultdict(set)
+    for pid, brand, num in db.execute("""SELECT id, json_extract(data, '$.brand'), json_extract(data, '$.number') FROM records
             WHERE kind = 'part' AND json_extract(data, '$.number') IS NOT NULL
           UNION ALL SELECT r.id, json_extract(r.data, '$.brand'), j.value FROM records r, json_each(r.data, '$.numbers') j
-            WHERE r.kind = 'part' AND json_type(r.data, '$.numbers') = 'array')
-        SELECT min(id) AS record, brand || ' number ' || num || ' is on ' || group_concat(DISTINCT id) AS problem
-        FROM n GROUP BY brand, num HAVING count(DISTINCT id) > 1""")
+            WHERE r.kind = 'part' AND json_type(r.data, '$.numbers') = 'array'"""):
+        held[brand, num].add(pid)
+    twice = {tuple(sorted(ids)): (brand, num) for (brand, num), ids in held.items() if len(ids) > 1 and
+             USED_TWICE.get(tuple(sorted(ids))) != num}
+    rows = [(ids[0], f"{brand} number {num} is on {','.join(ids)}") for ids, (brand, num) in sorted(twice.items())]
+    rows += [(ids[0], f"number {num} is no longer on {' and '.join(ids)}: remove the row from numbers-used-twice.toml")
+             for ids, num in sorted(USED_TWICE.items()) if not any(k[1] == num and v == set(ids) for k, v in held.items())]
+    hard(rows, name="part-number-unique")
 
 
 def test_release_has_kit(hard):
