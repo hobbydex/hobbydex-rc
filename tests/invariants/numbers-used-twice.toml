@@ -1,0 +1,8 @@
+# Part numbers that a maker printed for two different parts (test_records.py, part-number-unique): the records that share
+# the number, and the papers. A row needs two papers of the maker that name two different parts under the number; with
+# less, the second record is a double and is folded. A row whose pair is gone fails the check and is removed.
+# The Horizon importer needs the number in hobbydex-tools tools/data/reused_numbers.tsv as well.
+[[numbers]]
+number = "LOSA4118"
+parts = ["part/losi/LOSA4118", "part/losi/LOSA4118-bumper"]
+papers = "Front bumper: XXX-T MF2 manual page 42, Speed-NT parts list page 2; 18T pinion: LOS03013T1 manual, replacement parts"
