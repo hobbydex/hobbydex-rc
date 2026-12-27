@@ -14,3 +14,10 @@ material = "aluminium"
 equivalent_to = [
   { spec = "spec/screw/m2.5x4-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+fits = [
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8020"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4018"] },
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20105"] },
+  { kit = "kit/team-associated/rc18mt", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20100", "release/team-associated/20102"] },
+]

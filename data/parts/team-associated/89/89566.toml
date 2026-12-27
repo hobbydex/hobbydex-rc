@@ -13,4 +13,7 @@ color = "blue"
 material = "aluminium"
 fits = [
   { kit = "kit/team-associated/rc8", releases = ["release/team-associated/80908", "release/team-associated/80908C", "release/team-associated/80909"], type = "replaces", source = "doc/team-associated/manual-rc8-2rsrtr", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80900", "release/team-associated/80901", "release/team-associated/80901-25", "release/team-associated/80901-28", "release/team-associated/80902", "release/team-associated/80904", "release/team-associated/80905"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80911", "release/team-associated/80911-25", "release/team-associated/80911-28", "release/team-associated/80912", "release/team-associated/80915"] },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store" },
 ]

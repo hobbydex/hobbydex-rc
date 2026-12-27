@@ -8,3 +8,8 @@ name_source = "ocr"
 documents = ["doc/team-associated/valkyrie-sc10-rs-race-spec-rtr-7046-7047-7048-7049-manual"]
 category = "differential"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/sc10-ft-ball-diff-outdrives/" } ]
+fits = [
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9036", "release/team-associated/9038", "release/team-associated/9039", "release/team-associated/9039C", "release/team-associated/9039LC", "release/team-associated/9040", "release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7023", "release/team-associated/7036", "release/team-associated/7037", "release/team-associated/7037C", "release/team-associated/7037LC", "release/team-associated/7058", "release/team-associated/7058C"] },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
+]

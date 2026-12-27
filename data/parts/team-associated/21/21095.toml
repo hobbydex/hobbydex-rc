@@ -9,3 +9,8 @@ documents = ["doc/team-associated/20110-drawing-18b-mt-t"]
 category = "drivetrain"
 links = [{ site = "Associated Electrics", url = "https://www.teamassociated.com/parts/details/21095/" }, { site = "Team Associated", url = "https://60years.associatedelectrics.com/stub-axles/" }]
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20106", "release/team-associated/20108"] },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20111"] },
+]

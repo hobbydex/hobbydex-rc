@@ -11,6 +11,10 @@ links = [ { site = "Associated Electrics", url = "https://60years.associatedelec
 mounting = "unmounted"
 insert = "included"
 
+fits = [
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20100", "release/team-associated/20102", "release/team-associated/20103"] },
+]
 [unstated]
 compound = "https://60years.associatedelectrics.com/narrow-mini-pin-tires-with-foam-inserts/"
 size = "https://60years.associatedelectrics.com/narrow-mini-pin-tires-with-foam-inserts/"

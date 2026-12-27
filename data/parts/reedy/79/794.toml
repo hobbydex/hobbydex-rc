@@ -11,3 +11,8 @@ links = [
 equivalent_to = [
   { spec = "spec/connector/bullet-5mm", match = "functional" },
 ]
+fits = [
+  { kit = "kit/team-associated/rb10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/90031", "release/team-associated/90031C", "release/team-associated/90032", "release/team-associated/90032C"] },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80940"] },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80918"] },
+]

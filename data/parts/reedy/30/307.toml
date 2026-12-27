@@ -19,6 +19,10 @@ capacity_mah = 250
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
 
+fits = [
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8022"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4020"] },
+]
 [unstated]
 c-rating = "https://60years.associatedelectrics.com/reedy-250mah-6-6v-life-rx-battery/"
 connector = "https://60years.associatedelectrics.com/reedy-250mah-6-6v-life-rx-battery/"
