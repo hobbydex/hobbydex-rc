@@ -8,3 +8,7 @@ fits = [
   { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3706-050915-3706-3710-parts-0" },
 ]
 category = "body"
+scale = "1/10"
+related = [
+  { part = "part/traxxas/3614", relation = "requires", notes = "link_part_refs" },
+]

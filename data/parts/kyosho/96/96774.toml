@@ -30,6 +30,8 @@ fits = [
   { kit = "kit/kyosho/nitro-tracker", type = "direct", source = "doc/kyosho/33101-nitro-tracker-spop" },
   { kit = "kit/kyosho/tf-5", type = "direct", source = "doc/kyosho/30822t02f-tf5-readyset-p" },
   { kit = "kit/kyosho/usa-1-nitro", type = "direct", source = "doc/kyosho/33155-usa-1-nitro-readyset-spare-and-option-parts" },
+  { kit = "kit/kyosho/inferno-gt2-ve", releases = ["release/kyosho/30940"], type = "direct", source = "doc/kyosho/96774-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp777", releases = ["release/kyosho/31780", "release/kyosho/31780s21"], type = "direct", source = "doc/kyosho/96774-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 equivalent_to = [
   { spec = "spec/washer/5x20x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
@@ -39,3 +41,4 @@ links = [
 ]
 name_source = "manufacturer"
 former_names = ["5x20x0.2mm Shim"]
+documents = ["doc/kyosho/96774-product-page"]
