@@ -6,7 +6,7 @@ seen_by = "2010-02-06"
 seen_by_source = "https://web.archive.org/web/20100206190051/http://www.racing-cars.com:80/scp/Old_Cars_and_Parts/search.asp?subcatid=162&templateid=69&sortname1=partno"
 gtin = "5051294014476"
 category = "gear"
-documents = ["doc/schumacher/top-cat-manual", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/firebladeusa-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/storm-n2000-spares-archive"]
+documents = ["doc/schumacher/top-cat-manual", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/firebladeusa-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/storm-n2000-spares-archive", "doc/schumacher/cat3exp", "doc/schumacher/lotus-exploded"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/nitrosst/95t-whisper-gear-48-d-p-u229" } ]
 fits = [
   { kit = "kit/schumacher/mission", type = "direct", source = "doc/schumacher/missionexp", notes = "Shown on the car's exploded diagram" },
@@ -18,4 +18,13 @@ fits = [
   { kit = "kit/schumacher/nitro21xtr", type = "direct", source = "doc/schumacher/nitro21xtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/nitro21xtr-tt", type = "direct", source = "doc/schumacher/nitro21xtr-tt-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/storm-n2000", type = "direct", source = "doc/schumacher/storm-n2000-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/big6-nitro", type = "direct", source = "doc/schumacher/big6-nitro-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/bosscat", type = "direct", source = "doc/schumacher/bosscat-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/fireblade-evo", type = "direct", source = "doc/schumacher/evo2-explodedcopy", notes = "Shown on the car's exploded diagram" },
 ]
+former_numbers = ["U229L"]
+former_ids = ["part/schumacher/U229L"]
+notes = "Schumacher's older manuals print it as U229L"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/lotus_exploded.pdf"

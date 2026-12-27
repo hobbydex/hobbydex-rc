@@ -10,6 +10,11 @@ fits = [
   { kit = "kit/schumacher/club10-mk1", type = "direct", source = "doc/schumacher/club10-mk1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/nitro10-mk2", type = "direct", source = "doc/schumacher/nitro10-mk2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/bosscat-spares-archive", "doc/schumacher/club10-mk1-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive"]
+documents = ["doc/schumacher/bosscat-spares-archive", "doc/schumacher/club10-mk1-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive", "doc/schumacher/bosscat-manual"]
 category = "suspension"
 category_source = "llm"
+former_numbers = ["U1128E"]
+notes = "Schumacher's older manuals print it as U1128E"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Bosscat_manual.pdf"
