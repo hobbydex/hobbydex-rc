@@ -522,3 +522,11 @@ def test_contents_of_another_car(ratchet, db):
         if other:
             rows.append((r, f"contents only from {', '.join(sorted(papers))}, a paper of {other}"))
     ratchet("contents-of-another-car", rows)
+
+
+def test_miniz_body_as_release(hard):
+    """Kyosho's MZ numbers (MZP, MZN, MZG, MZB...) are Mini-Z bodies and parts: "a spare body set and cannot be run".
+    Such an item is held under data/parts/kyosho, never as a release."""
+    hard("""SELECT id AS record, 'a Mini-Z body or part number: ' || json_extract(data, '$.number') AS problem FROM records
+        WHERE kind = 'release' AND id LIKE 'release/kyosho/%' AND json_extract(data, '$.number') LIKE 'MZ%'""",
+         name="miniz-body-as-release")
