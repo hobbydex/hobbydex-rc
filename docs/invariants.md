@@ -62,6 +62,10 @@ Folds by a near number (`test_parts.py`, hard): `near-number-fold` fails a numbe
 Instructions). Look at the page: two real numbers go to `data/confirmed-distinct.toml` as two parts; a misreading gets a row in
 `tests/invariants/near-number-folds.toml` that says which page prints what.
 
+Numbers misread on a card (`test_releases.py`, hard): `misread-card-row` fails a contents row with a number that its paper
+does not print, for the readings in `tests/invariants/misread-card-rows.toml` (paper, page, the number read, the number printed).
+A reading that turns out wrong gets its row there with the data fix, so the next import cannot bring it back.
+
 Number suffixes (`test_parts.py`, hard): `part-name-led-by-number-suffix` fails a Kyosho part whose name starts with the
 end of a sub-item's number ("01 Shock Cap" on IFW140 while IFW140-01 exists).
 
