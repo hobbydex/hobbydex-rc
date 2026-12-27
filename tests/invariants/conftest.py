@@ -8,9 +8,11 @@ count grew (docs/invariants.md).
 Options: --limit N (offending records shown per failure, default 20; 0 shows all), --update-baselines (write the
 lower counts of this run into baseline.toml; never raises one), --audit-json FILE (every invariant's offending records
 in the daily audit's format, by name: the PC audit publishes them beside its cache checks). Budget: the whole run is meant to take about a minute;
-over WARN_S it says so, over FAIL_S the run fails (a slow new invariant must not creep in).
+over WARN_S it says so, over FAIL_S the run fails (a slow new invariant must not creep in). Over means both by the
+clock and in computing time (this process, its children and the xdist workers): a busy computer makes a run wait, and
+workers side by side add up their computing time; neither says that an invariant is slow.
 """
-import fcntl, functools, glob, json, os, shutil, subprocess, sys, tempfile, time, tomllib, warnings
+import fcntl, functools, glob, json, os, resource, shutil, subprocess, sys, tempfile, time, tomllib, warnings
 
 import pytest
 
@@ -19,7 +21,12 @@ import snapshot  # noqa: E402
 
 BASELINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "baseline.toml")
 WARN_S, FAIL_S = 120, 300
-_state = {"t0": time.monotonic(), "lowered": {}}
+_state = {"t0": time.monotonic(), "lowered": {}, "workers_s": 0.0}
+
+
+def computing_s():
+    """The computing time of this process and its finished children, in seconds."""
+    return sum(u.ru_utime + u.ru_stime for u in map(resource.getrusage, (resource.RUSAGE_SELF, resource.RUSAGE_CHILDREN)))
 
 
 def pytest_addoption(parser):
@@ -90,6 +97,10 @@ def pytest_report_header(config):
         return f"invariants: {n} record files loaded in {s:.1f} s ({snapshot.WORKERS} processes)"
 
 
+def pytest_testnodedown(node, error):   # xdist hook: a worker that ended reports its computing time
+    _state["workers_s"] += getattr(node, "workeroutput", {}).get("computing_s", 0.0)
+
+
 def pytest_unconfigure(config):
     if hasattr(config, "workerinput") or config.getoption("--snapshot") or not hasattr(config, "invariants_db"):
         return
@@ -103,16 +114,18 @@ def pytest_unconfigure(config):
 
 def pytest_sessionfinish(session, exitstatus):
     if hasattr(session.config, "workerinput"):
+        session.config.workeroutput["computing_s"] = computing_s()
         return
     if session.config.getoption("--audit-json"):
         write_audit_json(session.config.getoption("--audit-json"))
-    took = time.monotonic() - _state["t0"]
+    clock, computing = time.monotonic() - _state["t0"], computing_s() + _state["workers_s"]
+    took = min(clock, computing)
     tr = session.config.pluginmanager.get_plugin("terminalreporter")
     if tr:   # the counts of the step unit's end line (tools/check_ids.py done)
         from check_ids import done
         done(**{k: len(tr.stats.get(k, [])) for k in ("passed", "failed", "skipped", "error")})
     if tr:
-        tr.write_line(f"invariants: the run took {took:.0f} s (budget: warn over {WARN_S} s, fail over {FAIL_S} s)")
+        tr.write_line(f"invariants: the run took {clock:.0f} s by the clock, {computing:.0f} s of computing time (budget, for the lower one: warn over {WARN_S} s, fail over {FAIL_S} s)")
     if took > FAIL_S:
         if tr:
             tr.write_line(f"invariants: FAILED: over the {FAIL_S} s budget; find the slow invariant with --durations=5")
