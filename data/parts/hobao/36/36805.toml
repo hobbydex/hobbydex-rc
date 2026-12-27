@@ -8,3 +8,8 @@ category = "washer-shim"
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/36805-washer-4-1x8x1-2-10pcs" },
 ]
+pack_qty = 10
+pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/washer/4.1x8x1.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -8,3 +8,6 @@ pack_qty_basis = "manual"
 documents = ["doc/serpent/902000-old-1468", "doc/serpent/902004-old-1979", "doc/serpent/903004-old-4089"]
 category = "bearing"
 color = "purple"
+equivalent_to = [
+  { spec = "spec/bearing/6x15x5", match = "close", notes = "Width not stated in the name; 5 mm is the standard width of a 6x15 bearing (696)" },
+]

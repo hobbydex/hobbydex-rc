@@ -2,6 +2,8 @@ id = "part/speedmerchant/2053"
 brand = "brand/speedmerchant"
 number = "2053"
 name = "3mm x 8mm Cap Head (5)"
+seen_by = "2008-07-25"
+seen_by_source = "https://web.archive.org/web/20080725053710/http://www.teamspeedmerchant.com/shop/partshtml/smr2053.html"
 name_source = "manufacturer"
 category = "screw"
 pack_quantity = 5
@@ -11,3 +13,6 @@ links = [
 pack_qty = 5
 pack_qty_basis = "name"
 documents = ["doc/speedmerchant/parts-list-2012"]
+equivalent_to = [
+  { spec = "spec/screw/m3x8-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

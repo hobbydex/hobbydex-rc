@@ -7,3 +7,8 @@ seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/noticespiritrtr"]
 category = "chassis"
+fits = [
+  { kit = "kit/hobbytech/epx2-rallycross", releases = ["release/hobbytech/epx2-rallycross"], type = "replaces", source = "doc/hobbytech/epx2rallycross", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hobbytech/spirit", releases = ["release/hobbytech/spirit"], type = "replaces", source = "doc/hobbytech/spirit-manual-final", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hobbytech/str8-epx2", releases = ["release/hobbytech/str8-epx2"], type = "replaces", source = "doc/hobbytech/str8epx2", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

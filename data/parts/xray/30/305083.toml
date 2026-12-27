@@ -6,3 +6,6 @@ pack_qty = 2
 pack_qty_basis = "manual"
 documents = ["doc/xray/t2-008-parts-list", "doc/xray/t2r-parts-list", "doc/xray/t2r-pro-parts-list", "doc/xray/t3r-parts-list"]
 category = "washer-shim"
+equivalent_to = [
+  { spec = "spec/washer/17x23x1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

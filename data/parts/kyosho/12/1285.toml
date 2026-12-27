@@ -1,10 +1,12 @@
 id = "part/kyosho/1285"
 brand = "brand/kyosho"
 number = "1285"
-name = "5.8mm Ball (black)"
+name = "5.8mm Ball(2.6mm Hole/Black)"
+status = "discontinued"
+gtin = "4955439761779"
 seen_by = "2002"
 seen_by_source = "doc/kyosho/31231-megaforcejr-m"
-name_source = "manual"
+name_source = "manufacturer"
 documents = ["doc/kyosho/31231-megaforcejr-m", "doc/kyosho/31231-megaforcejr-p"]
 category = "ball-end"
 fits = [
@@ -12,3 +14,11 @@ fits = [
 ]
 color = "black"
 ball_mm = 5.8
+links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/1285.html" } ]
+equivalent_to = [
+  { spec = "spec/ball-end/5.8mm-through-hole", match = "functional" },
+]
+former_names = ["5.8mm Ball (black)"]
+pack_qty = 10
+pack_qty_basis = "page"
+ball_type = "through-hole"

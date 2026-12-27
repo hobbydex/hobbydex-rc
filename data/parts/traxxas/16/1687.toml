@@ -2,6 +2,8 @@ id = "part/traxxas/1687"
 brand = "brand/traxxas"
 number = "1687"
 name = "GEAR, PINION (16T) W/GRUB SCREW (32 PITCH)"
+seen_by = "1990-05"
+seen_by_source = "doc/traxxas/legacy-radicator-parts-list"
 name_source = "manual"
 documents = ["doc/traxxas/legacy-radicator-parts-list", "doc/traxxas/legacy-bullet-parts-list", "doc/traxxas/legacy-hawk-parts-list"]
 fits = [
@@ -12,3 +14,6 @@ fits = [
 category = "pinion"
 teeth = 16
 pitch_dp = 32
+equivalent_to = [
+  { spec = "spec/pinion/32dp-16t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

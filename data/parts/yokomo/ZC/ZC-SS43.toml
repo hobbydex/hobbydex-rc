@@ -2,7 +2,14 @@ id = "part/yokomo/ZC-SS43"
 brand = "brand/yokomo"
 number = "ZC-SS43"
 name = "M4x3mm Set Screw (10 pcs)"
+seen_by = "2022-05-18"
+seen_by_source = "https://web.archive.org/web/20220518201941/https://teamyokomo.com/parts/ZC-SS43/"
 name_ja = "Ｍ４ｘ３mm セット スクリュー (10 本入)"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja); Only in the manual's parts list, not in the store"
 documents = ["doc/yokomo/yz-4sf-instruction-manual"]
 category = "screw"
+pack_qty = 10
+pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/screw/m4x3-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
