@@ -1,0 +1,17 @@
+id = "part/team-associated/7334"
+brand = "brand/team-associated"
+number = "7334"
+name = "T3/B3/B2 Factory Team Battery Hold Down Strap, Extra Long, graphite composite"
+name_source = "manual"
+seen_by = "2000"
+seen_by_source = "doc/team-associated/rc10t3-manual"
+category = "chassis"
+documents = ["doc/team-associated/rc10t3-manual", "doc/team-associated/valkyrie-t3-basic-7003-exploded-view"]
+material = "carbon"
+pack_qty = 1
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/valkyrie-t3-basic-7003-exploded-view" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/valkyrie-t3-basic-7003-exploded-view" },
+  { kit = "kit/team-associated/rc10b2", type = "direct", source = "doc/team-associated/valkyrie-t3-basic-7003-exploded-view" },
+]
