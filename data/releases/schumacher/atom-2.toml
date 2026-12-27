@@ -1,17 +1,20 @@
 id = "release/schumacher/atom-2"
 kit = "kit/schumacher/atom-2"
 brand = "brand/schumacher"
+number = "K184"
 name = "Atom 2"
 kind = "kit"
 status = "discontinued"
 announced = "2019-09-16"
 announced_source = "https://www.redrc.net/2019/09/schumacher-atom-2-1-12th-gt12-pan-car/"
+sources = { number = "https://www.bigsquidrc.com/schumacher-atom-2-1-12th-gt12-pan-car/" }
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-atom-2-1-12th-gt12-pan-car/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-atom-2" },
   { site = "Red RC", url = "https://www.redrc.net/2019/09/schumacher-atom-2-1-12th-gt12-pan-car/", kind = "press" },
 ]
 documents = ["doc/schumacher/atom2-exploded", "doc/schumacher/atom2-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR005", role = "listed", source = "doc/schumacher/atom2-manual" },
   { part = "part/schumacher/CR006", role = "listed", source = "doc/schumacher/atom2-manual" },

@@ -1,16 +1,19 @@
 id = "release/schumacher/cougar-kr"
 kit = "kit/schumacher/cougar-kr"
 brand = "brand/schumacher"
+number = "K139"
 name = "Cougar KR"
 kind = "kit"
 status = "discontinued"
 announced = "2013-09-11"
 announced_source = "https://www.youtube.com/watch?v=YcGqZFPW2lA"
+sources = { number = "https://www.bigsquidrc.com/schumacher-cougar-kr-2wd-buggy-kit/" }
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-cougar-kr-2wd-buggy-kit/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-cougar-kr" },
 ]
 documents = ["doc/schumacher/kr-exploded-l", "doc/schumacher/kr-manual", "doc/schumacher/youtube-YcGqZFPW2lA"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/U3770", role = "listed", source = "doc/schumacher/kr-exploded-l" },
   { part = "part/schumacher/U3771", role = "listed", source = "doc/schumacher/kr-exploded-l" },

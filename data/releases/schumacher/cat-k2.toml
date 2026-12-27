@@ -1,16 +1,19 @@
 id = "release/schumacher/cat-k2"
 kit = "kit/schumacher/cat-k2"
 brand = "brand/schumacher"
+number = "K159"
 name = "CAT K2"
 kind = "kit"
 status = "discontinued"
 announced = "2015-11-16"
 announced_source = "https://www.youtube.com/watch?v=MROHdMoM9II"
+sources = { number = "https://www.bigsquidrc.com/schumacher-cat-k2-4wd-buggy/" }
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-cat-k2-4wd-buggy/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-cat-k2" },
 ]
 documents = ["doc/schumacher/cat-k2-exploded-links", "doc/schumacher/cat-k2-manual", "doc/schumacher/youtube-MROHdMoM9II"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/U4492", role = "listed", source = "doc/schumacher/cat-k2-exploded-links" },
   { part = "part/schumacher/U4493", role = "listed", source = "doc/schumacher/cat-k2-exploded-links" },
