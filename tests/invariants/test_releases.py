@@ -500,10 +500,19 @@ def _key(text):
 COLOUR_TYPE = re.compile(r"([a-z]*\d{4,})t\d{1,2}")   # LOS03010T2, 34703T1: a colour of LOS03010, of 34703
 
 
-def _model_number(number):
-    """The number a maker's paper prints for all colours of a car: los03010 of los03010t2; "" when it has none."""
-    m = COLOUR_TYPE.fullmatch(number)
-    return m[1] if m else ""
+def _model_number(number, suffix=""):
+    """The number a maker's paper prints for all colours of a car: los03010 of LOS03010T2, 78086-4 of 78086-4-BLUE by the
+    brand's `colour_suffix`; "" when it has none."""
+    plain = re.sub(f"(?:{suffix})$", "", number) if suffix else number
+    m = COLOUR_TYPE.fullmatch(_key(number))
+    return _key(plain) if plain != number else m[1] if m else ""
+
+
+def test_model_number():
+    colour = "-[A-Z][A-Z0-9]{2,3}"
+    assert _model_number("LOS03010T2") == "los03010" and _model_number("34703T1", "") == "34703"
+    assert _model_number("78086-4-BLUE", colour) == "780864" == _model_number("78086-4-A51", colour)
+    assert _model_number("78086-4", colour) == _model_number("78086-4-BLUE") == ""
 
 
 def _models(text):
@@ -521,13 +530,14 @@ def test_contents_of_another_car(ratchet, db):
     """A release whose contents come only from papers that name another car of its platform (by item number or model)
     and not this one: read the paper, then take the car's own, or list the paper in reviewed-papers.toml with what
     states that it covers the platform's cars. A paper that prints the number without the colour type (LOS03010 for
-    LOS03010T1 and T2) names every colour. A wrong parts list is worse than none."""
+    LOS03010T1 and T2, 78086-4 for 78086-4-BLUE) names every colour. A wrong parts list is worse than none."""
     docs = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'doc'")}
     cars = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'release'")}
     sources, platform = collections.defaultdict(set), collections.defaultdict(list)
     for owner, src in db.execute("""SELECT DISTINCT owner, json_extract(row, '$.source') FROM list_rows
             WHERE field = 'contains' AND json_extract(row, '$.role') IN ('kit', 'listed')"""):
         sources[owner].add(src)
+    suffix = dict(db.execute("SELECT id, json_extract(data, '$.colour_suffix') FROM records WHERE kind = 'brand'"))
     words = functools.cache(lambda d: _paper_words(d, docs[d]))
     models = functools.cache(lambda d: _models(docs[d].get("title") or ""))
     number = functools.cache(lambda r: _key(str(cars[r].get("number") or "")))
@@ -535,7 +545,7 @@ def test_contents_of_another_car(ratchet, db):
 
     def names(d, r):
         n = number(r)
-        base = _model_number(n)
+        base = _model_number(str(cars[r].get("number") or ""), suffix.get(cars[r].get("brand")) or "")
         return bool(base and base in words(d) or n and (n in words(d) or re.fullmatch(r"[a-z]+\d{4,}", n) and n.lstrip("abcdefghijklmnopqrstuvwxyz") in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
                     or models(d) & named(r))
 
