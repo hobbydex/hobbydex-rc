@@ -305,14 +305,14 @@ def test_twin_parts(ratchet, db):
 
 
 
-with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tamiya-number-twins.txt"), encoding="utf-8") as _f:
-    TAMIYA_TWINS = {frozenset(line.split()) for line in _f if line.strip() and not line.startswith("#")}
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tamiya-number-twins.toml"), "rb") as _f:
+    TAMIYA_TWINS = {frozenset(pair) for pair in tomllib.load(_f)["pairs"]}
 
 
 def test_tamiya_number_twin(hard, db):
     """A Tamiya spare has one record: 9805629 and 19805629 are the number an older and a newer list print for it. Put the
     rows on the record that is held and the printed number in its `numbers` (hobbydex-tools: tools/tamiya_numbers.py).
-    The pairs held before 2026-12-27 are in tamiya-number-twins.txt; a pair that is gone leaves that list."""
+    The pairs held before 2026-12-27 are in tamiya-number-twins.toml; a pair that is gone leaves that list."""
     by_seven = collections.defaultdict(list)
     for (number,) in db.execute("""SELECT json_extract(data, '$.number') FROM records WHERE kind = 'part'
             AND id LIKE 'part/tamiya/%' AND json_extract(data, '$.number') REGEXP '^[01]?[0-9]{7}$'"""):
@@ -321,7 +321,7 @@ def test_tamiya_number_twin(hard, db):
     rows = []
     for pair in sorted(map(sorted, pairs - TAMIYA_TWINS)):
         rows += [(f"part/tamiya/{pair[0]}", f"the same number as {pair[1]}"), (f"part/tamiya/{pair[1]}", f"the same number as {pair[0]}")]
-    rows += [(f"part/tamiya/{p[0]}", f"no longer beside {p[1]}: remove the row from tamiya-number-twins.txt")
+    rows += [(f"part/tamiya/{p[0]}", f"no longer beside {p[1]}: remove the row from tamiya-number-twins.toml")
              for p in sorted(map(sorted, TAMIYA_TWINS - pairs))]
     hard(rows, name="tamiya-number-twin")
 
