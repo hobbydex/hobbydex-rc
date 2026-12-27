@@ -5,3 +5,10 @@ name = "GT 7.2V 3300mAh Ni-MH Battery"
 name_source = "manual"
 category = "battery"
 documents = ["doc/hpi/104214-mini-trophy-glb-m-v1", "doc/hpi/12033-efirestorm-10t-glb-m-v1"]
+chemistry = "nimh"
+voltage = 7.2
+capacity_mah = 3300
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-3300mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 6

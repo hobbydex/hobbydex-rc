@@ -9,7 +9,45 @@ sources = { name = "https://www.tamiyabase.com/tamiya-models/58219", category = 
 category = "rally"
 status = "discontinued"
 depicts = { make = "Mitsubishi", model = "Lancer Evolution IV", wikidata = "Q44591", wikipedia = "Mitsubishi Lancer Evolution" }
-documents = ["doc/tamiya/58219-product-page", "doc/tamiya/300058219-mitsubishi-lancer-evo-iv-beiblatt"]
+contains = [
+  { part = "part/tamiya/0005648", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/09805368", role = "kit", source = "doc/tamiya/58219-parts-list-usa", notes = "Kit needs 2 of this pack" },
+  { part = "part/tamiya/10555015", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MA8" },
+  { part = "part/tamiya/1055814", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/11825166", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/13555120", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/14305125", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/17435044", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/19415332", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/19415333", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/19415335", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/19415442", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/19495274", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/19805369", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/19805485", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MB14", notes = "Kit needs 2 of this pack" },
+  { part = "part/tamiya/19805520", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/50038", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MA14" },
+  { part = "part/tamiya/50171", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/50197", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MB7, MB8" },
+  { part = "part/tamiya/50355", role = "kit", source = "doc/tamiya/58219-parts-list-usa", notes = "Only 19T, 21T and 23T can be used" },
+  { part = "part/tamiya/50419", role = "kit", source = "doc/tamiya/58219-parts-list-usa", notes = "Kit needs 2 of this pack" },
+  { part = "part/tamiya/50573", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MA6" },
+  { part = "part/tamiya/50575", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MA5" },
+  { part = "part/tamiya/50576", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MA14" },
+  { part = "part/tamiya/50577", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MA4" },
+  { part = "part/tamiya/50582", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MA2" },
+  { part = "part/tamiya/50594", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MA12" },
+  { part = "part/tamiya/50595", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/50602", role = "kit", source = "doc/tamiya/58219-parts-list-usa", notes = "Kit needs 2 of this pack" },
+  { part = "part/tamiya/50650", role = "kit", source = "doc/tamiya/58219-parts-list-usa", step = "MB13", notes = "Kit needs 2 of this pack" },
+  { part = "part/tamiya/50724", role = "kit", source = "doc/tamiya/58219-parts-list-usa", notes = "Kit needs 2 of this pack" },
+  { part = "part/tamiya/50736", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/50737", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/50738", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/53331", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+  { part = "part/tamiya/87025", role = "kit", source = "doc/tamiya/58219-parts-list-usa" },
+]
+documents = ["doc/tamiya/58219-product-page", "doc/tamiya/300058219-mitsubishi-lancer-evo-iv-beiblatt", "doc/tamiya/58219-parts-list-usa"]
 notes = "Release date from TamiyaBase (Tamiya's pages give none); Name from TamiyaBase's model page"
 provenance = "fallback: no Tamiya page names it; Not on Tamiya's current pages (read 2026-10); taken as discontinued"
 links = [
