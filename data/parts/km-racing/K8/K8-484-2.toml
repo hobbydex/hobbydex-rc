@@ -1,0 +1,20 @@
+id = "part/km-racing/K8-484-2"
+brand = "brand/km-racing"
+number = "K8-484-2"
+name = "Red Steel Rear Universal Drive Shaft"
+name_source = "manufacturer"
+seen_by = "2014-08"
+seen_by_source = "doc/km-racing/k8-spare-parts-2014-08"
+category = "drivetrain"
+documents = ["doc/km-racing/k8-spare-parts-2014-08"]
+includes = [
+  { part = "part/km-racing/K8-484-2", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-483-3", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-483-6", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+fits = [
+  { kit = "kit/km-racing/k8", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { kit = "kit/mugen/mrx5", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08", notes = "Listed as compatible with \"Mugen MRX5\"" },
+]
+color = "red"
+material = "steel"

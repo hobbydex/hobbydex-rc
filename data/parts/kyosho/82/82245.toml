@@ -1,7 +1,7 @@
 id = "part/kyosho/82245"
 brand = "brand/kyosho"
 number = "82245"
-name = "60A Brushed ESC KSH"
+name = "60A Brushed ESC KSH KA060-91W"
 gtin = "4548565359783"
 seen_by = "2019-02-01"
 seen_by_source = "https://web.archive.org/web/20190201223126/http://rc.kyosho.com:80/en/82245.html"
@@ -12,6 +12,11 @@ fits = [
   { kit = "kit/kyosho/ultima", type = "replaces", source = "doc/kyosho/30645-mm01-rev1-spop" },
   { kit = "kit/kyosho/fazer-d2", type = "direct", source = "doc/kyosho/fazer-d2-fzd2-spop" },
   { kit = "kit/kyosho/fazer-mk2", type = "direct", source = "doc/kyosho/34411-t02-rage-2-0-t02-spop" },
+  { kit = "kit/kyosho/2rsa", type = "replaces", source = "doc/kyosho/34362-04-rsa-out-ram-pro-spop" },
+  { kit = "kit/kyosho/ez-series", type = "direct", source = "doc/kyosho/34404-monster-tracker2-0-spop" },
+  { kit = "kit/kyosho/optima-mid", type = "replaces", source = "doc/kyosho/30643-mid-87wc-spop" },
+  { kit = "kit/kyosho/optima-pro", type = "replaces", source = "doc/kyosho/30620-mm02-spop" },
+  { kit = "kit/kyosho/ultima-rb7-5", type = "replaces", source = "doc/kyosho/34305-t02-ultima-rb7-5-spop" },
 ]
 category = "esc"
 motor_type = "brushed"
@@ -20,3 +25,5 @@ documents = ["doc/kyosho/30617-05-optima-spop", "doc/kyosho/30618-javelin-spare-
 links = [
   { site = "Kyosho (Internet Archive)", url = "https://web.archive.org/web/20190201223126/http://rc.kyosho.com:80/en/82245.html", kind = "archive" },
 ]
+former_ids = ["part/kyosho/KA060-91W"]
+former_names = ["60A Brushed ESC KSH"]
