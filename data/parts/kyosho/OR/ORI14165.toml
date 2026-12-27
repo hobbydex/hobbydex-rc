@@ -1,10 +1,24 @@
 id = "part/kyosho/ORI14165"
 brand = "brand/kyosho"
 number = "ORI14165"
-name = "ORI14165"
+name = "Rocket Sport 4200 LiPo 7.4V (Deans Plug)"
+name_source = "manual"
 seen_by = "2012-08"
 seen_by_source = "doc/kyosho/30068-t03-ultima-rb6-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30068-t03-ultima-rb6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30068-t03-ultima-rb6-im", "doc/kyosho/30962-plazma-lm-spop"]
+category = "battery"
+connector = "Deans"
+voltage = 7.4
+chemistry = "lipo"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+capacity_mah = 4200
+cells = 2
+numbers = ["14165"]
+former_ids = ["part/kyosho/14165"]
+fits = [
+  { kit = "kit/kyosho/plazma-lm", type = "direct", source = "doc/kyosho/30962-plazma-lm-spop" },
+]
+
+[unstated]
+c-rating = "doc/kyosho/30962-plazma-lm-spop"

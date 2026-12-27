@@ -5,5 +5,11 @@ name = "Advantage Race Spec Charger"
 name_source = "manual"
 seen_by = "2009-07-07"
 seen_by_source = "https://web.archive.org/web/20090707014931/http://www.kyosho.com/jpn/event/2008/shizuoka_hobby/img/ORI30127.jpg"
-documents = ["doc/kyosho/30025-tf6sp-t01-im"]
+documents = ["doc/kyosho/30025-tf6sp-t01-im", "doc/kyosho/30422-t02-plazma-ra-spop", "doc/kyosho/30895-inferno-mp9e-p"]
 category = "charger"
+numbers = ["30127"]
+former_ids = ["part/kyosho/30127"]
+fits = [
+  { kit = "kit/kyosho/inferno-mp9e", type = "direct", source = "doc/kyosho/30895-inferno-mp9e-p" },
+  { kit = "kit/kyosho/plazma-ra", type = "direct", source = "doc/kyosho/30422-t02-plazma-ra-spop" },
+]
