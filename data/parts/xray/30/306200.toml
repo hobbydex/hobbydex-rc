@@ -10,11 +10,12 @@ links = [
 pack_qty = 2
 pack_qty_basis = "name"
 category = "chassis"
-documents = ["doc/xray/306200-product-page"]
+documents = ["doc/xray/306200-product-page", "doc/xray/t1-evo2-parts-list", "doc/xray/t1-factory-kit-parts-list", "doc/xray/t2-007-parts-list", "doc/xray/t2-008-parts-list", "doc/xray/t2-parts-list", "doc/xray/t2r-parts-list", "doc/xray/t2r-pro-parts-list", "doc/xray/t3-2011-specs-parts-list", "doc/xray/t3-2012-specs-parts-list"]
 fits = [
   { kit = "kit/xray/t1", releases = ["release/xray/300000", "release/xray/300100"], type = "replaces", source = "doc/xray/portal-127" },
   { kit = "kit/xray/t1", car = "T1M", type = "replaces", source = "doc/xray/portal-795" },
   { kit = "kit/xray/t2", releases = ["release/xray/300102"], type = "replaces", source = "doc/xray/portal-2913" },
   { kit = "kit/xray/t3", releases = ["release/xray/300015", "release/xray/300016", "release/xray/300103"], type = "replaces", source = "doc/xray/portal-3315" },
+  { kit = "kit/xray/t2", type = "replaces", replaces = "part/xray/306210", source = "doc/xray/portal-2913", notes = "Same part in another material (link_upgrades.py)" },
 ]
 material = "aluminium"

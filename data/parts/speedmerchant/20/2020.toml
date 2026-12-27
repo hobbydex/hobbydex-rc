@@ -2,6 +2,8 @@ id = "part/speedmerchant/2020"
 brand = "brand/speedmerchant"
 number = "2020"
 name = "4-40 X 1/4 Cap Head (5)"
+seen_by = "2003-08-22"
+seen_by_source = "https://web.archive.org/web/20030822123616/http://www.teamspeedmerchant.com:80/shop/partshtml/smr2020.html"
 name_source = "manufacturer"
 category = "screw"
 pack_quantity = 5
@@ -11,3 +13,6 @@ links = [
 pack_qty = 5
 pack_qty_basis = "name"
 documents = ["doc/speedmerchant/parts-list-2012"]
+equivalent_to = [
+  { spec = "spec/screw/unc-4-40x1-4in-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

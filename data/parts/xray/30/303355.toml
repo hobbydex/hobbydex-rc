@@ -12,5 +12,6 @@ documents = ["doc/xray/303355-product-page"]
 fits = [
   { kit = "kit/xray/t1", releases = ["release/xray/300000", "release/xray/300004"], type = "replaces", source = "doc/xray/portal-119" },
   { kit = "kit/xray/t1", car = "T1M", type = "replaces", source = "doc/xray/portal-817" },
+  { kit = "kit/xray/t1", type = "replaces", replaces = "part/xray/303350", source = "doc/xray/portal-119", notes = "Same part in another material (link_upgrades.py)" },
 ]
 material = "aluminium"
