@@ -1,0 +1,17 @@
+id = "part/carten/NHA474"
+brand = "brand/carten"
+number = "NHA474"
+name = "M3 Thin Nylon Locking Hex Nut"
+name_source = "manual"
+category = "nut"
+pack_qty = 10
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/nut/m3-nylon-lock-thin", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+documents = ["doc/carten/m210fwd-manual", "doc/carten/t410d-manual", "doc/carten/t410fwd-manual"]
