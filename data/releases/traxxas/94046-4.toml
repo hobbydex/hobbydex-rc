@@ -12,6 +12,7 @@ dimensions = { length_mm = 754, height_mm = 196, weight_g = 2370, source = "http
 notes = "Traxxas publishes no parts list for this model; contents are the part numbers on its exploded views, read by OCR (three engines voting). Numbers other Traxxas parts lists confirm are in the box (or options when marked opt.); numbers only OCR has seen stay listed."
 documents = ["doc/traxxas/94046-4-product-page", "doc/traxxas/94046-4-exploded-body-assembly", "doc/traxxas/94046-4-exploded-chassis-assembly", "doc/traxxas/94046-4-exploded-front-assembly", "doc/traxxas/94046-4-exploded-rear-assembly", "doc/traxxas/94046-4-exploded-transmission-assembly", "doc/traxxas/youtube-_cR7zKm0i3Q"]
 contains = [
+  { part = "part/traxxas/2750A", role = "kit", source = "doc/traxxas/94046-4-exploded-rear-assembly" },
   { part = "part/traxxas/9416", role = "kit", source = "doc/traxxas/94046-4-exploded-body-assembly" },
   { part = "part/traxxas/9421", role = "option", source = "doc/traxxas/94046-4-exploded-body-assembly" },
   { part = "part/traxxas/9421A", role = "kit", source = "doc/traxxas/94046-4-exploded-body-assembly" },
@@ -191,6 +192,9 @@ contains = [
   { part = "part/traxxas/9490", role = "kit", source = "doc/traxxas/94046-4-exploded-transmission-assembly" },
   { part = "part/traxxas/9490A", role = "option", source = "doc/traxxas/94046-4-exploded-transmission-assembly" },
   { part = "part/traxxas/9490G", role = "option", source = "doc/traxxas/94046-4-exploded-transmission-assembly" },
+  { part = "part/traxxas/9490X", role = "option", source = "doc/traxxas/94046-4-exploded-transmission-assembly" },
+  { part = "part/traxxas/9491", role = "kit", source = "doc/traxxas/94046-4-exploded-transmission-assembly" },
+  { part = "part/traxxas/9492", role = "kit", source = "doc/traxxas/94046-4-exploded-transmission-assembly" },
   { part = "part/traxxas/9493", role = "kit", source = "doc/traxxas/94046-4-exploded-transmission-assembly" },
   { part = "part/traxxas/9494", role = "kit", source = "doc/traxxas/94046-4-exploded-transmission-assembly" },
 ]
