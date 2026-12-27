@@ -24,5 +24,10 @@ links = [
 ]
 scales = ["1/28", "1/24"]
 
+fits = [
+  { kit = "kit/team-associated/rc10-model-24", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc28r", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20165", "release/team-associated/20168"] },
+  { kit = "kit/team-associated/tc28", type = "direct", source = "doc/team-associated/store" },
+]
 [unstated]
 connector = "https://60years.associatedelectrics.com/reedy-blackbox-300r-competition-micro-esc/"
