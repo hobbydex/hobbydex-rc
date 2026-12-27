@@ -190,5 +190,6 @@ A class of data bug we fix gets an invariant, so it cannot come back.
 3. Run it. No hit: keep it hard. Hits that the same change cannot fix: make it a ratchet and put its count in
    baseline.toml.
 
-Budget: the whole run takes about a minute on the full tree; it warns over 120 s and fails over 300 s.
+Budget: the whole run takes about a minute on the full tree; it warns over 120 s and fails over 300 s, when
+both the clock and the computing time (the run and its workers together) are over it: a busy computer does not fail it.
 `--durations=5` names the slow tests.
