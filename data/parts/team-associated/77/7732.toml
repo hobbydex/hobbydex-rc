@@ -15,6 +15,11 @@ links = [
 fits = [
   { kit = "kit/team-associated/rc8t4", type = "direct", source = "doc/team-associated/store" },
   { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/2042-page" },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80916", "release/team-associated/80936"] },
+  { kit = "kit/team-associated/rc8b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80945", "release/team-associated/80945RWB", "release/team-associated/80946"] },
+  { kit = "kit/team-associated/rc8b41", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80950"] },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80944"] },
+  { kit = "kit/team-associated/rival", type = "direct", source = "doc/team-associated/store" },
 ]
 equivalent_to = [
   { spec = "spec/screw/m4x4-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
