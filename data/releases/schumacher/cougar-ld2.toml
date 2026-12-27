@@ -1,16 +1,19 @@
 id = "release/schumacher/cougar-ld2"
 kit = "kit/schumacher/cougar-ld2"
 brand = "brand/schumacher"
+number = "K190"
 name = "Cougar LD2"
 kind = "kit"
 status = "discontinued"
 seen_by = "2021-05"
 seen_by_source = "doc/schumacher/ld2-exploded"
+sources = { number = "https://www.bigsquidrc.com/schumacher-cougar-ld2-2wd-race-buggy-kit/" }
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-cougar-ld2-2wd-race-buggy-kit/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-ld2" },
 ]
 documents = ["doc/schumacher/ld2-exploded", "doc/schumacher/ld2-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR024", role = "listed", source = "doc/schumacher/ld2-manual" },
   { part = "part/schumacher/CR035", role = "listed", source = "doc/schumacher/ld2-manual" },
