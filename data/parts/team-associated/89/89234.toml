@@ -10,3 +10,9 @@ color = "blue"
 documents = ["doc/team-associated/rc8-2e-manual-and-catalog-9-15-2011"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-top-plate-blue-aluminum/" } ]
 material = "aluminium"
+fits = [
+  { kit = "kit/team-associated/nomad-db8", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80911", "release/team-associated/80911-25", "release/team-associated/80911-28"] },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80920", "release/team-associated/80921", "release/team-associated/80922", "release/team-associated/80923", "release/team-associated/80924", "release/team-associated/80925", "release/team-associated/80933", "release/team-associated/80934"] },
+]
