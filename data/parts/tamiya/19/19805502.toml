@@ -2,8 +2,8 @@ id = "part/tamiya/19805502"
 brand = "brand/tamiya"
 number = "19805502"
 name = "Front Wheel Axle"
-seen_by = "2016-03-27"
-seen_by_source = "https://web.archive.org/web/20160327115353/http://www.tamiyausa.com/pdf/manuals/58594ml.pdf"
+seen_by = "2003-03-19"
+seen_by_source = "https://web.archive.org/web/20030319072548/http://www.tamiyausa.com:80/pdf/58187.pdf"
 gtin = "4950344855025"
 pack_qty = 2
 pack_qty_basis = "page"
@@ -14,5 +14,12 @@ links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/4981-19805502", kind = "fan-site" },
   { site = "tamico.de", url = "https://tamico.de/Tamiya-19805502-Free-Wheel-Axle-x2-58149", kind = "dealer" },
   { site = "Tamiya USA", url = "https://www.tamiyausa.com/shop/7-digit-spare-parts/rc-wheel-axle2-58202197/", kind = "maker" },
+  { site = "AsiaTees", url = "https://www.asiatees.com/display?Tamiya-M01-Parts-Hop-Ups-Upgrades&brand=Tamiya&model=M01&id=74749&pid=1", kind = "dealer" },
 ]
 name_source = "ocr"
+applies_to = "M01"
+numbers = ["9805502"]
+former_ids = ["part/tamiya/9805502"]
+fits = [
+  { kit = "kit/tamiya/m-01", type = "replaces", source = "doc/tamiya/asiatees" },
+]
