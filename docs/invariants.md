@@ -59,6 +59,8 @@ Own numbers (`test_parts.py`, hard): `part-name-own-number` fails a part whose n
 Tamiya's two number forms (`test_parts.py`, hard): `tamiya-number-twin` fails a spare held twice, as 9805629 and as
 19805629. The pairs held before 2026-12-27 are listed in `tests/invariants/tamiya-number-twins.toml`, which only gets shorter.
 
+Retired records (`test_records.py`, hard): `retired-once` fails an id with more than one entry in `data/retired.toml`.
+
 Folds by a near number (`test_parts.py`, hard): `near-number-fold` fails a number folded into a part one or two figures off
 (`former_ids`, or `replaced_by` in `data/retired.toml`) when the name is one every car has (Body, H Parts, Screw Bag B,
 Instructions). Look at the page: two real numbers go to `data/confirmed-distinct.toml` as two parts; a misreading gets a row in
