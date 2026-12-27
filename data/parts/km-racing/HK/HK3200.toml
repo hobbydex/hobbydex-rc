@@ -11,3 +11,7 @@ seen_by_source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07"
 chemistry = "life"
 cells = 2
 voltage = 6.6
+equivalent_to = [
+  { spec = "spec/battery/life-2s-1300mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 1300
