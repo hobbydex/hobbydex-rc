@@ -35,13 +35,26 @@ def test_includes_item_unique(ratchet):
         HAVING count(*) > 1""")
 
 
-def test_contains_kit_and_listed(ratchet):
-    """No part both in the box (role kit) and "also listed" (role listed) for one release: the in-box row says it all,
-    so a writer that learns a part is in the box writes the kit row in place of the listed one (Rlaarlo's standard
-    parts, hobbydex-tools tools/import_rlaarlo.py)."""
-    ratchet("contains-kit-and-listed", """SELECT owner AS record, 'contains ' || json_extract(row, '$.part') || ' in the box and also listed' AS problem
-        FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.role') IN ('kit', 'listed')
-        GROUP BY owner, json_extract(row, '$.part') HAVING count(DISTINCT json_extract(row, '$.role')) = 2""")
+def test_contains_one_role(ratchet):
+    """A part has one role on a release: in the box (kit), an option, or only named (listed). hobbydex-tools
+    tools/contains_rows.py one_role keeps it on every write; where two papers of the car give kit and option it leaves
+    both rows and names them, and they show up here for a person to settle. A listed row whose notes give a reason may
+    stand beside another role. The baseline is the Inferno GT3 (33010), whose list has IF482 and IF489 under both
+    headings."""
+    ratchet("contains-one-role", """SELECT owner AS record, 'contains ' || json_extract(row, '$.part') || ' as ' ||
+        group_concat(DISTINCT json_extract(row, '$.role')) AS problem
+        FROM list_rows WHERE field = 'contains' AND NOT (json_extract(row, '$.role') = 'listed' AND json_extract(row, '$.notes') IS NOT NULL)
+        GROUP BY owner, json_extract(row, '$.part') HAVING count(DISTINCT json_extract(row, '$.role')) > 1""")
+
+
+def test_contains_one_paper(ratchet):
+    """A part that has its role from one paper has no second row with the same role from another: the second paper adds
+    nothing (hobbydex-tools tools/contains_rows.py collapse). Rows of one paper for different steps are fine."""
+    ratchet("contains-one-paper", """SELECT owner AS record, 'contains ' || json_extract(row, '$.part') || ' as ' ||
+        json_extract(row, '$.role') || ' from ' || count(DISTINCT coalesce(json_extract(row, '$.source'), '-')) || ' papers' AS problem
+        FROM list_rows WHERE field = 'contains'
+        GROUP BY owner, json_extract(row, '$.part'), json_extract(row, '$.role')
+        HAVING count(DISTINCT coalesce(json_extract(row, '$.source'), '-')) > 1""")
 
 
 def test_contains_row_unique(ratchet):
