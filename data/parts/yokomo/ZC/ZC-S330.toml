@@ -2,7 +2,12 @@ id = "part/yokomo/ZC-S330"
 brand = "brand/yokomo"
 number = "ZC-S330"
 name = "3.1mm x 5.0mm x 0.3mm Shim"
+seen_by = "2009-01-06"
+seen_by_source = "https://web.archive.org/web/20090106171945/http://www.teamyokomo.com/jpn/download/catalog/catalog_2008.05.pdf"
 name_ja = "φ 3.1 ×φ 5.0 × 0.3 シム"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja); Only in the manual's parts list, not in the store"
 documents = ["doc/yokomo/yz-4sf2-instruction-manual"]
 category = "washer-shim"
+equivalent_to = [
+  { spec = "spec/washer/3.1x5x0.3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

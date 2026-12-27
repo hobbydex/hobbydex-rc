@@ -13,6 +13,10 @@ fits = [
   { kit = "kit/xray/xb8", releases = ["release/xray/350000", "release/xray/350002", "release/xray/350100"], type = "replaces", source = "doc/xray/portal-1181" },
   { kit = "kit/xray/xb808", releases = ["release/xray/350003"], type = "replaces", source = "doc/xray/portal-2779" },
   { kit = "kit/xray/xt8", releases = ["release/xray/350200"], type = "replaces", source = "doc/xray/portal-2297" },
+  { kit = "kit/xray/xb8", type = "replaces", replaces = "part/xray/352089", source = "doc/xray/portal-1181", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb808", type = "replaces", replaces = "part/xray/352089", source = "doc/xray/portal-2779", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb808e", type = "replaces", replaces = "part/xray/352089", source = "doc/xray/xb808e-parts-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xt8", type = "replaces", replaces = "part/xray/352089", source = "doc/xray/portal-2297", notes = "Same part in another material (link_upgrades.py)" },
 ]
 material = "aluminium"
 material_grade = "7075-T6"

@@ -9,3 +9,7 @@ links = [
 ]
 category = "body"
 gtin = "5051294187477"
+fits = [
+  { kit = "kit/schumacher/mi10", releases = ["release/schumacher/k224", "release/schumacher/k225"], type = "replaces", source = "doc/schumacher/mi10-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/schumacher/vibe-tc", releases = ["release/schumacher/k205"], type = "replaces", source = "doc/schumacher/vibe-tc-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
