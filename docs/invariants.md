@@ -50,7 +50,9 @@ its count in baseline.toml (the run names it).
 Contents of another car (`test_releases.py`, ratchet): `contents-of-another-car` lists a release whose contents come
 only from papers that name another car of its platform by item number or model (an RD1.0 with the RD2.0 manual) and
 not this one. Read the paper: give the car its own, or list the paper in `tests/invariants/reviewed-papers.toml` with
-the cars it covers and what states that. A paper that names no item number or model of the platform is not seen.
+the cars it covers and what states that. A paper that prints
+the number without the colour type (LOS03010 for LOS03010T1 and T2) is the paper of every colour. A paper that names no item
+number or model of the platform is not seen.
 
 Own numbers (`test_parts.py`, hard): `part-name-own-number` fails a part whose name starts with its own number ("02107 Clutch bell" of 004-02107), for the makers of `rules.OWN_NUMBER_IN_FRONT`.
 
@@ -61,6 +63,10 @@ Folds by a near number (`test_parts.py`, hard): `near-number-fold` fails a numbe
 (`former_ids`, or `replaced_by` in `data/retired.toml`) when the name is one every car has (Body, H Parts, Screw Bag B,
 Instructions). Look at the page: two real numbers go to `data/confirmed-distinct.toml` as two parts; a misreading gets a row in
 `tests/invariants/near-number-folds.toml` that says which page prints what.
+
+Numbers misread on a card (`test_releases.py`, hard): `misread-card-row` fails a contents row with a number that its paper
+does not print, for the readings in `tests/invariants/misread-card-rows.toml` (paper, page, the number read, the number printed).
+A reading that turns out wrong gets its row there with the data fix, so the next import cannot bring it back.
 
 Number suffixes (`test_parts.py`, hard): `part-name-led-by-number-suffix` fails a Kyosho part whose name starts with the
 end of a sub-item's number ("01 Shock Cap" on IFW140 while IFW140-01 exists).

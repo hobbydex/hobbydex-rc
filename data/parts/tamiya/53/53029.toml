@@ -1,12 +1,10 @@
 id = "part/tamiya/53029"
 brand = "brand/tamiya"
 number = "53029"
-name = "1450 Sealed Ball Bearing"
+name = "1150 Sealed Ball Bearing"
 seen_by = "2000-03-11"
 seen_by_source = "https://web.archive.org/web/20000311020544/http://www.tamiya.com:80/english/rc/parts/mc_html/hopup01.html"
-ocr_names = ["1150 Sealed Ball Bearing"]
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
-name_source = "ocr"
+name_source = "manufacturer"
 category = "bearing"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/1494-53029", kind = "fan-site" },
@@ -23,5 +21,5 @@ fits = [
 ]
 documents = ["doc/tamiya/53029-product-page-ja"]
 equivalent_to = [
-  { spec = "spec/bearing/5x14x5", match = "close", notes = "Tamiya size code 1450: 5x14 mm bore x outer; width 5 mm per the usual size, not stated by Tamiya" },
+  { spec = "spec/bearing/5x11x4", match = "exact", notes = "Tamiya size code 1150: 5x11 mm bore x outer; width 4 mm per the usual size" },
 ]

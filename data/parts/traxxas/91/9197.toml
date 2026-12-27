@@ -7,10 +7,11 @@ seen_by_source = "doc/traxxas/58334-4-parts-list"
 color = "black"
 fits = [
   { kit = "kit/traxxas/slash-2wd", type = "replaces", source = "doc/traxxas/58334-4-parts-list" },
+  { kit = "kit/traxxas/ford-raptor", type = "direct", source = "doc/traxxas/58394-4-parts-list" },
 ]
 category = "suspension"
 related = [
   { part = "part/traxxas/9180", relation = "use-with", notes = "link_part_refs" },
   { part = "part/traxxas/9181", relation = "use-with", notes = "link_part_refs" },
 ]
-documents = ["doc/traxxas/58334-4-parts-list"]
+documents = ["doc/traxxas/58334-4-parts-list", "doc/traxxas/58314-4-parts-list", "doc/traxxas/58394-4-parts-list"]

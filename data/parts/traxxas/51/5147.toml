@@ -13,3 +13,7 @@ fits = [
   { kit = "kit/traxxas/revo", type = "direct", source = "doc/traxxas/5310-5310-parts-2007-0" },
 ]
 category = "nut"
+material = "steel"
+equivalent_to = [
+  { spec = "spec/nut/m5-flanged-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
