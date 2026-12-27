@@ -1,0 +1,41 @@
+id = "part/km-racing/HK600"
+brand = "brand/km-racing"
+number = "HK600"
+name = "Clutch System (set)"
+name_source = "manufacturer"
+seen_by = "2011-08"
+seen_by_source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08"
+category = "engine-fuel"
+documents = ["doc/km-racing/h-k1-evolution-spare-parts-2011-08", "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07", "doc/km-racing/h-k1-meen-version-spare-parts-2015-02"]
+includes = [
+  { part = "part/km-racing/HK601", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK602-16T", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK603-21T", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK604", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK605-6", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK605-7", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK606", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/EVO2-607", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK608", qty = 3, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK609", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK610Y", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK611", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK612", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK613", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK614", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK925", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK972A", qty = 2, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK972B", qty = 2, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK972C", qty = 2, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK972D", qty = 2, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK972E", qty = 2, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK-B5104", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK-B5825", qty = 2, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+]
+fits = [
+  { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+  { kit = "kit/kyosho/v-one-rrr", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08", notes = "Listed as compatible with \"Kyosho V-one-RRR & NT-1\"" },
+  { kit = "kit/xray/nt1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08", notes = "Listed as compatible with \"Kyosho V-one-RRR & NT-1\"" },
+  { kit = "kit/km-racing/h-k1-evolution-ii", type = "direct", source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { kit = "kit/km-racing/h-k1-meen-version", type = "direct", source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+]

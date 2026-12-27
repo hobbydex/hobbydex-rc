@@ -1,0 +1,13 @@
+id = "part/km-racing/HK909"
+brand = "brand/km-racing"
+number = "HK909"
+name = "BH M3 x 20"
+name_source = "manual"
+seen_by = "2012-06"
+seen_by_source = "doc/km-racing/h-k1-evolution-ii-manual"
+documents = ["doc/km-racing/h-k1-evolution-ii-manual", "doc/km-racing/h-k1-meen-version-2-manual"]
+category = "screw"
+fits = [{ kit = "kit/km-racing/h-k1-evolution-ii", type = "direct" }, { kit = "kit/km-racing/h-k1-meen-version", type = "direct" }]
+equivalent_to = [
+  { spec = "spec/screw/m3x20-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

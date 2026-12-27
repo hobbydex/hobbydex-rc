@@ -1,0 +1,13 @@
+id = "part/km-racing/HK924"
+brand = "brand/km-racing"
+number = "HK924"
+name = "SH M2.5 x 10"
+name_source = "manual"
+seen_by = "2012-06"
+seen_by_source = "doc/km-racing/h-k1-evolution-ii-manual"
+documents = ["doc/km-racing/h-k1-evolution-ii-manual", "doc/km-racing/h-k1-meen-version-2-manual"]
+category = "screw"
+fits = [{ kit = "kit/km-racing/h-k1-evolution-ii", type = "direct" }, { kit = "kit/km-racing/h-k1-meen-version", type = "direct" }]
+equivalent_to = [
+  { spec = "spec/screw/m2.5x10-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
