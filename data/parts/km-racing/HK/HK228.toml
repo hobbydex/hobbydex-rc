@@ -1,0 +1,29 @@
+id = "part/km-racing/HK228"
+brand = "brand/km-racing"
+number = "HK228"
+name = "Rear Diff. Full Set"
+name_source = "manufacturer"
+seen_by = "2011-08"
+seen_by_source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08"
+category = "differential"
+documents = ["doc/km-racing/h-k1-evolution-spare-parts-2011-08", "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07"]
+includes = [
+  { part = "part/km-racing/EVO2-202RS", qty = 2, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK203", qty = 2, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK204", qty = 4, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK205", qty = 2, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK207", qty = 2, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK208", qty = 4, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK209", qty = 2, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK210", qty = 2, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK211", qty = 1, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK220", qty = 1, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK221", qty = 1, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK487", qty = 2, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { part = "part/km-racing/HK939", qty = 4, source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+]
+fits = [
+  { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+  { kit = "kit/xray/nt1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08", notes = "Listed as compatible with \"NT-1\"" },
+  { kit = "kit/km-racing/h-k1-evolution-ii", type = "direct", source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+]

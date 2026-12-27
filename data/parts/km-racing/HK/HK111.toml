@@ -1,0 +1,17 @@
+id = "part/km-racing/HK111"
+brand = "brand/km-racing"
+number = "HK111"
+name = "2.5mm Carbon Brake Plate with Pads (Special High Friction Material for Pads)"
+name_source = "manufacturer"
+seen_by = "2011-08"
+seen_by_source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08"
+category = "chassis"
+documents = ["doc/km-racing/h-k1-evolution-spare-parts-2011-08"]
+includes = [
+  { part = "part/km-racing/HK111L", qty = 1, source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+  { part = "part/km-racing/HK111R", qty = 1, source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+  { part = "part/km-racing/HK981", qty = 2, source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+]
+fits = [
+  { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+]

@@ -1,0 +1,21 @@
+id = "part/km-racing/HK605S"
+brand = "brand/km-racing"
+number = "HK605S"
+name = "Fly Wheel Collar 6mm & 7mm"
+name_source = "manufacturer"
+seen_by = "2011-08"
+seen_by_source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08"
+category = "washer-shim"
+documents = ["doc/km-racing/h-k1-evolution-spare-parts-2011-08", "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07", "doc/km-racing/h-k1-meen-version-spare-parts-2015-02"]
+includes = [
+  { part = "part/km-racing/HK605-6", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+  { part = "part/km-racing/HK605-7", qty = 1, source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+]
+fits = [
+  { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+  { kit = "kit/xray/nt1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08", notes = "Listed as compatible with \"NT-1\"" },
+  { kit = "kit/km-racing/h-k1-evolution-ii", type = "direct", source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+  { kit = "kit/km-racing/h-k1-meen-version", type = "direct", source = "doc/km-racing/h-k1-meen-version-spare-parts-2015-02" },
+]
+pack_qty = 2
+pack_qty_basis = "includes"

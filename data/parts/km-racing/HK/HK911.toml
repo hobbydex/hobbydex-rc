@@ -3,6 +3,8 @@ brand = "brand/km-racing"
 number = "HK911"
 name = "SS M3 x 3"
 name_source = "manual"
-documents = ["doc/km-racing/h-k1-evolution-ii-manual", "doc/km-racing/h-k1-meen-version-2-manual"]
+documents = ["doc/km-racing/h-k1-evolution-ii-manual", "doc/km-racing/h-k1-meen-version-2-manual", "doc/km-racing/h-k1-evolution-spare-parts-2011-08", "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07", "doc/km-racing/h-k1-meen-version-spare-parts-2015-02"]
 category = "screw"
-fits = [{ kit = "kit/km-racing/h-k1-evolution-ii", type = "direct" }, { kit = "kit/km-racing/h-k1-meen-version", type = "direct" }]
+fits = [{ kit = "kit/km-racing/h-k1-evolution-ii", type = "direct" }, { kit = "kit/km-racing/h-k1-meen-version", type = "direct" }, { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" }]
+seen_by = "2011-08"
+seen_by_source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08"

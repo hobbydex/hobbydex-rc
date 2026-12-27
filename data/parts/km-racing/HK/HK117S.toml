@@ -1,0 +1,19 @@
+id = "part/km-racing/HK117S"
+brand = "brand/km-racing"
+number = "HK117S"
+name = "Carbon Bumper Plate Set"
+name_source = "manufacturer"
+seen_by = "2012-08"
+seen_by_source = "doc/km-racing/h-k1-optional-parts-2012-08"
+category = "chassis"
+documents = ["doc/km-racing/h-k1-optional-parts-2012-08"]
+includes = [
+  { part = "part/km-racing/HK117", qty = 1, source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+  { part = "part/km-racing/HK117A", qty = 2, source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+  { part = "part/km-racing/HK117B", qty = 2, source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+  { part = "part/km-racing/HK902", qty = 2, source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+  { part = "part/km-racing/HK905", qty = 2, source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+]
+fits = [
+  { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+]

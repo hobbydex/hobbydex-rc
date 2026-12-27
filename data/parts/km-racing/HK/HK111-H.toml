@@ -1,0 +1,18 @@
+id = "part/km-racing/HK111-H"
+brand = "brand/km-racing"
+number = "HK111-H"
+name = "Stainless Steel Brake Pad"
+name_source = "manufacturer"
+seen_by = "2011-08"
+seen_by_source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08"
+category = "drivetrain"
+documents = ["doc/km-racing/h-k1-evolution-spare-parts-2011-08", "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07", "doc/km-racing/h-k1-optional-parts-2012-08"]
+includes = [
+  { part = "part/km-racing/HK111-HL", qty = 1, source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+  { part = "part/km-racing/HK111-HR", qty = 1, source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+  { part = "part/km-racing/HK981", qty = 2, source = "doc/km-racing/h-k1-optional-parts-2012-08" },
+]
+fits = [
+  { kit = "kit/km-racing/h-k1", type = "direct", source = "doc/km-racing/h-k1-evolution-spare-parts-2011-08" },
+  { kit = "kit/km-racing/h-k1-evolution-ii", type = "direct", source = "doc/km-racing/h-k1-evolution-ii-spare-parts-2012-07" },
+]
