@@ -14,4 +14,6 @@ links = [
 shock_part = "piston"
 fits = [
   { kit = "kit/team-associated/tc7", releases = ["release/team-associated/30120"], type = "replaces", source = "doc/team-associated/manual-30120-tc7", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+  { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30121"] },
 ]

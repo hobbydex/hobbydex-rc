@@ -13,4 +13,7 @@ shock_part = "piston"
 bore_mm = 16
 fits = [
   { kit = "kit/team-associated/rc8", releases = ["release/team-associated/80908", "release/team-associated/80908C"], type = "replaces", source = "doc/team-associated/rc8-2e-rtr-manual-and-catalog-6-17-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80912", "release/team-associated/80915"] },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80931", "release/team-associated/80931-25", "release/team-associated/80931-28", "release/team-associated/80932"] },
 ]

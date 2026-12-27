@@ -12,6 +12,7 @@ category = "wheel"
 color = "white"
 fits = [
   { kit = "kit/team-associated/rc8", type = "replaces", source = "doc/team-associated/store", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80914", "release/team-associated/80916", "release/team-associated/80935", "release/team-associated/80936"] },
 ]
 equivalent_to = [
   { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the product page" },
