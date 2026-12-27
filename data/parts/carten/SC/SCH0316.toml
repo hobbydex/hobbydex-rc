@@ -1,0 +1,15 @@
+id = "part/carten/SCH0316"
+brand = "brand/carten"
+number = "SCH0316"
+name = "Grade 12.9 Steel Screw Cap Head M3x16 (Nickel Plating)"
+name_source = "manual"
+category = "screw"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x16-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "steel"
+finish = "nickel"
+documents = ["doc/carten/t410d-manual"]
