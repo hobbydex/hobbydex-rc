@@ -9,6 +9,7 @@ pack_qty = 1
 pack_qty_basis = "page"
 fits = [
   { kit = "kit/kyosho/v-one-r4", type = "direct", source = "doc/kyosho/33217-v-one-r4-evo3-spop" },
+  { kit = "kit/kyosho/fw-06", releases = ["release/kyosho/33209"], type = "direct", source = "doc/kyosho/brg104-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 equivalent_to = [
   { spec = "spec/bearing/thrust-5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },

@@ -1,5 +1,5 @@
 """Fields a record may not leave empty (NOT NULL), and the known gaps that may only shrink."""
-import datetime, json, re
+import collections, datetime, json, os, re, tomllib
 
 from rules import BANNED_HOSTS, LOCAL_PATH, SCRAP_IMG, TAMICO_OWNER_DOCS, ROW_RESEARCH, SPACED_SCALE, brand_research_wording, record_research_wording, walk_strings, without_own_website
 
@@ -20,15 +20,39 @@ def test_part_has_number(hard):
           AND coalesce(json_extract(b.data, '$.item_numbers'), 1) != 0""")
 
 
-def test_part_number_unique(hard):
-    """No two parts of one brand under one number (a number, or one of numbers)."""
-    hard("""WITH n AS (
-          SELECT id, json_extract(data, '$.brand') AS brand, json_extract(data, '$.number') AS num FROM records
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "numbers-used-twice.toml"), "rb") as _f:
+    USED_TWICE = {tuple(sorted(r["parts"])): r["number"] for r in tomllib.load(_f)["numbers"]}
+
+
+def number_rows(held, used_twice):
+    """The problems of {(brand, number): ids of the parts that carry it} beside {sorted ids of a named pair: number}."""
+    rows = [(min(ids), f"{brand} number {num} is on {','.join(sorted(ids))}") for (brand, num), ids in sorted(held.items())
+            if len(ids) > 1 and used_twice.get(tuple(sorted(ids))) != num]
+    return rows + [(ids[0], f"number {num} is no longer on {' and '.join(ids)}: remove the row from numbers-used-twice.toml")
+                   for ids, num in sorted(used_twice.items()) if not any(k[1] == num and v == set(ids) for k, v in held.items())]
+
+
+def test_part_number_unique(hard, db):
+    """No two parts of one brand under one number (a number, or one of numbers). A number that the maker printed for two
+    different parts has its records in numbers-used-twice.toml, with the papers; a pair that is gone leaves that list."""
+    held = collections.defaultdict(set)
+    for pid, brand, num in db.execute("""SELECT id, json_extract(data, '$.brand'), json_extract(data, '$.number') FROM records
             WHERE kind = 'part' AND json_extract(data, '$.number') IS NOT NULL
           UNION ALL SELECT r.id, json_extract(r.data, '$.brand'), j.value FROM records r, json_each(r.data, '$.numbers') j
-            WHERE r.kind = 'part' AND json_type(r.data, '$.numbers') = 'array')
-        SELECT min(id) AS record, brand || ' number ' || num || ' is on ' || group_concat(DISTINCT id) AS problem
-        FROM n GROUP BY brand, num HAVING count(DISTINCT id) > 1""")
+            WHERE r.kind = 'part' AND json_type(r.data, '$.numbers') = 'array'"""):
+        held[brand, str(num)].add(pid)
+    hard(number_rows(held, USED_TWICE), name="part-number-unique")
+
+
+def test_number_used_twice_covers_its_own_pair_only():
+    """numbers-used-twice.toml lets the named pair pass and nothing else: another shared number, a third part on the
+    number and a row whose pair is gone are all reported."""
+    named = {("part/b/1", "part/b/1-bumper"): "1"}
+    pair = {("brand/b", "1"): {"part/b/1", "part/b/1-bumper"}}
+    assert number_rows(pair, named) == []
+    assert [r[0] for r in number_rows({**pair, ("brand/b", "2"): {"part/b/2", "part/b/x"}}, named)] == ["part/b/2"]
+    assert len(number_rows({("brand/b", "1"): {"part/b/1", "part/b/1-bumper", "part/b/3"}}, named)) == 2
+    assert "remove the row" in number_rows({("brand/b", "1"): {"part/b/1"}}, named)[0][1]
 
 
 def test_release_has_kit(hard):

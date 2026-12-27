@@ -497,6 +497,15 @@ def _key(text):
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
+COLOUR_TYPE = re.compile(r"([a-z]*\d{4,})t\d{1,2}")   # LOS03010T2, 34703T1: a colour of LOS03010, of 34703
+
+
+def _model_number(number):
+    """The number a maker's paper prints for all colours of a car: los03010 of los03010t2; "" when it has none."""
+    m = COLOUR_TYPE.fullmatch(number)
+    return m[1] if m else ""
+
+
 def _models(text):
     """The model words of a name or title (RD2.0, YZ-4SF, B6.1), "TT-01 Type-E" read as TT-01E, RC10B6.1 as B6.1."""
     return {re.sub(r"^rc10(?=[a-z])", "", _key(m)) for m in MODEL.findall(re.sub(r"(?i)\s*type[- ]([a-z])\b", r"\1", text))}
@@ -511,7 +520,8 @@ def _paper_words(doc_id, doc):
 def test_contents_of_another_car(ratchet, db):
     """A release whose contents come only from papers that name another car of its platform (by item number or model)
     and not this one: read the paper, then take the car's own, or list the paper in reviewed-papers.toml with what
-    states that it covers the platform's cars. A wrong parts list is worse than none."""
+    states that it covers the platform's cars. A paper that prints the number without the colour type (LOS03010 for
+    LOS03010T1 and T2) names every colour. A wrong parts list is worse than none."""
     docs = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'doc'")}
     cars = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'release'")}
     sources, platform = collections.defaultdict(set), collections.defaultdict(list)
@@ -525,7 +535,8 @@ def test_contents_of_another_car(ratchet, db):
 
     def names(d, r):
         n = number(r)
-        return bool(n and (n in words(d) or re.fullmatch(r"[a-z]+\d{4,}", n) and n.lstrip("abcdefghijklmnopqrstuvwxyz") in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
+        base = _model_number(n)
+        return bool(base and base in words(d) or n and (n in words(d) or re.fullmatch(r"[a-z]+\d{4,}", n) and n.lstrip("abcdefghijklmnopqrstuvwxyz") in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
                     or models(d) & named(r))
 
     for r, car in cars.items():
@@ -551,3 +562,20 @@ def test_miniz_body_as_release(hard):
     hard("""SELECT id AS record, 'a Mini-Z body or part number: ' || json_extract(data, '$.number') AS problem FROM records
         WHERE kind = 'release' AND id LIKE 'release/kyosho/%' AND json_extract(data, '$.number') LIKE 'MZ%'""",
          name="miniz-body-as-release")
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "misread-card-rows.toml"), "rb") as _f:
+    MISREAD_ROWS = tomllib.load(_f)["rows"]
+
+
+def test_misread_card_row(hard, db):
+    """A contents row takes no number that was read wrongly on its paper (misread-card-rows.toml: the page was looked at
+    and prints another number). Take the printed number; a part a car has under both numbers keeps the printed one."""
+    prints = {(r["paper"], r["not"]): r for r in MISREAD_ROWS}
+    rows = []
+    for owner, paper, part in db.execute("""SELECT owner, json_extract(row, '$.source'), json_extract(row, '$.part')
+            FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.part') LIKE 'part/tamiya/%'"""):
+        r = prints.get((paper, part))
+        if r:
+            rows.append((owner, f"contains {part} from {paper}, whose page {r['page']} prints {r['prints']}"))
+    hard(rows, name="misread-card-row")
