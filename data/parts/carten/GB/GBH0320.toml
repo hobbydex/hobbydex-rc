@@ -1,0 +1,15 @@
+id = "part/carten/GBH0320"
+brand = "brand/carten"
+number = "GBH0320"
+name = "Grade 12.9 Steel Screw Button Head M3x20 (Gold Coating)"
+name_source = "manual"
+category = "screw"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+color = "gold"
+equivalent_to = [
+  { spec = "spec/screw/m3x20-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "steel"
+documents = ["doc/carten/t410d-manual"]

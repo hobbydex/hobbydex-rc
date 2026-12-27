@@ -1,8 +1,12 @@
 id = "part/traxxas/5382"
 brand = "brand/traxxas"
 number = "5382"
-name = "5382"
+name = "Gear set, differential (output gears (2)/ spider gears (2)/ spider gear shaft)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
 category = "misc"
 category_source = "fallback"
-documents = ["doc/traxxas/56076-1-exploded-shift-assembly", "doc/traxxas/56076-4-exploded-shift-assembly"]
+documents = ["doc/traxxas/56076-1-exploded-shift-assembly", "doc/traxxas/56076-4-exploded-shift-assembly", "doc/traxxas/5310-5310-parts-2007-0"]
+fits = [
+  { kit = "kit/traxxas/revo", type = "direct", source = "doc/traxxas/5310-5310-parts-2007-0" },
+]

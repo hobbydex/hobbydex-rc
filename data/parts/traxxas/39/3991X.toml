@@ -2,6 +2,8 @@ id = "part/traxxas/3991X"
 brand = "brand/traxxas"
 number = "3991X"
 name = "Gearbox Halves with Hardware"
+pack_qty = 2
+pack_qty_basis = "manual"
 seen_by = "2012-03-14"
 seen_by_source = "https://web.archive.org/web/20120314211011/http://buy.traxxas.com/images/products/3991X.jpg"
 gtin = "020334399199"
@@ -11,3 +13,8 @@ links = [
   { site = "Traxxas", url = "https://traxxas.com/3991x-gearbox-halves-with-hardware" },
 ]
 category = "gear"
+documents = ["doc/traxxas/3905-3905-parts-071016", "doc/traxxas/5605-5603-parts"]
+fits = [
+  { kit = "kit/traxxas/e-maxx", type = "direct", source = "doc/traxxas/3905-3905-parts-071016" },
+  { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+]
