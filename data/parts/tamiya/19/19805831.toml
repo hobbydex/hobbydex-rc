@@ -2,13 +2,12 @@ id = "part/tamiya/19805831"
 brand = "brand/tamiya"
 number = "19805831"
 name = "2x8mm Cap Screw"
-seen_by = "2012-05-20"
-seen_by_source = "https://web.archive.org/web/20120520162334/http://www.tamiyausa.com/pdf/manuals/58509ml.pdf"
+seen_by = "2004-09-07"
+seen_by_source = "https://web.archive.org/web/20040907035957/http://www.tamiyausa.com:80/product/rcpss.php?command=kits&part_id=9805831"
 gtin = "4950344958313"
 pack_qty = 2
 pack_qty_basis = "owner"
 ocr_names = ["Vis a tate cylindrique"]
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
 equivalent_to = [
   { spec = "spec/screw/m2x8-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
@@ -19,4 +18,7 @@ links = [
   { site = "Tamiya USA", url = "https://www.tamiyausa.com/shop/7-digit-spare-parts/rc-2x8mm-cap-screw-58288/", kind = "maker" },
   { site = "wetronic.nl", url = "https://wetronic.nl/tamiya-19805831-inbusschroef-2x8mm-2st_nl", kind = "dealer" },
 ]
-name_source = "ocr"
+name_source = "manual"
+numbers = ["9805831"]
+former_ids = ["part/tamiya/9805831"]
+documents = ["doc/tamiya/84056-f103-15th"]
