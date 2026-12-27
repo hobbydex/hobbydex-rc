@@ -2,7 +2,12 @@ id = "part/yokomo/S4-503R16"
 brand = "brand/yokomo"
 number = "S4-503R16"
 name = "40T Ring Gear for Gear Diff (only for S4-503D16) for YZ-4SF"
+seen_by = "2020-07-12"
+seen_by_source = "https://web.archive.org/web/20200712191300/https://teamyokomo.com/product/b-yz4sf2/"
 name_ja = "YZ-4SF 用 ギヤデフ用 ４０Ｔリングギヤ (S4-503D16 専用)"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja); Only in the manual's parts list, not in the store"
 documents = ["doc/yokomo/yz-4sf-instruction-manual"]
 category = "differential"
+related = [
+  { part = "part/yokomo/S4-503D16", relation = "for", notes = "link_part_refs" },
+]

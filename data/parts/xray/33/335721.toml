@@ -10,3 +10,7 @@ links = [
 category = "drivetrain"
 material = "aluminium"
 documents = ["doc/xray/nt1-2013-part-list", "doc/xray/rx8-2013-part-list", "doc/xray/nt1-world-championship-limited-edition-parts-list", "doc/xray/rx8-2012-specs-parts-list", "doc/xray/rx8-parts-list"]
+fits = [
+  { kit = "kit/xray/nt1", type = "replaces", replaces = "part/xray/335720", source = "doc/xray/nt1-world-championship-limited-edition-parts-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/rx8", type = "replaces", replaces = "part/xray/345720", source = "doc/xray/rx8-parts-list", notes = "Same part in another material (link_upgrades.py)" },
+]
