@@ -5,7 +5,7 @@ name = "32P M0.8 14T~30T Lightweight Hardened Steel Pinion Gear (for 5mm shaft, 
 seen_by = "2025-02-16"
 seen_by_source = "https://web.archive.org/web/20250216141859/https://koswork.com/zh-hant/portfolio-item/kos03000-32p-m0-8-14t20t-lightweight-hardened-steel-pinion-gear-for-5mm-shaft-w-high-torque-set-screw/"
 name_source = "manufacturer"
-category = "screw"
+category = "pinion"
 gtin = "4710588228654"
 notes = "known from the distributor RUDDOG."
 provenance = "Colour read from the maker's product photo"
@@ -14,3 +14,7 @@ links = [
 ]
 material = "steel"
 color = "black"
+equivalent_to = [
+  { spec = "spec/pinion/mod0.8-23t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
