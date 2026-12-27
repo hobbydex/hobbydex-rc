@@ -16,4 +16,6 @@ material = "aluminium"
 shock_part = "cap"
 fits = [
   { kit = "kit/team-associated/mgt", releases = ["release/team-associated/20504"], type = "replaces", source = "doc/team-associated/cat-mgt8", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/team-associated/mgt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20500", "release/team-associated/20501", "release/team-associated/20503"] },
+  { kit = "kit/team-associated/rival", type = "direct", source = "doc/team-associated/store" },
 ]

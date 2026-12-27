@@ -68,6 +68,10 @@ Folds by a near number (`test_parts.py`, hard): `near-number-fold` fails a numbe
 Instructions). Look at the page: two real numbers go to `data/confirmed-distinct.toml` as two parts; a misreading gets a row in
 `tests/invariants/near-number-folds.toml` that says which page prints what.
 
+The maker's address read as parts (`test_releases.py`, hard): `address-number-as-part` fails a `contains` or `fits` row with a
+number of the address that the maker prints on its manuals (HPI 92610 and 92618, Associated 92630 and 21062, Traxxas 6250) outside the platforms that the
+real part of that number is for (`ADDRESS_NUMBERS`).
+
 Numbers misread on a card (`test_releases.py`, hard): `misread-card-row` fails a contents row with a number that its paper
 does not print, for the readings in `tests/invariants/misread-card-rows.toml` (paper, page, the number read, the number printed).
 A reading that turns out wrong gets its row there with the data fix, so the next import cannot bring it back.

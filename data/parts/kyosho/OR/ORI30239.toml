@@ -1,10 +1,14 @@
 id = "part/kyosho/ORI30239"
 brand = "brand/kyosho"
 number = "ORI30239"
-name = "ORI30239"
+name = "Advantage Touch Duo AC/DC 2x100W/JP Plug"
+name_source = "manual"
 seen_by = "2014-06"
 seen_by_source = "doc/kyosho/30046-lazer-zx6-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30046-lazer-zx6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30046-lazer-zx6-im", "doc/kyosho/30877t1-mm01-mp9e-tki3-spop"]
+category = "charger"
+numbers = ["30239"]
+former_ids = ["part/kyosho/30239"]
+fits = [
+  { kit = "kit/kyosho/inferno-mp9e", type = "replaces", source = "doc/kyosho/30877t1-mm01-mp9e-tki3-spop" },
+]

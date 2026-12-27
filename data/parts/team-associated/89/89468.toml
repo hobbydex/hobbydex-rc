@@ -15,4 +15,7 @@ length_mm = 38
 fits = [
   { kit = "kit/team-associated/rc8", releases = ["release/team-associated/80908", "release/team-associated/80908C", "release/team-associated/80909"], type = "replaces", source = "doc/team-associated/manual-rc8-2rsrtr", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
   { kit = "kit/team-associated/sc8", releases = ["release/team-associated/80932", "release/team-associated/80933"], type = "replaces", source = "doc/team-associated/sc8-2e-rtr-manual-and-catalog-6-8-2012", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80912", "release/team-associated/80915"] },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80920", "release/team-associated/80921", "release/team-associated/80922", "release/team-associated/80923", "release/team-associated/80924", "release/team-associated/80925"] },
 ]

@@ -65,10 +65,15 @@ fits = [
   { kit = "kit/kyosho/plazma-formula", releases = ["release/kyosho/30413"], type = "direct", source = "doc/kyosho/1-n3033n-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 category = "nut"
-documents = ["doc/kyosho/1-n3033n-product-page", "doc/kyosho/plazma-series-ver03-1512"]
+documents = ["doc/kyosho/1-n3033n-product-page", "doc/kyosho/plazma-series-ver03-1512", "doc/kyosho/30412-plazma-formula-spop", "doc/kyosho/30047-lazer-zx6-6-im-v02"]
 material = "plastic"
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/1-n3033n.html" },
 ]
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+numbers = ["N3033N"]
+former_ids = ["part/kyosho/N3033N"]
+equivalent_to = [
+  { spec = "spec/nut/m3-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]

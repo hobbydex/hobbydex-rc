@@ -2,13 +2,21 @@ id = "part/kyosho/ORI28191"
 brand = "brand/kyosho"
 number = "ORI28191"
 name = "ORION NEON ONE BLS MOTOR(KV2400/WP)"
+name_source = "manual"
 status = "discontinued"
 released = "2014-10"
 gtin = "7612888281919"
-documents = ["doc/kyosho/ori28191-product-page"]
+documents = ["doc/kyosho/ori28191-product-page", "doc/kyosho/30992-rage-ve-spop", "doc/kyosho/fazer-ve-spop", "doc/kyosho/fazer-ve-x-spop"]
 category = "motor"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/ori28191.html" } ]
 
+motor_type = "brushless"
+numbers = ["28191"]
+former_ids = ["part/kyosho/28191"]
+fits = [
+  { kit = "kit/kyosho/fazer", type = "direct", source = "doc/kyosho/fazer-ve-spop" },
+  { kit = "kit/kyosho/rage-ve", type = "direct", source = "doc/kyosho/30992-rage-ve-spop" },
+]
 [unstated]
 type = "https://rc.kyosho.com/en/ori28191.html"
 winding = "https://rc.kyosho.com/en/ori28191.html"

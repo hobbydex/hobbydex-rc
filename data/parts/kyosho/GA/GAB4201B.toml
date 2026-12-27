@@ -9,13 +9,18 @@ name_source = "manufacturer"
 gtin = "4548565421923"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/gab4201b.html" } ]
 category = "battery"
-category_source = "llm"
-documents = ["doc/kyosho/gab4201b-product-page"]
+documents = ["doc/kyosho/gab4201b-product-page", "doc/kyosho/34412t2-t02-mad-van-ct2-spop", "doc/kyosho/34491-t05-mad-van-ve-ct1-spop"]
 
 cells = 2
 c_rating = 45
 chemistry = "lipo"
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
+capacity_mah = 4000
+numbers = ["4201B"]
+former_ids = ["part/kyosho/4201B"]
+fits = [
+  { kit = "kit/kyosho/fazer-mk2", type = "direct", source = "doc/kyosho/34412t2-t02-mad-van-ct2-spop" },
+]
 [unstated]
 connector = "https://rc.kyosho.com/en/gab4201b.html"

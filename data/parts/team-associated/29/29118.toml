@@ -10,6 +10,11 @@ links = [
 ]
 category = "servo"
 
+fits = [
+  { kit = "kit/team-associated/rc18lm", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18mt", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20100", "release/team-associated/20102"] },
+]
 [unstated]
 torque = "https://60years.associatedelectrics.com/servo-accessory-package/"
 speed = "https://60years.associatedelectrics.com/servo-accessory-package/"

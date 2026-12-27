@@ -11,3 +11,7 @@ gtin = "784695895331"
 links = [
   { site = "Associated Electrics", url = "https://teamassociated.com/factoryteam/parts/details/89533/" },
 ]
+fits = [
+  { kit = "kit/team-associated/nomad-db8", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80933", "release/team-associated/80934"] },
+]
