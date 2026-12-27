@@ -1,10 +1,22 @@
 id = "part/kyosho/ORI10350"
 brand = "brand/kyosho"
 number = "ORI10350"
-name = "ORI10350"
+name = "Rocket2 NiMH 1800 (Tamiya Plug)"
+name_source = "manual"
 seen_by = "2014"
 seen_by_source = "doc/kyosho/30070-ultima-sc6-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30070-ultima-sc6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30070-ultima-sc6-im", "doc/kyosho/30831t4-t01-sanmaster-spop", "doc/kyosho/30832t4-t01-sandmaster-spop", "doc/kyosho/30925c-t01-plazma-lm-carbon-edition-spop"]
+category = "battery"
+chemistry = "nimh"
+capacity_mah = 1800
+connector = "Tamiya"
+numbers = ["10350"]
+former_ids = ["part/kyosho/10350"]
+fits = [
+  { kit = "kit/kyosho/ez-series", type = "direct", source = "doc/kyosho/34403-monster-tracker-spop" },
+  { kit = "kit/kyosho/plazma-lm", type = "direct", source = "doc/kyosho/30925c-t01-plazma-lm-carbon-edition-spop" },
+  { kit = "kit/kyosho/sandmaster", type = "direct", source = "doc/kyosho/30831t4-t01-sanmaster-spop" },
+]
+
+[unstated]
+cells = "doc/kyosho/30831t4-t01-sanmaster-spop"

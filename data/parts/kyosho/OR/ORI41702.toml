@@ -1,9 +1,14 @@
 id = "part/kyosho/ORI41702"
 brand = "brand/kyosho"
 number = "ORI41702"
-name = "Motor Cleaner Spray"
+name = "Motor Cleaning Spray"
+name_source = "manual"
 seen_by = "2010"
 seen_by_source = "doc/kyosho/30822t02f-tf5-readyset-mm"
-name_source = "ocr"
 category = "misc"
-documents = ["doc/kyosho/30822t02f-tf5-readyset-mm", "doc/kyosho/31267-t01-v-one-r4s-im"]
+documents = ["doc/kyosho/30822t02f-tf5-readyset-mm", "doc/kyosho/31267-t01-v-one-r4s-im", "doc/kyosho/30422-t02-plazma-ra-spop", "doc/kyosho/30895-inferno-mp9e-m", "doc/kyosho/30897-inferno-mp9etki-im"]
+numbers = ["41702"]
+former_ids = ["part/kyosho/41702"]
+fits = [
+  { kit = "kit/kyosho/plazma-ra", type = "replaces", source = "doc/kyosho/30422-t02-plazma-ra-spop" },
+]

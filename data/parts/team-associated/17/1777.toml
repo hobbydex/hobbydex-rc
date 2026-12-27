@@ -9,6 +9,18 @@ category = "shock"
 documents = ["doc/team-associated/b44-1-manual-preflight", "doc/team-associated/cat-t4ft"]
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/gt2", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/nds", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b2", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9034", "release/team-associated/9035", "release/team-associated/9037", "release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10gt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7056", "release/team-associated/7060", "release/team-associated/7061", "release/team-associated/7065", "release/team-associated/7068", "release/team-associated/7076", "release/team-associated/7090", "release/team-associated/7091"] },
+  { kit = "kit/team-associated/rc10t2", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
+  { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc3", type = "direct", source = "doc/team-associated/store" },
 ]
 shock_part = "rod-end"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-blue-aluminum-shock-pivot-balls-with-eyelets/" } ]
