@@ -8,6 +8,8 @@ seen_by_source = "https://web.archive.org/web/20140718222649/http://kyosho.com/j
 gtin = "4548565239016"
 fits = [
   { kit = "kit/kyosho/fw-06", type = "replaces", source = "doc/kyosho/fw-06-kt-231p-spop" },
+  { kit = "kit/kyosho/v-one-r4", releases = ["release/kyosho/33206", "release/kyosho/33215"], type = "direct", source = "doc/kyosho/39298lw-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/v-one-sr", type = "direct", source = "doc/kyosho/39298lw-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 category = "body"
 documents = ["doc/kyosho/39298lw-product-page"]
