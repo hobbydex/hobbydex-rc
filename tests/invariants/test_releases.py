@@ -551,3 +551,20 @@ def test_miniz_body_as_release(hard):
     hard("""SELECT id AS record, 'a Mini-Z body or part number: ' || json_extract(data, '$.number') AS problem FROM records
         WHERE kind = 'release' AND id LIKE 'release/kyosho/%' AND json_extract(data, '$.number') LIKE 'MZ%'""",
          name="miniz-body-as-release")
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "misread-card-rows.toml"), "rb") as _f:
+    MISREAD_ROWS = tomllib.load(_f)["rows"]
+
+
+def test_misread_card_row(hard, db):
+    """A contents row takes no number that was read wrongly on its paper (misread-card-rows.toml: the page was looked at
+    and prints another number). Take the printed number; a part a car has under both numbers keeps the printed one."""
+    prints = {(r["paper"], r["not"]): r for r in MISREAD_ROWS}
+    rows = []
+    for owner, paper, part in db.execute("""SELECT owner, json_extract(row, '$.source'), json_extract(row, '$.part')
+            FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.part') LIKE 'part/tamiya/%'"""):
+        r = prints.get((paper, part))
+        if r:
+            rows.append((owner, f"contains {part} from {paper}, whose page {r['page']} prints {r['prints']}"))
+    hard(rows, name="misread-card-row")
