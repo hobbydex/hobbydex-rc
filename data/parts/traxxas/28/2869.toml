@@ -3,9 +3,10 @@ brand = "brand/traxxas"
 number = "2869"
 name = "7600mah 7.4v 2-Cell 25C LiPO Battery"
 name_source = "manual"
-documents = ["doc/traxxas/5605-5603-parts"]
+documents = ["doc/traxxas/5605-5603-parts", "doc/traxxas/6407-parts-list"]
 fits = [
   { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+  { kit = "kit/traxxas/xo-1", type = "direct", source = "doc/traxxas/6407-parts-list" },
 ]
 category = "battery"
 chemistry = "lipo"

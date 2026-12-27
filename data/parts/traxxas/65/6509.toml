@@ -3,11 +3,12 @@ brand = "brand/traxxas"
 number = "6509"
 name = "TQi 2.4 GHz High Output radio system, 2-channel (2-ch. transmitter & 5-ch. receiver)"
 name_source = "manual"
-documents = ["doc/traxxas/7105-7105-parts", "doc/traxxas/7009-7009-parts", "doc/traxxas/5605-5603-parts"]
+documents = ["doc/traxxas/7105-7105-parts", "doc/traxxas/7009-7009-parts", "doc/traxxas/5605-5603-parts", "doc/traxxas/6407-parts-list"]
 fits = [
   { kit = "kit/traxxas/e-revo-1-16", type = "direct", source = "doc/traxxas/7105-7105-parts" },
   { kit = "kit/traxxas/slash-1-16", type = "direct", source = "doc/traxxas/7009-7009-parts" },
   { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+  { kit = "kit/traxxas/xo-1", type = "direct", source = "doc/traxxas/6407-parts-list" },
 ]
 category = "radio"
 protocol = "TQi"

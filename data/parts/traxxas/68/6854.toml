@@ -1,8 +1,12 @@
 id = "part/traxxas/6854"
 brand = "brand/traxxas"
 number = "6854"
-name = "6854"
+name = "Stub axles, front, heavy duty (2)/ yokes (2)/ pins (4)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/67044-1-exploded-driveshafts-assembly"]
+documents = ["doc/traxxas/67044-1-exploded-driveshafts-assembly", "doc/traxxas/6807-parts-list"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/traxxas/slash-4x4", type = "direct", source = "doc/traxxas/6807-parts-list" },
+]
