@@ -9,7 +9,15 @@ fits = [
   { kit = "kit/schumacher/mi1", type = "direct", source = "doc/schumacher/mi1-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi5", type = "direct", source = "doc/schumacher/mi5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/xtr3eexplodedweb", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/big6-nitro", type = "direct", source = "doc/schumacher/big6-nitro-exploded", notes = "Shown on the car's exploded diagram" },
 ]
-documents = ["doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/mi5-spares-archive"]
+documents = ["doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/mi5-spares-archive", "doc/schumacher/big6-nitro-exploded"]
 category = "oil-grease"
 viscosity_wt = 60
+former_numbers = ["G060D"]
+former_ids = ["part/schumacher/G060D"]
+notes = "Schumacher's older manuals print it as G060D"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/Big6_Nitro_exploded.pdf"

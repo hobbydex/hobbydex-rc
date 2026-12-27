@@ -8,7 +8,16 @@ seen_by_source = "https://web.archive.org/web/20100130022810/http://www.racing-c
 fits = [
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi5", type = "direct", source = "doc/schumacher/mi5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/nitro21xtr3e", type = "direct", source = "doc/schumacher/xtr3eexplodedweb", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/big6-electric", type = "direct", source = "doc/schumacher/lotus-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/big6-nitro", type = "direct", source = "doc/schumacher/big6-nitro-exploded", notes = "Shown on the car's exploded diagram" },
 ]
-documents = ["doc/schumacher/mi3-spares-archive", "doc/schumacher/mi5-spares-archive"]
+documents = ["doc/schumacher/mi3-spares-archive", "doc/schumacher/mi5-spares-archive", "doc/schumacher/sst-sport-manual"]
 category = "oil-grease"
 viscosity_wt = 70
+former_numbers = ["G070P"]
+former_ids = ["part/schumacher/G070P"]
+notes = "Schumacher's older manuals print it as G070P"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/SST_Sport_Manual.pdf"
