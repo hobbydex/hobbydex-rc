@@ -2,15 +2,17 @@ id = "release/hpi/831"
 kit = "kit/hpi/savage"
 brand = "brand/hpi"
 number = "831"
-name = "SAVAGE 21TRUCK WITH NITRO GT-1 TRUCK BODY"
+name = "Savage 21 RTR"
+kind = "rtr"
 power = "nitro"
 power_source = "part/hpi/1401"
 status = "discontinued"
-seen_by = "2002"
-seen_by_source = "https://www.rcscrapyard.net/hpi-savage-21-831.htm"
+announced = "2002-09-17"
+announced_source = "https://web.archive.org/web/20030324211233/http://www.hpiracing.com:80/press/pr831.htm"
+sources = { kind = "https://web.archive.org/web/20030324211233/http://www.hpiracing.com:80/press/pr831.htm" }
 documents = ["doc/hpi/831-kit-page", "doc/hpi/12840-savage-21-glb-m-v2"]
-notes = "Release year unknown; HPI's pages state none"
 links = [
+  { site = "HPI Racing (Internet Archive)", url = "https://web.archive.org/web/20030324211233/http://www.hpiracing.com:80/press/pr831.htm", kind = "archive" },
   { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/hpi-savage-21-831.htm", kind = "fan-site" },
 ]
 contains = [
@@ -297,4 +299,16 @@ contains = [
   { part = "part/hpi/A990", role = "option", source = "doc/hpi/831-kit-page" },
   { part = "part/hpi/B045", role = "option", source = "doc/hpi/831-kit-page" },
   { part = "part/hpi/6898", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/6154", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/68129", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/786091", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/86102", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/86106", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/86108", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/87051", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/92610", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/Z461", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/Z464", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/Z539", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
+  { part = "part/hpi/Z576", role = "listed", source = "doc/hpi/12840-savage-21-glb-m-v2" },
 ]

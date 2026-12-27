@@ -2,6 +2,8 @@ id = "part/speedmerchant/2066"
 brand = "brand/speedmerchant"
 number = "2066"
 name = "4-40 x 1/2 Set Screw (3)"
+seen_by = "2003-08-26"
+seen_by_source = "https://web.archive.org/web/20030826140909/http://www.teamspeedmerchant.com:80/shop/partshtml/smr2066.html"
 name_source = "manufacturer"
 category = "screw"
 pack_quantity = 3
@@ -11,3 +13,6 @@ links = [
 pack_qty = 3
 pack_qty_basis = "name"
 documents = ["doc/speedmerchant/parts-list-2012"]
+equivalent_to = [
+  { spec = "spec/screw/unc-4-40x1-2in-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

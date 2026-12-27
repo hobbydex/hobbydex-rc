@@ -1,10 +1,10 @@
 id = "part/hobao/38505"
 brand = "brand/hobao"
 number = "38505"
-name = "Set Screw"
+name = "Set screws M5x5mm (10)"
+name_source = "manufacturer"
 pack_qty = 10
 pack_qty_basis = "manual"
-notes = "Name read from a HoBao drawing label."
 provenance = "Colour read from the maker's product photo"
 category = "screw"
 documents = ["doc/hobao/cml-hyper-9-pro-parts-reference", "doc/hobao/cml-hyper-st-truggy-rtr-complete-kit-parts-reference", "doc/hobao/cml-hobao-hyper-vs2-manual-instruction-manual"]
@@ -14,4 +14,7 @@ links = [
 ]
 fits = [
   { kit = "kit/hobao/extreme-vte2-1-7", type = "direct", source = "doc/hobao/shop-1-7-vte2-parts", notes = "Listed for the 1/7 Extreme VTE2 on the maker's store" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m5x5-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

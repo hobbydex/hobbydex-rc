@@ -4,7 +4,7 @@ number = "U730"
 name = "Thrust Bearing"
 seen_by = "2010-02-05"
 seen_by_source = "https://web.archive.org/web/20100205042831/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Rascal/templateid/12/searchbox7/Bearings_and_Balls.html"
-documents = ["doc/schumacher/explodedmenace", "doc/schumacher/fusion-28-turbo-spares-archive", "doc/schumacher/fusion28-spares-archive", "doc/schumacher/menace-gtr-spares-archive", "doc/schumacher/rascal-spares-archive", "doc/schumacher/riot-spares-archive"]
+documents = ["doc/schumacher/explodedmenace", "doc/schumacher/fusion-28-turbo-spares-archive", "doc/schumacher/fusion28-spares-archive", "doc/schumacher/menace-gtr-spares-archive", "doc/schumacher/rascal-spares-archive", "doc/schumacher/riot-spares-archive", "doc/schumacher/bosscat-manual"]
 category = "bearing"
 fits = [
   { kit = "kit/schumacher/fusion-28-turbo", type = "direct", source = "doc/schumacher/fusion-28-turbo-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
@@ -12,8 +12,20 @@ fits = [
   { kit = "kit/schumacher/menace-gtr", type = "direct", source = "doc/schumacher/menace-gtr-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/rascal", type = "direct", source = "doc/schumacher/rascal-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/riot", type = "direct", source = "doc/schumacher/riot-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
+  { kit = "kit/schumacher/big6-nitro", type = "direct", source = "doc/schumacher/big6-nitro-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/firebladeusa", type = "direct", source = "doc/schumacher/u424usaexpla4", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/nitro21xt", type = "direct", source = "doc/schumacher/21xtexplode", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/sst-sport", type = "direct", source = "doc/schumacher/sstsportexplode", notes = "Shown on the car's exploded diagram" },
 ]
 name_source = "manufacturer"
+former_numbers = ["U730D"]
+former_ids = ["part/schumacher/U730D"]
+notes = "Schumacher's older manuals print it as U730D"
 
 [unstated]
 size = "doc/schumacher/fusion-28-turbo-spares-archive"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Bosscat_manual.pdf"

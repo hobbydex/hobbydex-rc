@@ -2,6 +2,8 @@ id = "part/traxxas/2633"
 brand = "brand/traxxas"
 number = "2633"
 name = "Spacers, nylon (3x6x1.5mm)"
+seen_by = "1993-11"
+seen_by_source = "doc/traxxas/legacy-trx-3-parts-list"
 name_source = "manual"
 pack_qty = 12
 pack_qty_basis = "manual"
@@ -11,3 +13,7 @@ fits = [
   { kit = "kit/traxxas/trx-3", type = "direct", source = "doc/traxxas/legacy-trx-3-parts-list" },
 ]
 category = "washer-shim"
+material = "plastic"
+equivalent_to = [
+  { spec = "spec/washer/3x6x1.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -2,6 +2,8 @@ id = "part/rs5-modelsport/31200"
 brand = "brand/rs5-modelsport"
 number = "31200"
 name = "Wheel bearings 8x22x7"
+seen_by = "2019-04-10"
+seen_by_source = "https://web.archive.org/web/20190410081049/http://rs5-modelsport.com/images/stories/all_part_pictures/30000/31200.jpg"
 name_source = "manufacturer"
 category = "bearing"
 fits = [
@@ -19,5 +21,6 @@ links = [
 pack_qty = 4
 pack_qty_basis = "name"
 
-[unstated]
-size = "https://www.rs5-modelsport.com/index.php?id_product=31200&rewrite=31200&controller=product"
+equivalent_to = [
+  { spec = "spec/bearing/8x22x7", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

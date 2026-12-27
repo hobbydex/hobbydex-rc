@@ -1,0 +1,11 @@
+id = "part/xray/305004"
+brand = "brand/xray"
+number = "305004"
+name = "T2'008 US FOAM-SPEC ALU BALL DIFFERENTIAL - 7075 T6 - SET"
+documents = ["doc/xray/t2-008-parts-list"]
+category = "differential"
+material = "aluminium"
+material_grade = "7075-T6"
+fits = [
+  { kit = "kit/xray/t2", type = "replaces", replaces = "part/xray/305007", source = "doc/xray/t2-008-parts-list", notes = "Same part in another material (link_upgrades.py)" },
+]

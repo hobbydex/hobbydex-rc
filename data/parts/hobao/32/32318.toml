@@ -2,10 +2,14 @@ id = "part/hobao/32318"
 brand = "brand/hobao"
 number = "32318"
 name = "M3X18 CAP HEAD SCREW"
-category = "merchandise"
-category_source = "curated"
+pack_qty = 10
+pack_qty_basis = "page"
+category = "screw"
 numbers = ["H32318"]
 documents = ["doc/hobao/cml-distribution-spares"]
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/32318-m3-x-18mm-hex-socket-head-cap-screws-10pcs" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x18-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

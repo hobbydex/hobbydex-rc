@@ -1,14 +1,17 @@
 id = "part/hobao/11383"
 brand = "brand/hobao"
 number = "11383"
-name = "B/H Screw"
+name = "M2.5x8 button head screw (10)"
+name_source = "manufacturer"
 pack_qty = 10
 pack_qty_basis = "page"
-notes = "Name read from a HoBao drawing label."
 provenance = "Colour read from the maker's product photo"
 category = "screw"
 documents = ["doc/hobao/cml-hb-vste-c150gn-instruction-manual", "doc/hobao/cml-hb-vste-instruction-manual"]
 color = "black"
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/11383-m2-5-8-button-head-screw-10pcs" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m2.5x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

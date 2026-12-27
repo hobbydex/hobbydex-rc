@@ -5,3 +5,7 @@ name = "Rear Wing"
 name_source = "manual"
 documents = ["doc/maverick/150199-maverick-quantum-16062020-e", "doc/maverick/150199-maverick-quantum-manual-v2-16062020"]
 category = "wing"
+fits = [
+  { kit = "kit/maverick/quantum-mt", releases = ["release/maverick/150200", "release/maverick/150201"], type = "replaces", source = "doc/maverick/150199-maverick-quantum-16062020-e", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/maverick/quantum-xt", releases = ["release/maverick/150205", "release/maverick/150206"], type = "replaces", source = "doc/maverick/150199-maverick-quantum-16062020-e", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

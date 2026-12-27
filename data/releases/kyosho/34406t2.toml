@@ -12,7 +12,10 @@ power_source = "doc/kyosho/ez-t01-ez-series-readyset-im"
 status = "released"
 gtin = "4548565478699"
 dimensions = { length_mm = 410, width_mm = 230, weight_g = 1880, source = "https://rc.kyosho.com/en/34406t2.html" }
-documents = ["doc/kyosho/34406t2-product-page", "doc/kyosho/34406-axxe2-0-spop", "doc/kyosho/ez-t01-ez-series-readyset-im", "doc/kyosho/34406_axxe2_0_op"]
+documents = ["doc/kyosho/34406t2-product-page", "doc/kyosho/34406-axxe2-0-spop", "doc/kyosho/ez-t01-ez-series-readyset-im", "doc/kyosho/34406_axxe2_0_op", "doc/kyosho/34406-axxe2-0-ex"]
+links = [
+  { site = "Kyosho", url = "https://rc.kyosho.com/en/34406t2.html" },
+]
 contains = [
   { part = "part/kyosho/1-E040", role = "kit", source = "doc/kyosho/34406-axxe2-0-spop" },
   { part = "part/kyosho/1-N3033N", role = "kit", source = "doc/kyosho/34406-axxe2-0-spop" },
@@ -84,7 +87,6 @@ contains = [
   { part = "part/kyosho/W5309-34", role = "option", source = "doc/kyosho/34406_axxe2_0_op" },
   { part = "part/kyosho/XGS001", role = "option", source = "doc/kyosho/34406_axxe2_0_op" },
   { part = "part/kyosho/3621", role = "listed", source = "doc/kyosho/34406_axxe2_0_op" },
-  { part = "part/kyosho/4000", role = "listed", source = "doc/kyosho/34406_axxe2_0_op" },
   { part = "part/kyosho/72202B", role = "listed", source = "doc/kyosho/34406_axxe2_0_op" },
   { part = "part/kyosho/72204", role = "listed", source = "doc/kyosho/34406_axxe2_0_op" },
   { part = "part/kyosho/82245", role = "listed", source = "doc/kyosho/34406_axxe2_0_op" },
@@ -99,7 +101,4 @@ contains = [
   { part = "part/kyosho/KS4071", role = "listed", source = "doc/kyosho/ez-t01-ez-series-readyset-im" },
   { part = "part/kyosho/PNGA4832", role = "listed", source = "doc/kyosho/ez-t01-ez-series-readyset-im" },
   { part = "part/kyosho/PNGS4832", role = "listed", source = "doc/kyosho/ez-t01-ez-series-readyset-im" },
-]
-links = [
-  { site = "Kyosho", url = "https://rc.kyosho.com/en/34406t2.html" },
 ]

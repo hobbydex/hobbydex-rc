@@ -2,6 +2,8 @@ id = "part/traxxas/1950"
 brand = "brand/traxxas"
 number = "1950"
 name = "SUSPENSION ARMS, LONG (R) (REQUIRES #1952 & #1939)"
+seen_by = "1990-09"
+seen_by_source = "doc/traxxas/legacy-bullet-parts-list"
 name_source = "manual"
 documents = ["doc/traxxas/legacy-rad-2-parts-list", "doc/traxxas/legacy-bullet-parts-list", "doc/traxxas/legacy-eagle-parts-list", "doc/traxxas/legacy-hawk-2-parts-list"]
 fits = [
@@ -11,3 +13,7 @@ fits = [
   { kit = "kit/traxxas/hawk-2", type = "direct", source = "doc/traxxas/legacy-hawk-2-parts-list" },
 ]
 category = "suspension"
+related = [
+  { part = "part/traxxas/1952", relation = "requires", notes = "link_part_refs" },
+  { part = "part/traxxas/1939", relation = "requires", notes = "link_part_refs" },
+]

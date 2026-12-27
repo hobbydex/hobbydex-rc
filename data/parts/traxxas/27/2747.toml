@@ -2,6 +2,8 @@ id = "part/traxxas/2747"
 brand = "brand/traxxas"
 number = "2747"
 name = "5mm NYLON WHEEL NUTS"
+seen_by = "1993-11"
+seen_by_source = "doc/traxxas/legacy-nitro-buggy-3310-3304-parts-list"
 name_source = "manual"
 pack_qty = 4
 pack_qty_basis = "manual"
@@ -13,3 +15,7 @@ fits = [
   { kit = "kit/traxxas/nitro-street", type = "direct", source = "doc/traxxas/legacy-nitro-street-3410-3404-parts-list" },
 ]
 category = "nut"
+material = "plastic"
+equivalent_to = [
+  { spec = "spec/nut/m5-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]

@@ -1,11 +1,15 @@
 id = "part/hobao/36803"
 brand = "brand/hobao"
 number = "36803"
-name = "3x3mm xSpces"
-notes = "Name read from a HoBao drawing label"
+name = "Servo rod collar 6x1.8x5 (5)"
+name_source = "manufacturer"
 documents = ["doc/hobao/cml-hyper-7-tq2-buggy-complete-kit-parts-reference"]
-category = "misc"
-category_source = "fallback"
+category = "washer-shim"
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/36803-servo-rod-collar-6x1-8x5-5pcs" },
+]
+pack_qty = 5
+pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/washer/1.8x6x5", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

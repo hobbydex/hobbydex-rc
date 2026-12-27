@@ -4,4 +4,9 @@ number = "364021"
 name = "ALU CENTRAL BULKHEAD"
 category = "chassis"
 material = "aluminium"
-documents = ["doc/xray/xb4-2017-part-list", "doc/xray/xb4-2015-part-list"]
+documents = ["doc/xray/xb4-2017-part-list", "doc/xray/xb4-2015-part-list", "doc/xray/xb4-2016-parts-list"]
+fits = [
+  { kit = "kit/xray/xb4", type = "replaces", replaces = "part/xray/364020", source = "doc/xray/xb4-2016-parts-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb4", type = "replaces", replaces = "part/xray/364022", source = "doc/xray/xb4-2016-parts-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb4", type = "replaces", replaces = "part/xray/364023", source = "doc/xray/xb4-2016-parts-list", notes = "Same part in another material (link_upgrades.py)" },
+]

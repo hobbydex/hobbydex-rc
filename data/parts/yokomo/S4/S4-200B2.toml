@@ -2,7 +2,12 @@ id = "part/yokomo/S4-200B2"
 brand = "brand/yokomo"
 number = "S4-200B2"
 name = "Bellcrank Brace (CG) (for S4-002S2) for YZ-4SF2"
+seen_by = "2020-07-12"
+seen_by_source = "https://web.archive.org/web/20200712191300/https://teamyokomo.com/product/b-yz4sf2/"
 name_ja = "YZ-4SF2 用 ベルクランクブレース (CG 製) (S4-002S2 用)"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja); Only in the manual's parts list, not in the store"
 documents = ["doc/yokomo/yz-4sf2-instruction-manual"]
 category = "steering"
+related = [
+  { part = "part/yokomo/S4-002S2", relation = "for", notes = "link_part_refs" },
+]
