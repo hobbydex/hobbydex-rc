@@ -6,3 +6,14 @@ name_source = "manufacturer"
 documents = ["doc/hobao/cml-hobao-hyper-vs2e-manual-instruction-manual"]
 links = [ { site = "HoBao", url = "https://hobaorc.myshopify.com/products/89420wp-1-waterproof-esc-150a-xt90-plug-2000kv-motor-set" } ]
 category = "esc"
+motor_type = "brushless"
+waterproof = true
+current_a = 150
+connector = "XT90"
+includes = [
+  { part = "part/hobao/89421WP-2", qty = 1, notes = "Component named in the combo's name" },
+]
+
+notes = "A set; the drawings label its pieces 1/8 150A WATER PROOF ESC. & 2000KV MOTOR; 150A ESC. 2000KV MOTOR"
+[unstated]
+cells = "https://hobaorc.myshopify.com/products/89420wp-1-waterproof-esc-150a-xt90-plug-2000kv-motor-set"

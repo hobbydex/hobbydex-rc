@@ -2,8 +2,8 @@ id = "part/tamiya/19805575"
 brand = "brand/tamiya"
 number = "19805575"
 name = "3x18mm Tapping Screw"
-seen_by = "2012-08-18"
-seen_by_source = "https://web.archive.org/web/20120818055102/http://www.tamiyausa.com/pdf/manuals/58489ml.pdf"
+seen_by = "2003-03-19"
+seen_by_source = "https://web.archive.org/web/20030319055156/http://www.tamiyausa.com:80/pdf/57702.pdf"
 gtin = "4950344855759"
 ocr_names = ["13x18mm Tapping Screw (Silver)"]
 notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording. Silver, 2 per bag (checked by hand)."
@@ -12,6 +12,7 @@ links = [
   { site = "Tamiya USA", url = "https://www.tamiyausa.com/shop/7-digit-spare-parts/rc-gp-3x18mm-tap-screw-44013/", kind = "maker" },
   { site = "tamico.de", url = "https://tamico.de/Tamiya-19805575-3x18mmTapping-screw2", kind = "dealer" },
   { site = "wetronic.nl", url = "https://wetronic.nl/tamiya-19805575-kunststofschroef-3x18mm-2-stuks_nl", kind = "dealer" },
+  { site = "AsiaTees", url = "https://www.asiatees.com/display?Miscellaneous-All-Parts-Hop-Ups-Upgrades&brand=Miscellaneous&model=All&id=136924&pid=1", kind = "dealer" },
 ]
 point = "flat"
 category = "screw"
@@ -22,3 +23,6 @@ name_source = "ocr"
 equivalent_to = [
   { spec = "spec/screw/m3x18-pan-jis-tapping", match = "functional", notes = "Head and drive from Tamiya's naming convention for its screws (round head = pan, cross = JIS); size from the name" },
 ]
+numbers = ["9805575"]
+former_ids = ["part/tamiya/9805575"]
+documents = ["doc/tamiya/49297-manual"]

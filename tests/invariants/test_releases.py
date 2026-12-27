@@ -25,6 +25,27 @@ def test_duplicate_release_name(hard, db):
           for g in groups.values() if len(g) > 1 for rid in g], name="duplicate-release-name")
 
 
+TAMIYA_PART_NAME = re.compile(r"\b(shafts?|joints?|casings?|uprights?|(?:upper|lower) decks?|spacers?|stoppers?|wrench|turnbuckles?|bushings?"
+                              r"|knuckles?|pinions?|stabilizers?|screws?|bearings?|springs?|stickers?|decals?)\b", re.I)
+
+
+def test_tamiya_part_as_release(hard, db):
+    """A Tamiya release is a car: a name that says shaft, joint, upright, deck, spacer or tool and names no chassis or
+    kit is an option part (Tamiya's genres 206020 and 206030). Hold it under data/parts and retire the release onto it."""
+    rows = [(rid, f"named as a part: {name}") for rid, name in db.execute("""SELECT id, json_extract(data, '$.name') FROM records
+            WHERE kind = 'release' AND id LIKE 'release/tamiya/%'""")
+            if TAMIYA_PART_NAME.search(name) and not re.search(r"\b(chassis|kit)\b", name, re.I)]
+    hard(rows, name="tamiya-part-as-release")
+
+
+def test_tamiya_car_as_part(hard):
+    """A Tamiya item number is a car or a part, never both: no part stands beside a release of its number, also not by
+    a row in data/release-twins.toml."""
+    hard("""SELECT p.id AS record, 'the same number as ' || r.id AS problem FROM records p JOIN records r
+        ON r.kind = 'release' AND r.id = 'release/tamiya/' || json_extract(p.data, '$.number')
+        WHERE p.kind = 'part' AND p.id LIKE 'part/tamiya/%'""", name="tamiya-car-as-part")
+
+
 def test_service_pack_in_box(ratchet, db):
     """No Traxxas service, rebuild or upgrade pack as a kit row of a release's contains: such a pack is not in the box
     (role option or listed)."""
@@ -522,3 +543,11 @@ def test_contents_of_another_car(ratchet, db):
         if other:
             rows.append((r, f"contents only from {', '.join(sorted(papers))}, a paper of {other}"))
     ratchet("contents-of-another-car", rows)
+
+
+def test_miniz_body_as_release(hard):
+    """Kyosho's MZ numbers (MZP, MZN, MZG, MZB...) are Mini-Z bodies and parts: "a spare body set and cannot be run".
+    Such an item is held under data/parts/kyosho, never as a release."""
+    hard("""SELECT id AS record, 'a Mini-Z body or part number: ' || json_extract(data, '$.number') AS problem FROM records
+        WHERE kind = 'release' AND id LIKE 'release/kyosho/%' AND json_extract(data, '$.number') LIKE 'MZ%'""",
+         name="miniz-body-as-release")

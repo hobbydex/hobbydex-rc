@@ -1,8 +1,14 @@
 id = "part/traxxas/5552"
 brand = "brand/traxxas"
 number = "5552"
-name = "5552"
+name = "Rebuild kit, slipper clutch (steel disc/ friction pads (3)/ spring/ pin/ 4.0mm NL)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/24054-1-exploded-transmission", "doc/traxxas/24054-61-exploded-transmission", "doc/traxxas/36064-1-exploded-transmission-assembly"]
+documents = ["doc/traxxas/24054-1-exploded-transmission", "doc/traxxas/24054-61-exploded-transmission", "doc/traxxas/36064-1-exploded-transmission-assembly", "doc/traxxas/3608-090820-2408-parts-0", "doc/traxxas/3708-090820-3708-parts-0", "doc/traxxas/5509-5507-parts", "doc/traxxas/5510-5510-parts-2007-0"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/traxxas/bandit", type = "direct", source = "doc/traxxas/3608-090820-2408-parts-0" },
+  { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3708-090820-3708-parts-0" },
+  { kit = "kit/traxxas/jato", type = "direct", source = "doc/traxxas/5509-5507-parts" },
+]

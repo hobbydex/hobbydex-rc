@@ -1,12 +1,14 @@
 id = "part/tamiya/42357"
 brand = "brand/tamiya"
 number = "42357"
-name = "Low Friction Cross Joint Set"
-seen_by = "2021-09-21"
-seen_by_source = "https://web.archive.org/web/20210921202634/https://www.tamiya.com/japan/products/42357/index.html"
+name = "Cross Joints for Low Friction Assembly Universal Shafts"
+status = "available"
+released = "2020-09-19"
+released_source = "https://www.tamiya.com/japan/products/42357/index.html"
+ocr_names = ["Low Friction Cross Joint Set"]
 gtin = "4950344423576"
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
-name_source = "ocr"
+notes = "Release day in Japan from Tamiya's Japanese product page; Tamiya classes it as a regular product, made continuously"
+name_source = "manufacturer"
 category = "drivetrain"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/19014-42357", kind = "fan-site" },
@@ -30,4 +32,4 @@ fits = [
   { kit = "kit/tamiya/xv-01", releases = ["release/tamiya/58526"], type = "direct", source = "doc/tamiya/42357-product-page-ja" },
   { kit = "kit/tamiya/trf421", releases = ["release/tamiya/42391"], type = "direct", source = "doc/tamiya/42357-product-page-ja" },
 ]
-documents = ["doc/tamiya/42357-product-page-ja"]
+documents = ["doc/tamiya/42357-product-page-ja", "doc/tamiya/product-classes"]

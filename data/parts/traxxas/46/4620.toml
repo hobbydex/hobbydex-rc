@@ -2,8 +2,10 @@ id = "part/traxxas/4620"
 brand = "brand/traxxas"
 number = "4620"
 name = "Ball differential"
+seen_by = "1990-05"
+seen_by_source = "doc/traxxas/legacy-radicator-parts-list"
 name_source = "manual"
-documents = ["doc/traxxas/legacy-ls-ii-parts-list", "doc/traxxas/legacy-rad-2-parts-list", "doc/traxxas/legacy-radicator-parts-list", "doc/traxxas/legacy-bullet-parts-list", "doc/traxxas/legacy-hawk-parts-list", "doc/traxxas/legacy-hawk-2-parts-list", "doc/traxxas/legacy-nitro-buggy-3310-3304-parts-list", "doc/traxxas/legacy-nitro-hawk-parts-list", "doc/traxxas/legacy-nitro-street-3410-3404-parts-list", "doc/traxxas/legacy-sledgehammer-1802-1806-parts-list"]
+documents = ["doc/traxxas/legacy-ls-ii-parts-list", "doc/traxxas/legacy-rad-2-parts-list", "doc/traxxas/legacy-radicator-parts-list", "doc/traxxas/legacy-bullet-parts-list", "doc/traxxas/legacy-hawk-parts-list", "doc/traxxas/legacy-hawk-2-parts-list", "doc/traxxas/legacy-nitro-buggy-3310-3304-parts-list", "doc/traxxas/legacy-nitro-hawk-parts-list", "doc/traxxas/legacy-nitro-street-3410-3404-parts-list", "doc/traxxas/legacy-sledgehammer-1802-1806-parts-list", "doc/traxxas/2406-050915-2406-2410-bandit-parts-0", "doc/traxxas/3606-071119-3606-parts-0", "doc/traxxas/3706-050915-3706-3710-parts-0"]
 fits = [
   { kit = "kit/traxxas/ls-ii", type = "direct", source = "doc/traxxas/legacy-ls-ii-parts-list" },
   { kit = "kit/traxxas/rad-2", type = "direct", source = "doc/traxxas/legacy-rad-2-parts-list" },
@@ -15,5 +17,8 @@ fits = [
   { kit = "kit/traxxas/nitro-hawk", type = "direct", source = "doc/traxxas/legacy-nitro-hawk-parts-list" },
   { kit = "kit/traxxas/nitro-street", type = "direct", source = "doc/traxxas/legacy-nitro-street-3410-3404-parts-list" },
   { kit = "kit/traxxas/sledgehammer", type = "direct", source = "doc/traxxas/legacy-sledgehammer-1802-1806-parts-list" },
+  { kit = "kit/traxxas/bandit", type = "direct", source = "doc/traxxas/2406-050915-2406-2410-bandit-parts-0" },
+  { kit = "kit/traxxas/stampede-2wd", type = "direct", source = "doc/traxxas/3606-071119-3606-parts-0" },
+  { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3706-050915-3706-3710-parts-0" },
 ]
 category = "differential"

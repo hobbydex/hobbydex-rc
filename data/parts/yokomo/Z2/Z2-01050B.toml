@@ -2,7 +2,12 @@ id = "part/yokomo/Z2-01050B"
 brand = "brand/yokomo"
 number = "Z2-01050B"
 name = "YZ-2 / YZ-4 Universal Bone (65.0mm) (for Z2-008R)"
+seen_by = "2016-11-15"
+seen_by_source = "https://web.archive.org/web/20161115092707/http://www.teamyokomo.com/news/order_sheet/16/160525_z2_415rs.pdf"
 name_ja = "YZ-2/YZ-4 ユニバーサル ボーン （65.0mm） （Z2-008R 用）"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja); Only in the manual's parts list, not in the store"
 documents = ["doc/yokomo/yz-4sf-instruction-manual"]
 category = "drivetrain"
+related = [
+  { part = "part/yokomo/Z2-008R", relation = "for", notes = "link_part_refs" },
+]

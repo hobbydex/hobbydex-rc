@@ -2,11 +2,16 @@ id = "part/traxxas/2531"
 brand = "brand/traxxas"
 number = "2531"
 name = "Suspension arms (front)"
+seen_by = "1997-10"
+seen_by_source = "doc/traxxas/legacy-srt-parts-list"
 name_source = "manual"
 pack_qty = 2
 pack_qty_basis = "manual"
-documents = ["doc/traxxas/legacy-srt-parts-list"]
+documents = ["doc/traxxas/legacy-srt-parts-list", "doc/traxxas/2406-050915-2406-2410-bandit-parts-0", "doc/traxxas/4110-050131-4110-4104-nsstampede-parts-0", "doc/traxxas/4410-4410-4404-parts-nitrorustler25-071119-2003-0"]
 fits = [
   { kit = "kit/traxxas/srt", type = "direct", source = "doc/traxxas/legacy-srt-parts-list" },
+  { kit = "kit/traxxas/bandit", type = "direct", source = "doc/traxxas/2406-050915-2406-2410-bandit-parts-0" },
+  { kit = "kit/traxxas/nitro-stampede", type = "direct", source = "doc/traxxas/4110-050131-4110-4104-nsstampede-parts-0" },
+  { kit = "kit/traxxas/nitro-rustler", type = "direct", source = "doc/traxxas/4410-4410-4404-parts-nitrorustler25-071119-2003-0" },
 ]
 category = "suspension"

@@ -2,5 +2,12 @@ id = "part/schumacher/U8645"
 brand = "brand/schumacher"
 number = "U8645"
 name = "Alloy Chassis - Mi8 HGT Conversion"
+seen_by = "2023-11-06"
+seen_by_source = "https://web.archive.org/web/20231106074723/https://www.racing-cars.com/product/image/medium/u8645_1.jpg"
 name_source = "manual"
 category = "chassis"
+material = "aluminium"
+documents = ["doc/schumacher/mi9-manual"]
+fits = [
+  { kit = "kit/schumacher/mi8", type = "family", source = "doc/schumacher/mi9-manual", notes = "The part names only the mi8 family (link_car_kits.py)" },
+]

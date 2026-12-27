@@ -2,10 +2,14 @@ id = "part/traxxas/4395X"
 brand = "brand/traxxas"
 number = "4395X"
 name = "Pulleys, 15-groove (front/ rear) (blue-anodized, light-weight aluminum) (2)/flanges (2)"
+seen_by = "2003-03-13"
+seen_by_source = "https://web.archive.org/web/20030313034051/http://www.traxxas.com:80/products/electric/4tec/accessories/TN_4395x%20n4-tec%2015%20grv%20pullies.JPG"
 name_source = "manual"
-documents = ["doc/traxxas/4306-4306-parts-2008-0"]
+documents = ["doc/traxxas/4306-4306-parts-2008-0", "doc/traxxas/4809-4809-parts-0", "doc/traxxas/4810-4810-25parts-2007-0"]
 fits = [
   { kit = "kit/traxxas/4-tec-1", type = "direct", source = "doc/traxxas/4306-4306-parts-2008-0" },
+  { kit = "kit/traxxas/nitro-4-tec", type = "direct", source = "doc/traxxas/4809-4809-parts-0" },
 ]
 category = "gear"
 color = "blue"
+material = "aluminium"

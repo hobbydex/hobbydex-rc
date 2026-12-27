@@ -8,6 +8,8 @@ year = 2022
 released = "2022-08"
 released_source = "https://rc.kyosho.com/en/34431t2.html"
 kind = "rtr"
+power = "brushed"
+power_source = "part/kyosho/82245"
 status = "discontinued"
 gtin = "4548565424955"
 dimensions = { length_mm = 500, width_mm = 210, height_mm = 136, wheelbase_mm = 274, weight_g = 1650, source = "https://rc.kyosho.com/en/34431t2.html" }
@@ -41,26 +43,24 @@ contains = [
   { part = "part/kyosho/1-S33020TPH", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/1-S53003", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/1-S54005", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
-  { part = "part/kyosho/10000", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/10000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/15000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/20000", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/20000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/3000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL10000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL15000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL20000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL3000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
   { part = "part/kyosho/36218", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
   { part = "part/kyosho/37031", role = "option", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/37032", role = "option", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/37051", role = "option", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
-  { part = "part/kyosho/4000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/50000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/5000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/60000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/6000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/7000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL4000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL50000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL5000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL60000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL6000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL7000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
   { part = "part/kyosho/70707", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/71322", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
   { part = "part/kyosho/71324", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
-  { part = "part/kyosho/8000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL8000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
   { part = "part/kyosho/80907", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
   { part = "part/kyosho/82135", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/82137", role = "option", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
@@ -72,7 +72,7 @@ contains = [
   { part = "part/kyosho/82238W", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/82245", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/82273", role = "option", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
-  { part = "part/kyosho/9000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
+  { part = "part/kyosho/SIL9000B", role = "option", source = "doc/kyosho/34431t2-1967-pontiac-gto-op" },
   { part = "part/kyosho/92051", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/92508", role = "option", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },
   { part = "part/kyosho/92638", role = "kit", source = "doc/kyosho/34431-fazer-pontiac-gto-spop" },

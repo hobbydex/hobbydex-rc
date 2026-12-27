@@ -14,3 +14,12 @@ fits = [
   { kit = "kit/hobao/extreme-vte2-1-7", type = "direct", source = "doc/hobao/shop-1-7-vte2-parts", notes = "Listed for the 1/7 Extreme VTE2 on the maker's store" },
   { kit = "kit/hobao/extreme-vte2-v2", type = "direct", source = "doc/hobao/shop-1-7-vte2-v2-parts", notes = "Listed for the 1/7 Extreme VTE2-V2 on the maker's store" },
 ]
+equivalent_to = [
+  { spec = "spec/ball-end/5.8mm-through-hole", match = "functional" },
+]
+ball_mm = 5.8
+ball_type = "through-hole"
+
+notes = "Name read from a HoBao drawing label"
+[unstated]
+pack-count = "https://hobaorc.myshopify.com/products/85112-alum-7075-flanged-balls-5-8mm"

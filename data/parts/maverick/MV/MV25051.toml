@@ -4,6 +4,9 @@ number = "MV25051"
 name = "0.5 Module Pinion Only 14T (Scout RC)"
 name_source = "manual"
 documents = ["doc/maverick/mv25999-vol01-scout-rc"]
+fits = [
+  { kit = "kit/maverick/scout-rc", type = "family", source = "doc/maverick/mv25999-vol01-scout-rc", notes = "The part names only the scout family (link_car_kits.py)" },
+]
 category = "pinion"
 teeth = 14
 module = 0.5

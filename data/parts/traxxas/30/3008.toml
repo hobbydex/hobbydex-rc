@@ -4,6 +4,8 @@ number = "3008"
 name = "XL-2 FWD/BRK ELECTRONIC SPEED CONTROL"
 name_source = "manual"
 status = "discontinued"
+seen_by = "1988-10"
+seen_by_source = "doc/traxxas/legacy-radio-systems-parts-list"
 documents = ["doc/traxxas/legacy-radicator-parts-list", "doc/traxxas/legacy-blue-eagle-ls-parts-list", "doc/traxxas/legacy-bullet-parts-list", "doc/traxxas/legacy-eagle-parts-list", "doc/traxxas/legacy-hawk-parts-list", "doc/traxxas/legacy-radio-systems-parts-list"]
 fits = [
   { kit = "kit/traxxas/radicator", type = "direct", source = "doc/traxxas/legacy-radicator-parts-list" },
@@ -13,3 +15,8 @@ fits = [
   { kit = "kit/traxxas/hawk", type = "direct", source = "doc/traxxas/legacy-hawk-parts-list" },
 ]
 category = "esc"
+
+[unstated]
+current = "doc/traxxas/legacy-blue-eagle-ls-parts-list"
+cells = "doc/traxxas/legacy-blue-eagle-ls-parts-list"
+connector = "doc/traxxas/legacy-blue-eagle-ls-parts-list"

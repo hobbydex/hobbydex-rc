@@ -2,6 +2,7 @@ id = "part/schumacher/U3460"
 brand = "brand/schumacher"
 number = "U3460"
 name = "Wheel; Chrome 10 spoke - Manic pr"
+gtin = "5051294031787"
 name_source = "manufacturer"
 seen_by = "2010-03-09"
 seen_by_source = "https://web.archive.org/web/20100309060049/http://www.racing-cars.com/scp/New_Cars_and_Parts/search.asp?subcatid=145&templateid=69&sortname1=partno"
@@ -12,7 +13,10 @@ documents = ["doc/schumacher/manic-spares-archive"]
 category = "wheel"
 color = "chrome"
 
+links = [ { site = "Schumacher", url = "https://www.racing-cars.com/nitro-off-road/manic/wheel-chrome-10-spoke-manic-pr-u3460" } ]
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "exact", notes = "Hex size from the product page" },
+]
 [unstated]
 size = "doc/schumacher/manic-spares-archive"
-hex = "doc/schumacher/manic-spares-archive"
 offset = "doc/schumacher/manic-spares-archive"
