@@ -2,6 +2,14 @@ id = "part/jq-products/JQE0106"
 brand = "brand/jq-products"
 number = "JQE0106"
 name = "eCar Steel Centre Dogbone Front"
+seen_by = "2020-06-05"
+seen_by_source = "https://stories.jqracing.com/wp-sitemap-posts-page-1.xml"
 name_source = "manufacturer"
 category = "drivetrain"
 documents = ["doc/jq-products/retail-parts-list-2019"]
+material = "steel"
+fits = [
+  { kit = "kit/jq-products/the-ecar-grey-edition", releases = ["release/jq-products/JQE0777G"], type = "replaces", source = "doc/jq-products/grey-edition-ecar-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/jq-products/the-car-white-edition", releases = ["release/jq-products/JQB0677"], type = "replaces", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/jq-products/the-ecar-black-edition", releases = ["release/jq-products/JQE0777"], type = "replaces", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

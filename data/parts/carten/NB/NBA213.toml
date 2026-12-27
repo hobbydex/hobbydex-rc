@@ -1,0 +1,21 @@
+id = "part/carten/NBA213"
+brand = "brand/carten"
+number = "NBA213"
+name = "12mm Hex Hub"
+seen_by = "2022-01-20"
+seen_by_source = "https://web.archive.org/web/20220120080840/http://carten-rc.com/a/Products/Parts/M210_Parts/2019/0227/177.html"
+name_source = "manual"
+category = "drivetrain"
+fits = [
+  { kit = "kit/carten/m210", type = "direct", source = "doc/carten/m210-manual" },
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+  { kit = "kit/carten/t410", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410r", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
+]
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
+documents = ["doc/carten/m210-manual", "doc/carten/m210fwd-manual", "doc/carten/t410-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/M210_Parts/2019/0227/177.html" } ]

@@ -2,9 +2,14 @@ id = "part/bezerk/RC202"
 brand = "brand/bezerk"
 number = "RC202"
 name = "P12 EVO Chassis"
+seen_by = "2022-10-29"
+seen_by_source = "https://web.archive.org/web/20221029194643/https://bezerk.com.au/p12-evo-chassis/"
 name_source = "manufacturer"
 category = "chassis"
 category_source = "curated"
 links = [
-  { site = "Bezerk RC", url = "https://bezerk.com.au/p12-evo-chassis/", kind = "maker" },
+  { site = "Bezerk RC", url = "https://bezerk.com.au/p12-evo-chassis/" },
+]
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "replaces" },
 ]

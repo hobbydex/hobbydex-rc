@@ -1,0 +1,18 @@
+id = "part/arc/R136001"
+brand = "brand/arc"
+number = "R136001"
+name = "1.5x10 Pin (10)"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R136001", kind = "maker" },
+]
+pack_qty = 10
+pack_qty_basis = "name"
+category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/1.5x10", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

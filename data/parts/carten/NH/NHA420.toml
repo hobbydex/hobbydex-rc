@@ -1,0 +1,24 @@
+id = "part/carten/NHA420"
+brand = "brand/carten"
+number = "NHA420"
+name = "Ball Stud 4.8x9"
+seen_by = "2025-12-16"
+seen_by_source = "https://web.archive.org/web/20251216233311/http://www.carten-rc.com/a/Products/Parts/T410/2020/0911/272.html"
+name_source = "manual"
+category = "ball-end"
+pack_qty = 4
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+  { kit = "kit/carten/t410", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410r", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
+]
+equivalent_to = [
+  { spec = "spec/ball-end/4.8mm-stud", match = "functional" },
+]
+ball_mm = 4.8
+ball_type = "stud"
+documents = ["doc/carten/m210fwd-manual", "doc/carten/t410-manual", "doc/carten/t410-rally-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/T410/2020/0911/272.html" } ]

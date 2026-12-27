@@ -2,6 +2,8 @@ id = "part/bmt/PA0100"
 brand = "brand/bmt"
 number = "PA0100"
 name = "Ball Bearing 5x10x4mm"
+seen_by = "2020-10-31"
+seen_by_source = "https://web.archive.org/web/20201031222342/https://www.bmt-team.com/en/parts-bmt-984/122-pa0100-bmt-984-ball-bearing-5x10x4mm-4pcs.html"
 name_source = "manufacturer"
 category = "bearing"
 pack_qty = 4
@@ -16,6 +18,9 @@ fits = [
   { kit = "kit/bmt/801gt-ep", type = "direct" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/122-pa0100-bmt-984-ball-bearing-5x10x4mm-4pcs.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/122-pa0100-bmt-984-ball-bearing-5x10x4mm-4pcs.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

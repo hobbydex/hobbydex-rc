@@ -2,6 +2,9 @@ id = "part/team-bomber/TBB2008"
 brand = "brand/team-bomber"
 number = "TBB2008"
 name = "Button Head Screw 2x8"
+seen_by = "2021-01-29"
+seen_by_source = "https://web.archive.org/web/20210129113208/http://www.teambomber.jp/CMScontrolpanel/db_img_bg/tbb2008.jpg"
+gtin = "4580591870276"
 name_ja = "ボタンビス 2×8 8個入り"
 name_source = "manufacturer"
 category = "screw"
@@ -10,6 +13,11 @@ fits = [
   { kit = "kit/team-bomber/tb-ak12x", type = "direct" },
 ]
 links = [
-  { site = "Team Bomber", url = "https://www.teambomber.jp/products_detail.php?pid=495", kind = "maker" },
+  { site = "Team Bomber", url = "https://www.teambomber.jp/products_detail.php?pid=495" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m2x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"

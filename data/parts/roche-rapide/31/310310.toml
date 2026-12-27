@@ -2,11 +2,17 @@ id = "part/roche-rapide/310310"
 brand = "brand/roche-rapide"
 number = "310310"
 name = "Aluminum M2.5x4.3mm Ball, 2mm Hex"
-seen_by = "2025-11-08"
-seen_by_source = "https://web.archive.org/web/20251108095439/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=3"
+seen_by = "2025-04-26"
+seen_by_source = "https://web.archive.org/web/20250426231342/https://www.rocherc.com/index.php?route=product/product&product_id=1675"
 name_source = "manufacturer"
 category = "ball-end"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095439/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=3", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1675" },
 ]
 material = "aluminium"
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v3", releases = ["release/roche-rapide/151028"], type = "direct", source = "doc/roche-rapide/151028-p12v3-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

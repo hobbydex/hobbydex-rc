@@ -2,9 +2,14 @@ id = "part/bezerk/KY410-FR"
 brand = "brand/bezerk"
 number = "KY410-FR"
 name = "Ultima JJ Chassis Parts"
+seen_by = "2024-04-20"
+seen_by_source = "https://web.archive.org/web/20240420155040/https://bezerk.com.au/ultima-jj-chassis-parts/"
 name_source = "manufacturer"
 category = "chassis"
 category_source = "curated"
 links = [
-  { site = "Bezerk RC", url = "https://bezerk.com.au/ultima-jj-chassis-parts/", kind = "maker" },
+  { site = "Bezerk RC", url = "https://bezerk.com.au/ultima-jj-chassis-parts/" },
+]
+fits = [
+  { kit = "kit/kyosho/ultima", type = "replaces", releases = ["release/kyosho/30642"] },
 ]

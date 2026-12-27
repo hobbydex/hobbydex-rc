@@ -9,8 +9,11 @@ kind = "rtr"
 power = "brushed"
 power_source = "doc/kyosho/30855-product-page"
 status = "discontinued"
-seen_by = "2009"
-seen_by_source = "doc/kyosho/30855-ultima-sc-rs-im01"
+announced = "2009-10-11"
+announced_source = "https://www.bigsquidrc.com/kyosho-ultima-sc-short-course-truck/"
+links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/kyosho-ultima-sc-short-course-truck/", kind = "press" },
+]
 dimensions = { length_mm = 550, width_mm = 296, height_mm = 197, weight_g = 2000, source = "https://rc.kyosho.com/en/30855.html" }
 documents = ["doc/kyosho/30855-product-page", "doc/kyosho/30855-ultima-sc-rs-p", "doc/kyosho/30855-ultima-sc-rs-ex", "doc/kyosho/30855-ultima-sc-rs-mm01", "doc/kyosho/30855-ultima-sc-rs-im01"]
 contains = [
@@ -87,8 +90,7 @@ contains = [
   { part = "part/kyosho/1710V", role = "option", source = "doc/kyosho/30855-ultima-sc-rs-p" },
   { part = "part/kyosho/1796BL", role = "option", source = "doc/kyosho/30855-ultima-sc-rs-p" },
   { part = "part/kyosho/1796R", role = "option", source = "doc/kyosho/30855-ultima-sc-rs-p" },
-  { part = "part/kyosho/3300", role = "listed", source = "doc/kyosho/30855-ultima-sc-rs-im01" },
-  { part = "part/kyosho/4000", role = "listed", source = "doc/kyosho/30855-ultima-sc-rs-im01" },
+  { part = "part/kyosho/ORI10326", role = "listed", source = "doc/kyosho/30855-ultima-sc-rs-im01" },
   { part = "part/kyosho/JM316", role = "option", source = "doc/kyosho/30855-ultima-sc-rs-p" },
   { part = "part/kyosho/JM317", role = "option", source = "doc/kyosho/30855-ultima-sc-rs-p" },
   { part = "part/kyosho/JM318Z", role = "option", source = "doc/kyosho/30855-ultima-sc-rs-p" },

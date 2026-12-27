@@ -2,9 +2,12 @@ id = "part/x-rider/BX4000-46"
 brand = "brand/x-rider"
 number = "BX4000-46"
 name = "Bearing 6x 10x2.5"
+seen_by = "2015"
+seen_by_source = "doc/x-rider/1fcd41e3bc7dccc256fc1e1531412082"
 name_source = "manual"
 documents = ["doc/x-rider/1fcd41e3bc7dccc256fc1e1531412082"]
 category = "bearing"
 
-[unchecked]
-size = "doc/x-rider/1fcd41e3bc7dccc256fc1e1531412082"
+equivalent_to = [
+  { spec = "spec/bearing/6x10x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

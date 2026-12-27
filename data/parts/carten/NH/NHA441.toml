@@ -1,0 +1,21 @@
+id = "part/carten/NHA441"
+brand = "brand/carten"
+number = "NHA441"
+name = "5x8x2.5 Metal Bushing"
+seen_by = "2022-01-17"
+seen_by_source = "https://web.archive.org/web/20220117220110/http://www.carten-rc.com/a/Products/Parts/T410/2020/0911/297.html"
+name_source = "manual"
+category = "bearing"
+pack_qty = 4
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/t410", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410r", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/5x8x2.5", match = "close", notes = "A plain bushing, 5x8x2.5; the ball bearing of that size replaces it" },
+]
+documents = ["doc/carten/t410-manual", "doc/carten/t410-rally-manual", "doc/carten/t410fwd-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/T410/2020/0911/297.html" } ]

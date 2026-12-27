@@ -1,0 +1,17 @@
+id = "part/himoto/85794"
+brand = "brand/himoto"
+number = "85794"
+name = "Nylon Nuts M4"
+name_source = "manual"
+category = "nut"
+pack_qty = 8
+pack_qty_basis = "manual"
+documents = ["doc/himoto/rxb-rxt-rst-1"]
+fits = [
+  { kit = "kit/himoto/rxb-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+  { kit = "kit/himoto/rxt-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+]
+equivalent_to = [
+  { spec = "spec/nut/m4-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "plastic"

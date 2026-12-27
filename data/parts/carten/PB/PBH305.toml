@@ -1,0 +1,17 @@
+id = "part/carten/PBH305"
+brand = "brand/carten"
+number = "PBH305"
+name = "Titanium Screw Button Head M3x5"
+seen_by = "2024-12-07"
+seen_by_source = "https://web.archive.org/web/20241207114259/http://carten-rc.com/a/Products/SCREW_SERIES/2022/1028/423.html"
+name_source = "manual"
+category = "screw"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x5-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "titanium"
+documents = ["doc/carten/t410d-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/SCREW_SERIES/2022/1028/423.html" } ]

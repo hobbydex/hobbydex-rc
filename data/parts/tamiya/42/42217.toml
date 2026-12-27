@@ -1,12 +1,15 @@
 id = "part/tamiya/42217"
 brand = "brand/tamiya"
 number = "42217"
-name = "44mm W Cardan Drive Shaft"
-seen_by = "2013-03-16"
-seen_by_source = "https://web.archive.org/web/20130316022317/http://www.tamiya.com:80/japan/products/product_info_ex.html?col=&products_id=42217"
-ocr_names = ["44mm Double Cardan Drive Shaft", "W Cardan 44mm Drive Shaft", "W Cardan 44mm Swing Shaft (26 xz)"]
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
-name_source = "ocr"
+name = "Drive Shaft for 44mm Double Cardan Joint Shaft (2PCS.)"
+status = "available"
+seen_by = "2012"
+seen_by_source = "doc/tamiya/42240-manual"
+pack_qty = 2
+pack_qty_basis = "manual"
+ocr_names = ["44mm Double Cardan Drive Shaft", "44mm W Cardan Drive Shaft", "W Cardan 44mm Drive Shaft", "W Cardan 44mm Swing Shaft (26 xz)"]
+notes = "Tamiya classes it as a regular product, made continuously"
+name_source = "manufacturer"
 category = "drivetrain"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/14392-42217", kind = "fan-site" },
@@ -24,4 +27,4 @@ fits = [
   { kit = "kit/tamiya/trf420x", releases = ["release/tamiya/42345"], type = "direct", source = "doc/tamiya/42217-product-page-ja" },
   { kit = "kit/tamiya/trf419", releases = ["release/tamiya/42301", "release/tamiya/42311", "release/tamiya/42316"], type = "direct", source = "doc/tamiya/42217-product-page-ja" },
 ]
-documents = ["doc/tamiya/42217-product-page-ja"]
+documents = ["doc/tamiya/42217-product-page-ja", "doc/tamiya/product-classes", "doc/tamiya/42240-manual", "doc/tamiya/42270-manual"]

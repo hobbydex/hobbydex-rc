@@ -2,16 +2,19 @@ id = "release/schumacher/mi1"
 kit = "kit/schumacher/mi1"
 brand = "brand/schumacher"
 name = "Mi1"
-sources = { name = "https://www.racing-cars.com/technical-information-mi1" }
+number = "K115"
+sources = { name = "https://www.racing-cars.com/technical-information-mi1", kind = "https://web.archive.org/web/20110611200621/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=343&templateid=69&sortname1=partno" }
 kind = "kit"
 status = "discontinued"
-seen_by = "2010-10"
-seen_by_source = "https://web.archive.org/web/20101017010227/http://www.racing-cars.com:80/pp/Car_Showroom/mi1.html"
+announced = "2010-10-14"
+announced_source = "https://www.bigsquidrc.com/schumacher-mi1-low-cost-high-end-sedan/"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20110611200621/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=343&templateid=69&sortname1=partno", kind = "archive" },
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-mi1-low-cost-high-end-sedan/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-mi1" },
 ]
-documents = ["doc/schumacher/mi1-exploded", "doc/schumacher/mi1-manual-web"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+documents = ["doc/schumacher/k115-product-page", "doc/schumacher/mi1-exploded", "doc/schumacher/mi1-manual-web"]
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/U1042", role = "listed", source = "doc/schumacher/mi1-manual-web" },
   { part = "part/schumacher/U119", role = "listed", source = "doc/schumacher/mi1-manual-web" },

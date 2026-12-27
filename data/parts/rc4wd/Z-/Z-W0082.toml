@@ -2,12 +2,19 @@ id = "part/rc4wd/Z-W0082"
 brand = "brand/rc4wd"
 number = "Z-W0082"
 name = "1.9’’ Vintage Cruiser Stamped Steel Wheels"
+seen_by = "2014-09-11"
+seen_by_source = "https://web.archive.org/web/20140911034343/http://store.rc4wd.com/assets/images/z-w0082-0_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0031manuals"]
 category = "wheel"
 material = "steel"
 
+wheel_size = "1.9\""
+universal = true
+universal_basis = "size"
+fits = [
+  { kit = "kit/rc4wd/gelande-ii", releases = ["release/rc4wd/Z-RTR0031"], type = "replaces", source = "doc/rc4wd/z-rtr0031manuals", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unchecked]
-size = "doc/rc4wd/z-rtr0031manuals"
 hex = "doc/rc4wd/z-rtr0031manuals"
 offset = "doc/rc4wd/z-rtr0031manuals"

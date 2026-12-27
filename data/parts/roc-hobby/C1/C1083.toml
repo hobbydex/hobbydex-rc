@@ -14,6 +14,7 @@ material = "aluminium"
 fits = [
   { kit = "kit/roc-hobby/atlas-mud-master", releases = ["release/roc-hobby/ROC11036RS-BU", "release/roc-hobby/ROC11036RS-OR", "release/roc-hobby/ROC11036RS-YL"], type = "replaces", source = "doc/roc-hobby/1-10-atlas-mud-master-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
   { kit = "kit/roc-hobby/mashigan-v2", releases = ["release/roc-hobby/ROC11033RSRDV2"], type = "replaces", source = "doc/roc-hobby/1-10-mashigan-v2-scaler-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/roc-hobby/mashigan-v2", type = "replaces", replaces = "part/roc-hobby/C1398", source = "doc/roc-hobby/1-10-mashigan-v2-scaler-manual", notes = "Same part in another material (link_upgrades.py)" },
 ]
 gtin = "5404039215803"
 former_names = ["OPTION PART - ALUMINIUM STEERING C HUB PARTS"]

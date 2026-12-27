@@ -1,0 +1,18 @@
+id = "part/carten/NHA551"
+brand = "brand/carten"
+number = "NHA551"
+name = "Pin (2x7.6mm)"
+seen_by = "2025-04-21"
+seen_by_source = "https://web.archive.org/web/20250421104440/http://carten-rc.com/a/Products/Parts/T410D_Drift/2025/0409/605.html"
+name_source = "manual"
+category = "pin"
+pack_qty = 10
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/pin/2x7.6", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+documents = ["doc/carten/t410d-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/T410D_Drift/2025/0409/605.html" } ]

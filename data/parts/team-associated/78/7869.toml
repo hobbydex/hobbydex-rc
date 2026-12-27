@@ -13,5 +13,10 @@ equivalent_to = [
   { spec = "spec/screw/unc-4-40x3-4in-countersunk-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 
+fits = [
+  { kit = "kit/team-associated/tc4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30103"] },
+  { kit = "kit/team-associated/tc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30106"] },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/ft-screws-4-40-x-3-4-in-fhcs-blue-aluminum/"

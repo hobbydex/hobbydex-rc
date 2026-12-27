@@ -9,7 +9,8 @@ kind = "rtr"
 status = "discontinued"
 depicts = { make = "Nissan", model = "180SX" }
 gtin = "4548565311163"
-documents = ["doc/kyosho/32135w-product-page", "doc/kyosho/ma020s-t02-im-161031", "doc/kyosho/ma020s-t02-ex", "doc/kyosho/ma020s-t02-sp"]
+dimensions = { length_mm = { min = 164, max = 165 }, width_mm = { min = 68, max = 70.5 }, height_mm = { min = 45, max = 48 }, weight_g = 192, source = "https://rc.kyosho.com/en/32135w.html" }
+documents = ["doc/kyosho/32135w-product-page", "doc/kyosho/ma020s-t02-im-161031", "doc/kyosho/ma020s-t02-ex", "doc/kyosho/ma020s-t02-sp", "doc/kyosho/youtube-wkvEYohfOEg"]
 released_source = "https://rc.kyosho.com/en/32135w.html"
 contains = [
   { part = "part/kyosho/MD202", role = "kit", source = "doc/kyosho/ma020s-t02-sp" },

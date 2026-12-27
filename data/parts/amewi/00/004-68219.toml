@@ -7,3 +7,6 @@ documents = ["doc/amewi/22336-de-en-manual", "doc/amewi/22336_de_en-manual"]
 name_de = "Getriebegehäuse"
 notes = "English translated by Hobbydex from the maker's German name (name_de)"
 category = "gear"
+fits = [
+  { kit = "kit/amewi/crawler-rock-cruiser", releases = ["release/amewi/22336"], type = "replaces", source = "doc/amewi/22336-de-en-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

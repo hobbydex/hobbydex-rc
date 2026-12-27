@@ -8,5 +8,12 @@ name_source = "manufacturer"
 category = "differential"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20190415043242/http://www.rocherc.com/index.php?route=product/category&path=81&page=7", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=584" },
 ]
 material = "carbon"
+applies_to = "Roche Rapide P10W, Roche Rapide P10W EVO"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10w", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/roche-rapide/shop" },
+]
+range = "roche-rapide/410023-colours"

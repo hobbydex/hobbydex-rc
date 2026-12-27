@@ -1,10 +1,18 @@
 id = "part/himoto/86016"
 brand = "brand/himoto"
 number = "86016"
-name = "86016"
-category = "misc"
-category_source = "fallback"
-documents = ["doc/himoto/option-parts"]
+name = "V-Tread Tires"
+name_source = "manual"
+category = "tire"
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/exm-16", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mini-cobra-rz1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
+mounting = "unmounted"
+
+[unstated]
+size = "doc/himoto/manual-1-16-gp"
+compound = "doc/himoto/manual-1-16-gp"

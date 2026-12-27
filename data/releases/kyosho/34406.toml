@@ -4,6 +4,7 @@ brand = "brand/kyosho"
 number = "34406"
 name = "AXXE 2.0"
 kind = "rtr"
+dimensions = { length_mm = 410, width_mm = 230, weight_g = 1880, source = "https://rc.kyosho.com/en/34406t1.html" }
 sources = { kind = "https://rc.kyosho.com/en/34406t1.html" }
 name_ja = "アックス2.0"
 power = "brushed"
@@ -75,4 +76,8 @@ contains = [
   { part = "part/kyosho/PNGS4827", role = "option", source = "doc/kyosho/34406_axxe2_0_op" },
   { part = "part/kyosho/W5309-34", role = "option", source = "doc/kyosho/34406_axxe2_0_op" },
   { part = "part/kyosho/82281", role = "listed", source = "doc/kyosho/34406-axxe2-0-ex" },
+]
+links = [
+  { site = "Kyosho", url = "https://rc.kyosho.com/en/34406t1.html" },
+  { site = "Kyosho", url = "https://rc.kyosho.com/en/34406t2.html" },
 ]

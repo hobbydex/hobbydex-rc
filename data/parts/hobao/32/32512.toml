@@ -2,8 +2,7 @@ id = "part/hobao/32512"
 brand = "brand/hobao"
 number = "32512"
 name = "M5X12MM HEX SOCKET CAP HEAD TAPPING SCREWS PK 10"
-category = "merchandise"
-category_source = "curated"
+category = "screw"
 numbers = ["H32512"]
 documents = ["doc/hobao/cml-distribution-spares"]
 links = [
@@ -11,3 +10,6 @@ links = [
 ]
 pack_qty = 10
 pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/screw/m5x12-socket-cap-hex-tapping", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

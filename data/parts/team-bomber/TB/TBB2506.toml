@@ -2,6 +2,9 @@ id = "part/team-bomber/TBB2506"
 brand = "brand/team-bomber"
 number = "TBB2506"
 name = "Button Head Screw 2.5x6"
+seen_by = "2021-01-29"
+seen_by_source = "https://web.archive.org/web/20210129104010/http://www.teambomber.jp/CMScontrolpanel/db_img_bg/tbb2506.jpg"
+gtin = "4580591870290"
 name_ja = "ボタンビス 2.5×6 8個入り"
 name_source = "manufacturer"
 category = "screw"
@@ -10,6 +13,11 @@ fits = [
   { kit = "kit/team-bomber/tb-ak12x", type = "direct" },
 ]
 links = [
-  { site = "Team Bomber", url = "https://www.teambomber.jp/products_detail.php?pid=496", kind = "maker" },
+  { site = "Team Bomber", url = "https://www.teambomber.jp/products_detail.php?pid=496" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m2.5x6-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"

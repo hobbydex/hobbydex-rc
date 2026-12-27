@@ -2,6 +2,8 @@ id = "part/jq-products/JQB0281"
 brand = "brand/jq-products"
 number = "JQB0281"
 name = "Differential Pin 2.5x11.8mm"
+seen_by = "2020-06-05"
+seen_by_source = "https://stories.jqracing.com/wp-sitemap-posts-page-1.xml"
 name_source = "manufacturer"
 category = "pin"
 documents = ["doc/jq-products/retail-parts-list-2019"]
@@ -10,3 +12,9 @@ fits = [
   { kit = "kit/jq-products/the-car-white-edition", type = "direct", source = "doc/jq-products/retail-parts-list-2019" },
   { kit = "kit/jq-products/the-car-black-edition", type = "direct", source = "doc/jq-products/retail-parts-list-2019" },
 ]
+equivalent_to = [
+  { spec = "spec/pin/2.5x11.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+
+[unstated]
+pack-count = "doc/jq-products/retail-parts-list-2019"

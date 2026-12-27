@@ -1,8 +1,12 @@
 id = "part/traxxas/4138"
 brand = "brand/traxxas"
 number = "4138"
-name = "4138"
+name = "Shock tower (rear)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/45104-1-exploded-rear-assembly"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/traxxas/45104-1-exploded-rear-assembly", "doc/traxxas/4110-050131-4110-4104-nsstampede-parts-0", "doc/traxxas/4407-4407-parts-1", "doc/traxxas/4410-4410-4404-parts-nitrorustler25-071119-2003-0"]
+category = "chassis"
+fits = [
+  { kit = "kit/traxxas/nitro-stampede", type = "direct", source = "doc/traxxas/4110-050131-4110-4104-nsstampede-parts-0" },
+  { kit = "kit/traxxas/nitro-rustler", type = "direct", source = "doc/traxxas/4407-4407-parts-1" },
+]

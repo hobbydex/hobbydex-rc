@@ -2,11 +2,19 @@ id = "part/rc4wd/Z-W0343"
 brand = "brand/rc4wd"
 number = "Z-W0343"
 name = "Patriot Deepdish 1.9 Internal Beadlock Wheels"
+seen_by = "2021-12-26"
+seen_by_source = "https://web.archive.org/web/20211226222356/https://store.rc4wd.com/assets/images/thumbnails/Z-W0343_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0047manual-v11"]
 category = "wheel"
 
+wheel_size = "1.9\""
+beadlock = true
+universal = true
+universal_basis = "size"
+fits = [
+  { kit = "kit/rc4wd/gelande-ii", releases = ["release/rc4wd/Z-RTR0047"], type = "replaces", source = "doc/rc4wd/z-rtr0047manual-v11", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unchecked]
-size = "doc/rc4wd/z-rtr0047manual-v11"
 hex = "doc/rc4wd/z-rtr0047manual-v11"
 offset = "doc/rc4wd/z-rtr0047manual-v11"

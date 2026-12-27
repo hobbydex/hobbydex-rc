@@ -4,8 +4,8 @@ number = "9160"
 name = "Bellcrank Pins"
 gtin = "784695091603"
 seen_by = "1996"
-seen_by_source = "doc/team-associated/valkyrie-b3-team-9032-9033-manual"
-documents = ["doc/team-associated/valkyrie-b3-team-9032-9033-manual"]
+seen_by_source = "doc/team-associated/valkyrie-rc10b2-9000-9011-manual"
+documents = ["doc/team-associated/valkyrie-rc10b2-9000-9011-manual"]
 category = "pin"
 name_source = "manufacturer"
 links = [
@@ -14,5 +14,8 @@ links = [
 color = "silver"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/bellcrank-pins/"

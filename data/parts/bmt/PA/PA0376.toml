@@ -2,6 +2,8 @@ id = "part/bmt/PA0376"
 brand = "brand/bmt"
 number = "PA0376"
 name = "Set Screw 3x5mm"
+seen_by = "2022-01-26"
+seen_by_source = "https://web.archive.org/web/20220126085640/https://www.bmt-team.com/en/parts-bmt-902/577-pa0376-bmt-902-set-screw-3x5mm-6pcs.html"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 6
@@ -9,6 +11,11 @@ fits = [
   { kit = "kit/bmt/902", type = "direct" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-902/577-pa0376-bmt-902-set-screw-3x5mm-6pcs.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-902/577-pa0376-bmt-902-set-screw-3x5mm-6pcs.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x5-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"

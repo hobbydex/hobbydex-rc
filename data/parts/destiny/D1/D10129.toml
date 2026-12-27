@@ -1,0 +1,27 @@
+id = "part/destiny/D10129"
+brand = "brand/destiny"
+number = "D10129"
+name = "10x15x4 Ball Bearing (Rubber Seal)"
+seen_by = "2021-05-15"
+seen_by_source = "https://web.archive.org/web/20210515040438/https://www.rocherc.com/index.php?route=product/product&product_id=1160"
+name_source = "manufacturer"
+category = "bearing"
+fits = [
+  { kit = "kit/destiny/rx-10s", type = "direct" },
+  { kit = "kit/destiny/rx-10sr", type = "direct" },
+  { kit = "kit/destiny/rx-10sr-2-0", type = "direct" },
+  { kit = "kit/destiny/rx-10ff", type = "direct" },
+  { kit = "kit/destiny/rx-10f-2-0", type = "direct" },
+  { kit = "kit/destiny/rx-10sr-3-0", type = "direct" },
+]
+links = [
+  { site = "Destiny", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1160" },
+]
+
+equivalent_to = [
+  { spec = "spec/bearing/10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"
+
+[unstated]
+pack-count = "https://www.rocherc.com/index.php?route=product/product&product_id=1160"

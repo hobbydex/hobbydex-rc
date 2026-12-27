@@ -1,0 +1,14 @@
+id = "part/traxxas/2207"
+brand = "brand/traxxas"
+number = "2207"
+name = "TQ 2.4GHz radio system, 2-channel (2-channel transmitter, 4-channel mini receiver), no servos"
+name_source = "manual"
+documents = ["doc/traxxas/3608-090820-2408-parts-0", "doc/traxxas/3708-090820-3708-parts-0"]
+fits = [
+  { kit = "kit/traxxas/bandit", type = "direct", source = "doc/traxxas/3608-090820-2408-parts-0" },
+  { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3708-090820-3708-parts-0" },
+]
+category = "radio"
+category_source = "curated"
+protocol = "TQ"
+protocols = ["spec/protocol/traxxas-tq"]

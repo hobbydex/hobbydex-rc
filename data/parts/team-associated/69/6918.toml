@@ -4,8 +4,8 @@ number = "6918"
 name = "4-40 x 1/2 BHCS"
 gtin = "784695069183"
 seen_by = "1996"
-seen_by_source = "doc/team-associated/valkyrie-b3-team-9032-9033-manual"
-documents = ["doc/team-associated/valkyrie-b3-team-9032-9033-manual"]
+seen_by_source = "doc/team-associated/valkyrie-rc10b2-9000-9011-manual"
+documents = ["doc/team-associated/valkyrie-rc10b2-9000-9011-manual"]
 category = "screw"
 name_source = "manufacturer"
 equivalent_to = [
@@ -14,3 +14,6 @@ equivalent_to = [
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/screws-4-40-x-1-2-in-bhcs/" } ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
+fits = [
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+]

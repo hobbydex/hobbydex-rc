@@ -2,6 +2,14 @@ id = "part/xbility/X-SSS-2-6"
 brand = "brand/xbility"
 number = "X-SSS-2-6"
 name = "Set Screw M2x6mm"
+seen_by = "2026-12-21"
+seen_by_source = "https://xbilityrc.com/wp-sitemap-posts-product-1.xml"
 name_source = "manual"
 documents = ["doc/xbility/xb-sf1-manual-xb-sf1"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m2x6-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/xbility/xb-sf1-manual-xb-sf1"

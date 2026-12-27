@@ -5,12 +5,13 @@ number = "31004"
 name = "SPADA 09L MINI COOPER S"
 gtin = "4548565120130"
 name_ja = "スパーダ 09L ミニクーパーS"
-status = "released"
+status = "discontinued"
+provenance = "Discontinued: the maker's page https://rc.kyosho.com/en/31004.html files it under past models, read 2026-10-18"
 power = "nitro"
 power_source = "kit"
 seen_by = "2016-07"
 seen_by_source = "https://web.archive.org/web/20160729203151/http://kyosho.com/jpn/support/instructionmanual/spada09l/pdf/31004_SPADA_09L_MiniCooper_bodym.pdf"
-dimensions = { length_mm = 302.5, width_mm = 175, height_mm = 82, weight_g = 1200, source = "https://rc.kyosho.com/en/31004.html" }
+dimensions = { length_mm = 302.5, width_mm = 175, height_mm = 82, wheelbase_mm = 224, track_mm = 150, weight_g = 1200, source = "https://rc.kyosho.com/en/31004.html" }
 documents = ["doc/kyosho/31004-product-page", "doc/kyosho/31004-spada-09l-minicooper-bodym", "doc/kyosho/31003-spada-09l-p", "doc/kyosho/31003-spada-09l-m"]
 depicts = { make = "Mini", model = "Cooper S", wikidata = "Q36024", wikipedia = "Mini" }
 contains = [
@@ -58,7 +59,6 @@ contains = [
   { part = "part/kyosho/SD110", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/SD111", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/SD112", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
-  { part = "part/kyosho/SDB101", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/SDD001", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/SDH101W", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/TF013", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
@@ -72,7 +72,6 @@ contains = [
   { part = "part/kyosho/SD015", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/SD020", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/SD113", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
-  { part = "part/kyosho/SDB101-1", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/SDT101", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/SDT102", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/BRG001", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
@@ -277,12 +276,10 @@ contains = [
   { part = "part/kyosho/SD028-20", role = "option", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/1-S33008TPT", role = "option", source = "doc/kyosho/31003-spada-09l-p" },
   { part = "part/kyosho/1-S33010TPT", role = "option", source = "doc/kyosho/31003-spada-09l-p" },
-  { part = "part/kyosho/1000", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/1394", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/1700BK", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/1706", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/1708", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
-  { part = "part/kyosho/2940", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/36203", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/36207", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/36209", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
@@ -293,9 +290,7 @@ contains = [
   { part = "part/kyosho/36901", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/39081", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/39778", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
-  { part = "part/kyosho/4410", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/7075", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
-  { part = "part/kyosho/7140", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/72301", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/72321", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/80162", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
@@ -325,4 +320,6 @@ contains = [
   { part = "part/kyosho/SDW013", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/VSW030", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
   { part = "part/kyosho/SD003B", role = "kit", source = "doc/kyosho/31003-spada-09l-p" },
+  { part = "part/kyosho/APP02-2", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
+  { part = "part/kyosho/S09-111100", role = "listed", source = "doc/kyosho/31003-spada-09l-m" },
 ]

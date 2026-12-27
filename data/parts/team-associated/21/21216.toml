@@ -6,11 +6,18 @@ gtin = "784695212169"
 seen_by = "2005-03-10"
 seen_by_source = "https://web.archive.org/web/20050310035640/http://www.rc10.com:80/enlarge/21216.htm"
 documents = ["doc/team-associated/20110-drawing-18b-mt-t"]
-category = "washer-shim"
+category = "shock"
 name_source = "manufacturer"
 links = [
   { site = "Team Associated", url = "https://60years.associatedelectrics.com/ft-front-threaded-shock-kit-with-collars/" },
 ]
-
-[unstated]
-pack-count = "https://60years.associatedelectrics.com/ft-front-threaded-shock-kit-with-collars/"
+fits = [
+  { kit = "kit/team-associated/apex-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20113"] },
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20106", "release/team-associated/20108"] },
+  { kit = "kit/team-associated/rc18lm", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18r", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/reflex-18", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc18", type = "direct", source = "doc/team-associated/store" },
+]

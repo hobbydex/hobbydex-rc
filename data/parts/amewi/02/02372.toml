@@ -2,6 +2,14 @@ id = "part/amewi/02372"
 brand = "brand/amewi"
 number = "02372"
 name = "Servohorn"
+seen_by = "2022-01-28"
+seen_by_source = "https://web.archive.org/web/20220128025626/https://amewi.com/02372-Servo-Horn-2-Stueck"
 name_source = "manual"
 documents = ["doc/amewi/22336-de-en-manual", "doc/amewi/22336_de_en-manual"]
 category = "steering"
+links = [ { site = "Amewi", url = "https://amewi.com/02372-Servo-Horn-2-Stueck" } ]
+fits = [
+  { kit = "kit/amewi/crawler-rock-cruiser", releases = ["release/amewi/22336"], type = "replaces", source = "doc/amewi/22336-de-en-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/amewi/monster-truck-crazist", releases = ["release/amewi/22097"], type = "replaces", source = "doc/amewi/22097_de-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/amewi/touring-car-kasa-pro", releases = ["release/amewi/21028"], type = "replaces", source = "doc/amewi/21028_de-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

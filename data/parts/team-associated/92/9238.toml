@@ -2,6 +2,8 @@ id = "part/team-associated/9238"
 brand = "brand/team-associated"
 number = "9238"
 name = "Battery Spacer Blocks"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 gtin = "784695092389"
 name_source = "manual"
 pack_qty = 2
@@ -10,5 +12,8 @@ category = "washer-shim"
 documents = ["doc/team-associated/cat-t4ft"]
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7038", "release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/battery-spacer-blocks/" } ]

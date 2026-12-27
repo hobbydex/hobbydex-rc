@@ -1,0 +1,18 @@
+id = "part/destiny/D10222"
+brand = "brand/destiny"
+number = "D10222"
+name = "1.6x9mm Harden Joint Pin"
+name_source = "manufacturer"
+category = "pin"
+fits = [
+  { kit = "kit/destiny/rx-10sr-2-0", type = "replaces" },
+  { kit = "kit/destiny/rx-10s", type = "replaces" },
+]
+links = [
+  { site = "Destiny", url = "https://web.archive.org/web/20230204064018/http://www.destinyracing.jp/index.php?route=product/product&product_id=251&search=+RX-10FF", kind = "archive" },
+]
+pack_qty = 8
+pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/pin/1.6x9", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

@@ -2,10 +2,15 @@ id = "part/mayako/MYH0023"
 brand = "brand/mayako"
 number = "MYH0023"
 name = "M3 x 14mm Cap Head"
+seen_by = "2024-09-15"
+seen_by_source = "https://web.archive.org/web/20240915180822/https://shop.mayako.com/spares-en/Hardware-en/myh0023-m3-x-14mm-cap-head-10pcs-en"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0023-m3-x-14mm-cap-head-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0023-m3-x-14mm-cap-head-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x14-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

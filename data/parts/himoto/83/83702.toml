@@ -4,9 +4,10 @@ number = "83702"
 name = "Body Posts (Rear)"
 name_source = "ocr"
 category = "body-accessory"
-documents = ["doc/himoto/option-parts"]
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/ext-16", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mini-mamba-xt1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"

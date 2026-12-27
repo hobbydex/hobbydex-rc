@@ -2,9 +2,14 @@ id = "part/bezerk/SW102"
 brand = "brand/bezerk"
 number = "SW102"
 name = "S12-2D Battery Hooks"
+seen_by = "2025-01-13"
+seen_by_source = "https://web.archive.org/web/20250113102716/https://bezerk.com.au/s12-2d-battery-hooks/"
 name_source = "manufacturer"
 category = "chassis"
 category_source = "curated"
 links = [
-  { site = "Bezerk RC", url = "https://bezerk.com.au/s12-2d-battery-hooks/", kind = "maker" },
+  { site = "Bezerk RC", url = "https://bezerk.com.au/s12-2d-battery-hooks/" },
+]
+fits = [
+  { kit = "kit/sworkz/s12-2", type = "replaces", releases = ["release/sworkz/SW-910033D"] },
 ]

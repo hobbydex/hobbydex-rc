@@ -2,6 +2,11 @@ id = "part/tekno/TKR5614"
 brand = "brand/tekno"
 number = "TKR5614"
 name = "Differential Outdrives (SCT410 f/c/r)"
+seen_by = "2012-12-01"
+seen_by_source = "https://web.archive.org/web/20121201030734/http://www.teknorc.com:80/product-category/sct410-parts/"
 name_source = "manual"
 documents = ["doc/tekno/sct410instructions"]
 category = "differential"
+fits = [
+  { kit = "kit/tekno/sct410", type = "replaces", source = "doc/tekno/sct410instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

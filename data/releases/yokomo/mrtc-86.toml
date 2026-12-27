@@ -3,14 +3,42 @@ kit = "kit/yokomo/sd-sports"
 brand = "brand/yokomo"
 number = "MRTC-86"
 name = "Toyota 86 On-Road Car Kit"
+gtin = "639342121953"
 kind = "kit"
 status = "discontinued"
+announced = "2014-07-10"
+announced_source = "https://web.archive.org/web/20150510193554/http://teamyokomo.com/news/order_sheet/14/140710_mrtc_86.pdf"
 depicts = { make = "Toyota", model = "86", wikidata = "Q1138779", wikipedia = "Toyota 86" }
-seen_by = "2014-08-01"
-seen_by_source = "https://web.archive.org/web/20140801211535/http://www.teamyokomo.com:80/news/order_sheet/14/140710_mrtc_86.pdf"
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/yokomo-toyota-86-sd-sport-110-touring-car/", kind = "press" },
   { site = "Yokomo", url = "https://www.teamyokomo.com/products/mrtc-86" },
 ]
 name_ja = "1/10 トヨタ86 オンロードカー キット"
 notes = "Discontinued (the store's lifecycle tag)"
 provenance = "Car and edition from the description on the maker's product page"
+documents = ["doc/yokomo/toyota-86-manual", "doc/yokomo/toyota-86-manual-english"]
+contains = [
+  { part = "part/yokomo/BB-1510", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/ZC-S100S", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/ZD-505", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/ZS-507", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-S4CM", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-S6M", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-8DMH", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-S9M", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-5SSS-1", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/BB-105-2", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-S4M", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-7HG", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-S4AJM", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/YS-7B", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/ZC-S50S", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/ZC-206MH", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/RC-313S", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/ZC-206SHS", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/SD-TB33", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/SD-001R", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/SD-011", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/ZR-011H", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+  { part = "part/yokomo/ZC-206SH", role = "kit", source = "doc/yokomo/toyota-86-manual-english" },
+]

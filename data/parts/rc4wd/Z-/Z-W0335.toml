@@ -2,12 +2,20 @@ id = "part/rc4wd/Z-W0335"
 brand = "brand/rc4wd"
 number = "Z-W0335"
 name = "Black Rhino Armory Internal Beadlock Deep Dish 1.0\" Wheels"
+seen_by = "2021-03-23"
+seen_by_source = "https://web.archive.org/web/20210323140918/https://store.rc4wd.com/assets/images/thumbnails/Z-W0335-1_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0059manual-v5"]
 category = "wheel"
 color = "black"
 
+wheel_size = "1.0\""
+beadlock = true
+universal = true
+universal_basis = "size"
+fits = [
+  { kit = "kit/rc4wd/gelande-ii-1-18", releases = ["release/rc4wd/Z-RTR0059"], type = "replaces", source = "doc/rc4wd/z-rtr0059manual-v5", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unchecked]
-size = "doc/rc4wd/z-rtr0059manual-v5"
 hex = "doc/rc4wd/z-rtr0059manual-v5"
 offset = "doc/rc4wd/z-rtr0059manual-v5"

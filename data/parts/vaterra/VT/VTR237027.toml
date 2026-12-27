@@ -11,5 +11,8 @@ name_source = "manufacturer"
 pack_qty = 2
 pack_qty_basis = "name"
 
+equivalent_to = [
+  { spec = "spec/bearing/flanged-10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
 [sources]
 name = "https://www.horizonhobby.com/10mm-x-15mm-x-4mm--flanged-ball-bearing-%282%29-vtr237027"

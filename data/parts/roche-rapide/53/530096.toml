@@ -2,16 +2,21 @@ id = "part/roche-rapide/530096"
 brand = "brand/roche-rapide"
 number = "530096"
 name = "M2.5 Hex Nut, Steel"
-seen_by = "2025-11-08"
-seen_by_source = "https://web.archive.org/web/20251108084945/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=6"
+seen_by = "2025-04-27"
+seen_by_source = "https://web.archive.org/web/20250427005229/https://www.rocherc.com/index.php?route=product/product&product_id=1680"
 name_source = "manufacturer"
 category = "nut"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610034803/https://www.rocherc.com/index.php?route=product/search&tag=Pan%20Car&page=6", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1680" },
 ]
 pack_qty = 10
 pack_qty_basis = "name"
 material = "steel"
 equivalent_to = [
   { spec = "spec/nut/m2.5-hex", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
 ]

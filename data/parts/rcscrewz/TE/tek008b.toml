@@ -16,6 +16,9 @@ includes = [
   { spec = "spec/bearing/10x15x4" },
 ]
 applies_to = "Tekno RC SC410.3 4wd (#TKR5507)"
+fits = [
+  { kit = "kit/tekno/sct410-3", type = "direct", source = "doc/rcscrewz/store", notes = "Listed for the Tekno RC SC410.3 4wd (#TKR5507) (link_car_kits.py)", releases = ["release/tekno/sct410-3"] },
+]
 notes = "Holds every bearing of the car plus one spare of each size; the description gives the sizes, not the counts."
 links = [
   { site = "RCScrewZ", url = "https://www.rcscrewz.com/product/tek008b-tekno-rc-sc410-3-4wd-metal-shielded-bearings/" },

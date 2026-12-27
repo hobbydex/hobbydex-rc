@@ -4,11 +4,11 @@ brand = "brand/rc4wd"
 number = "Z-RTR0040"
 name = "Gelande II \"LWB\" RTR w/D110 Hard Body Set (Collector's Edition)"
 status = "discontinued"
-seen_by = "2019-07-20"
-seen_by_source = "https://web.archive.org/web/20190720120733/https://store.rc4wd.com/RC4WD-Gelande-II-LWB-RTR-wD110-Hard-Body-Set-Collectors-Edition_p_7303.html"
+announced = "2019-05-14"
+announced_source = "https://www.youtube.com/watch?v=2pkprgZh9xk"
 notes = "Release year unknown"
 provenance = "no longer listed in the RC4WD store; read from the archived product page"
-documents = ["doc/rc4wd/Z-RTR0040-page", "doc/rc4wd/z-rtr0040manual"]
+documents = ["doc/rc4wd/Z-RTR0040-page", "doc/rc4wd/z-rtr0040manual", "doc/rc4wd/youtube-2pkprgZh9xk"]
 links = [
   { site = "RC4WD (archived)", url = "https://web.archive.org/web/20190720120733/https://store.rc4wd.com/RC4WD-Gelande-II-LWB-RTR-wD110-Hard-Body-Set-Collectors-Edition_p_7303.html", kind = "archive" },
 ]
@@ -142,3 +142,5 @@ contains = [
   { part = "part/rc4wd/Z-S1644", role = "option", source = "doc/rc4wd/Z-RTR0040-page" },
 ]
 kind = "rtr"
+power = "brushed"
+power_source = "part/rc4wd/Z-E0004"

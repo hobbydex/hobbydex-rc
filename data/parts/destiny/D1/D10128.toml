@@ -1,0 +1,27 @@
+id = "part/destiny/D10128"
+brand = "brand/destiny"
+number = "D10128"
+name = "6x10x3 Ball Bearing (Rubber Seal)"
+seen_by = "2021-05-15"
+seen_by_source = "https://web.archive.org/web/20210515055339/https://www.rocherc.com/index.php?route=product/product&product_id=1159"
+name_source = "manufacturer"
+category = "bearing"
+fits = [
+  { kit = "kit/destiny/rx-10s", type = "direct" },
+  { kit = "kit/destiny/rx-10sr", type = "direct" },
+  { kit = "kit/destiny/rx-10sr-2-0", type = "direct" },
+  { kit = "kit/destiny/rx-10ff", type = "direct" },
+  { kit = "kit/destiny/rx-10f-2-0", type = "direct" },
+  { kit = "kit/destiny/dty-10", type = "direct" },
+]
+links = [
+  { site = "Destiny", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1159" },
+]
+
+equivalent_to = [
+  { spec = "spec/bearing/6x10x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"
+
+[unstated]
+pack-count = "https://www.rocherc.com/index.php?route=product/product&product_id=1159"

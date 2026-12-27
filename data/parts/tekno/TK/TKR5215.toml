@@ -2,9 +2,15 @@ id = "part/tekno/TKR5215"
 brand = "brand/tekno"
 number = "TKR5215"
 name = "Brake Cams (steel, 2pcs)"
+seen_by = "2012-07-02"
+seen_by_source = "https://web.archive.org/web/20120702200905/http://www.teknorc.com:80/product-category/eb48-option-parts/"
 name_source = "manual"
 documents = ["doc/tekno/nb48-instructions", "doc/tekno/nt48-instructions"]
 category = "drivetrain"
 material = "steel"
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/tekno/eb48", releases = ["release/tekno/tkr5000"], type = "replaces", source = "doc/tekno/eb48instructions-rev2", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/tekno/eb48-2", releases = ["release/tekno/eb48-2"], type = "replaces", source = "doc/tekno/eb48-2instructions", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

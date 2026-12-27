@@ -4,11 +4,15 @@ brand = "brand/kyosho"
 number = "30994"
 name = "MAD BUG VE"
 name_ja = "マッドバグVE"
-status = "released"
+status = "discontinued"
+provenance = "Discontinued: Kyosho lists 30994T1, 30994T2 under past models on rc.kyosho.com (read 2026-10-14); no page for 30994 itself (404 on 2026-10-22)"
+announced = "2014-08-21"
+announced_source = "https://www.bigsquidrc.com/kyosho-mad-bug-ve-readyset/"
+links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/kyosho-mad-bug-ve-readyset/", kind = "press" },
+]
 power = "brushless"
 power_source = "doc/kyosho/30994-mad-bug-im"
-seen_by = "2014"
-seen_by_source = "doc/kyosho/30994-mad-bug-ex"
 documents = ["doc/kyosho/30994-mad-bug-spop", "doc/kyosho/30994-mad-bug-ex", "doc/kyosho/30994-mad-bug-mm", "doc/kyosho/30994-mad-bug-im"]
 contains = [
   { part = "part/kyosho/1-E025", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
@@ -75,8 +79,8 @@ contains = [
   { part = "part/kyosho/FA304-25", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/FA306", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/FA307", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
-  { part = "part/kyosho/FAB303", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
-  { part = "part/kyosho/FAB304", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
+  { part = "part/kyosho/FAB303", role = "listed", source = "doc/kyosho/30994-mad-bug-spop" },
+  { part = "part/kyosho/FAB304", role = "listed", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/FAB305", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/FAH301BK", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/FAT301", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
@@ -84,8 +88,6 @@ contains = [
   { part = "part/kyosho/VS001", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/VS002", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/VZ012", role = "kit", source = "doc/kyosho/30994-mad-bug-spop" },
-  { part = "part/kyosho/12000", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
-  { part = "part/kyosho/20000", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/36200Z", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/72301", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/72321", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
@@ -114,11 +116,13 @@ contains = [
   { part = "part/kyosho/W6065-33", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/W6065-34", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/W6065-35", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
-  { part = "part/kyosho/13000", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/R246-8402", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/R246-8812", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/R246-8401", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/R246-8451", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/R246-8452", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
   { part = "part/kyosho/R246-8453", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
+  { part = "part/kyosho/ORI30189W", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
+  { part = "part/kyosho/ORI30260", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
+  { part = "part/kyosho/ORI30205", role = "option", source = "doc/kyosho/30994-mad-bug-spop" },
 ]

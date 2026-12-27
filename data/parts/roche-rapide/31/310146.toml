@@ -2,11 +2,16 @@ id = "part/roche-rapide/310146"
 brand = "brand/roche-rapide"
 number = "310146"
 name = "Rapide Aluminum DVS-W Shock Spring Retainer (2mm offset)"
-seen_by = "2017-09-29"
-seen_by_source = "https://web.archive.org/web/20170929072801/http://www.rocherc.com/image/cache/data/Rapide%20P12-2017/Spare%20Parts/310146-255x200.JPG"
+seen_by = "2017-09-15"
+seen_by_source = "https://web.archive.org/web/20170915080124/http://www.rocherc.com:80/index.php?route=product/product&product_id=656"
 name_source = "manufacturer"
 category = "shock-spring"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108085642/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=8", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=656" },
 ]
 material = "aluminium"
+applies_to = "Roche Rapide P12"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12", type = "direct", source = "doc/roche-rapide/shop" },
+]

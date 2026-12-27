@@ -2,10 +2,15 @@ id = "part/serpent/600283"
 brand = "brand/serpent"
 number = "600283"
 name = "Diff pin 10T alu"
+seen_by = "2012-08-30"
+seen_by_source = "https://web.archive.org/web/20120830131231/http://www.serpent.com:80/product/600283/"
+pack_qty = 2
+pack_qty_basis = "manual"
 name_source = "manual"
 documents = ["doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", "doc/serpent/600043-cobra-811gt-e-manual-23-07-lowres", "doc/serpent/600048-cobra-811gt-e-manual-23-07-lowres"]
 category = "pin"
 material = "aluminium"
 fits = [
   { kit = "kit/serpent/cobra-gt", type = "replaces", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres" },
+  { kit = "kit/serpent/cobra-gt", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", notes = "Same part in another material (link_upgrades.py)" },
 ]

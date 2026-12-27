@@ -1,11 +1,10 @@
 id = "part/hobao/33310"
 brand = "brand/hobao"
 number = "33310"
-name = "B/H Screw"
+name = "M3x10mm hex socket button head screw (10)"
+name_source = "manufacturer"
 pack_qty = 10
 pack_qty_basis = "manual"
-name_source = "manual"
-notes = "Name from the Hobao manual's parts list."
 provenance = "Colour read from the maker's product photo"
 category = "screw"
 documents = ["doc/hobao/cml-h2-buggy-complete-kit-parts-reference", "doc/hobao/cml-hyper-12-mini-st-parts-list", "doc/hobao/cml-dc-1-rock-crawler-instruction-manual"]
@@ -17,6 +16,7 @@ links = [
 fits = [
   { kit = "kit/hobao/extreme-vte2-1-7", type = "direct", source = "doc/hobao/shop-1-7-vte2-parts", notes = "Listed for the 1/7 Extreme VTE2 on the maker's store" },
 ]
-
-[sources]
-name = "https://www.cmldistribution.co.uk/manuals?brand=HoBao"
+equivalent_to = [
+  { spec = "spec/screw/m3x10-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+notes = "A set; the drawings label its pieces B/H Screw 3x10mm; CNC Alum Rear Shock Tower And Gear Box Assembly; For Short Battery"

@@ -2,14 +2,20 @@ id = "part/roche-rapide/510059"
 brand = "brand/roche-rapide"
 number = "510059"
 name = "M3x6mm Alum Hex Screw for Micro Servo, Black"
-seen_by = "2021-12-03"
-seen_by_source = "https://web.archive.org/web/20211203223024/http://www.rocherc.com/index.php?route=product/search&search=+Pan+Car&page=4"
+seen_by = "2020-02-18"
+seen_by_source = "https://web.archive.org/web/20200218141740/http://www.rocherc.com:80/index.php?route=product/product&product_id=896"
 name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095814/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=7", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=896" },
 ]
 pack_qty = 4
 pack_qty_basis = "name"
 color = "black"
 material = "aluminium"
+applies_to = "Roche Rapide P12 EVO, Roche Rapide P12-2017"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-2017", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "direct", source = "doc/roche-rapide/shop" },
+]

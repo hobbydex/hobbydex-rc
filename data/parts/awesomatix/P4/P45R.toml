@@ -2,6 +2,15 @@ id = "part/awesomatix/P45R"
 brand = "brand/awesomatix"
 number = "P45R"
 name = "Damper Piston"
+seen_by = "2021"
+seen_by_source = "doc/awesomatix/a800fx-evo-manual"
 name_source = "manual"
 documents = ["doc/awesomatix/a800fx-evo-manual"]
 category = "shock"
+shock_part = "piston"
+fits = [
+  { kit = "kit/awesomatix/a800fx", releases = ["release/awesomatix/A800FX"], type = "replaces", source = "doc/awesomatix/a800fx-evo-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/awesomatix/a800fx-evo", releases = ["release/awesomatix/a800fx-evo"], type = "replaces", source = "doc/awesomatix/a800fx-evo-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/awesomatix/a800mmx", releases = ["release/awesomatix/a800mmx"], type = "replaces", source = "doc/awesomatix/a800mmx-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/awesomatix/a800x-evo", releases = ["release/awesomatix/a800x-evo"], type = "replaces", source = "doc/awesomatix/a800x-evo-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

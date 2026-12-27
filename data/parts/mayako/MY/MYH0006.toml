@@ -2,10 +2,15 @@ id = "part/mayako/MYH0006"
 brand = "brand/mayako"
 number = "MYH0006"
 name = "5mm M2.6 Nyloc"
+seen_by = "2022-12-10"
+seen_by_source = "https://web.archive.org/web/20221210092038/https://shop.mayako.com/spare-parts-en/myh0006-5mm-m2-6-nyloc-10pcs-en"
 name_source = "manufacturer"
 category = "nut"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0006-5mm-m2-6-nyloc-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0006-5mm-m2-6-nyloc-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/nut/m2.6-nylon-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]

@@ -2,6 +2,8 @@ id = "part/team-associated/8433"
 brand = "brand/team-associated"
 number = "8433"
 name = ".024 Spring"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695084339"
 category = "shock-spring"
 documents = ["doc/team-associated/manual-rc8t3-1-t3-1e", "doc/team-associated/cat-10l4o"]
@@ -9,5 +11,6 @@ pack_qty = 2
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8021", "release/team-associated/8022"] },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/024-in-springs/" } ]

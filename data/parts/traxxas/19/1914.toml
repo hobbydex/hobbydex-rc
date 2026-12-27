@@ -1,8 +1,13 @@
 id = "part/traxxas/1914"
 brand = "brand/traxxas"
 number = "1914"
-name = "1914"
+name = "Body mounts"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/37054-1-exploded-front-assembly", "doc/traxxas/37054-61-exploded-front-assembly", "doc/traxxas/45104-1-exploded-front-assembly"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/traxxas/37054-1-exploded-front-assembly", "doc/traxxas/37054-61-exploded-front-assembly", "doc/traxxas/45104-1-exploded-front-assembly", "doc/traxxas/3606-071119-3606-parts-0", "doc/traxxas/3706-050915-3706-3710-parts-0", "doc/traxxas/4410-4410-4404-parts-nitrorustler25-071119-2003-0"]
+category = "body-accessory"
+fits = [
+  { kit = "kit/traxxas/stampede-2wd", type = "direct", source = "doc/traxxas/3606-071119-3606-parts-0" },
+  { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3706-050915-3706-3710-parts-0" },
+  { kit = "kit/traxxas/nitro-rustler", type = "direct", source = "doc/traxxas/4410-4410-4404-parts-nitrorustler25-071119-2003-0" },
+]

@@ -6,18 +6,19 @@ name = "MD3.0 - Bronze"
 gtin = "0639342232758"
 name_ja = "マスタードリフト MD3.0コンペティション"
 status = "released"
-seen_by = "2026-10-29"
-seen_by_source = "https://www.teamyokomo.com/products/mdr-030cpi"
+announced = "2026-10-23"
+announced_source = "https://www.bigsquidrc.com/team-yokomo-1-10-md3-0-limited-edition-in-pink-bronze/"
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/team-yokomo-1-10-md3-0-limited-edition-in-pink-bronze/", kind = "press" },
   { site = "Yokomo", url = "https://www.teamyokomo.com/products/mdr-030cpi" },
 ]
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja); Status from the store's lifecycle tag; the Japanese product title is in name_ja"
 documents = ["doc/yokomo/mdr-030cbz-product-page", "doc/yokomo/md3-0-instruction-manual", "doc/yokomo/youtube-4vgyL2n_3jo", "doc/yokomo/youtube-cm2H0l1VNns"]
 contains = [
-  { part = "part/yokomo/B7-S2BA", role = "kit", source = "doc/yokomo/md3-0-instruction-manual", qty = 4 },
-  { part = "part/yokomo/B7-S3NA", role = "kit", source = "doc/yokomo/md3-0-instruction-manual", qty = 2 },
+  { part = "part/yokomo/B7-S2BA", role = "kit", source = "doc/yokomo/md3-0-instruction-manual" },
+  { part = "part/yokomo/B7-S3NA", role = "kit", source = "doc/yokomo/md3-0-instruction-manual" },
   { part = "part/yokomo/SG-A4880A", role = "kit", source = "doc/yokomo/md3-0-instruction-manual" },
-  { part = "part/yokomo/Y4-S4A", role = "kit", source = "doc/yokomo/md3-0-instruction-manual", qty = 2 },
+  { part = "part/yokomo/Y4-S4A", role = "kit", source = "doc/yokomo/md3-0-instruction-manual" },
   { part = "part/yokomo/Y4-S5A", role = "kit", source = "doc/yokomo/md3-0-instruction-manual" },
-  { part = "part/yokomo/ZC-C25NA", role = "kit", source = "doc/yokomo/md3-0-instruction-manual", qty = 8 },
+  { part = "part/yokomo/ZC-C25NA", role = "kit", source = "doc/yokomo/md3-0-instruction-manual" },
 ]

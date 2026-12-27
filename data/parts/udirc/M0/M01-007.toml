@@ -5,3 +5,9 @@ name = "Hexagon socket head cap machine screw (ø2×6mm HM)"
 name_source = "manual"
 documents = ["doc/udirc/rc01002pstrd00-ud1002p-guide-env1"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m2x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/udirc/rc01002pstrd00-ud1002p-guide-env1"

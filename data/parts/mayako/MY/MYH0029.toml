@@ -2,10 +2,15 @@ id = "part/mayako/MYH0029"
 brand = "brand/mayako"
 number = "MYH0029"
 name = "M3 x 8mm Button Head"
+seen_by = "2024-05-22"
+seen_by_source = "https://web.archive.org/web/20240522061352/https://shop.mayako.com/myh0029-m3-x-8mm-button-head-10pcs-en"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0029-m3-x-8mm-button-head-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0029-m3-x-8mm-button-head-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

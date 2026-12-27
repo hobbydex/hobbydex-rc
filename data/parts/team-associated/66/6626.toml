@@ -2,6 +2,8 @@ id = "part/team-associated/6626"
 brand = "brand/team-associated"
 number = "6626"
 name = "1/8” DIFF BALLS"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695066267"
 name_source = "manual"
 pack_qty = 16
@@ -11,5 +13,6 @@ documents = ["doc/team-associated/cat-10l4o"]
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
   { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc12l3", type = "direct", source = "doc/team-associated/store", car = "RC12L3O" },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/diff-balls-1-8-in-1/" } ]

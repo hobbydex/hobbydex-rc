@@ -10,6 +10,11 @@ fits = [
   { kit = "kit/bmt/701-evo", type = "replaces" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-701/330-pa7014-bmt-701-pin-2x12mm-6.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-701/330-pa7014-bmt-701-pin-2x12mm-6.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/pin/2x12", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"

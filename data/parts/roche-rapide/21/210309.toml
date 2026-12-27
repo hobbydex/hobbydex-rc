@@ -8,5 +8,11 @@ name_source = "manufacturer"
 category = "chassis"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095439/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=3", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1322" },
 ]
 material = "aluminium"
+applies_to = "Roche Rapide P12V, Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
+]

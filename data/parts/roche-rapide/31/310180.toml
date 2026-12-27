@@ -2,12 +2,18 @@ id = "part/roche-rapide/310180"
 brand = "brand/roche-rapide"
 number = "310180"
 name = "Center Damper Extension Shaft, 23mm & 16mm"
-seen_by = "2019-04-15"
-seen_by_source = "https://web.archive.org/web/20190415051037/http://www.rocherc.com/index.php?route=product/category&path=81&page=3"
+seen_by = "2019-04-02"
+seen_by_source = "https://web.archive.org/web/20190402043240/http://www.rocherc.com:80/index.php?route=product/product&product_id=830"
 name_source = "manufacturer"
 category = "shock"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095709/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=5", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=830" },
 ]
 shock_part = "shaft"
 length_mm = 23
+applies_to = "Roche Rapide F1 EVO2, Roche Rapide F1 EVO3"
+fits = [
+  { kit = "kit/roche-rapide/rapide-f1-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-f1-evo3", type = "direct", source = "doc/roche-rapide/shop" },
+]

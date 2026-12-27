@@ -4,11 +4,14 @@ brand = "brand/maverick"
 number = "MV12505"
 name = "Scout RC"
 status = "discontinued"
-seen_by = "2017-09"
-seen_by_source = "https://web.archive.org/web/20170909141507/http://www.hpiracing.com:80/ru/kit/MV12505"
+announced = "2017-06-29"
+announced_source = "https://www.bigsquidrc.com/2017-maverick-scout-rtr-crawler/"
+links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/2017-maverick-scout-rtr-crawler/", kind = "press" },
+]
 power = "brushed"
 power_source = "part/maverick/MV30002"
-documents = ["doc/maverick/MV12505-kit-page", "doc/maverick/160048-usb-charger", "doc/maverick/mv12505-vol01-scout-112816-e"]
+documents = ["doc/maverick/MV12505-kit-page", "doc/maverick/160048-usb-charger", "doc/maverick/mv12505-vol01-scout-112816-e", "doc/maverick/mv12505-vol01-scout-112816"]
 notes = "Release year unknown; HPI's pages state none"
 contains = [
   { part = "part/maverick/160048", role = "kit", source = "doc/maverick/MV12505-kit-page" },

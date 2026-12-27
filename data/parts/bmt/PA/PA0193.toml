@@ -10,6 +10,11 @@ fits = [
   { kit = "kit/bmt/902", type = "replaces" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/225-pa0193-bmt-984-pin-25x118mm-6pcs.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/225-pa0193-bmt-984-pin-25x118mm-6pcs.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/pin/2.5x11.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"

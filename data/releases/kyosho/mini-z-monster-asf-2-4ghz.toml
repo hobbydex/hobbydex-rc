@@ -6,7 +6,8 @@ name = "MINI-Z MONSTER ASF 2.4GHz"
 gtin = "4548565158584"
 name_ja = "MINI-Z MONSTER ASF2.4GHz"
 kind = "rtr"
-status = "released"
+status = "discontinued"
+provenance = "Discontinued: the maker's page https://rc.kyosho.com/en/30090.html files it under past models, read 2026-10-18"
 seen_by = "2010-12"
 seen_by_source = "https://web.archive.org/web/20101214012615/http://kyosho.com/jpn/support/instructionmanual/mini-z/pdf/30090_mm-01_asf_im.pdf"
 dimensions = { length_mm = 170, width_mm = 127, height_mm = 60, wheelbase_mm = 105.5, track_front_mm = 95, track_rear_mm = 95, weight_g = 250, source = "https://rc.kyosho.com/en/30090.html" }
@@ -14,6 +15,6 @@ documents = ["doc/kyosho/30090-product-page", "doc/kyosho/30090-mm-01-asf-ex", "
 contains = [
   { part = "part/kyosho/MM11", role = "kit", source = "doc/kyosho/30090-mm-01-asf-ex" },
   { part = "part/kyosho/1525", role = "listed", source = "doc/kyosho/30090-mm-01-asf-im" },
-  { part = "part/kyosho/8400", role = "listed", source = "doc/kyosho/30090-mm-01-asf-im" },
   { part = "part/kyosho/MZW301", role = "listed", source = "doc/kyosho/30090-mm-01-asf-im" },
+  { part = "part/kyosho/MM12", role = "listed", source = "doc/kyosho/30090-mm-01-asf-im" },
 ]

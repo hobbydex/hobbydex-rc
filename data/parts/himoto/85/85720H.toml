@@ -1,0 +1,11 @@
+id = "part/himoto/85720H"
+brand = "brand/himoto"
+number = "85720H"
+name = "Diff. Gear"
+name_source = "manual"
+category = "differential"
+documents = ["doc/himoto/rxb-rxt-rst-1"]
+fits = [
+  { kit = "kit/himoto/rxb-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+  { kit = "kit/himoto/rxt-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+]

@@ -2,13 +2,18 @@ id = "part/tamiya/19805553"
 brand = "brand/tamiya"
 number = "19805553"
 name = "3x10mm Tapping Screw"
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
-name_source = "ocr"
+pack_qty = 10
+pack_qty_basis = "manual"
+name_source = "manual"
 category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x10-pan-jis-tapping", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
-documents = ["doc/tamiya/44012-manual-usa"]
+documents = ["doc/tamiya/44012-manual-usa", "doc/tamiya/57605-manual-de"]
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/13523-19805553", kind = "fan-site" },
 ]
+seen_by = "2003-03-19"
+seen_by_source = "https://web.archive.org/web/20030319100542/http://www.tamiyausa.com:80/pdf/57602.pdf"
+numbers = ["9805553"]
+former_ids = ["part/tamiya/9805553"]

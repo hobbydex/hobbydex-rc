@@ -2,11 +2,16 @@ id = "part/roche-rapide/410054"
 brand = "brand/roche-rapide"
 number = "410054"
 name = "Lightweight Aluminum Wheel Hub, M3 Wheel Screw"
-seen_by = "2025-11-08"
-seen_by_source = "https://web.archive.org/web/20251108084945/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=6"
+seen_by = "2025-04-26"
+seen_by_source = "https://web.archive.org/web/20250426232948/https://www.rocherc.com/index.php?route=product/product&product_id=1671"
 name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610034803/https://www.rocherc.com/index.php?route=product/search&tag=Pan%20Car&page=6", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1671" },
 ]
 material = "aluminium"
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
+]

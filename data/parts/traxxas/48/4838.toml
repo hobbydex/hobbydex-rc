@@ -1,8 +1,12 @@
 id = "part/traxxas/4838"
 brand = "brand/traxxas"
 number = "4838"
-name = "4838"
+name = "Suspension screw pin set, hardened steel (hex drive)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/71076-3-exploded-rear-assembly", "doc/traxxas/72076-3-exploded-rear-assembly"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/traxxas/71076-3-exploded-rear-assembly", "doc/traxxas/72076-3-exploded-rear-assembly", "doc/traxxas/4809-4809-parts-0"]
+category = "screw"
+fits = [
+  { kit = "kit/traxxas/nitro-4-tec", type = "direct", source = "doc/traxxas/4809-4809-parts-0" },
+]
+material = "steel"

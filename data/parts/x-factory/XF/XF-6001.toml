@@ -1,0 +1,13 @@
+id = "part/x-factory/XF-6001"
+brand = "brand/x-factory"
+number = "XF-6001"
+name = "Screw, Cap Head, 4-40 x 3/8\""
+seen_by = "2016-08-12"
+seen_by_source = "https://web.archive.org/web/20160812092828/http://xfactoryrc.com/rc/pdfs/K%20-%20030%20Instruction%20Manual%20-%20Color.pdf"
+name_source = "manual"
+documents = ["doc/x-factory/k021-14-parts", "doc/x-factory/k030-manual", "doc/x-factory/k026-03"]
+category = "screw"
+fits = [{ kit = "kit/x-factory/x-6-squared", type = "direct", source = "doc/x-factory/k021-14-parts" }, { kit = "kit/x-factory/x-6-cubed", type = "direct", source = "doc/x-factory/k030-manual" }, { kit = "kit/x-factory/scx-60cf", type = "direct", source = "doc/x-factory/k026-03" }]
+equivalent_to = [
+  { spec = "spec/screw/unc-4-40x3-8in-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

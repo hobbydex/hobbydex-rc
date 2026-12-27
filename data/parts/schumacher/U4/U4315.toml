@@ -2,6 +2,13 @@ id = "part/schumacher/U4315"
 brand = "brand/schumacher"
 number = "U4315"
 name = "C/F Lipo/Roll Bar Block Tool - Mi5"
+gtin = "5051294078843"
+seen_by = "2014-12-31"
+seen_by_source = "https://web.archive.org/web/20141231123524/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Mi5evo/U4315.html"
 name_source = "manual"
 documents = ["doc/schumacher/mi5evo-manual"]
 category = "tool"
+fits = [
+  { kit = "kit/schumacher/mi5", type = "direct", source = "doc/schumacher/mi5evo-manual", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-touring/mi6evo/c-f-lipo-roll-bar-block-tool-mi5-mi6evo-mi1v2-u4315" } ]

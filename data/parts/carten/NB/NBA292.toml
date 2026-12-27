@@ -1,0 +1,24 @@
+id = "part/carten/NBA292"
+brand = "brand/carten"
+number = "NBA292"
+name = "Set Screw M3x18"
+seen_by = "2024-12-07"
+seen_by_source = "https://web.archive.org/web/20241207113603/http://carten-rc.com/a/Products/Parts/M210_Parts/2018/0906/134.html"
+name_source = "manual"
+category = "screw"
+pack_qty = 10
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/m210", type = "direct", source = "doc/carten/m210-manual" },
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+  { kit = "kit/carten/t410", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410r", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x18-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+documents = ["doc/carten/m210-manual", "doc/carten/m210fwd-manual", "doc/carten/t410-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/M210_Parts/2018/0906/134.html" } ]

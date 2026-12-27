@@ -2,9 +2,9 @@ id = "part/team-associated/6465"
 brand = "brand/team-associated"
 number = "6465"
 name = "Shock piston #1"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695064652"
-seen_by = "2025-08-19"
-seen_by_source = "https://web.archive.org/web/20250819072221/https://60years.associatedelectrics.com/shock-pistons-ptfe/"
 category = "shock"
 documents = ["doc/team-associated/b44-1-manual-preflight", "doc/team-associated/manual-b4-2rs", "doc/team-associated/cat-10l4o"]
 pack_qty = 12
@@ -12,6 +12,9 @@ pack_qty_basis = "manual"
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
   { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30104", "release/team-associated/30105"] },
+  { kit = "kit/team-associated/tc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30109"] },
 ]
 shock_part = "piston"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/shock-pistons-ptfe/" } ]

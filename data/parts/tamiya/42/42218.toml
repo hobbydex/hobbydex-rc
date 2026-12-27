@@ -1,13 +1,14 @@
 id = "part/tamiya/42218"
 brand = "brand/tamiya"
 number = "42218"
-name = "W Cardan Axle Shaft"
+name = "Axle Shaft for Double Cardan Joint Shaft (2PCS.)"
+status = "available"
 seen_by = "2013-03-16"
 seen_by_source = "https://web.archive.org/web/20130316022039/http://www.tamiya.com:80/japan/products/product_info_ex.html?col=&products_id=42218"
 gtin = "4950344422180"
-ocr_names = ["Double Cardan Axle Shaft", "W Cardan Wheel Axle"]
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
-name_source = "ocr"
+ocr_names = ["Double Cardan Axle Shaft", "W Cardan Axle Shaft", "W Cardan Wheel Axle"]
+notes = "Tamiya classes it as a regular product, made continuously"
+name_source = "manufacturer"
 category = "drivetrain"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/14393-42218", kind = "fan-site" },
@@ -31,4 +32,6 @@ fits = [
   { kit = "kit/tamiya/xv-02", type = "direct", source = "doc/tamiya/42218-product-page-ja" },
   { kit = "kit/tamiya/ta05-ifs", type = "replaces", source = "doc/tamiya/asiatees" },
 ]
-documents = ["doc/tamiya/42218-product-page-ja"]
+documents = ["doc/tamiya/42218-product-page-ja", "doc/tamiya/product-classes"]
+pack_qty = 2
+pack_qty_basis = "name"

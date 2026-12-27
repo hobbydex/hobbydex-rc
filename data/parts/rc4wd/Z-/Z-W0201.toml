@@ -2,10 +2,17 @@ id = "part/rc4wd/Z-W0201"
 brand = "brand/rc4wd"
 number = "Z-W0201"
 name = "Raceline Monster 1.7’’ Beadlock Wheels (Black/Silver)"
+seen_by = "2015-08-25"
+seen_by_source = "https://web.archive.org/web/20150825101555/http://store.rc4wd.com/assets/images/z-w0201_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0031manuals"]
 category = "wheel"
 
+beadlock = true
+color = "black/silver"
+fits = [
+  { kit = "kit/rc4wd/gelande-ii", releases = ["release/rc4wd/Z-RTR0031"], type = "replaces", source = "doc/rc4wd/z-rtr0031manuals", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unchecked]
 size = "doc/rc4wd/z-rtr0031manuals"
 hex = "doc/rc4wd/z-rtr0031manuals"

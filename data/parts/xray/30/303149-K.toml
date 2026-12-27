@@ -7,3 +7,6 @@ documents = ["doc/xray/rx8-p3-manual", "doc/xray/rx8-p3-part-list"]
 category = "washer-shim"
 material = "aluminium"
 color = "black"
+equivalent_to = [
+  { spec = "spec/washer/3x5x13.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -5,3 +5,6 @@ name = "Bell Cranks, Ackerman Plate, Servo Horns (EB410)"
 name_source = "manual"
 documents = ["doc/tekno/et410instructions"]
 category = "steering"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/et410instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

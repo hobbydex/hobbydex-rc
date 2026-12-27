@@ -2,10 +2,15 @@ id = "part/mayako/MYH0040"
 brand = "brand/mayako"
 number = "MYH0040"
 name = "Diff Shim 6x11.5x0.2mm"
+seen_by = "2024-09-15"
+seen_by_source = "https://web.archive.org/web/20240915174106/https://shop.mayako.com/myh0040-diff-shim-6x11-5x0-2mm-10pcs-en"
 name_source = "manufacturer"
 category = "washer-shim"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0040-diff-shim-6x11-5x0-2mm-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0040-diff-shim-6x11-5x0-2mm-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/washer/6x11.5x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

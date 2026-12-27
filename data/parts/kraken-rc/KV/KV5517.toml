@@ -8,3 +8,9 @@ category = "pin"
 fits = [
   { kit = "kit/kraken-rc/vekta-5", type = "direct", source = "doc/kraken-rc/kv7701-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/pin/5x23.5", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+
+[unstated]
+pack-count = "doc/kraken-rc/kt7710-kraken-rc-vekta-artr-owners-manual"

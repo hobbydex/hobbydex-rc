@@ -2,12 +2,19 @@ id = "part/roche-rapide/340306"
 brand = "brand/roche-rapide"
 number = "340306"
 name = "Pod Link, Long, Hard (V2)"
-seen_by = "2025-07-23"
-seen_by_source = "https://web.archive.org/web/20250723195128/https://www.rocherc.com/image/cache/catalog/Rapide%20P12V/340306-400x300.JPG"
+seen_by = "2024-07-14"
+seen_by_source = "https://web.archive.org/web/20240714133809/https://www.rocherc.com/index.php?route=product/product&product_id=1528"
 name_source = "manufacturer"
 category = "suspension"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108085642/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=8", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1528" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
+applies_to = "Roche Rapide P10W3, Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w3", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v3", releases = ["release/roche-rapide/151028"], type = "replaces", source = "doc/roche-rapide/151028-p12v3-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

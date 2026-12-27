@@ -1,10 +1,23 @@
 id = "part/kyosho/ORI14055"
 brand = "brand/kyosho"
 number = "ORI14055"
-name = "ORI14055"
+name = "Carbon Pro Shorty 4000mAh 90C (7.4V)"
+name_source = "manual"
 seen_by = "2014-06"
 seen_by_source = "doc/kyosho/30046-lazer-zx6-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30046-lazer-zx6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30046-lazer-zx6-im", "doc/kyosho/30962-plazma-lm-spop"]
+category = "battery"
+voltage = 7.4
+material = "carbon"
+c_rating = 90
+capacity_mah = 4000
+cells = 2
+numbers = ["14055"]
+former_ids = ["part/kyosho/14055"]
+fits = [
+  { kit = "kit/kyosho/plazma-lm", type = "direct", source = "doc/kyosho/30962-plazma-lm-spop" },
+]
+
+[unstated]
+chemistry = "doc/kyosho/30962-plazma-lm-spop"
+connector = "doc/kyosho/30962-plazma-lm-spop"

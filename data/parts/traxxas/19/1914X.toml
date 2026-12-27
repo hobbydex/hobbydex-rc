@@ -1,10 +1,15 @@
 id = "part/traxxas/1914X"
 brand = "brand/traxxas"
 number = "1914X"
-name = "1914X"
+name = "Body mount, front & rear (black)/ body posts, 38mm (2), 25mm (2), 6.5mm (2)/ hardware"
+name_source = "manual"
 seen_by = "2012-07-08"
 seen_by_source = "https://web.archive.org/web/20120708081731/http://buy.traxxas.com/images/products/1914X.jpg"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/58034-2-exploded-rear-assembly"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/traxxas/58034-2-exploded-rear-assembly", "doc/traxxas/3708-090820-3708-parts-0", "doc/traxxas/4407-4407-parts-1"]
+category = "body-accessory"
+fits = [
+  { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3708-090820-3708-parts-0" },
+  { kit = "kit/traxxas/nitro-rustler", type = "direct", source = "doc/traxxas/4407-4407-parts-1" },
+]
+color = "black"

@@ -2,10 +2,15 @@ id = "part/mayako/MYH0003"
 brand = "brand/mayako"
 number = "MYH0003"
 name = "M3 x 3mm Grub Screw"
+seen_by = "2024-04-18"
+seen_by_source = "https://web.archive.org/web/20240418141657/https://shop.mayako.com/myh0003-m3-x-3mm-grub-screw-10pcs-en"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0003-m3-x-3mm-grub-screw-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0003-m3-x-3mm-grub-screw-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x3-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

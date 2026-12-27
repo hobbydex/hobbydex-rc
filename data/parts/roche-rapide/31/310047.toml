@@ -2,14 +2,18 @@ id = "part/roche-rapide/310047"
 brand = "brand/roche-rapide"
 number = "310047"
 name = "Rapide P10 Aluminum 30mm Turnbuckle"
-seen_by = "2019-04-15"
-seen_by_source = "https://web.archive.org/web/20190415051444/http://www.rocherc.com/index.php?route=product/category&path=81&page=6"
+seen_by = "2015-10-21"
+seen_by_source = "https://web.archive.org/web/20151021175950/http://www.rocherc.com:80/index.php?route=product/product&product_id=409"
 name_source = "manufacturer"
 category = "turnbuckle"
 applies_to = "Roche Rapide P10"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20190415055954/http://www.rocherc.com/index.php?route=product/category&path=108&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=409" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
 material = "aluminium"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10", type = "direct", source = "doc/roche-rapide/shop" },
+]

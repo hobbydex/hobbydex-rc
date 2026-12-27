@@ -1,0 +1,21 @@
+id = "part/carten/NBA344"
+brand = "brand/carten"
+number = "NBA344"
+name = "12mm Hex Hub (7mm)"
+seen_by = "2024-09-19"
+seen_by_source = "https://web.archive.org/web/20240919210323/http://www.carten-rc.com/a/Products/Parts/T410FWD/2020/0403/227.html"
+name_source = "manual"
+category = "drivetrain"
+fits = [
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+  { kit = "kit/carten/t410", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410r", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
+documents = ["doc/carten/m210fwd-manual", "doc/carten/t410-manual", "doc/carten/t410-rally-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/T410FWD/2020/0403/227.html" } ]

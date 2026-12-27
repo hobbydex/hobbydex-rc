@@ -2,10 +2,15 @@ id = "part/mayako/MYH0043"
 brand = "brand/mayako"
 number = "MYH0043"
 name = "Axle Shim 8x10x0.1mm"
+seen_by = "2022-12-10"
+seen_by_source = "https://web.archive.org/web/20221210082104/https://shop.mayako.com/spare-parts-en/myh0043-axle-shim-8x10x0-1mm-10pcs-en"
 name_source = "manufacturer"
 category = "washer-shim"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0043-axle-shim-8x10x0-1mm-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0043-axle-shim-8x10x0-1mm-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/washer/8x10x0.1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

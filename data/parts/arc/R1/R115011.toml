@@ -1,0 +1,18 @@
+id = "part/arc/R115011"
+brand = "brand/arc"
+number = "R115011"
+name = "2x6mm Cap Screw (10)"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R115011", kind = "maker" },
+]
+pack_qty = 10
+pack_qty_basis = "name"
+category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m2x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

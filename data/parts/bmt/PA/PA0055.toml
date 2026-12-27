@@ -2,6 +2,8 @@ id = "part/bmt/PA0055"
 brand = "brand/bmt"
 number = "PA0055"
 name = "Pin 3x19.8mm"
+seen_by = "2020-09-29"
+seen_by_source = "https://web.archive.org/web/20200929003147/https://www.bmt-team.com/en/parts-bmt-984/71-pa0055-bmt-984-pin-3x198mm-6pcs.html"
 name_source = "manufacturer"
 category = "pin"
 pack_qty = 6
@@ -10,6 +12,11 @@ fits = [
   { kit = "kit/bmt/902", type = "replaces" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/71-pa0055-bmt-984-pin-3x198mm-6pcs.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/71-pa0055-bmt-984-pin-3x198mm-6pcs.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/pin/3x19.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"

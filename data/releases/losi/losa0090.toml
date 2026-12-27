@@ -14,5 +14,9 @@ provenance = "Number and name from the RC Scrapyard archive listing of the maker
 links = [{ site = "RC Scrapyard", url = "https://www.rcscrapyard.net/losi.htm", kind = "fan-site" }, { site = "Losi", url = "https://www.horizonhobby.com/product/-/LOSA0090.html", gone = "2026-11-04" }]
 
 documents = ["doc/losi/valkyrie-xxxt-sport-rtr-0090-manual", "doc/losi/valkyrie-xxxt-sport-rtr-0096-manual", "doc/losi/valkyrie-xxxt-sport-rtr-ii-0095-exploded-view", "doc/losi/valkyrie-xxxt-sport-rtr-ii-0095-manual"]
+contains = [
+  { part = "part/losi/LOSA1620", role = "listed", source = "doc/losi/valkyrie-xxxt-sport-rtr-ii-0095-manual" },
+  { part = "part/losi/LOSA3065", role = "listed", source = "doc/losi/valkyrie-xxxt-sport-rtr-0096-manual" },
+]
 [sources]
 kind = "https://www.rcscrapyard.net/losi.htm"

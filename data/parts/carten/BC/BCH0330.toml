@@ -1,0 +1,19 @@
+id = "part/carten/BCH0330"
+brand = "brand/carten"
+number = "BCH0330"
+name = "Grade 12.9 Steel Screw Cap Head M3x30 (Black Nickel)"
+seen_by = "2025-12-16"
+seen_by_source = "https://web.archive.org/web/20251216053053/http://www.carten-rc.com/a/Products/SCREW_SERIES/2022/1028/488.html"
+name_source = "manual"
+category = "screw"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+color = "black"
+equivalent_to = [
+  { spec = "spec/screw/m3x30-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "steel"
+finish = "black"
+documents = ["doc/carten/t410d-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/SCREW_SERIES/2022/1028/488.html" } ]

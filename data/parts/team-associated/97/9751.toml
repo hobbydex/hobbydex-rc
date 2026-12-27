@@ -2,6 +2,8 @@ id = "part/team-associated/9751"
 brand = "brand/team-associated"
 number = "9751"
 name = "Bearing crush tube"
+seen_by = "2010-09"
+seen_by_source = "doc/team-associated/b44-1-manual-preflight"
 gtin = "784695097513"
 category = "bearing"
 documents = ["doc/team-associated/b44-1-manual-preflight"]
@@ -9,6 +11,9 @@ links = [ { site = "Associated Electrics", url = "https://60years.associatedelec
 color = "silver"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060"] },
+]
 [unstated]
 size = "https://60years.associatedelectrics.com/front-crush-tubes/"
 pack-count = "https://60years.associatedelectrics.com/front-crush-tubes/"

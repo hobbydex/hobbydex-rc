@@ -37,10 +37,19 @@ class Category:
     facts: list
     exclude_name: object = None   # a compiled regex, or None
     when: dict = field(default_factory=dict)
+    include_name: object = None   # a compiled regex, or None: the item itself although exclude_name matches
     marks: list = field(default_factory=list)   # fields only this category's parts carry (the importer contract)
 
     def fact(self, fid):
         return next((f for f in self.facts if f.fact == fid), None)
+
+
+def _name_regex(cat, t, key):
+    """The compiled regex of a category's exclude_name or include_name, None without one."""
+    try:
+        return re.compile(t[key]) if t.get(key) is not None else None
+    except (re.error, TypeError):
+        raise ValueError(f"[{cat}] {key} is not a valid regex") from None
 
 
 def parse(doc):
@@ -50,11 +59,7 @@ def parse(doc):
     for cat, t in doc.items():
         if not isinstance(t, dict) or not isinstance(t.get("facts"), list) or not t["facts"]:
             raise ValueError(f"[{cat}] needs a non-empty facts list")
-        ex = t.get("exclude_name")
-        try:
-            ex = re.compile(ex) if ex is not None else None
-        except (re.error, TypeError):
-            raise ValueError(f"[{cat}] exclude_name is not a valid regex") from None
+        ex, inc = (_name_regex(cat, t, key) for key in ("exclude_name", "include_name"))
         when = _when(cat, "", t.get("when"))
         facts = []
         for f in t["facts"]:
@@ -72,7 +77,7 @@ def parse(doc):
         marks = t.get("marks", [])
         if not isinstance(marks, list) or not all(isinstance(m, str) and m for m in marks):
             raise ValueError(f"[{cat}] marks must be a list of field names")
-        reg[cat] = Category(cat, facts, ex, when, list(marks))
+        reg[cat] = Category(cat, facts, exclude_name=ex, include_name=inc, when=when, marks=list(marks))
     return reg
 
 
@@ -138,9 +143,10 @@ def _holds(part, when, specs):
 
 
 def in_scope(part, cat):
-    """The part is the item of its category itself (not an accessory its name names) and meets the category's `when`."""
+    """The part is the item of its category itself (not an accessory its name names; include_name names the item sold with
+    one) and meets the category's `when`."""
     name = part.get("name") if isinstance(part.get("name"), str) else ""
-    if cat.exclude_name and cat.exclude_name.search(name):
+    if cat.exclude_name and cat.exclude_name.search(name) and not (cat.include_name and cat.include_name.search(name)):
         return False
     return _holds(part, cat.when, {}) if cat.when else True
 

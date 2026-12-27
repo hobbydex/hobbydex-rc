@@ -2,11 +2,16 @@ id = "part/roche-rapide/510102"
 brand = "brand/roche-rapide"
 number = "510102"
 name = "M3x6mm Cap Head Wheel Screw, Black"
-seen_by = "2025-11-08"
-seen_by_source = "https://web.archive.org/web/20251108095814/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=7"
+seen_by = "2025-04-26"
+seen_by_source = "https://web.archive.org/web/20250426233455/https://www.rocherc.com/index.php?route=product/product&product_id=1686"
 name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095814/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=7", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1686" },
 ]
 color = "black"
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
+]

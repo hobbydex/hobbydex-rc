@@ -6,6 +6,8 @@
 # Per category:
 #   exclude_name  a regex (Python re, also valid Rust regex: no lookarounds) on the part name: parts of the category that
 #                 are not the item itself (a servo case, a motor rotor) and so carry none of its facts
+#   include_name  optional: a regex on the part name that wins over exclude_name: the item itself, sold with an accessory
+#                 ("Servo with Mount & Horn")
 #   when          optional: the part counts only when these fields have one of the listed values (a shock: complete)
 #   marks         optional: fields that only parts of this category carry; a hobbydex-tools site descriptor whose map sets
 #                 one of them imports parts of the category, so it must map or declare each fact (the importer contract)
@@ -26,6 +28,7 @@
 
 [servo]
 exclude_name = '(?i)\b(cases|case set|(top|middle|bottom|upper|lower) case|brace|mount|mounts|horns?|saver|savers|bolts?|screws?|connector|plug|gear ?set|gear ?kit|parts|bracket|holder|cable|lead|extension|tester|arms?|stay|tray|plate|spacer|grommets?|cover|board|pot|potentiometer|installing|boot|replacement case|adapters?|housing|servo top|servo case|rebuild|eyelet|controller|conversion|spool kit|servo shaft|bumper|(?:rs|hcs|drift) set\w*|receiver box|dig unit|axles)\b'
+include_name = '(?i)\bservo (?:with|w/)|\bservo/servo mount|\b(?:\d+(?:\.\d+)? ?kg|high.torque)\b.*\bservo\b|\bservo\b.*\b\d+(?:\.\d+)? ?kg\b|\bmicro servo for\b|^BLS\d|servo xc-\d|\bCS30- 30kg\b'
 marks = ["torque_kgcm", "speed_s"]
 facts = [
   { fact = "torque", label = "Torque", any = ["torque_kgcm"] },

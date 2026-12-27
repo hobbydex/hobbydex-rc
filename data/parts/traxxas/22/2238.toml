@@ -6,8 +6,13 @@ announced = "2013-01-09"
 announced_source = "https://www.bigsquidrc.com/jconcepts-over-tray-for-traxxas-lcg-rallyslash-4x4/"
 links = [{ site = "Big Squid RC", url = "https://www.bigsquidrc.com/jconcepts-over-tray-for-traxxas-lcg-rallyslash-4x4/", kind = "press" }]
 name_source = "manual"
-documents = ["doc/traxxas/7107-7107-parts-0"]
+documents = ["doc/traxxas/7107-7107-parts-0", "doc/traxxas/4407-4407-parts-1", "doc/traxxas/5509-5507-parts", "doc/traxxas/6807-parts-list"]
 fits = [
   { kit = "kit/traxxas/e-revo-1-16", type = "direct", source = "doc/traxxas/7107-7107-parts-0" },
+  { kit = "kit/traxxas/nitro-rustler", type = "direct", source = "doc/traxxas/4407-4407-parts-1" },
+  { kit = "kit/traxxas/jato", type = "direct", source = "doc/traxxas/5509-5507-parts" },
+  { kit = "kit/traxxas/slash-4x4", type = "direct", source = "doc/traxxas/6807-parts-list" },
 ]
 category = "radio"
+protocol = "TQ"
+protocols = ["spec/protocol/traxxas-tq"]

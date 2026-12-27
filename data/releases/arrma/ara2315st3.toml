@@ -9,11 +9,11 @@ released_source = "doc/arrma/ara2315s-product-page"
 kind = "rtr"
 power = "brushless"
 power_source = "name"
-status = "announced"
+status = "discontinued"
 color = "blue/black"
 dimensions = { weight_g = 1270, source = "https://www.horizonhobby.com/product/arrma-1-12-infraction-grom-3s-4x4-ready-to-run-brushless-all-road-street-bash-battery-and-charger-included/ARA2315S.html" }
 notes = "Planned release October 21: Horizon's product page shows \"Pre-Order | Releasing October 21\"; Exclusive to HorizonHobby.com: Horizon's product page (https://www.horizonhobby.com/product/arrma-1-12-infraction-grom-3s-4x4-ready-to-run-brushless-all-road-street-bash-battery-and-charger-included/ARA2315S.html) sells this variant only on its own web shop"
-provenance = "Planned release October 21: Horizon's product page (read 2026-10-10) shows \"Pre-Order | Releasing October 21\""
+provenance = "Discontinued: the maker's page https://www.horizonhobby.com/product/arrma-1-12-infraction-grom-3s-4x4-ready-to-run-brushless-all-road-street-bash-battery-and-charger-included/ARA2315S.html says Discontinued, read 2026-12-26 (out of stock from 2026-11-09 to 2026-12-25); Planned release October 21: Horizon's product page (read 2026-10-10) shows \"Pre-Order | Releasing October 21\""
 documents = ["doc/arrma/ara2315s-manual", "doc/arrma/ara2315s-part-list", "doc/arrma/ara2315s-product-page"]
 contains = [
   { part = "part/arrma/ARA-2151", role = "kit", source = "doc/arrma/horizon-part-pages" },
@@ -44,8 +44,8 @@ contains = [
   { part = "part/arrma/ARA-3597", role = "kit", source = "doc/arrma/horizon-part-pages" },
   { part = "part/arrma/ARA-3598", role = "kit", source = "doc/arrma/horizon-part-pages" },
   { part = "part/arrma/ARA-3600", role = "kit", source = "doc/arrma/horizon-part-pages" },
-  { part = "part/arrma/ARA-3601", role = "kit", source = "doc/arrma/horizon-part-pages" },
-  { part = "part/arrma/ARA-3602", role = "kit", source = "doc/arrma/horizon-part-pages" },
+  { part = "part/arrma/ARA-3601", role = "listed", source = "doc/arrma/horizon-part-pages" },
+  { part = "part/arrma/ARA-3602", role = "listed", source = "doc/arrma/horizon-part-pages" },
   { part = "part/arrma/ARA-3603", role = "kit", source = "doc/arrma/horizon-part-pages" },
   { part = "part/arrma/ARA-3605", role = "kit", source = "doc/arrma/horizon-part-pages" },
   { part = "part/arrma/ARA-3606", role = "kit", source = "doc/arrma/horizon-part-pages" },
@@ -124,3 +124,6 @@ contains = [
   { part = "part/spektrum/SPMXSBER1040G", role = "listed", source = "doc/arrma/ara2315s-part-list" },
   { part = "part/spektrum/SPMXSM4410", role = "listed", source = "doc/arrma/ara2315s-part-list" },
 ]
+
+[sources]
+status = "https://www.horizonhobby.com/product/arrma-1-12-infraction-grom-3s-4x4-ready-to-run-brushless-all-road-street-bash-battery-and-charger-included/ARA2315S.html"

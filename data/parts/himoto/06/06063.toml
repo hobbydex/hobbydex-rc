@@ -4,8 +4,9 @@ number = "06063"
 name = "Front Gear Box Complete"
 name_source = "ocr"
 category = "gear"
-documents = ["doc/himoto/option-parts"]
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-10-truck-truggy-atv"]
 fits = [
+  { kit = "kit/himoto/mamba-xr1", type = "direct", source = "doc/himoto/manual-1-10-truck-truggy-atv" },
   { kit = "kit/himoto/python-xv3", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/taipan-xrs", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/viper-xst", type = "direct", source = "doc/himoto/option-parts" },

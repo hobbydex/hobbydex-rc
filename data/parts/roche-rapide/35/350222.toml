@@ -2,14 +2,18 @@ id = "part/roche-rapide/350222"
 brand = "brand/roche-rapide"
 number = "350222"
 name = "Titanium M3x57mm Turnbuckle"
-seen_by = "2026-07-17"
-seen_by_source = "https://web.archive.org/web/20260717024120/https://www.rocherc.com/index.php?route=product/category&path=76_147&page=2"
+seen_by = "2020-10-29"
+seen_by_source = "https://web.archive.org/web/20201029162838/http://www.rocherc.com/index.php?route=product/product&product_id=995"
 name_source = "manufacturer"
 category = "turnbuckle"
 applies_to = "Roche Rapide P10W EVO2"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260717024120/https://www.rocherc.com/index.php?route=product/category&path=76_147&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=995" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
 material = "titanium"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10w-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+]

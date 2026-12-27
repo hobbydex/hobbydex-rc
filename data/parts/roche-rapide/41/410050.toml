@@ -2,11 +2,19 @@ id = "part/roche-rapide/410050"
 brand = "brand/roche-rapide"
 number = "410050"
 name = "7mm Axle Collar, Black"
-seen_by = "2025-07-23"
-seen_by_source = "https://web.archive.org/web/20250723111214/https://www.rocherc.com/image/cache/catalog/Rapide%20P12%20EVO2/Spare%20Parts/410050-400x300.JPG"
+seen_by = "2022-01-17"
+seen_by_source = "https://web.archive.org/web/20220117163725/http://www.rocherc.com/index.php?route=product/product&product_id=1240"
 name_source = "manufacturer"
 category = "washer-shim"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103535/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1240" },
 ]
 color = "black"
+applies_to = "Roche Rapide P12 EVO, Roche Rapide P12 EVO2, Roche Rapide P12-2017, Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-2017", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+]

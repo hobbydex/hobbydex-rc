@@ -2,12 +2,16 @@ id = "part/roche-rapide/220039"
 brand = "brand/roche-rapide"
 number = "220039"
 name = "Rapide F1-16 2.5mm Graphite Main Chassis"
-seen_by = "2016-12-21"
-seen_by_source = "https://web.archive.org/web/20161221092807/http://www.rocherc.com/image/cache/data/Rapide%20F1-2016/Spare%20Parts/220039-300x225.JPG"
+seen_by = "2016-06-19"
+seen_by_source = "https://web.archive.org/web/20160619150452/http://www.rocherc.com:80/index.php?route=product/product&product_id=457"
 name_source = "manufacturer"
 category = "chassis"
 applies_to = "Roche Rapide F1-2016"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20240528083920/https://www.rocherc.com/index.php?route=product/category&path=112&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=457" },
 ]
 material = "carbon"
+fits = [
+  { kit = "kit/roche-rapide/rapide-f1-2016", type = "direct", source = "doc/roche-rapide/shop" },
+]

@@ -3,10 +3,11 @@ brand = "brand/himoto"
 number = "82805"
 name = "Front Steering"
 category = "steering"
-documents = ["doc/himoto/option-parts"]
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/edc-16", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/exo-16", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mini-interceptor", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
 name_source = "ocr"
 notes = "Name read by OCR from a scanned himoto manual; verify before relying on exact wording"

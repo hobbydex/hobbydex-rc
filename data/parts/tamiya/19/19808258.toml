@@ -11,6 +11,13 @@ notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/13894-19808258", kind = "fan-site" },
   { site = "tamico.de", url = "https://tamico.de/Tamiya-19808258-Cam-Lock-4-pcs-for-58441", kind = "dealer" },
+  { site = "AsiaTees", url = "https://www.asiatees.com/display?Tamiya-Buggy-Champ-2009-Parts-Hop-Ups-Upgrades&brand=Tamiya&model=Buggy%20Champ%202009&id=74764&pid=1", kind = "dealer" },
 ]
 name_source = "ocr"
 category = "drivetrain"
+applies_to = "Buggy Champ 2009"
+numbers = ["9808258"]
+former_ids = ["part/tamiya/9808258"]
+fits = [
+  { kit = "kit/tamiya/buggy-champ", type = "replaces", source = "doc/tamiya/asiatees" },
+]

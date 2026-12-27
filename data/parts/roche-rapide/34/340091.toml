@@ -2,13 +2,21 @@ id = "part/roche-rapide/340091"
 brand = "brand/roche-rapide"
 number = "340091"
 name = "7x5x1 O-ring"
-seen_by = "2019-04-15"
-seen_by_source = "https://web.archive.org/web/20190415043628/http://www.rocherc.com/index.php?route=product/category&path=81&page=2"
+seen_by = "2017-11-11"
+seen_by_source = "https://web.archive.org/web/20171111105114/http://www.rocherc.com:80/index.php?route=product/product&product_id=702"
 name_source = "manufacturer"
 category = "o-ring-seal"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103535/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=702" },
 ]
 equivalent_to = [
   { spec = "spec/o-ring/5x1", match = "functional" },
+]
+applies_to = "Roche Rapide F1 EVO, Roche Rapide F1 EVO2, Roche Rapide F1-2016, Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-f1-2016", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-f1-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-f1-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
 ]

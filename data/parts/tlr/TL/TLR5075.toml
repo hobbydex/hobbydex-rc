@@ -2,9 +2,14 @@ id = "part/tlr/TLR5075"
 brand = "brand/tlr"
 number = "TLR5075"
 name = "Shock Shaft, 3.5mm, Rear, Ti"
+seen_by = "2011-09"
+seen_by_source = "doc/tlr/tlr0023-parts-explosion"
 name_source = "manual"
 documents = ["doc/tlr/tlr0023-parts-explosion", "doc/tlr/valkyrie-22t-0023-exploded-view", "doc/tlr/valkyrie-22t-rtr-0123-manual"]
 category = "shock"
 fits = [
   { kit = "kit/tlr/22t", type = "direct", source = "doc/tlr/tlr0023-parts-explosion" },
 ]
+shock_part = "shaft"
+shaft_mm = 3.5
+material = "titanium"

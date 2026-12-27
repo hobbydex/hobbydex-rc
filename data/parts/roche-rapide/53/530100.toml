@@ -2,16 +2,21 @@ id = "part/roche-rapide/530100"
 brand = "brand/roche-rapide"
 number = "530100"
 name = "Shim 5x7x0.2mm, Steel"
-seen_by = "2026-04-21"
-seen_by_source = "https://web.archive.org/web/20260421040705/https://www.rocherc.com/index.php?route=product/category&path=74&page=2"
+seen_by = "2025-04-27"
+seen_by_source = "https://web.archive.org/web/20250427004608/https://www.rocherc.com/index.php?route=product/product&product_id=1690"
 name_source = "manufacturer"
 category = "washer-shim"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260421040705/https://www.rocherc.com/index.php?route=product/category&path=74&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1690" },
 ]
 pack_qty = 10
 pack_qty_basis = "name"
 material = "steel"
 equivalent_to = [
   { spec = "spec/washer/5x7x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
 ]

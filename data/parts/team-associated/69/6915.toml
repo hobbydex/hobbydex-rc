@@ -2,6 +2,8 @@ id = "part/team-associated/6915"
 brand = "brand/team-associated"
 number = "6915"
 name = "4-40x5/8 fhcs"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695069152"
 category = "screw"
 documents = ["doc/team-associated/b44-1-manual-preflight", "doc/team-associated/manual-b4-2rs", "doc/team-associated/cat-10l4o"]
@@ -9,6 +11,7 @@ pack_qty = 6
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
 ]
 equivalent_to = [
   { spec = "spec/screw/unc-4-40x5-8in-countersunk-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

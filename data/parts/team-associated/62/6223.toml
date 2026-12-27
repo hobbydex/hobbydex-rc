@@ -4,8 +4,8 @@ number = "6223"
 name = "RC10 King Pins"
 gtin = "784695062238"
 seen_by = "1996"
-seen_by_source = "doc/team-associated/valkyrie-b3-team-9032-9033-manual"
-documents = ["doc/team-associated/valkyrie-b3-team-9032-9033-manual"]
+seen_by_source = "doc/team-associated/valkyrie-rc10b2-9000-9011-manual"
+documents = ["doc/team-associated/valkyrie-rc10b2-9000-9011-manual"]
 category = "pin"
 name_source = "manufacturer"
 links = [
@@ -13,6 +13,8 @@ links = [
 ]
 fits = [
   { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10gt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7056", "release/team-associated/7060", "release/team-associated/7061", "release/team-associated/7065", "release/team-associated/7068", "release/team-associated/7076", "release/team-associated/7090", "release/team-associated/7091"] },
 ]
 
 [unstated]

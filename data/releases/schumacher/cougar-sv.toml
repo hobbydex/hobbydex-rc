@@ -1,17 +1,21 @@
 id = "release/schumacher/cougar-sv"
 kit = "kit/schumacher/cougar-sv"
 brand = "brand/schumacher"
-name = "Cougar SV"
+name = "Cougar SV Pro CF kit"
+number = "K111"
 kind = "kit"
+sources = { kind = "https://web.archive.org/web/20100811081053/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=330&templateid=69&sortname1=partno" }
 status = "discontinued"
-seen_by = "2010-02"
-seen_by_source = "https://web.archive.org/web/20100209015419/http://www.racing-cars.com/scp/New_Cars_and_Parts/cougar_sv.html"
+announced = "2010-02-03"
+announced_source = "https://www.bigsquidrc.com/schumacher-cougar-sv-more-info/"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20100811081053/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=330&templateid=69&sortname1=partno", kind = "archive" },
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-cougar-sv-more-info/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-cougar-sv" },
   { site = "Schumacher (Wayback Machine)", url = "https://web.archive.org/web/20100209015419/http://www.racing-cars.com/scp/New_Cars_and_Parts/cougar_sv.html", kind = "archive" },
 ]
 documents = ["doc/schumacher/cougar-sv-exploded", "doc/schumacher/cougar-sv-manual", "doc/schumacher/youtube-DlWcx2m7KI8"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/G020", role = "listed", source = "doc/schumacher/cougar-sv-manual" },
   { part = "part/schumacher/G025", role = "listed", source = "doc/schumacher/cougar-sv-manual" },

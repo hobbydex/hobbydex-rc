@@ -2,8 +2,10 @@ id = "part/traxxas/3685"
 brand = "brand/traxxas"
 number = "3685"
 name = "White plastic washers (5x8x1.0mm) (6)"
+seen_by = "2002"
+seen_by_source = "doc/traxxas/legacy-street-sport-4210-parts-list"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/24076-3-exploded-rear-assembly", "doc/traxxas/37076-3-exploded-rear-assembly"]
+documents = ["doc/traxxas/24076-3-exploded-rear-assembly", "doc/traxxas/37076-3-exploded-rear-assembly", "doc/traxxas/2406-050915-2406-2410-bandit-parts-0", "doc/traxxas/3608-090820-2408-parts-0", "doc/traxxas/3606-071119-3606-parts-0", "doc/traxxas/3706-050915-3706-3710-parts-0", "doc/traxxas/3708-090820-3708-parts-0", "doc/traxxas/legacy-street-sport-4210-parts-list", "doc/traxxas/4306-4306-parts-2008-0", "doc/traxxas/4809-4809-parts-0", "doc/traxxas/4810-4810-25parts-2007-0"]
 category = "washer-shim"
 name_source = "manufacturer"
 material = "plastic"
@@ -12,4 +14,12 @@ pack_qty_basis = "name"
 color = "white"
 equivalent_to = [
   { spec = "spec/washer/5x8x1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+fits = [
+  { kit = "kit/traxxas/bandit", type = "direct", source = "doc/traxxas/2406-050915-2406-2410-bandit-parts-0" },
+  { kit = "kit/traxxas/stampede-2wd", type = "direct", source = "doc/traxxas/3606-071119-3606-parts-0" },
+  { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3706-050915-3706-3710-parts-0" },
+  { kit = "kit/traxxas/street-sport", type = "direct", source = "doc/traxxas/legacy-street-sport-4210-parts-list" },
+  { kit = "kit/traxxas/4-tec-1", type = "direct", source = "doc/traxxas/4306-4306-parts-2008-0" },
+  { kit = "kit/traxxas/nitro-4-tec", type = "direct", source = "doc/traxxas/4809-4809-parts-0" },
 ]

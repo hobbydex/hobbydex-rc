@@ -5,18 +5,18 @@ number = "TLR03006"
 name = "22 3.0 MM 2WD Buggy Race Kit"
 name_source = "manufacturer"
 kind = "kit"
-status = "released"
+status = "discontinued"
+provenance = "Partial record: no date; name from the words of the maker's product page address; Discontinued: TLR03006 is not among the product pages that Horizon Hobby lists (https://www.horizonhobby.com/sitemap_index.xml, read 2026-12-26)"
 seen_by = "2015-08"
 seen_by_source = "doc/tlr/tlr03006-manual-multi"
 
-provenance = "Partial record: no date; name from the words of the maker's product page address"
 documents = ["doc/tlr/tlr03006-22-3-0-laydown-setup-dustin-evans-mhor-2016-05-27", "doc/tlr/tlr03006-22-3-0-laydown-setup-enzo-alberonit-the-track-2017-01-24", "doc/tlr/tlr03006-22-3-0-laydown-setup-frank-root-jc-fall-nationals-rc-excitement-2016-10-10", "doc/tlr/tlr03006-22-3-0-laydown-setup-max-flurer-jc-fall-nationals-rc-excitement-2016-10-10", "doc/tlr/tlr03006-22-3-0-setup-dakotah-phend-reedy-race-2016-01-24", "doc/tlr/tlr03006-22-3-0-setup-dustin-evans-reedy-race-2016-01-24", "doc/tlr/tlr03006-22-3-0-setup-frank-root-reedy-race-2016-01-24", "doc/tlr/tlr03006-setup-dakotah-phend-roar-nationals-champion-hobby-plex-2016-08-14", "doc/tlr/tlr03006-setup-ryan-maifield-roar-nationals-hobby-plex-2016-08-14", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-dustin-evans-northwest-hobbies-2015-12-20", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-ellis-stafford-chris-delves-eos-muelheim-kaerlich-2016-0", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-ellis-stafford-chris-delves-epr-club-race-2016-04-03", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-ellis-stafford-chris-delves-sivlerstone-moulten-2016-02", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-ellis-stafford-chris-delves-stotfold-2016-03-13", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-frank-root-ocrc-sdrc-2016-04-27", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-frank-root-smac-trac-2017-02-22", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-frank-root-stock-nationals-ocrc-2016-05-18", "doc/tlr/tlr03006-tlr-22-3-0-laydown-setup-jp-richards-motorama-2017-02-22", "doc/tlr/tlr03006-blank-editable-setup-sheet", "doc/tlr/tlr03006-exploded-view", "doc/tlr/tlr03006-manual-multi", "doc/tlr/tlr03006-blake-beyett-ocrc-setup", "doc/tlr/tlr03006-chris-baumgartner-archway-classic-setup", "doc/tlr/tlr03006-jr-mitch-fzrc-setup", "doc/tlr/tlr03006-kevin-motter-ocrc-setup", "doc/tlr/tlr03006-kevin-motter-reedy-outdoor-racesetup", "doc/tlr/tlr03006-kevin-motter-sdrc-setup", "doc/tlr/tlr03006-setup-chris-wheeler-az-state-champ-2015-11-25", "doc/tlr/tlr03006-setup-eric-willardson-ut-state-champ-2015-11-18", "doc/tlr/tlr03006-setup-jake-thanyer-ocrc-standard-2015-12-01", "doc/tlr/tlr03006-setup-ryan-maifield-jc-nats-hobbyplex-2015"]
 links = [
   { site = "TLR (Internet Archive)", url = "https://web.archive.org/web/20151107215145/http://www.tlracing.com:80/Products/Default.aspx?ProdId=TLR03006", kind = "archive", gone = "2026-11-08" },
 ]
 contains = [
-  { part = "part/dynamite/DYNT2010", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
-  { part = "part/dynamite/DYNT2030", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/dynamite/DYNT2010", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/dynamite/DYNT2030", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/losi/LOSA4002", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/losi/LOSA4003", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/losi/LOSA6025", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
@@ -90,8 +90,8 @@ contains = [
   { part = "part/tlr/TLR2966", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR2972", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR336000", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
-  { part = "part/tlr/TLR43009", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
-  { part = "part/tlr/TLR43010", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR43009", role = "listed", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR43010", role = "listed", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR5065", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR5084", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR5086", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
@@ -124,8 +124,8 @@ contains = [
   { part = "part/tlr/TLR6313", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR6352", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR6932", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
-  { part = "part/tlr/TLR7100", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
-  { part = "part/tlr/TLR7101", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR7100", role = "listed", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR7101", role = "listed", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR74006", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR76004", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR77000", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
@@ -206,6 +206,23 @@ contains = [
   { part = "part/tlr/TLR5083", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR5174", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
   { part = "part/tlr/TLR6276", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5066", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5095", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5097", role = "kit", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR8201", role = "listed", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR1556", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR2059", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR2931", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR2990", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR4163", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5099", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5170", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5171", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5172", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5175", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5176", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR5177", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
+  { part = "part/tlr/TLR8300", role = "option", source = "doc/tlr/tlr03006-exploded-view" },
 ]
 [sources]
 name = "https://www.horizonhobby.com/product/1-10-22-3.0-mm-2wd-buggy-race-kit/TLR03006.html"

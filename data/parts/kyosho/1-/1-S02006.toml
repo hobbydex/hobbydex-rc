@@ -10,8 +10,13 @@ pack_qty = 10
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/kyosho/mini-z-4x4", type = "direct", source = "doc/kyosho/32522gm-minizcr-t02-sp" },
+  { kit = "kit/kyosho/inferno-mp10e", releases = ["release/kyosho/34110", "release/kyosho/34116"], type = "direct", source = "doc/kyosho/1-s02006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp11", type = "direct", source = "doc/kyosho/1-s02006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp9e", releases = ["release/kyosho/34111c"], type = "direct", source = "doc/kyosho/1-s02006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo-3-0", releases = ["release/kyosho/33012t3", "release/kyosho/33012t4"], type = "direct", source = "doc/kyosho/1-s02006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/mini-z-awd", releases = ["release/kyosho/32632m"], type = "direct", source = "doc/kyosho/1-s02006-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
-documents = ["doc/kyosho/32522gm-minizcr-t02-sp"]
+documents = ["doc/kyosho/32522gm-minizcr-t02-sp", "doc/kyosho/1-s02006-product-page"]
 category = "screw"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/1-s02006.html" } ]
 equivalent_to = [

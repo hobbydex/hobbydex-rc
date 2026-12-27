@@ -1,11 +1,10 @@
 id = "part/hobao/90082"
 brand = "brand/hobao"
 number = "90082"
-name = "apcs"
-notes = "Name read from a HoBao drawing label"
+name = "Front shock set"
+name_source = "manufacturer"
 documents = ["doc/hobao/cml-hyper-gtb-complete-kit-parts-reference"]
-category = "misc"
-category_source = "fallback"
+category = "shock"
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/90082-front-shock-set" },
 ]
@@ -13,3 +12,5 @@ fits = [
   { kit = "kit/hobao/extreme-vte2-1-7", type = "direct", source = "doc/hobao/shop-1-7-vte2-parts", notes = "Listed for the 1/7 Extreme VTE2 on the maker's store" },
   { kit = "kit/hobao/extreme-vte2-v2", type = "direct", source = "doc/hobao/shop-1-7-vte2-v2-parts", notes = "Listed for the 1/7 Extreme VTE2-V2 on the maker's store" },
 ]
+shock_part = "complete"
+notes = "Name read from a HoBao drawing label"

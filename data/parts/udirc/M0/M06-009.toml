@@ -8,3 +8,9 @@ category = "pin"
 fits = [
   { kit = "kit/udirc/ud1002p", type = "direct", source = "doc/udirc/rc01002pstrd00-ud1002p-guide-env1" },
 ]
+equivalent_to = [
+  { spec = "spec/pin/3x75", match = "close", notes = "Hinge or pivot pin: may have E-clip grooves or a threaded end; check the part" },
+]
+
+[unstated]
+pack-count = "doc/udirc/rc01002pstrd00-ud1002p-guide-env1"

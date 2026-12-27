@@ -4,13 +4,14 @@ brand = "brand/rc4wd"
 number = "Z-RTR0066"
 name = "Trail Finder 2 \"LWB\" RTR W/ Chevrolet K10 Scottsdale Hard Body Set (Red)"
 status = "discontinued"
-seen_by = "2024-04-22"
-seen_by_source = "https://web.archive.org/web/20240422150654/https://store.rc4wd.com/rc4wd-trail-finder-2-lwb-rtr-w-chevrolet-k10-scottsdale-hard-body-set-red.html"
+announced = "2024-02-22"
+announced_source = "https://www.youtube.com/watch?v=JWp_J7kw9CY"
+depicts = { make = "Chevrolet", model = "K10 Scottsdale" }
 notes = "Release year unknown"
 provenance = "no longer listed in the RC4WD store; read from the archived product page"
 color = "red"
 range = "rc4wd/trail-finder-2-lwb-rtr-w-chevrolet-k10-scottsdale-hard-body-set-colours"
-documents = ["doc/rc4wd/Z-RTR0066-page", "doc/rc4wd/z-rtr0066manual-v5"]
+documents = ["doc/rc4wd/Z-RTR0066-page", "doc/rc4wd/z-rtr0066manual-v5", "doc/rc4wd/youtube-C0OtgJIQIDc", "doc/rc4wd/youtube-JWp_J7kw9CY", "doc/rc4wd/youtube-d9qu4JAvQmM", "doc/rc4wd/youtube-j8CnSnU8uDU"]
 links = [
   { site = "RC4WD (archived)", url = "https://web.archive.org/web/20240422150654/https://store.rc4wd.com/rc4wd-trail-finder-2-lwb-rtr-w-chevrolet-k10-scottsdale-hard-body-set-red.html", kind = "archive" },
 ]
@@ -139,3 +140,5 @@ contains = [
   { part = "part/rc4wd/Z-X0032", role = "option", source = "doc/rc4wd/Z-RTR0066-page" },
 ]
 kind = "rtr"
+power = "brushed"
+power_source = "part/rc4wd/Z-E0004"

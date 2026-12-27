@@ -7,3 +7,10 @@ kind = "kit"
 power = "nitro"
 power_source = "kit"
 status = "discontinued"
+documents = ["doc/team-associated/info-ftgt"]
+needs = [
+  { item = "radio", source = "doc/team-associated/info-ftgt" },
+  { item = "battery", source = "doc/team-associated/info-ftgt" },
+  { item = "engine", source = "doc/team-associated/info-ftgt" },
+  { item = "fuel", source = "doc/team-associated/info-ftgt" },
+]

@@ -8,3 +8,11 @@ category = "ball-end"
 material = "aluminium"
 pack_qty = 4
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/sworkz/s35-3", type = "direct", source = "doc/sworkz/sw-910027-s35-3e-manual-20170713", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+equivalent_to = [
+  { spec = "spec/ball-end/7mm-stud", match = "functional" },
+]
+ball_mm = 7.0
+ball_type = "stud"

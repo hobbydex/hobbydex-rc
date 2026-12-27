@@ -3,16 +3,18 @@ kit = "kit/team-associated/apex"
 brand = "brand/team-associated"
 number = "30114"
 name = "APEX Scion Racing tC Brushless Ready-To-Run"
+gtin = "784695301146"
 kind = "rtr"
 power = "brushless"
 power_source = "name"
 status = "discontinued"
-seen_by = "2015-03"
-seen_by_source = "https://web.archive.org/web/20150311151354/http://www.teamassociated.com:80/parts/details/30114/"
+announced = "2014-10-10"
+announced_source = "https://web.archive.org/web/20210727021317/https://www.associatedelectrics.com/news/latest_products/1463-NEW_APEX_Scion_Racing_tC/?utm_source=getresponse&utm_medium=email&utm_campaign=insidersnewsletter&utm_content=Reedy%20International%20Race%20of%20Champions%20Updates%20%20Oct.%2031%2C%202014"
 dimensions = { length_mm = 438, width_mm = 190, weight_g = 1760, source = "https://www.teamassociated.com/parts/details/30114/" }
-documents = ["doc/team-associated/30114-page", "doc/team-associated/apex-lexus-and-scion-manual"]
+documents = ["doc/team-associated/30114-page", "doc/team-associated/apex-lexus-and-scion-manual", "doc/team-associated/news-2014-10-10-new-apex-scion-racing-tc"]
 links = [
   { site = "Team Associated", url = "https://www.teamassociated.com/parts/details/30114/" },
+  { site = "Associated Electrics", url = "https://www.associatedelectrics.com/teamassociated/cars_and_trucks/Apex_Scion_tC/Brushless_RTR_LiPo_Combo/" },
 ]
 contains = [
   { part = "part/team-associated/1596", role = "listed", source = "doc/team-associated/apex-lexus-and-scion-manual" },

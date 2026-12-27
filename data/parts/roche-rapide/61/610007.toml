@@ -2,14 +2,22 @@ id = "part/roche-rapide/610007"
 brand = "brand/roche-rapide"
 number = "610007"
 name = "5x11x4.5mm Thrust Bearing"
-seen_by = "2016-05-02"
-seen_by_source = "https://web.archive.org/web/20160502035139/http://www.rocherc.com/image/cache/data/Rapide%20P10/Spare%20Parts/610007-300x225.jpg"
+seen_by = "2015-10-22"
+seen_by_source = "https://web.archive.org/web/20151022060644/http://www.rocherc.com:80/index.php?route=product/product&product_id=384"
 name_source = "manufacturer"
 category = "bearing"
 applies_to = "Roche Rapide P10"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103535/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=384" },
 ]
 equivalent_to = [
   { spec = "spec/bearing/thrust-5x11x4.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-f1-2016", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
 ]

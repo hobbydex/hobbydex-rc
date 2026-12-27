@@ -2,9 +2,14 @@ id = "part/bezerk/RO402-SF"
 brand = "brand/bezerk"
 number = "RO402-SF"
 name = "MTS T3M Towers"
+seen_by = "2022-10-29"
+seen_by_source = "https://web.archive.org/web/20221029194609/https://bezerk.com.au/mts-t3m-towers/"
 name_source = "manufacturer"
 category = "chassis"
 category_source = "curated"
 links = [
-  { site = "Bezerk RC", url = "https://bezerk.com.au/mts-t3m-towers/", kind = "maker" },
+  { site = "Bezerk RC", url = "https://bezerk.com.au/mts-t3m-towers/" },
+]
+fits = [
+  { kit = "kit/raceopt/mts-t3m", type = "replaces" },
 ]

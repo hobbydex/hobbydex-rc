@@ -1,7 +1,17 @@
 id = "part/kyosho/UMB04LW"
 brand = "brand/kyosho"
 number = "UMB04LW"
-name = "Body (BLADE/RZ6/0.6t)"
-name_source = "manual"
+name = "Blade Body (ULTIMA RZ6/0.6t)"
+status = "discontinued"
+gtin = "4548565300501"
+seen_by = "2016-03"
+seen_by_source = "doc/kyosho/umw730-ultima-rz6-conversion-set"
+name_source = "manufacturer"
 documents = ["doc/kyosho/umw730-ultima-rz6-conversion-set"]
 category = "body"
+links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/umb04lw.html" } ]
+former_names = ["Body (BLADE/RZ6/0.6t)"]
+fits = [
+  { kit = "kit/kyosho/ultima", type = "replaces", source = "doc/kyosho/umw730-ultima-rz6-conversion-set", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+scale = "1/10"

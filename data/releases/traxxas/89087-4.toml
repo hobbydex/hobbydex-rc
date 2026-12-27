@@ -3,12 +3,15 @@ kit = "kit/traxxas/maxx"
 brand = "brand/traxxas"
 number = "89087-4"
 name = "Maxx Ultimate RTR (89087-4)"
-seen_by = "2025-09"
-seen_by_source = "https://web.archive.org/web/20250922201121/https://traxxas.com/media/productattach/C-89087-4/1/KD25033-R00-89087-4-MAXX-Ultimate-Box.pdf"
 kind = "rtr"
 power = "brushless"
 power_source = "part/traxxas/3461"
 status = "released"
+announced = "2025-09-22"
+announced_source = "https://www.bigsquidrc.com/traxxas-1-10-maxx-ultimate-rtr/"
+links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/traxxas-1-10-maxx-ultimate-rtr/", kind = "press" },
+]
 dimensions = { length_mm = 572, width_mm = 405, wheelbase_mm = 352, ground_clearance_mm = 67, weight_g = 4630, source = "https://traxxas.com/maxx-ultimate-89087-4" }
 documents = ["doc/traxxas/89087-4-parts-list", "doc/traxxas/89087-4-owners-manual", "doc/traxxas/89087-4-product-page", "doc/traxxas/youtube-qfUCiUWhWLg", "doc/traxxas/89087-4-owners-manual-sp", "doc/traxxas/89087-4-owners-manual-de", "doc/traxxas/89087-4-owners-manual-fr"]
 contains = [
@@ -410,3 +413,4 @@ contains = [
   { part = "part/traxxas/9950", role = "option", source = "doc/traxxas/89087-4-parts-list" },
 ]
 notes = "on sale by: the manual's copyright line (c) 2025"
+range = "traxxas/89087-4-colours"

@@ -2,13 +2,18 @@ id = "part/roche-rapide/340288"
 brand = "brand/roche-rapide"
 number = "340288"
 name = "6x1 O-ring"
-seen_by = "2025-07-23"
-seen_by_source = "https://web.archive.org/web/20250723111329/https://www.rocherc.com/image/cache/catalog/Rapide%20P12V/340288-400x300.JPG"
+seen_by = "2024-03-04"
+seen_by_source = "https://web.archive.org/web/20240304022108/https://www.rocherc.com/index.php?route=product/product&product_id=1352"
 name_source = "manufacturer"
 category = "o-ring-seal"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103535/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1352" },
 ]
 equivalent_to = [
   { spec = "spec/o-ring/6x1", match = "functional" },
+]
+applies_to = "Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
 ]

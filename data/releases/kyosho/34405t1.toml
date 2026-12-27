@@ -11,7 +11,7 @@ power = "brushed"
 power_source = "doc/kyosho/34405-sandmaster2-0-im"
 status = "released"
 gtin = "4548565461066"
-dimensions = { length_mm = 405, width_mm = 230, height_mm = 140, weight_g = 1700, source = "https://rc.kyosho.com/en/34405t1.html" }
+dimensions = { length_mm = 405, width_mm = 230, height_mm = 140, wheelbase_mm = 270, weight_g = 1700, source = "https://rc.kyosho.com/en/34405t1.html" }
 documents = ["doc/kyosho/34405t1-product-page", "doc/kyosho/34405-sandmaster2-0-spop", "doc/kyosho/34405-sandmaster2-0-im", "doc/kyosho/34405-sandmaster2-0-ex"]
 contains = [
   { part = "part/kyosho/1-E040", role = "kit", source = "doc/kyosho/34405-sandmaster2-0-spop" },
@@ -85,10 +85,8 @@ contains = [
   { part = "part/kyosho/XGS004", role = "option", source = "doc/kyosho/34405-sandmaster2-0-spop" },
   { part = "part/kyosho/XGS005", role = "option", source = "doc/kyosho/34405-sandmaster2-0-spop" },
   { part = "part/kyosho/XGS006", role = "option", source = "doc/kyosho/34405-sandmaster2-0-spop" },
-  { part = "part/kyosho/1000", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
-  { part = "part/kyosho/1511", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
+  { part = "part/kyosho/96501", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
   { part = "part/kyosho/36218", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
-  { part = "part/kyosho/4000", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
   { part = "part/kyosho/71322", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
   { part = "part/kyosho/71324", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
   { part = "part/kyosho/72202B", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
@@ -101,4 +99,7 @@ contains = [
   { part = "part/kyosho/GAC0101", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
   { part = "part/kyosho/KA060-91W", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
   { part = "part/kyosho/KS4071", role = "listed", source = "doc/kyosho/34405-sandmaster2-0-im" },
+]
+links = [
+  { site = "Kyosho", url = "https://rc.kyosho.com/en/34405t1.html" },
 ]

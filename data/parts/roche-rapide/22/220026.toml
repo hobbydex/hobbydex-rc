@@ -2,12 +2,17 @@ id = "part/roche-rapide/220026"
 brand = "brand/roche-rapide"
 number = "220026"
 name = "Rapide P10 Graphite Hinge Pin Brace"
-seen_by = "2019-04-15"
-seen_by_source = "https://web.archive.org/web/20190415043242/http://www.rocherc.com/index.php?route=product/category&path=81&page=7"
+seen_by = "2015-10-21"
+seen_by_source = "https://web.archive.org/web/20151021175909/http://www.rocherc.com:80/index.php?route=product/product&product_id=396"
 name_source = "manufacturer"
 category = "suspension"
 applies_to = "Roche Rapide P10"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20211203232633/http://www.rocherc.com/index.php?route=product/search&search=+Pan+Car&page=11", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=396" },
 ]
 material = "carbon"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
+]

@@ -2,10 +2,15 @@ id = "part/roche-rapide/320224"
 brand = "brand/roche-rapide"
 number = "320224"
 name = "Rapide P10 WGTR Graphite Lower Arm"
-seen_by = "2021-12-03"
-seen_by_source = "https://web.archive.org/web/20211203215038/http://www.rocherc.com/index.php?route=product/search&search=+Pan+Car&page=20"
+seen_by = "2021-01-18"
+seen_by_source = "https://web.archive.org/web/20210118205936/http://www.rocherc.com/index.php?route=product/product&product_id=1047"
 name_source = "manufacturer"
 category = "suspension"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108090233/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=27", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1047" },
+]
+applies_to = "Roche Rapide P10 WGTR"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
 ]

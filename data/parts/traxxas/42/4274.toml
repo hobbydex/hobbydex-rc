@@ -2,6 +2,8 @@ id = "part/traxxas/4274"
 brand = "brand/traxxas"
 number = "4274"
 name = "Black Rear Wheels"
+seen_by = "2002"
+seen_by_source = "doc/traxxas/legacy-street-sport-4210-parts-list"
 pack_qty = 2
 pack_qty_basis = "page"
 gtin = "020334427403"
@@ -12,6 +14,10 @@ category = "wheel"
 color = "black"
 position = "rear"
 
+documents = ["doc/traxxas/legacy-street-sport-4210-parts-list"]
+fits = [
+  { kit = "kit/traxxas/street-sport", type = "direct", source = "doc/traxxas/legacy-street-sport-4210-parts-list" },
+]
 [unstated]
 hex = "https://traxxas.com/4274-black-rear-wheels-2"
 offset = "https://traxxas.com/4274-black-rear-wheels-2"

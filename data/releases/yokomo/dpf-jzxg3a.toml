@@ -2,19 +2,20 @@ id = "release/yokomo/dpf-jzxg3a"
 kit = "kit/yokomo/drift-package-mini"
 brand = "brand/yokomo"
 number = "DPF-JZXG3A"
+numbers = ["DPF-JZXG3"]
 name = "Drift Package Mini Kunny'z JZX100 CHASER"
 name_ja = "ドリフトパッケージ ミニ Kunny'z JZX100 CHASER"
 kind = "rtr"
 status = "discontinued"
-depicts = { make = "Toyota", model = "Mark II", wikidata = "Q2031285", wikipedia = "Toyota Mark II" }
-seen_by = "2017-06-14"
-seen_by_source = "https://web.archive.org/web/20170614031516/http://teamyokomo.com/download/catalog/catalog_2016_16P.pdf"
+depicts = { make = "Toyota", model = "Chaser" }
+announced = "2013-08-06"
+announced_source = "https://web.archive.org/web/20140816130438/http://teamyokomo.com/news/order_sheet/13/130806_dpf.pdf"
 gtin = "639342128099"
-documents = ["doc/yokomo/drift-package-mini-exploded-view", "doc/yokomo/youtube-fd6ajj6jOEU"]
+documents = ["doc/yokomo/drift-package-mini-exploded-view", "doc/yokomo/youtube-fd6ajj6jOEU", "doc/yokomo/2014-yokomo-catalog"]
 links = [
   { site = "Yokomo", url = "https://www.teamyokomo.com/products/dpf-jzxg3a" },
 ]
-notes = "Japanese name from the maker's product page (name_ja)"
+notes = "Yokomo's catalogues print DPF-JZXG3 up to 2015 and DPF-JZXG3A from 2016"
 contains = [
   { part = "part/yokomo/DF-001", role = "kit", source = "doc/yokomo/drift-package-mini-exploded-view" },
   { part = "part/yokomo/DF-002", role = "kit", source = "doc/yokomo/drift-package-mini-exploded-view" },

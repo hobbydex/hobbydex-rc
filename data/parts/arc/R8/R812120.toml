@@ -1,0 +1,22 @@
+id = "part/arc/R812120"
+brand = "brand/arc"
+number = "R812120"
+name = "3x7x1mm Alu Shims (8)"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-3", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-4", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R812120", kind = "maker" },
+]
+pack_qty = 8
+pack_qty_basis = "name"
+category = "washer-shim"
+equivalent_to = [
+  { spec = "spec/washer/3x7x1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+material = "aluminium"

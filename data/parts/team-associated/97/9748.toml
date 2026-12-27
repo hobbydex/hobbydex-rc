@@ -2,7 +2,12 @@ id = "part/team-associated/9748"
 brand = "brand/team-associated"
 number = "9748"
 name = "CVA axle front"
+seen_by = "2010-09"
+seen_by_source = "doc/team-associated/b44-1-manual-preflight"
 gtin = "784695097483"
 category = "drivetrain"
 documents = ["doc/team-associated/b44-1-manual-preflight"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/front-cva-axles-part-9748/" } ]
+fits = [
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060"] },
+]

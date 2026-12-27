@@ -1,13 +1,12 @@
 id = "part/hobao/OP-0153"
 brand = "brand/hobao"
 number = "OP-0153"
-name = "CNC Alum 7075"
-notes = "Name read from a HoBao drawing label"
+name = "7075 alum. VTE2 spool mount"
+name_source = "manufacturer"
 material = "aluminium"
 material_grade = "7075"
 documents = ["doc/hobao/cml-hb-vste-c150gn-instruction-manual", "doc/hobao/cml-hb-vste-instruction-manual"]
-category = "misc"
-category_source = "fallback"
+category = "chassis"
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/op-0153-7075-alum-vte2-spool-mount" },
 ]
@@ -15,3 +14,4 @@ fits = [
   { kit = "kit/hobao/extreme-vte2-1-7", type = "replaces", source = "doc/hobao/shop-1-7-vte2-upgrades", notes = "Listed for the 1/7 Extreme VTE2 on the maker's store" },
   { kit = "kit/hobao/extreme-vte2-v2", type = "replaces", source = "doc/hobao/shop-1-7-vte2-v2-parts", notes = "Listed for the 1/7 Extreme VTE2-V2 on the maker's store" },
 ]
+notes = "Name read from a HoBao drawing label"

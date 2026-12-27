@@ -1,5 +1,5 @@
 """Parts: names and categories (the data-only checks of the daily audit, under their audit names)."""
-import collections, json, os, re, tomllib
+import collections, itertools, json, os, re, tomllib
 
 from snapshot import RC
 from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
@@ -303,6 +303,83 @@ def test_twin_parts(ratchet, db):
             rows += [(a["id"], f"{cls} twin of {b['id']}"), (b["id"], f"{cls} twin of {a['id']}")]
     ratchet("twin-parts", rows)
 
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tamiya-number-twins.toml"), "rb") as _f:
+    TAMIYA_TWINS = {frozenset(pair) for pair in tomllib.load(_f)["pairs"]}
+
+
+def test_tamiya_number_twin(hard, db):
+    """A Tamiya spare has one record: 9805629 and 19805629 are the number an older and a newer list print for it. Put the
+    rows on the record that is held and the printed number in its `numbers` (hobbydex-tools: tools/tamiya_numbers.py).
+    The pairs held before 2026-12-27 are in tamiya-number-twins.toml; a pair that is gone leaves that list."""
+    by_seven = collections.defaultdict(list)
+    for (number,) in db.execute("""SELECT json_extract(data, '$.number') FROM records WHERE kind = 'part'
+            AND id LIKE 'part/tamiya/%' AND json_extract(data, '$.number') REGEXP '^[01]?[0-9]{7}$'"""):
+        by_seven[number[-7:]].append(number)
+    pairs = {frozenset(p) for v in by_seven.values() for p in itertools.combinations(v, 2)}
+    rows = []
+    for pair in sorted(map(sorted, pairs - TAMIYA_TWINS)):
+        rows += [(f"part/tamiya/{pair[0]}", f"the same number as {pair[1]}"), (f"part/tamiya/{pair[1]}", f"the same number as {pair[0]}")]
+    rows += [(f"part/tamiya/{p[0]}", f"no longer beside {p[1]}: remove the row from tamiya-number-twins.toml")
+             for p in sorted(map(sorted, TAMIYA_TWINS - pairs))]
+    hard(rows, name="tamiya-number-twin")
+
+
+def test_tamiya_number_blurred_eight(hard, db):
+    """No Tamiya number begins 1960 or 1990: it is a 1980 number whose 8 was read as 6 or 9. Take the printed number."""
+    hard([(pid, f"no Tamiya number begins {number[:4]}: look for 1980{number[4:]} on the card") for pid, number in db.execute(
+        """SELECT id, json_extract(data, '$.number') FROM records WHERE kind = 'part' AND id LIKE 'part/tamiya/%'
+           AND (json_extract(data, '$.number') LIKE '1960____' OR json_extract(data, '$.number') LIKE '1990____')""")],
+        name="tamiya-number-blurred-eight")
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "near-number-folds.toml"), "rb") as _f:
+    NEAR_FOLDS = tomllib.load(_f)["folds"]
+
+# names that every car's list has under a number of its own
+COMMON_NAME = re.compile(
+    r"(?i)^(?:(?:front|rear|upper|lower|left|right|main|inner|outer|\d+|[a-z]{1,2}) )*(?:[a-z]{1,2}\d? parts?|parts? [a-z]{1,2}|"
+    r"body(?: (?:set|shell|parts))?|chassis(?: setting guide)?|deck|(?:screw|metal(?: parts)?|press(?: parts)?|gear|parts?|decal|"
+    r"hardware) bag(?: [a-z])?|(?:masking )?(?:stickers?|decals?|seal)|instructions?(?: manual)?|(?:operation |instruction )?manual|"
+    r"wheels?|ty?i?res?|screws?|shaft|spring|spacer|washer|gears?)$")
+
+
+def near_number(a, b):
+    """Two numbers of one length that differ in one or two places, not only in the first (Tamiya's leading 0 or 1)."""
+    a, b = a.lower(), b.lower()
+    return len(a) == len(b) and 1 <= sum(x != y for x, y in zip(a, b)) <= 2 and a[1:] != b[1:]
+
+
+def common_name(name):
+    return bool(COMMON_NAME.match(re.sub(r"\s*[(,].*$", "", name or "").strip()))
+
+
+def test_near_number_fold(hard, db):
+    """A number folded into a part (its former_ids, or replaced_by in retired.toml) one or two figures off is a misreading only
+    when something other than the name shows it: every car has its own Body, H Parts, Screw Bag B and Instructions. Look at the
+    page that prints the number: when it prints the fold's number, the two are different parts (data/confirmed-distinct.toml);
+    when it prints the other one, say so in near-number-folds.toml. A number in the part's `numbers` is no misreading."""
+    parts = {}
+    folds = set()
+    for pid, number, name, former, numbers in db.execute("""SELECT id, json_extract(data, '$.number'), json_extract(data, '$.name'),
+            json_extract(data, '$.former_ids'), json_extract(data, '$.numbers') FROM records WHERE kind = 'part'"""):
+        parts[pid] = (str(number or ""), name, json.loads(numbers or "[]"))
+        folds |= {(old, pid) for old in json.loads(former or "[]")}
+    with open(os.path.join(RC, "data", "retired.toml"), "rb") as fh:
+        folds |= {(r["id"], r["replaced_by"]) for r in tomllib.load(fh).get("retired", []) if isinstance(r.get("replaced_by"), str)}
+    rows, seen = [], set()
+    for old, pid in sorted(folds):
+        if pid not in parts or not old.startswith(pid.rsplit("/", 1)[0] + "/"):
+            continue
+        number, name, numbers = parts[pid]
+        was = old.rsplit("/", 1)[1]
+        if near_number(was, number) and common_name(name) and was not in numbers:
+            seen.add(old)
+            if not NEAR_FOLDS.get(old):
+                rows.append((pid, f"{old} is folded into it by the name {name!r} alone: look at the page that prints it"))
+    rows += [(old, "is no such fold any more: remove its row from near-number-folds.toml") for old in sorted(set(NEAR_FOLDS) - seen)]
+    hard(rows, name="near-number-fold")
 
 
 PAGE_STEM = re.compile(r"/([^/?#]+?)(?:\.(?:html?|php|aspx))?/?(?:[?#].*)?$")

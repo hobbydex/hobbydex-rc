@@ -1,16 +1,19 @@
 id = "release/kyosho/31396"
 brand = "brand/kyosho"
 number = "31396"
-name = "Pureten FAZER 4WD (With KT-6)"
+name = "Pureten FAZER 4WD (With KT-6) McLaren F1 GTR Gulf Racing Le Mans 1995"
 gtin = "4548565112562"
-kit = "kit/kyosho/fazer"
-status = "released"
-seen_by = "2009-11"
-seen_by_source = "https://web.archive.org/web/20091127110359/http://www.kyosho.com:80/jpn/support/instructionmanual/pureten_fazer/pdf/31396_FAZER_KT_6_QSG.pdf"
+kit = "kit/kyosho/pureten-fazer-gp"
+status = "discontinued"
+depicts = { make = "McLaren", model = "F1 GTR", year = 1995, wikidata = "Q4826156", wikipedia = "McLaren F1 GTR" }
+name_ja = "ピュアテン FAZER 4WD (With KT-6) マクラーレン F1 GTR ガルフレーシング ル・マン1995"
+provenance = "Discontinued: the maker's page https://rc.kyosho.com/en/31396.html files it under past models, read 2026-10-18"
+seen_by = "2008-07"
+seen_by_source = "doc/kyosho/31396-fazer-kt-6-m"
 kind = "rtr"
 power = "nitro"
 power_source = "part/kyosho/FA009"
-dimensions = { length_mm = 383, width_mm = 200, height_mm = 92, wheelbase_mm = 260, weight_g = 1775, source = "https://rc.kyosho.com/en/31396.html" }
+dimensions = { length_mm = 383, width_mm = 200, height_mm = 92, wheelbase_mm = 260, track_mm = 176, weight_g = 1775, source = "https://rc.kyosho.com/en/31396.html" }
 documents = ["doc/kyosho/31396-product-page", "doc/kyosho/31396-fazer-kt-6-m", "doc/kyosho/31396-fazer-kt-6-mm", "doc/kyosho/31396-fazer-kt-6-p", "doc/kyosho/31396-fazer-kt-6-qsg", "doc/kyosho/31396-fazer-kt-6-t", "doc/kyosho/31396-fazer-mclaren-f1-gtr-m"]
 contains = [
   { part = "part/kyosho/1382", role = "kit", source = "doc/kyosho/31396-fazer-kt-6-t" },
@@ -48,7 +51,6 @@ contains = [
   { part = "part/kyosho/LA43", role = "kit", source = "doc/kyosho/31396-fazer-kt-6-p" },
   { part = "part/kyosho/FA013-39", role = "kit", source = "doc/kyosho/31396-fazer-kt-6-p" },
   { part = "part/kyosho/92023-01", role = "kit", source = "doc/kyosho/31396-fazer-kt-6-p" },
-  { part = "part/kyosho/1000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/1107", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/1108", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/1117", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
@@ -125,10 +127,6 @@ contains = [
   { part = "part/kyosho/1398", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/1399", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/1879", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/20000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/2520", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/2940", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/30000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/36203", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/36207", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/36215", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
@@ -152,19 +150,12 @@ contains = [
   { part = "part/kyosho/39275", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/39280", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/39283", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/40000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/4200", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/4410", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/5000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/50000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/6000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/60000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/7000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/SIL5000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/SIL7000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/72301", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/72321", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/73111", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/73121", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/80000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/92014-25B", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/92014-30B", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/92014-35B", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
@@ -181,7 +172,6 @@ contains = [
   { part = "part/kyosho/96182", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/96508", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/96651", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/AC100V", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/AGT001", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/AGT002", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/BRG002", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
@@ -206,8 +196,6 @@ contains = [
   { part = "part/kyosho/BRG029", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/BRG030", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/BRG100", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/F430", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/GT500", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/ORG045S", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/SIL0150", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/SIL0200", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
@@ -231,7 +219,6 @@ contains = [
   { part = "part/kyosho/SIL6000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/SIL60000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/SIL80000", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/1470", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/1700BK", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/1700KP", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/1700KY", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
@@ -255,9 +242,6 @@ contains = [
   { part = "part/kyosho/39648", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/39778", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/56410", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/7140", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/7350", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/7875", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/80152", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/80161", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/80162", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
@@ -269,7 +253,6 @@ contains = [
   { part = "part/kyosho/80465", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/80466", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/80951B", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
-  { part = "part/kyosho/8400", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/92013", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/92491", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/92618", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
@@ -331,4 +314,25 @@ contains = [
   { part = "part/kyosho/VZT001S-4", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/FAW001-01", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
   { part = "part/kyosho/FAW001-02", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/1284", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/74115B", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/82106-01", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/82106-04", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/97001", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/FA002B", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/FA003", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/FA011", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/FA015", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/VS057", role = "listed", source = "doc/kyosho/31396-fazer-kt-6-mm" },
+  { part = "part/kyosho/96154", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/39272-1", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/VZTH001M-4", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/YKW009", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/87822", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/39281", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/39293", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/39288", role = "option", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/PBF002", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/PBF004", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
+  { part = "part/kyosho/PBF001", role = "listed", source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m" },
 ]

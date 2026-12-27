@@ -1,0 +1,18 @@
+id = "part/carten/NHA555"
+brand = "brand/carten"
+number = "NHA555"
+name = "Screw Set - BH M3x14"
+seen_by = "2025-07-19"
+seen_by_source = "https://web.archive.org/web/20250719014229/http://carten-rc.com/uploads/allimg/250617/NHA555.jpg"
+name_source = "manual"
+category = "screw"
+pack_qty = 10
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x14-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+documents = ["doc/carten/t410d-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/T410D_Drift/2025/0617/611.html" } ]

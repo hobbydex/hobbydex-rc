@@ -2,9 +2,14 @@ id = "part/bezerk/RC203"
 brand = "brand/bezerk"
 number = "RC203"
 name = "P12 EVO Pod Plate"
+seen_by = "2022-10-29"
+seen_by_source = "https://web.archive.org/web/20221029194650/https://bezerk.com.au/p12-evo-pod-plate/"
 name_source = "manufacturer"
 category = "chassis"
 category_source = "curated"
 links = [
-  { site = "Bezerk RC", url = "https://bezerk.com.au/p12-evo-pod-plate/", kind = "maker" },
+  { site = "Bezerk RC", url = "https://bezerk.com.au/p12-evo-pod-plate/" },
+]
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "replaces" },
 ]

@@ -1,17 +1,20 @@
 id = "release/schumacher/mi1v2"
 kit = "kit/schumacher/mi1v2"
 brand = "brand/schumacher"
-name = "Mi1v2"
-sources = { name = "https://www.racing-cars.com/technical-information-mi1v2" }
+name = "Mi1v2 kit"
+number = "K151"
+sources = { name = "https://www.racing-cars.com/technical-information-mi1v2", kind = "https://web.archive.org/web/20160131210923/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=685&templateid=69&sortname1=partno" }
 kind = "kit"
 status = "discontinued"
-seen_by = "2014-04"
-seen_by_source = "https://web.archive.org/web/20140406070912/http://www.racing-cars.com:80/pp/Car_Showroom/Mi1v2.html"
+announced = "2014-02-28"
+announced_source = "https://www.bigsquidrc.com/schumacher-mi1v2-entry-level-110th-touring-car/"
 links = [
+  { site = "Schumacher (Internet Archive)", url = "https://web.archive.org/web/20160131210923/http://www.racing-cars.com:80/scp/New_Cars_and_Parts/search.asp?subcatid=685&templateid=69&sortname1=partno", kind = "archive" },
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-mi1v2-entry-level-110th-touring-car/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-mi1v2" },
 ]
 documents = ["doc/schumacher/mi1-v2-exploded", "doc/schumacher/mi1-v2-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR117", role = "listed", source = "doc/schumacher/mi1-v2-exploded" },
   { part = "part/schumacher/CR118", role = "listed", source = "doc/schumacher/mi1-v2-exploded" },

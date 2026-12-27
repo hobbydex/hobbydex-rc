@@ -2,9 +2,12 @@ id = "part/traxxas/2937X"
 brand = "brand/traxxas"
 number = "2937X"
 name = "Charger, EZ-Peak AC/DC, 5amp, NiMH"
+seen_by = "2013-07-20"
+seen_by_source = "https://web.archive.org/web/20130720014805/http://traxxas.com/sites/default/files/130411-2937X-ezpeak-5amp-HPB-02.jpg"
 name_source = "manual"
-documents = ["doc/traxxas/6907-parts-list"]
+documents = ["doc/traxxas/6907-parts-list", "doc/traxxas/6407-parts-list"]
 fits = [
   { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+  { kit = "kit/traxxas/xo-1", type = "direct", source = "doc/traxxas/6407-parts-list" },
 ]
 category = "charger"

@@ -1,0 +1,19 @@
+id = "part/carten/NBA360"
+brand = "brand/carten"
+number = "NBA360"
+name = "Spur Gear 68T (Heavy Duty Steel)"
+seen_by = "2021-10-26"
+seen_by_source = "https://web.archive.org/web/20211026080809/http://carten-rc.com/a/Products/Parts/M210_Parts/2020/0911/296.html"
+name_source = "manual"
+category = "spur-gear"
+teeth = 68
+pack_qty = 1
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
+]
+material = "steel"
+documents = ["doc/carten/m210fwd-manual", "doc/carten/t410-rally-manual", "doc/carten/t410fwd-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/M210_Parts/2020/0911/296.html" } ]

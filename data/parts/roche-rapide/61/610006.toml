@@ -2,16 +2,22 @@ id = "part/roche-rapide/610006"
 brand = "brand/roche-rapide"
 number = "610006"
 name = "Bearing 5x9x3mm"
-seen_by = "2016-05-01"
-seen_by_source = "https://web.archive.org/web/20160501213702/http://www.rocherc.com/image/cache/data/Rapide%20P10/Spare%20Parts/610006-300x225.JPG"
+seen_by = "2015-10-22"
+seen_by_source = "https://web.archive.org/web/20151022060650/http://www.rocherc.com:80/index.php?route=product/product&product_id=385"
 name_source = "manufacturer"
 category = "bearing"
 applies_to = "Roche Rapide P10"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103721/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=4", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=385" },
 ]
 pack_qty = 2
 pack_qty_basis = "name"
 equivalent_to = [
   { spec = "spec/bearing/5x9x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12", type = "direct", source = "doc/roche-rapide/shop" },
 ]

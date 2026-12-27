@@ -11,3 +11,6 @@ fits = [
   { kit = "kit/bmt/801gt-ep", type = "direct" },
 ]
 documents = ["doc/bmt/801-buggy-manual", "doc/bmt/801gt-manual"]
+equivalent_to = [
+  { spec = "spec/screw/m3x25-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

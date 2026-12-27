@@ -1,10 +1,12 @@
 id = "part/himoto/02095"
 brand = "brand/himoto"
 number = "02095"
-name = "02095"
-category = "misc"
-category_source = "fallback"
-documents = ["doc/himoto/option-parts"]
+name = "M3*8 Cap Head Screw"
+name_source = "manual"
+category = "screw"
+pack_qty = 4
+pack_qty_basis = "manual"
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-10-truck-truggy-atv"]
 fits = [
   { kit = "kit/himoto/1-10-scale-rtr-4wd-nitro-power-off-road-buggy-sh18-engine-w-2-4g-remote", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/1-10-scale-rtr-4wd-nitro-power-off-road-truck-vtx18-engine-w-2-4g-remote", type = "direct", source = "doc/himoto/option-parts" },
@@ -16,6 +18,7 @@ fits = [
   { kit = "kit/himoto/eamba-xr1", releases = ["release/himoto/HI2111"], type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/eldorada", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/emxt-1", releases = ["release/himoto/HI2101"], type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mamba-xr1", type = "direct", source = "doc/himoto/manual-1-10-truck-truggy-atv" },
   { kit = "kit/himoto/nascada", releases = ["release/himoto/HI5101"], type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/python-xv3", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/rally-x10", releases = ["release/himoto/HI4118"], type = "direct", source = "doc/himoto/option-parts" },
@@ -29,4 +32,7 @@ fits = [
   { kit = "kit/himoto/trophy-x10", releases = ["release/himoto/HI4203"], type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/viper-xst", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/zmotoz3", type = "direct", source = "doc/himoto/option-parts" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x8-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

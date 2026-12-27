@@ -2,8 +2,13 @@ id = "part/yokomo/YS-400A"
 brand = "brand/yokomo"
 number = "YS-400A"
 name = "Shock Oil #400"
+seen_by = "2020-06-02"
+seen_by_source = "https://web.archive.org/web/20200602221315/https://teamyokomo.com/parts/YS-400A/"
 documents = ["doc/yokomo/yz-w91ts-super-dog-fighter-works91-instruction-manual"]
 notes = "Name as Yokomo prints it on the manual's step page, not in the store"
 name_ja = "ショックオイル #400"
 name_source = "manual"
 category = "oil-grease"
+equivalent_to = [
+  { spec = "spec/oil/silicone-400cst", match = "functional", notes = "Viscosity number #400 as the brand states it, on the cSt scale; measuring temperature not given" },
+]

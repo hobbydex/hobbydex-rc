@@ -2,6 +2,8 @@ id = "part/bmt/PA0181"
 brand = "brand/bmt"
 number = "PA0181"
 name = "Set Screw 3x8mm"
+seen_by = "2021-05-11"
+seen_by_source = "https://web.archive.org/web/20210511220908/https://www.bmt-team.com/en/parts-bmt-984/211-pa0181-bmt-984-set-screw-3x8mm-6pcs.html"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 6
@@ -15,6 +17,11 @@ fits = [
   { kit = "kit/bmt/801gt-ep", type = "direct" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/211-pa0181-bmt-984-set-screw-3x8mm-6pcs.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/211-pa0181-bmt-984-set-screw-3x8mm-6pcs.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x8-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"

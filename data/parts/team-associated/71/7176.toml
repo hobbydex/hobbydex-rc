@@ -2,6 +2,8 @@ id = "part/team-associated/7176"
 brand = "brand/team-associated"
 number = "7176"
 name = "Pro Rally Tire"
+seen_by = "2014-04"
+seen_by_source = "doc/team-associated/pro-rally-manual-3-28-2014"
 gtin = "784695071766"
 category = "tire"
 documents = ["doc/team-associated/pro-rally-manual-3-28-2014"]
@@ -9,6 +11,9 @@ vehicle = "rally"
 mounting = "unmounted"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/tires-prorally-with-inserts-pr/" } ]
 
+fits = [
+  { kit = "kit/team-associated/prosc-4x4", type = "direct", source = "doc/team-associated/store" },
+]
 [unstated]
 compound = "https://60years.associatedelectrics.com/tires-prorally-with-inserts-pr/"
 size = "https://60years.associatedelectrics.com/tires-prorally-with-inserts-pr/"

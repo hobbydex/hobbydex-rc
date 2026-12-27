@@ -2,9 +2,18 @@ id = "part/kawada/DN906A"
 brand = "brand/kawada"
 number = "DN906A"
 name = "Plastic Parts for SP Damper (2 sets)"
+seen_by = "2007-11-30"
+seen_by_source = "https://web.archive.org/web/20071130072259/http://www.kawadamodel.co.jp:80/cargo/goodsprev.cgi?gno=DN906A"
 name_ja = "プラスチックパーツ SPダンパー用：2セット入"
 name_source = "manual"
 gtin = "4946649016285"
 documents = ["doc/kawada/m333-partslist"]
 category = "shock"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja)"
+material = "plastic"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=DN906A" },
+]
+fits = [
+  { kit = "kit/kawada/sv-10-sigma", type = "direct", source = "doc/kawada/product-list" },
+]

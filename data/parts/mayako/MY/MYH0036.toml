@@ -2,10 +2,15 @@ id = "part/mayako/MYH0036"
 brand = "brand/mayako"
 number = "MYH0036"
 name = "M3 x 30mm Button Head"
+seen_by = "2024-09-15"
+seen_by_source = "https://web.archive.org/web/20240915170947/https://shop.mayako.com/spares-en/Hardware-en/myh0036-m3-x-30mm-button-head-10pcs-en"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0036-m3-x-30mm-button-head-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0036-m3-x-30mm-button-head-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x30-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

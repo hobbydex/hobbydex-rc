@@ -1,0 +1,15 @@
+id = "part/traxxas/6077"
+brand = "brand/traxxas"
+number = "6077"
+name = "Screws, 6x60mm roundhead machine screws (4)/ 6.0 SW (4)/ 6x13x1 MW (4)"
+seen_by = "2007"
+seen_by_source = "doc/traxxas/legacy-monster-buggy-parts-list"
+name_source = "manual"
+documents = ["doc/traxxas/legacy-monster-buggy-parts-list"]
+fits = [
+  { kit = "kit/traxxas/monster-buggy", type = "direct", source = "doc/traxxas/legacy-monster-buggy-parts-list" },
+]
+category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m6x60-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

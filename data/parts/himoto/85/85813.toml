@@ -1,0 +1,16 @@
+id = "part/himoto/85813"
+brand = "brand/himoto"
+number = "85813"
+name = "Washer 8*3.2*0.5 (For Shock Balls Mount)"
+name_source = "manual"
+category = "washer-shim"
+pack_qty = 6
+pack_qty_basis = "manual"
+documents = ["doc/himoto/rxb-rxt-rst-1"]
+fits = [
+  { kit = "kit/himoto/rxb-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+  { kit = "kit/himoto/rxt-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+]
+equivalent_to = [
+  { spec = "spec/washer/3.2x8x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

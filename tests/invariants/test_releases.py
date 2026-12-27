@@ -1,5 +1,5 @@
 """Releases: names, dates and categories (the data-only checks of the daily audit, under their audit names)."""
-import collections, json, os, re, tomllib
+import collections, functools, glob, json, os, pathlib, re, tomllib
 
 from rules import HW, LIVERY_MARKET_DAYS, MARKET_DAYS, complete_diff, edition_pair, market_bucket, is_body_set_doc, is_service_pack, norm_name, number_relation, same_product_record
 from snapshot import RC
@@ -13,6 +13,24 @@ def test_date_marker_question(hard):
           OR json_type(data, '$.announced_doubt') IS NOT NULL)""", name="date-marker-question")
 
 
+def broken_numbers(root):
+    """The release files under root whose `numbers` list goes on over the next line."""
+    return [f for f in sorted(glob.glob(os.path.join(root, "data", "releases", "*", "*.toml")))
+            if re.search(r"(?m)^numbers\s*=\s*\[[^\]\n]*$", pathlib.Path(f).read_text(encoding="utf-8"))]
+
+
+def test_release_numbers_on_one_line(hard):
+    """A release's `numbers` stand on one line: hobbydex-tools looks a number up in the files line by line (launch_leads.py)."""
+    hard([("release/" + "/".join(f[:-len(".toml")].split(os.sep)[-2:]), "numbers goes on over more lines: write it on one") for f in broken_numbers(RC)])
+
+
+def test_release_numbers_on_one_line_finds_a_broken_list(tmp_path):
+    for name, text in {"a": 'numbers = ["1", "2"]\n', "b": 'numbers = [\n  "1",\n]\n', "c": 'numbers = ["1",\n  "2"]\n'}.items():
+        (tmp_path / "data" / "releases" / "x").mkdir(parents=True, exist_ok=True)
+        (tmp_path / "data" / "releases" / "x" / f"{name}.toml").write_text(text)
+    assert [os.path.basename(f) for f in broken_numbers(str(tmp_path))] == ["b.toml", "c.toml"]
+
+
 def test_duplicate_release_name(hard, db):
     """No two releases of one brand with the same name and the same item number: a duplicate (releases with distinct
     item numbers are distinct releases)."""
@@ -23,6 +41,27 @@ def test_duplicate_release_name(hard, db):
             groups[(brand, " ".join(name.split()).casefold(), norm_name("" if number is None else str(number)))].append(rid)
     hard([(rid, "same name and number as " + ", ".join(i for i in g if i != rid))
           for g in groups.values() if len(g) > 1 for rid in g], name="duplicate-release-name")
+
+
+TAMIYA_PART_NAME = re.compile(r"\b(shafts?|joints?|casings?|uprights?|(?:upper|lower) decks?|spacers?|stoppers?|wrench|turnbuckles?|bushings?"
+                              r"|knuckles?|pinions?|stabilizers?|screws?|bearings?|springs?|stickers?|decals?)\b", re.I)
+
+
+def test_tamiya_part_as_release(hard, db):
+    """A Tamiya release is a car: a name that says shaft, joint, upright, deck, spacer or tool and names no chassis or
+    kit is an option part (Tamiya's genres 206020 and 206030). Hold it under data/parts and retire the release onto it."""
+    rows = [(rid, f"named as a part: {name}") for rid, name in db.execute("""SELECT id, json_extract(data, '$.name') FROM records
+            WHERE kind = 'release' AND id LIKE 'release/tamiya/%'""")
+            if TAMIYA_PART_NAME.search(name) and not re.search(r"\b(chassis|kit)\b", name, re.I)]
+    hard(rows, name="tamiya-part-as-release")
+
+
+def test_tamiya_car_as_part(hard):
+    """A Tamiya item number is a car or a part, never both: no part stands beside a release of its number, also not by
+    a row in data/release-twins.toml."""
+    hard("""SELECT p.id AS record, 'the same number as ' || r.id AS problem FROM records p JOIN records r
+        ON r.kind = 'release' AND r.id = 'release/tamiya/' || json_extract(p.data, '$.number')
+        WHERE p.kind = 'part' AND p.id LIKE 'part/tamiya/%'""", name="tamiya-car-as-part")
 
 
 def test_service_pack_in_box(ratchet, db):
@@ -153,6 +192,21 @@ def test_release_no_contents(ratchet):
     Reported, not blocking: importers add releases before their parts list is read."""
     ratchet("release-no-contents", """SELECT id AS record, 'no contents' AS problem FROM records
         WHERE kind = 'release' AND NOT truthy(json_extract(data, '$.contains'))""", blocking=False)
+
+
+def test_announced_long_after_print(ratchet):
+    """No announced day more than a year after the print of a manual, exploded view or parts list that lists only this
+    release (a print that states only a year counts as its December): the date is of a later video or post, or the
+    sheet is of an older car. Remove the date, or put the sheet on the car it belongs to."""
+    months = "CAST(substr({0}, 1, 4) AS INTEGER) * 12 + CASE WHEN length({0}) >= 7 THEN CAST(substr({0}, 6, 2) AS INTEGER) ELSE 12 END"
+    ratchet("announced-long-after-print", f"""SELECT r AS record, 'announced ' || a || ', ' || d || ' is printed ' || p AS problem FROM (
+          SELECT rel.id AS r, doc.id AS d, CAST(json_extract(rel.data, '$.announced') AS TEXT) AS a,
+            CAST(json_extract(doc.data, '$.printed') AS TEXT) AS p
+          FROM records AS doc JOIN records AS rel ON rel.id = json_extract(doc.data, '$.releases[0]')
+          WHERE doc.kind = 'doc' AND json_extract(doc.data, '$.kind') IN ('manual', 'exploded_view', 'part_list')
+            AND truthy(json_extract(doc.data, '$.printed')) AND json_array_length(doc.data, '$.releases') = 1
+            AND truthy(json_extract(rel.data, '$.announced')))
+        WHERE {months.format('a')} - ({months.format('p')}) > 12 GROUP BY r""")
 
 
 def test_announced_video_is_linked(hard, db):
@@ -286,6 +340,20 @@ def test_release_editions_not_grouped(ratchet, db):
     ratchet("release-editions-not-grouped", [(rid, "launched together, no shared range: " + "; ".join(ps[:3])
                                               + (f"; {len(ps) - 3} more" if len(ps) > 3 else ""))
                                              for rid, ps in sorted(found.items())])
+
+
+def test_dormant_brand_released(hard):
+    """No release with status released of a dormant brand whose own site no longer works (no website, or one with a
+    website_archive) and that no other brand continues (continued_as): nobody sells it new, so it is discontinued
+    (docs/schema.md, launched and ended). A release that a successor still sells names that shop's page in sources.status;
+    a brand that sells again gets its status and website corrected."""
+    hard("""SELECT r.id AS record, 'released, but ' || b.id || ' is dormant and its own site is gone: discontinued' AS problem
+        FROM records r JOIN records b ON b.kind = 'brand' AND b.id = json_extract(r.data, '$.brand')
+        WHERE r.kind = 'release' AND json_extract(r.data, '$.status') = 'released'
+            AND json_extract(r.data, '$.sources.status') IS NULL
+            AND json_extract(b.data, '$.status') = 'dormant' AND json_extract(b.data, '$.continued_as') IS NULL
+            AND (json_extract(b.data, '$.website') IS NULL OR json_extract(b.data, '$.website_archive') IS NOT NULL)
+        ORDER BY r.id""")
 
 
 def test_release_editions_review(ratchet, db):
@@ -424,3 +492,118 @@ def test_video_of_another_model_year(hard, db):
             if got and not got & want:
                 rows.append((did, f"{title!r} lists {rid} ({names[rid]})"))
     hard(rows, name="video-of-another-model-year")
+
+
+def test_fan_page_of_a_longer_number(hard):
+    """The RC Scrapyard page a release links or takes its year from is not the page of a longer item number:
+    hpi-cup-racer-datsun-510-100595.htm is not a page of HPI 10059."""
+    hard("""SELECT r.id AS record, 'page of another number: ' || t.value AS problem
+        FROM records r, json_tree(r.data) t
+        WHERE r.kind = 'release' AND t.type = 'text' AND t.value LIKE 'https://www.rcscrapyard.net/%'
+          AND length(json_extract(r.data, '$.number')) >= 5
+          AND lower(t.value) REGEXP ('-' || lower(json_extract(r.data, '$.number')) || '[0-9]')""",
+         name="fan-page-longer-number")
+
+
+PAPERS = ("manual", "part_list", "exploded_view")
+MODEL = re.compile(r"(?<![a-z0-9])[a-z]{1,4}[- ]?\d+(?:\.\d+)?[a-z0-9]*", re.I)
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "reviewed-papers.toml"), "rb") as _f:
+    REVIEWED_PAPERS = {(r["document"], c) for r in tomllib.load(_f)["reviewed"] for c in r["releases"]}
+
+
+def _key(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+COLOUR_TYPE = re.compile(r"([a-z]*\d{4,})t\d{1,2}")   # LOS03010T2, 34703T1: a colour of LOS03010, of 34703
+
+
+def _model_number(number, suffix=""):
+    """The number a maker's paper prints for all colours of a car: los03010 of LOS03010T2, 78086-4 of 78086-4-BLUE by the
+    brand's `colour_suffix`; "" when it has none."""
+    plain = re.sub(f"(?:{suffix})$", "", number) if suffix else number
+    m = COLOUR_TYPE.fullmatch(_key(number))
+    return _key(plain) if plain != number else m[1] if m else ""
+
+
+def test_model_number():
+    colour = "-[A-Z][A-Z0-9]{2,3}"
+    assert _model_number("LOS03010T2") == "los03010" and _model_number("34703T1", "") == "34703"
+    assert _model_number("78086-4-BLUE", colour) == "780864" == _model_number("78086-4-A51", colour)
+    assert _model_number("78086-4", colour) == _model_number("78086-4-BLUE") == ""
+
+
+def _models(text):
+    """The model words of a name or title (RD2.0, YZ-4SF, B6.1), "TT-01 Type-E" read as TT-01E, RC10B6.1 as B6.1."""
+    return {re.sub(r"^rc10(?=[a-z])", "", _key(m)) for m in MODEL.findall(re.sub(r"(?i)\s*type[- ]([a-z])\b", r"\1", text))}
+
+
+def _paper_words(doc_id, doc):
+    text = " ".join([doc.get("title") or "", os.path.splitext(doc.get("file") or "")[0].replace("_", " "),
+                     re.sub(r"[-_]", " ", doc_id.rsplit("/", 1)[-1])])
+    return {_key(w) for w in re.findall(r"[A-Za-z0-9-]+", text)}
+
+
+def test_contents_of_another_car(ratchet, db):
+    """A release whose contents come only from papers that name another car of its platform (by item number or model)
+    and not this one: read the paper, then take the car's own, or list the paper in reviewed-papers.toml with what
+    states that it covers the platform's cars. A paper that prints the number without the colour type (LOS03010 for
+    LOS03010T1 and T2, 78086-4 for 78086-4-BLUE) names every colour. A wrong parts list is worse than none."""
+    docs = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'doc'")}
+    cars = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'release'")}
+    sources, platform = collections.defaultdict(set), collections.defaultdict(list)
+    for owner, src in db.execute("""SELECT DISTINCT owner, json_extract(row, '$.source') FROM list_rows
+            WHERE field = 'contains' AND json_extract(row, '$.role') IN ('kit', 'listed')"""):
+        sources[owner].add(src)
+    suffix = dict(db.execute("SELECT id, json_extract(data, '$.colour_suffix') FROM records WHERE kind = 'brand'"))
+    words = functools.cache(lambda d: _paper_words(d, docs[d]))
+    models = functools.cache(lambda d: _models(docs[d].get("title") or ""))
+    number = functools.cache(lambda r: _key(str(cars[r].get("number") or "")))
+    named = functools.cache(lambda r: _models(cars[r].get("name") or ""))
+
+    def names(d, r):
+        n = number(r)
+        base = _model_number(str(cars[r].get("number") or ""), suffix.get(cars[r].get("brand")) or "")
+        return bool(base and base in words(d) or n and (n in words(d) or re.fullmatch(r"[a-z]+\d{4,}", n) and n.lstrip("abcdefghijklmnopqrstuvwxyz") in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
+                    or models(d) & named(r))
+
+    for r, car in cars.items():
+        platform[car.get("kit")].append(r)
+    rows = []
+    for r, papers in sources.items():
+        if r not in cars or any(d not in docs or docs[d].get("kind") not in PAPERS or (d, r) in REVIEWED_PAPERS
+                                or names(d, r) for d in papers):
+            continue
+        printed, titled = set().union(*map(words, papers)), set().union(*map(models, papers))
+        other = next((x for x in platform[cars[r].get("kit")] if x != r and (
+            len(number(x)) >= 4 and number(x) in printed
+            or named(r) and named(x) & titled - named(r)
+            and not any(a.startswith(b) or b.startswith(a) for a in titled for b in named(r)))), None)
+        if other:
+            rows.append((r, f"contents only from {', '.join(sorted(papers))}, a paper of {other}"))
+    ratchet("contents-of-another-car", rows)
+
+
+def test_miniz_body_as_release(hard):
+    """Kyosho's MZ numbers (MZP, MZN, MZG, MZB...) are Mini-Z bodies and parts: "a spare body set and cannot be run".
+    Such an item is held under data/parts/kyosho, never as a release."""
+    hard("""SELECT id AS record, 'a Mini-Z body or part number: ' || json_extract(data, '$.number') AS problem FROM records
+        WHERE kind = 'release' AND id LIKE 'release/kyosho/%' AND json_extract(data, '$.number') LIKE 'MZ%'""",
+         name="miniz-body-as-release")
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "misread-card-rows.toml"), "rb") as _f:
+    MISREAD_ROWS = tomllib.load(_f)["rows"]
+
+
+def test_misread_card_row(hard, db):
+    """A contents row takes no number that was read wrongly on its paper (misread-card-rows.toml: the page was looked at
+    and prints another number). Take the printed number; a part a car has under both numbers keeps the printed one."""
+    prints = {(r["paper"], r["not"]): r for r in MISREAD_ROWS}
+    rows = []
+    for owner, paper, part in db.execute("""SELECT owner, json_extract(row, '$.source'), json_extract(row, '$.part')
+            FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.part') LIKE 'part/tamiya/%'"""):
+        r = prints.get((paper, part))
+        if r:
+            rows.append((owner, f"contains {part} from {paper}, whose page {r['page']} prints {r['prints']}"))
+    hard(rows, name="misread-card-row")

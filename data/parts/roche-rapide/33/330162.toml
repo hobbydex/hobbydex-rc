@@ -2,11 +2,17 @@ id = "part/roche-rapide/330162"
 brand = "brand/roche-rapide"
 number = "330162"
 name = "Rapide F1 Long Kingpin, Titanium Coated"
-seen_by = "2018-05-14"
-seen_by_source = "https://web.archive.org/web/20180514225457/http://www.rocherc.com/image/cache/data/Rapide%20F1%20EVO/Spare%20Parts/330162-255x200.JPG"
+seen_by = "2017-11-11"
+seen_by_source = "https://web.archive.org/web/20171111105652/http://www.rocherc.com:80/index.php?route=product/product&product_id=705"
 name_source = "manufacturer"
 category = "pin"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20211203223506/http://www.rocherc.com/index.php?route=product/search&search=+Pan+Car&page=8", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=705" },
 ]
 material = "titanium"
+applies_to = "Roche Rapide F1 EVO, Roche Rapide F1-2016"
+fits = [
+  { kit = "kit/roche-rapide/rapide-f1-2016", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-f1-evo", type = "direct", source = "doc/roche-rapide/shop" },
+]

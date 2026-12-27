@@ -2,6 +2,8 @@ id = "part/kawada/RSC84H"
 brand = "brand/kawada"
 number = "RSC84H"
 name = "Plastic Parts J (Hard)"
+seen_by = "2024-10-09"
+seen_by_source = "https://web.archive.org/web/20241009202619/https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RSC84H"
 name_ja = "プラパーツJ（ハード）"
 name_source = "manual"
 gtin = "4946649034845"
@@ -9,3 +11,11 @@ documents = ["doc/kawada/m327-partslist"]
 category = "misc"
 category_source = "fallback"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja)"
+material = "plastic"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=RSC84H" },
+]
+fits = [
+  { kit = "kit/kawada/f500", type = "direct", source = "doc/kawada/product-list" },
+  { kit = "kit/kawada/m300fx", type = "direct", source = "doc/kawada/product-list" },
+]

@@ -2,8 +2,16 @@ id = "part/traxxas/4214"
 brand = "brand/traxxas"
 number = "4214"
 name = "Front Body Mounting Posts with Screws"
+seen_by = "2002"
+seen_by_source = "doc/traxxas/legacy-street-sport-4210-parts-list"
 gtin = "020334421401"
 links = [
   { site = "Traxxas", url = "https://traxxas.com/4214-front-body-mounting-posts-with-screws-2" },
 ]
 category = "body-accessory"
+documents = ["doc/traxxas/legacy-street-sport-4210-parts-list", "doc/traxxas/4306-4306-parts-2008-0", "doc/traxxas/4809-4809-parts-0", "doc/traxxas/4810-4810-25parts-2007-0"]
+fits = [
+  { kit = "kit/traxxas/street-sport", type = "direct", source = "doc/traxxas/legacy-street-sport-4210-parts-list" },
+  { kit = "kit/traxxas/4-tec-1", type = "direct", source = "doc/traxxas/4306-4306-parts-2008-0" },
+  { kit = "kit/traxxas/nitro-4-tec", type = "direct", source = "doc/traxxas/4809-4809-parts-0" },
+]

@@ -1,0 +1,17 @@
+id = "part/himoto/S028"
+brand = "brand/himoto"
+number = "S028"
+name = "Round Head Screw 2.5*14"
+name_source = "manual"
+category = "screw"
+pack_qty = 12
+pack_qty_basis = "manual"
+documents = ["doc/himoto/manual-3178-3188-3198"]
+fits = [
+  { kit = "kit/himoto/megae-mt10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+  { kit = "kit/himoto/megae-xb10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+  { kit = "kit/himoto/megae-xt10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m2.5x14-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

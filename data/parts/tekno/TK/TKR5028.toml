@@ -2,9 +2,15 @@ id = "part/tekno/TKR5028"
 brand = "brand/tekno"
 number = "TKR5028"
 name = "Shock Tower (front, 7075 NC, gun metal ano)"
+seen_by = "2012-07-02"
+seen_by_source = "https://web.archive.org/web/20120702200911/http://www.teknorc.com:80/product-category/eb48-parts/"
 name_source = "manual"
 documents = ["doc/tekno/nb48-instructions"]
 category = "chassis"
 material = "aluminium"
 material_grade = "7075"
 color = "gun metal"
+fits = [
+  { kit = "kit/tekno/eb48", releases = ["release/tekno/tkr5000"], type = "replaces", source = "doc/tekno/eb48instructions-rev2", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/tekno/eb48-2", releases = ["release/tekno/eb48-2"], type = "replaces", source = "doc/tekno/eb48-2instructions", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

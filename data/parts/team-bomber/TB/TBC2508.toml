@@ -2,6 +2,9 @@ id = "part/team-bomber/TBC2508"
 brand = "brand/team-bomber"
 number = "TBC2508"
 name = "Cap Head Screw 2.5x8"
+seen_by = "2021-01-29"
+seen_by_source = "https://web.archive.org/web/20210129123900/http://www.teambomber.jp/CMScontrolpanel/db_img_bg/tbc2508.jpg"
+gtin = "4580591870351"
 name_ja = "キャップビス 2.5×8 10個入り"
 name_source = "manufacturer"
 category = "screw"
@@ -10,6 +13,11 @@ fits = [
   { kit = "kit/team-bomber/tb-ak12x", type = "direct" },
 ]
 links = [
-  { site = "Team Bomber", url = "https://www.teambomber.jp/products_detail.php?pid=503", kind = "maker" },
+  { site = "Team Bomber", url = "https://www.teambomber.jp/products_detail.php?pid=503" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m2.5x8-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"

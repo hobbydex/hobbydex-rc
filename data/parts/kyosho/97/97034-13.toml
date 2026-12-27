@@ -8,9 +8,15 @@ seen_by_source = "https://web.archive.org/web/20190822070208/https://rc.kyosho.c
 gtin = "4548565132171"
 fits = [
   { kit = "kit/kyosho/inferno-neo", type = "direct", source = "doc/kyosho/31295-inferno-neo-sp" },
+  { kit = "kit/kyosho/dbx", releases = ["release/kyosho/31096f"], type = "direct", source = "doc/kyosho/97034-13-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/drt", type = "direct", source = "doc/kyosho/97034-13-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/dst", releases = ["release/kyosho/31097t2"], type = "direct", source = "doc/kyosho/97034-13-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp7-5", releases = ["release/kyosho/31279t1"], type = "direct", source = "doc/kyosho/97034-13-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 category = "gear"
-documents = ["doc/kyosho/31295-inferno-neo-sp"]
+numbers = ["97034"]
+former_ids = ["part/kyosho/97034"]
+documents = ["doc/kyosho/31295-inferno-neo-sp", "doc/kyosho/31279-inferno-mp75-spo4-mm-p", "doc/kyosho/97034-13-product-page"]
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/97034-13.html" } ]
 name_source = "manufacturer"
 former_names = ["Clutch Bell (LB Type/SD54)"]

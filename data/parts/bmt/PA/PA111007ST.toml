@@ -2,6 +2,8 @@ id = "part/bmt/PA111007ST"
 brand = "brand/bmt"
 number = "PA111007ST"
 name = "EP 3mm Steel Locknut"
+seen_by = "2021-02-26"
+seen_by_source = "https://web.archive.org/web/20210226032023/https://www.bmt-team.com/en/parts-bmt-601-ep/530-pa111007st-bmt-601-ep-3mm-steel-locknut-10.html"
 name_source = "manufacturer"
 category = "nut"
 pack_qty = 10
@@ -9,6 +11,12 @@ fits = [
   { kit = "kit/bmt/601-ep", type = "replaces" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-601-ep/530-pa111007st-bmt-601-ep-3mm-steel-locknut-10.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-601-ep/530-pa111007st-bmt-601-ep-3mm-steel-locknut-10.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/nut/m3-metal-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "steel"
+color = "black"
+provenance = "Colour read from the maker's product photo"

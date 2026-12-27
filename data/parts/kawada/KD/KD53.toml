@@ -2,6 +2,8 @@ id = "part/kawada/KD53"
 brand = "brand/kawada"
 number = "KD53"
 name = "Plastic Parts B2 for M500GT"
+seen_by = "2024-04-14"
+seen_by_source = "https://web.archive.org/web/20240414133413/https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KD53"
 name_ja = "M500GT用プラパーツB2"
 name_source = "manual"
 gtin = "4946649030700"
@@ -9,3 +11,10 @@ documents = ["doc/kawada/m333-partslist"]
 category = "misc"
 category_source = "fallback"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja)"
+material = "plastic"
+links = [
+  { site = "Kawada", url = "https://www.kawadamodel.co.jp/cargo/goodsprev.cgi?gno=KD53" },
+]
+fits = [
+  { kit = "kit/kawada/m500gt", type = "direct", source = "doc/kawada/product-list" },
+]

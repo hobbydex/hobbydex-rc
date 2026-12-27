@@ -2,8 +2,13 @@ id = "part/tekno/TKR5187"
 brand = "brand/tekno"
 number = "TKR5187"
 name = "Rod Ends (straight, 6.8mm, EB/NB/ET/NT48, 8pcs)"
+seen_by = "2015-07-04"
+seen_by_source = "https://web.archive.org/web/20150704215350/http://www.teknorc.com:80/product-category/eb48-3-parts/"
 name_source = "manual"
 documents = ["doc/tekno/eb48-3instructions", "doc/tekno/eb48-4instructions", "doc/tekno/et48-3instructions", "doc/tekno/mt410instructions", "doc/tekno/nb48-3-instructions-rev3", "doc/tekno/nb48-4instructions", "doc/tekno/nt48-3instructions-rev3"]
 category = "rod-end"
 pack_qty = 8
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/eb48-3instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

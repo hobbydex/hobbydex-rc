@@ -2,13 +2,15 @@ id = "release/kyosho/pureten-fazer-amg-mercedes-c-class-dtm-2005"
 kit = "kit/kyosho/pureten-fazer-gp"
 brand = "brand/kyosho"
 name = "Pureten FAZER AMG-Mercedes C-Class DTM 2005"
+kind = "rtr"
+sources = { kind = "https://www.kyosho.com/eng/support/instructionmanual/pureten_fazer/pureten_fazer_index.html" }
 name_ja = "ピュアテン FAZER AMGメルセデス Cクラス DTM 2005"
 power = "nitro"
 power_source = "kit"
 status = "released"
 seen_by = "2006-07"
 seen_by_source = "doc/kyosho/31382-fazer-mercedes-m"
-documents = ["doc/kyosho/31382-fazer-mercedes-p", "doc/kyosho/31382-fazer-mercedes-m"]
+documents = ["doc/kyosho/31382-fazer-mercedes-p", "doc/kyosho/31382-fazer-mercedes-m", "doc/kyosho/31382-fazer-ready-inst-m", "doc/kyosho/31382-fazer-ready-mm-m", "doc/kyosho/31382-fazer-ready-qsg-m"]
 depicts = { make = "Mercedes-Benz", model = "AMG C-Class DTM", year = 2005 }
 contains = [
   { part = "part/kyosho/1335", role = "listed", source = "doc/kyosho/31382-fazer-mercedes-m" },

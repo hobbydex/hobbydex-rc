@@ -2,9 +2,15 @@ id = "part/rc4wd/Z-S0686"
 brand = "brand/rc4wd"
 number = "Z-S0686"
 name = "5 x 10 x 4mm Bearings"
+seen_by = "2014-02-14"
+seen_by_source = "https://web.archive.org/web/20140214210149/http://store.rc4wd.com/assets/images/z-s0686-_thumbnail.jpg"
 name_source = "manual"
 documents = ["doc/rc4wd/carbon-assault-manual"]
 category = "bearing"
 
-[unchecked]
-size = "doc/rc4wd/carbon-assault-manual"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+
+[unstated]
+pack-count = "doc/rc4wd/carbon-assault-manual"

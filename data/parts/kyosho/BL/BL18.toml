@@ -3,6 +3,8 @@ brand = "brand/kyosho"
 number = "BL18"
 name = "Rod Pivot Set"
 status = "discontinued"
+seen_by = "2019-08-25"
+seen_by_source = "https://web.archive.org/web/20190825202445/https://rc.kyosho.com/en/bl18.html"
 name_ja = "ロッドピボットセット"
 name_source = "manufacturer"
 gtin = "4955439715567"
@@ -10,3 +12,6 @@ documents = ["doc/kyosho/bl18-product-page"]
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja)"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/bl18.html" } ]
 category = "suspension"
+fits = [
+  { kit = "kit/kyosho/blizzard", releases = ["release/kyosho/31853"], type = "direct", source = "doc/kyosho/31853-product-page", notes = "Listed on the maker's Spare Parts page of 31853" },
+]

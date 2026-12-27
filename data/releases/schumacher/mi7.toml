@@ -1,17 +1,19 @@
 id = "release/schumacher/mi7"
 kit = "kit/schumacher/mi7"
 brand = "brand/schumacher"
+number = "K182"
 name = "Mi7"
-sources = { name = "https://www.racing-cars.com/technical-information-mi7" }
+sources = { number = "https://www.bigsquidrc.com/schumacher-mi7-touring-car-kit/", name = "https://www.racing-cars.com/technical-information-mi7" }
 kind = "kit"
 status = "discontinued"
-seen_by = "2019-10"
-seen_by_source = "https://web.archive.org/web/20191004035902/http://www.racing-cars.com:80/pp/Car_Showroom/mi7.html"
+announced = "2019-10-02"
+announced_source = "https://www.bigsquidrc.com/schumacher-mi7-touring-car-kit/"
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/schumacher-mi7-touring-car-kit/", kind = "press" },
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-mi7" },
 ]
 documents = ["doc/schumacher/mi7-exploded", "doc/schumacher/mi7-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR005", role = "listed", source = "doc/schumacher/mi7-manual" },
   { part = "part/schumacher/CR006", role = "listed", source = "doc/schumacher/mi7-manual" },

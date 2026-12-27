@@ -2,11 +2,21 @@ id = "part/roche-rapide/330254"
 brand = "brand/roche-rapide"
 number = "330254"
 name = "DVS-W Center Damper Spring (EX-Hard)"
-seen_by = "2025-07-23"
-seen_by_source = "https://web.archive.org/web/20250723195141/https://www.rocherc.com/image/cache/catalog/Rapide%20P12%20EVO2/Spare%20Parts/330254-400x300.JPG"
+seen_by = "2022-01-17"
+seen_by_source = "https://web.archive.org/web/20220117164327/http://www.rocherc.com/index.php?route=product/product&product_id=1239"
 name_source = "manufacturer"
 category = "shock-spring"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095709/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=5", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1239" },
 ]
 rate = "hard"
+applies_to = "Roche Rapide P10 WGTR, Roche Rapide P12 EVO, Roche Rapide P12 EVO2, Roche Rapide P12-2017, Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-2017", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v3", releases = ["release/roche-rapide/151028"], type = "replaces", source = "doc/roche-rapide/151028-p12v3-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

@@ -6,3 +6,6 @@ name_source = "manual"
 name_ja = "4.2×16mm 皿タッピングビス"
 documents = ["doc/tamiya/rcscrapyard-bmt-931-k4-racing-42001-manual", "doc/tamiya/rcscrapyard-bmt-931-k2-racing-42002-manual"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m4.2x16-countersunk-jis-tapping", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

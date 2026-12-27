@@ -2,9 +2,14 @@ id = "part/tekno/TKR5577"
 brand = "brand/tekno"
 number = "TKR5577"
 name = "Driveshaft (SCT410, center, front, 7075 aluminum, gun metal ano)"
+seen_by = "2012-12-01"
+seen_by_source = "https://web.archive.org/web/20121201034855/http://www.teknorc.com:80/product-category/sct410-option-parts/"
 name_source = "manual"
 documents = ["doc/tekno/sct410instructions"]
 category = "drivetrain"
 material = "aluminium"
 material_grade = "7075"
 color = "gun metal"
+fits = [
+  { kit = "kit/tekno/sct410", type = "replaces", source = "doc/tekno/sct410instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

@@ -1,0 +1,21 @@
+id = "part/traxxas/2923"
+brand = "brand/traxxas"
+number = "2923"
+name = "Battery, Power Cell, 3000mAh (NiMH, 7-C flat, 8.4V)"
+name_source = "manual"
+documents = ["doc/traxxas/5605-5603-parts", "doc/traxxas/6807-parts-list"]
+fits = [
+  { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+  { kit = "kit/traxxas/slash-4x4", type = "direct", source = "doc/traxxas/6807-parts-list" },
+]
+category = "battery"
+chemistry = "nimh"
+voltage = 8.4
+capacity_mah = 3000
+equivalent_to = [
+  { spec = "spec/battery/nimh-7s-3000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 7
+
+[unstated]
+connector = "doc/traxxas/5605-5603-parts"

@@ -2,8 +2,16 @@ id = "part/rc4wd/Z-W0271"
 brand = "brand/rc4wd"
 number = "Z-W0271"
 name = "Stamped Steel 1.7\" Beadlock Wagon Wheels (Chrome)"
-seen_by = "2019-04-16"
-seen_by_source = "https://web.archive.org/web/20190416212700/https://store.rc4wd.com/RC4WD-Gelande-II-Truck-Kit-wD90-Body-Set_p_3248.html"
+seen_by = "2019-02-09"
+seen_by_source = "https://web.archive.org/web/20190209075117/https://store.rc4wd.com/assets/images/thumbnails/Z-W0271_thumbnail.jpg"
 category = "wheel"
 color = "chrome"
 documents = ["doc/rc4wd/Z-K0064-page", "doc/rc4wd/Z-K0068-page", "doc/rc4wd/Z-RTR0043-page"]
+material = "steel"
+wheel_size = "1.7\""
+beadlock = true
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for Gelande II Kit w/ 2015 Land Rover Defender D90 Hard Body Set are 12 mm" },
+]
+universal = true
+universal_basis = "size"

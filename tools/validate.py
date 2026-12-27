@@ -50,7 +50,7 @@ DEPICTS_COLOUR_WORDS = {
 # real vehicle makes a release or body shell may depict (docs/schema.md "release", depicts); curated, add a make here first
 VEHICLE_MAKES = {
     "Abarth", "Acura", "Alfa Romeo", "Alpine", "Aston Martin", "Audi", "BMW", "Bentley", "Bugatti", "Buggyra", "Buick", "Cadillac",
-    "Can-Am", "Caterpillar", "Chevrolet", "Citroen", "DAF", "Datsun", "DeLorean", "Dodge", "Ducati", "Faun", "Fendt", "Ferrari", "Fiat", "Ford",
+    "Can-Am", "Caterpillar", "Chevrolet", "Citroen", "DAF", "Daihatsu", "Datsun", "DeLorean", "Dodge", "Ducati", "Faun", "Fendt", "Ferrari", "Fiat", "Ford",
     "Freightliner", "GMC", "Hino", "Hitachi", "Honda", "Hummer", "Hyundai", "International", "Isuzu", "Iveco", "Jaguar", "Jeep", "KTM",
     "Kawasaki", "Kenworth", "Komatsu", "Lamborghini", "Lancia", "Land Rover", "Lexus", "Liebherr", "Lotus", "MAN", "Mack",
     "Maserati", "Mazda", "McLaren", "Mercedes-Benz", "Mini", "Mitsubishi", "Nissan", "Opel", "Pagani", "Peterbilt", "Peugeot",
@@ -420,6 +420,8 @@ def check_release_twins(docs, ids, errors):
         if kind == "release":
             # the part a release is: its brand and number, or the part of its id (a number a brand prints with a prefix)
             pids = {release_own_part(d), "part/" + d["id"][len("release/"):]} - {None}
+            if isinstance(d.get("numbers"), list) and str(d.get("brand", "")).startswith("brand/"):
+                pids |= {f"part/{d['brand'][len('brand/'):]}/{n}" for n in d["numbers"] if isinstance(n, str)}
             for pid in pids:
                 own.setdefault(pid, path)
             for row in d.get("contains", []) or []:
@@ -1563,7 +1565,9 @@ def main():
                 check_ref(k, v, "")
             elif k in LIST_REFS and isinstance(v, list):
                 for x in v:
-                    if x not in ids:
+                    if k == "documents" and not (isinstance(x, str) and x.startswith("doc/")):
+                        errors.append(f"{path}: documents holds {x!r}, which is not a document id")
+                    elif x not in ids:
                         errors.append(f"{path}: {k} -> {x} does not exist")
             elif isinstance(v, list) and v and isinstance(v[0], dict):
                 for i, row in enumerate(v):
@@ -1577,8 +1581,10 @@ def main():
                 errors.append(f"{path}: release kind {v!r} is not kit, rtr, arr or roller (docs/schema.md \"release\")")
             elif key in ENUMS and v not in ENUMS[key]:
                 errors.append(f"{path}: {key} = {v!r} not in {sorted(ENUMS[key])}")
-        # a contains row upgraded from listed to kit by a maker manual keeps the listing that held it (docs/schema.md "release", contains)
+        # a contains row names a part; one upgraded from listed to kit by a maker manual keeps the listing that held it (docs/schema.md "release", contains)
         for i, row in enumerate(d.get("contains", []) if kind == "release" else []):
+            if isinstance(row, dict) and not isinstance(row.get("part"), str):
+                errors.append(f"{path}: contains[{i}] names no part")
             if isinstance(row, dict) and "listed_in" in row:
                 if row.get("role") != "kit":
                     errors.append(f"{path}: contains[{i}].listed_in only goes with role kit (the listing a manual upgraded)")
@@ -1586,6 +1592,8 @@ def main():
                     errors.append(f"{path}: contains[{i}].listed_in is the row's own source; it names the earlier listing")
         # a fit narrowed to the releases the maker lists the part for (releases of that kit, at least one), or to a car
         for i, f in enumerate(d.get("fits", []) if kind == "part" else []):
+            if not isinstance(f.get("kit", f.get("part")), str):
+                errors.append(f"{path}: fits[{i}] names no kit or part")
             if "cross_scale" in f and (f["cross_scale"] is not True or not f.get("source")):
                 errors.append(f"{path}: fits[{i}].cross_scale is only true, on a row whose source is the maker document that states the fit")
             if "car" in f:   # the car the maker lists the part for, when none of the kit's releases is that car
@@ -2176,6 +2184,26 @@ def main():
             other = claimed.setdefault((d.get("brand"), n.upper()), d.get("id"))
             if other != d.get("id"):
                 errors.append(f"{path}: number {n} is also {other}: one record per part")
+    # numbers of a release: the other numbers the same car is sold under (docs/schema.md "numbers of a release")
+    sold = {}
+    for path, kind, d in docs:
+        if kind == "release" and d.get("number"):
+            sold.setdefault((d.get("brand"), str(d["number"]).upper()), d.get("id"))
+    for path, kind, d in docs:
+        if kind != "release" or "numbers" not in d:
+            continue
+        nums = d["numbers"]
+        if not isinstance(nums, list) or not nums or not all(isinstance(n, str) and re.match(r"^[A-Za-z0-9][A-Za-z0-9.+\-]*$", n) for n in nums):
+            errors.append(f"{path}: numbers should be a non-empty list of item numbers")
+            continue
+        if not d.get("number"):
+            errors.append(f"{path}: numbers needs number, the one the release is known by")
+        if len({n.upper() for n in nums}) != len(nums) or str(d.get("number", "")).upper() in {n.upper() for n in nums}:
+            errors.append(f"{path}: numbers repeats a number or the release's own number")
+        for n in nums:
+            other = sold.setdefault((d.get("brand"), n.upper()), d.get("id"))
+            if other != d.get("id"):
+                errors.append(f"{path}: number {n} is also {other}: a number names one release")
     counts = {}
     for _, kind, _ in docs:
         counts[kind] = counts.get(kind, 0) + 1

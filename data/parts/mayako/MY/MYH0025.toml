@@ -2,10 +2,15 @@ id = "part/mayako/MYH0025"
 brand = "brand/mayako"
 number = "MYH0025"
 name = "M2 x 8mm Cap Head"
+seen_by = "2024-05-22"
+seen_by_source = "https://web.archive.org/web/20240522050455/https://shop.mayako.com/myh0025-m2-x-8mm-cap-head-10pcs-en"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0025-m2-x-8mm-cap-head-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0025-m2-x-8mm-cap-head-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m2x8-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

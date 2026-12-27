@@ -3,9 +3,10 @@ brand = "brand/traxxas"
 number = "2843"
 name = "5800mah 7.4v 2-Cell 25C LiPO Battery"
 name_source = "manual"
-documents = ["doc/traxxas/6907-parts-list"]
+documents = ["doc/traxxas/6907-parts-list", "doc/traxxas/6407-parts-list"]
 fits = [
   { kit = "kit/traxxas/funny-car", type = "direct", source = "doc/traxxas/6907-parts-list" },
+  { kit = "kit/traxxas/xo-1", type = "direct", source = "doc/traxxas/6407-parts-list" },
 ]
 category = "battery"
 chemistry = "lipo"
@@ -18,3 +19,6 @@ capacity_mah = 5800
 c_rating = 25
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
+
+[unstated]
+connector = "doc/traxxas/6907-parts-list"

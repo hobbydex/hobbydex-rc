@@ -9,6 +9,9 @@ pack_qty_basis = "manual"
 documents = ["doc/carson/500204031-anleitung-instruction-virus40gp-v21-06-2023", "doc/carson/500204033-anleitung-instruction-virus40gp-v32-06-2023", "doc/carson/500204040-anleitung-instruction-virus40gp-v36-06-2023"]
 category = "wheel"
 
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "close", notes = "The wheel hexes listed for 1:8 Buggy Virus 4.0, V21, ARR are 17 mm" },
+]
 [unstated]
 offset = "doc/carson/500202016-virus4-nitro-final-version5"
 size = "doc/carson/500202016-virus4-nitro-final-version5"

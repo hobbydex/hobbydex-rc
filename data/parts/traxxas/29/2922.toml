@@ -1,0 +1,20 @@
+id = "part/traxxas/2922"
+brand = "brand/traxxas"
+number = "2922"
+name = "Battery, Power Cell, 3000mAh (NiMH, 6-C flat, 7.2V)"
+name_source = "manual"
+documents = ["doc/traxxas/5605-5603-parts"]
+fits = [
+  { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+]
+category = "battery"
+chemistry = "nimh"
+voltage = 7.2
+capacity_mah = 3000
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-3000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 6
+
+[unstated]
+connector = "doc/traxxas/5605-5603-parts"

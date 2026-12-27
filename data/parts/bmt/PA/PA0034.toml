@@ -2,6 +2,8 @@ id = "part/bmt/PA0034"
 brand = "brand/bmt"
 number = "PA0034"
 name = "M2 Lock Nut"
+seen_by = "2023-09-27"
+seen_by_source = "https://web.archive.org/web/20230927052037/https://www.bmt-team.com/it/ricambi-bmt-984/42-pa0034-bmt-984-dadi-autobloccanti-m2-6pz.html"
 name_source = "manufacturer"
 category = "nut"
 pack_qty = 6
@@ -9,6 +11,9 @@ fits = [
   { kit = "kit/bmt/984", type = "direct" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/42-pa0034-bmt-984-m2-lock-nut-6pz.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/42-pa0034-bmt-984-m2-lock-nut-6pz.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/nut/m2-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]

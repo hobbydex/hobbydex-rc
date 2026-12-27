@@ -7,6 +7,12 @@ documents = ["doc/sworkz/zeus-manual"]
 category = "pinion"
 
 teeth = 10
+fits = [
+  { kit = "kit/sworkz/s350t", type = "replaces", source = "doc/sworkz/zeus-manual", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+related = [
+  { part = "part/sworkz/SW-330502A", relation = "for", notes = "link_part_refs" },
+]
 [unchecked]
 pitch = "doc/sworkz/zeus-manual"
 bore = "doc/sworkz/zeus-manual"

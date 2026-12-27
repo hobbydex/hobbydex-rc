@@ -2,11 +2,16 @@ id = "part/mayako/MYH0049"
 brand = "brand/mayako"
 number = "MYH0049"
 name = "4.5x8x1mm RED Steering Knuckle Shim"
+seen_by = "2022-12-10"
+seen_by_source = "https://web.archive.org/web/20221210080438/https://shop.mayako.com/spare-parts-en/myh0049-4-5x8x1mm-red-steering-knuckle-shim-en"
 name_source = "manufacturer"
 category = "washer-shim"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0049-4-5x8x1mm-red-steering-knuckle-shim-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0049-4-5x8x1mm-red-steering-knuckle-shim-en" },
 ]
 pack_qty_basis = "page"
 color = "red"
+equivalent_to = [
+  { spec = "spec/washer/4.5x8x1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

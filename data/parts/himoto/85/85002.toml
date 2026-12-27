@@ -3,9 +3,10 @@ brand = "brand/himoto"
 number = "85002"
 name = "Body Post"
 category = "body-accessory"
-documents = ["doc/himoto/option-parts"]
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/exb-16", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mini-rattler-rb1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
 name_source = "ocr"
 notes = "Name read by OCR from a scanned himoto manual; verify before relying on exact wording"

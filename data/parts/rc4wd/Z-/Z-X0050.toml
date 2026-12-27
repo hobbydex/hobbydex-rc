@@ -2,6 +2,11 @@ id = "part/rc4wd/Z-X0050"
 brand = "brand/rc4wd"
 number = "Z-X0050"
 name = "ARB Roof Rack for Mojave II Four Door Body"
+seen_by = "2019-09-20"
+seen_by_source = "https://web.archive.org/web/20190920120943/https://store.rc4wd.com/RC4WD-C2X-Class-2-Competition-Truck-w-Mojave-II-4-Door-Body_p_7589.html"
 name_source = "manual"
 documents = ["doc/rc4wd/z-rtr0042manual-v4"]
 category = "body-accessory"
+fits = [
+  { kit = "kit/rc4wd/c2x", releases = ["release/rc4wd/Z-RTR0042"], type = "direct", source = "doc/rc4wd/z-rtr0042manual-v4", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

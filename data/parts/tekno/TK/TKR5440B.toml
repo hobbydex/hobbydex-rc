@@ -5,3 +5,6 @@ name = "Fuel Tank (w/ clunk, NT48, revised)"
 name_source = "manual"
 documents = ["doc/tekno/nt48-3instructions-rev3"]
 category = "engine-fuel"
+fits = [
+  { kit = "kit/tekno/nt48", type = "replaces", source = "doc/tekno/nt48-3instructions-rev3", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

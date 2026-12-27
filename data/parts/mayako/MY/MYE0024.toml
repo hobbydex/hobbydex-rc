@@ -2,6 +2,8 @@ id = "part/mayako/MYE0024"
 brand = "brand/mayako"
 number = "MYE0024"
 name = "Steel M4 Threaded Ball for Front Brace with M4x18 Screw and M4 Nut"
+seen_by = "2026-08-17"
+seen_by_source = "https://web.archive.org/web/20260817083751/https://shop.mayako.com/latest-parts-en/mye0024-steel-m4-threaded-ball-for-front-brace-with-m4x18-screw-and-m4-nut-for-mayako-mx8e-24-25-en"
 name_source = "manufacturer"
 category = "ball-end"
 fits = [
@@ -9,5 +11,10 @@ fits = [
   { kit = "kit/mayako/mx8e-25", type = "direct" },
 ]
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/mye0024-steel-m4-threaded-ball-for-front-brace-with-m4x18-screw-and-m4-nut-for-mayako-mx8e-24-25-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/mye0024-steel-m4-threaded-ball-for-front-brace-with-m4x18-screw-and-m4-nut-for-mayako-mx8e-24-25-en" },
 ]
+includes = [
+  { spec = "spec/nut/m4-hex", qty = 1, notes = "Size from this item's words in the manufacturer's name" },
+]
+ball_type = "nut"
+material = "steel"

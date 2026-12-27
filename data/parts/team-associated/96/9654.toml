@@ -3,8 +3,8 @@ brand = "brand/team-associated"
 number = "9654"
 name = "Spur Gear, 87T 48P (Part 9654)"
 status = "discontinued"
-seen_by = "2025-01-21"
-seen_by_source = "https://web.archive.org/web/20250121013822/https://60years.associatedelectrics.com/spur-gear-87t-48p-part-9654/"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/spur-gear-87t-48p-part-9654/" },
 ]
@@ -15,5 +15,9 @@ gtin = "784695096547"
 fits = [
   { kit = "kit/team-associated/sr10", type = "direct", source = "doc/team-associated/store" },
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/element-rc/enduro", type = "direct", source = "doc/team-associated/store", releases = ["release/element-rc/40110", "release/element-rc/40111", "release/element-rc/40111C", "release/element-rc/40113", "release/element-rc/40113C", "release/element-rc/40115", "release/element-rc/40115C"] },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9036", "release/team-associated/9038", "release/team-associated/9039", "release/team-associated/9039C", "release/team-associated/9039LC", "release/team-associated/9040"] },
+  { kit = "kit/team-associated/rc10sc5", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7038"] },
 ]
 documents = ["doc/team-associated/cat-t4ft"]

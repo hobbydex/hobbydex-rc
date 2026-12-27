@@ -1,0 +1,18 @@
+id = "part/arc/R146001"
+brand = "brand/arc"
+number = "R146001"
+name = "2x8mm Pin (4)"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+]
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R146001", kind = "maker" },
+]
+pack_qty = 4
+pack_qty_basis = "name"
+category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/2x8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

@@ -1,0 +1,15 @@
+id = "part/himoto/B7011"
+brand = "brand/himoto"
+number = "B7011"
+name = "Receiver"
+name_source = "manual"
+category = "radio"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905", "doc/himoto/bs904", "doc/himoto/manual-truck-megap-mini"]
+fits = [
+  { kit = "kit/himoto/megap-mini-m", type = "direct", source = "doc/himoto/manual-truck-megap-mini" },
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mtr-3", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxb-3", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxt-2s", type = "direct", source = "doc/himoto/bs904" },
+]

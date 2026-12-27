@@ -6,3 +6,6 @@ name_source = "manual"
 documents = ["doc/mst/ms-01d-rtr-s-manual"]
 category = "steering"
 material = "aluminium"
+fits = [
+  { kit = "kit/mst/ms-01d", releases = ["release/mst/532026"], type = "replaces", source = "doc/mst/ms-01d-pro", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

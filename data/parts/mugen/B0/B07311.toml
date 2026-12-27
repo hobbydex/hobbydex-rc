@@ -8,5 +8,13 @@ gtin = "4944925903502"
 links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/SCHRAUBE-M2X4-FLACHKOPF/B07311" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 category = "screw"
+color = "black"
+equivalent_to = [
+  { spec = "spec/screw/m2x4-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "https://www.mugenshop.eu/en/SCHRAUBE-M2X4-FLACHKOPF/B07311"

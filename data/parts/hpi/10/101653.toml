@@ -5,3 +5,7 @@ name = "Bullet 3.0 ST Decal Sheet (Hex)"
 name_source = "manual"
 documents = ["doc/hpi/101870-bullet-30-glb-m-v1"]
 category = "decal"
+fits = [
+  { kit = "kit/hpi/bullet-mt", releases = ["release/hpi/107006"], type = "direct", source = "doc/hpi/101870-bullet-30-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hpi/bullet-st", releases = ["release/hpi/107004"], type = "direct", source = "doc/hpi/101870-bullet-30-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

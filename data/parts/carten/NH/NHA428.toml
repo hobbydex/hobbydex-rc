@@ -1,0 +1,22 @@
+id = "part/carten/NHA428"
+brand = "brand/carten"
+number = "NHA428"
+name = "Cap Head Screw M3x12"
+seen_by = "2025-03-25"
+seen_by_source = "https://web.archive.org/web/20250325164443/http://carten-rc.com/a/Products/Parts/T410/2020/0911/279.html"
+name_source = "manual"
+category = "screw"
+pack_qty = 10
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/t410", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410r", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+  { kit = "kit/carten/t410-rally", type = "direct", source = "doc/carten/t410-rally-manual" },
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x12-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+documents = ["doc/carten/t410-manual", "doc/carten/t410-rally-manual", "doc/carten/t410d-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/T410/2020/0911/279.html" } ]

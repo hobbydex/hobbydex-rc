@@ -2,7 +2,12 @@ id = "part/tekno/TKR6707"
 brand = "brand/tekno"
 number = "TKR6707"
 name = "Shock Cartridge End Guide Set (CNC, Delrin, 4pcs, EB410)"
+pack_qty = 4
+pack_qty_basis = "name"
 name_source = "manual"
 documents = ["doc/tekno/eb410instructions-rev2"]
 category = "shock"
 material = "plastic"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/eb410instructions-rev2", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

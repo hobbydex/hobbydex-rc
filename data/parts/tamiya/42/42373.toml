@@ -1,14 +1,18 @@
 id = "part/tamiya/42373"
 brand = "brand/tamiya"
 number = "42373"
-name = "W Cardan 39mm Drive Shaft"
-seen_by = "2021-01-26"
-seen_by_source = "https://web.archive.org/web/20210126053435/https://www.tamiya.com/japan/products/42373/index.html"
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
-name_source = "ocr"
+name = "39mm Drive Shafts for Double Cardan Joint Shafts (2PCS.)"
+status = "available"
+released = "2021-03-20"
+released_source = "https://www.tamiya.com/japan/products/42373/index.html"
+ocr_names = ["W Cardan 39mm Drive Shaft"]
+notes = "Release day in Japan from Tamiya's Japanese product page; Tamiya classes it as a regular product, made continuously"
+name_source = "manufacturer"
 category = "drivetrain"
 fits = [
   { kit = "kit/tamiya/tb-04", releases = ["release/tamiya/84339"], type = "direct", source = "doc/tamiya/42373-product-page-ja" },
 ]
-documents = ["doc/tamiya/47456-manual", "doc/tamiya/42373-product-page-ja"]
+documents = ["doc/tamiya/47456-manual", "doc/tamiya/42373-product-page-ja", "doc/tamiya/product-classes"]
 links = [{ site = "Tamiya", url = "https://www.tamiya.com/japan/products/42373/index.html" }, { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/18982-42373", kind = "fan-site" }]
+pack_qty = 2
+pack_qty_basis = "name"

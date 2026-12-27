@@ -8,5 +8,6 @@ category = "bearing"
 pack_qty = 4
 pack_qty_basis = "name"
 
-[unchecked]
-size = "doc/thunder-tiger/6535-f-part-list-jd7138v2"
+equivalent_to = [
+  { spec = "spec/bearing/8x14x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -3,15 +3,19 @@ kit = "kit/team-associated/prosc10"
 brand = "brand/team-associated"
 number = "70015"
 name = "ProSC10 Rockstar RTR"
+gtin = "784695700154"
 kind = "rtr"
 power = "brushless"
 power_source = "doc/team-associated/70015-page"
 status = "discontinued"
-seen_by = "2019-07-01"
-seen_by_source = "https://web.archive.org/web/20190701154209/https://www.associatedelectrics.com/teamassociated/cars_and_trucks/"
-documents = ["doc/team-associated/70015-page", "doc/team-associated/70015-xp120-dvc-manual-online-fcc", "doc/team-associated/70016-907-reedy-motor-manual-sl4-web", "doc/team-associated/70016-reedy-esc-sc600bl-manual"]
+announced = "2018-02-15"
+announced_source = "https://web.archive.org/web/20210418055545/https://www.associatedelectrics.com/news/latest_products/2093-new_prosc10_rj_rockstar_and_prosc10_ae_team_rtrs/"
+documents = ["doc/team-associated/70015-page", "doc/team-associated/70015-xp120-dvc-manual-online-fcc", "doc/team-associated/70016-907-reedy-motor-manual-sl4-web", "doc/team-associated/70016-reedy-esc-sc600bl-manual", "doc/team-associated/news-2018-02-15-new-prosc10-rj-rockstar-and-prosc10-ae-team-rtrs"]
 contains = [
   { part = "part/team-associated/29203", role = "listed", source = "doc/team-associated/70015-xp120-dvc-manual-online-fcc" },
   { part = "part/team-associated/29204", role = "listed", source = "doc/team-associated/70015-xp120-dvc-manual-online-fcc" },
   { part = "part/team-associated/29256", role = "listed", source = "doc/team-associated/70015-xp120-dvc-manual-online-fcc" },
+]
+links = [
+  { site = "Associated Electrics", url = "https://www.associatedelectrics.com/teamassociated/cars_and_trucks/ProSC10/Rockstar_RTR/" },
 ]

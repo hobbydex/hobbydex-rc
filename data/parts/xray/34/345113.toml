@@ -6,3 +6,6 @@ name_source = "manual"
 documents = ["doc/xray/rx8-p2-manual", "doc/xray/rx8-p2-part-list", "doc/xray/rx8e-p2-part-list"]
 category = "drivetrain"
 material = "steel"
+fits = [
+  { kit = "kit/xray/rx8", type = "replaces", source = "doc/xray/rx8-p2-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

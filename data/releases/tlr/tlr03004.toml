@@ -5,18 +5,19 @@ number = "TLR03004"
 name = "22T 2.0 2WD Stadium Truck Race Kit"
 name_source = "manufacturer"
 kind = "kit"
-status = "released"
-seen_by = "2015-01"
-seen_by_source = "https://web.archive.org/web/20150126081934/http://www.horizonhobby.com:80/product/cars-and-trucks/cars-and-trucks-14524--1/new-releases-15123--1/1-10-22t-20-2wd-stadium-truck-race-kit-p-tlr03004"
+status = "discontinued"
+provenance = "Partial record: no date; name from the words of the maker's product page address; Discontinued: TLR03004 is not among the product pages that Horizon Hobby lists (https://www.horizonhobby.com/sitemap_index.xml, read 2026-12-26)"
+announced = "2015-01-22"
+announced_source = "https://www.bigsquidrc.com/tlr-22t-2-0-stadium-truck-kit/"
 
-provenance = "Partial record: no date; name from the words of the maker's product page address"
 documents = ["doc/tlr/tlr03004-22t-2-0-setup-frank-root-2016-05-18-stock-nationals-setup-mm", "doc/tlr/tlr03004-22t-2-0-setup-max-flurer-2016-10-10-jc-national-series-rce-mm", "doc/tlr/tlr03004-22t-2-0-setup-max-flurer-2016-5-15-jc-national-series-tacoma-rc-mm", "doc/tlr/tlr03004-setup-dakotah-phend-2016-08-14-roar-nationals-champion-hobbyplex-mm", "doc/tlr/tlr03004-22t-2-0-setup-frank-root-2015-06-30-standard-setup-mm", "doc/tlr/tlr03004-22t-2-0-setup-ryan-maifield-2015-03-30-cactus-classic-winning-setup-mm", "doc/tlr/tlr03004-manual-multi", "doc/tlr/tlr03004-setup-blank-editable", "doc/tlr/tlr03004-setup-kit", "doc/tlr/tlr03004-exploded-view"]
 links = [
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/tlr-22t-2-0-stadium-truck-kit/", kind = "press" },
   { site = "TLR (Internet Archive)", url = "https://web.archive.org/web/20230519225612/http://www.tlracing.com/Products/Default.aspx?ProdId=TLR03004", kind = "archive" },
 ]
 contains = [
-  { part = "part/dynamite/DYNT2010", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
-  { part = "part/dynamite/DYNT2030", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/dynamite/DYNT2010", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/dynamite/DYNT2030", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
   { part = "part/losi/LOSA4002", role = "kit", source = "doc/tlr/tlr03004-manual-multi" },
   { part = "part/losi/LOSA6025", role = "kit", source = "doc/tlr/tlr03004-manual-multi" },
   { part = "part/losi/LOSA6201", role = "kit", source = "doc/tlr/tlr03004-manual-multi" },
@@ -180,6 +181,38 @@ contains = [
   { part = "part/tlr/TLR2968", role = "kit", source = "doc/tlr/tlr03004-manual-multi" },
   { part = "part/tlr/TLR5066", role = "kit", source = "doc/tlr/tlr03004-manual-multi" },
   { part = "part/tlr/TLR5935", role = "kit", source = "doc/tlr/tlr03004-manual-multi" },
+  { part = "part/tlr/TLR1053", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2929", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2937", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2964", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2984", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR4157", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR4158", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR4163", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR5095", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR5097", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR6276", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR8058", role = "listed", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR8059", role = "listed", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR8201", role = "kit", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2059", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2060", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2979", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2980", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2983", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2985", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2986", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR2990", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR4166", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR4167", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR5089", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR5099", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR5165", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR5170", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR5171", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR5179", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR8300", role = "option", source = "doc/tlr/tlr03004-exploded-view" },
+  { part = "part/tlr/TLR4156", role = "listed", source = "doc/tlr/tlr03004-manual-multi" },
 ]
 [sources]
 name = "https://www.horizonhobby.com/product/1-10-22t-2.0-2wd-stadium-truck-race-kit/TLR03004.html"

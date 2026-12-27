@@ -1,15 +1,16 @@
 id = "part/himoto/102011"
 brand = "brand/himoto"
 number = "102011"
-name = "102011"
-category = "misc"
-category_source = "fallback"
-documents = ["doc/himoto/option-parts"]
+name = "Aluminum Steering Hub (L/R)"
+name_source = "manual"
+category = "steering"
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-10-truck-truggy-atv"]
 fits = [
   { kit = "kit/himoto/1-10-scale-rtr-4wd-nitro-power-off-road-buggy-sh18-engine-w-2-4g-remote", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/1-10-scale-rtr-4wd-nitro-power-off-road-truck-vtx18-engine-w-2-4g-remote", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/1-10-scale-rtr-4wd-nitro-power-on-road-car-sh18-engine-w-2-4g-remote", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/eldorada", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mamba-xr1", type = "direct", source = "doc/himoto/manual-1-10-truck-truggy-atv" },
   { kit = "kit/himoto/rapida", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/rapida-pro", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/rapida-pro-upgrade", type = "direct", source = "doc/himoto/option-parts" },
@@ -17,3 +18,4 @@ fits = [
   { kit = "kit/himoto/syclone-pro", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/syclone-pro-upgrade", type = "direct", source = "doc/himoto/option-parts" },
 ]
+material = "aluminium"

@@ -1,0 +1,12 @@
+id = "part/himoto/HI903-102"
+brand = "brand/himoto"
+number = "HI903-102"
+name = "Brake Set"
+name_source = "manual"
+category = "drivetrain"
+documents = ["doc/himoto/bs903", "doc/himoto/bs905", "doc/himoto/bs904"]
+fits = [
+  { kit = "kit/himoto/megap-mtr-2s", type = "direct", source = "doc/himoto/bs903" },
+  { kit = "kit/himoto/megap-mxb-2s", type = "direct", source = "doc/himoto/bs905" },
+  { kit = "kit/himoto/megap-mxt-2s", type = "direct", source = "doc/himoto/bs904" },
+]

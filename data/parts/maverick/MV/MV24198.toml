@@ -2,8 +2,13 @@ id = "part/maverick/MV24198"
 brand = "brand/maverick"
 number = "MV24198"
 name = "Cap Head Screw M5x23mm 4 Pcs ME - 432"
+seen_by = "2017-08-28"
+seen_by_source = "https://web.archive.org/web/20170828211604/http://www.maverick-rc.com/graphics/parts/mv24198/mv24198_01h.jpg"
 name_source = "manual"
 documents = ["doc/maverick/me432-32cc-4bolt-engine-e"]
 category = "screw"
 pack_qty = 4
 pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/screw/m5x23-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

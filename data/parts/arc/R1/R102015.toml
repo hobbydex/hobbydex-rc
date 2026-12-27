@@ -9,6 +9,15 @@ pack_qty_basis = "manual"
 name_source = "manual"
 fits = [
   { kit = "kit/arc/r8-5", type = "direct", source = "doc/arc/r8-5-manual" },
+  { kit = "kit/arc/r10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r11", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r12", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/a10mf", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-1", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-2", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-3", type = "direct", source = "doc/arc/part-lists" },
+  { kit = "kit/arc/r8-4", type = "direct", source = "doc/arc/part-lists" },
 ]
 documents = ["doc/arc/r8-5-manual"]
 category = "washer-shim"
@@ -16,3 +25,6 @@ equivalent_to = [
   { spec = "spec/washer/3x5.5x2", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
 material = "aluminium"
+links = [
+  { site = "ARC", url = "https://www.arc-rc.com.tw/products_discription_link.php?ProdID=R102015", kind = "maker" },
+]

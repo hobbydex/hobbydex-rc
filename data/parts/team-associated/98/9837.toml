@@ -5,6 +5,14 @@ name = "SC10 ''09 Championship Body, clear"
 gtin = "784695098374"
 documents = ["doc/team-associated/valkyrie-sc10-rs-race-spec-rtr-7046-7047-7048-7049-manual"]
 category = "body"
+fits = [
+  { kit = "kit/team-associated/sc10-4x4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/prolite-4x4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10sc5", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7038"] },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
+]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/sc10-09-championship-body-clear/" } ]
 name_source = "manufacturer"
 color = "clear"
+scale = "1/10"

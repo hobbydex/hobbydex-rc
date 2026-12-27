@@ -1,12 +1,18 @@
 id = "part/hobao/36102"
 brand = "brand/hobao"
 number = "36102"
-name = "O-ring"
+name = "O-ring 22x0.9mm (5)"
+name_source = "manufacturer"
+seen_by = "2014-03-26"
+seen_by_source = "https://web.archive.org/web/20140326222739/http://hobao-racing.com:80/en/images/pro_file/20121129144438@Hyper%20GTB%20Parts%20List.pdf"
 pack_qty = 5
 pack_qty_basis = "page"
-notes = "Name read from a HoBao drawing label"
 category = "o-ring-seal"
 documents = ["doc/hobao/cml-hyper-7-tq2-buggy-complete-kit-parts-reference", "doc/hobao/cml-hyper-gtb-complete-kit-parts-reference", "doc/hobao/cml-hyper-sse-parts-list"]
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/36102-o-ring-22x0-9mm-5pcs" },
 ]
+equivalent_to = [
+  { spec = "spec/o-ring/22x0.9", match = "functional" },
+]
+notes = "Name read from a HoBao drawing label"

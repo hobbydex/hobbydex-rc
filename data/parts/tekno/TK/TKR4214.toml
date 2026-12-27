@@ -5,3 +5,6 @@ name = "Clutch Bell (14t, NB48)"
 name_source = "manual"
 documents = ["doc/tekno/nb48-instructions", "doc/tekno/nt48-instructions"]
 category = "gear"
+fits = [
+  { kit = "kit/tekno/nb48", type = "replaces", source = "doc/tekno/nb48-instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

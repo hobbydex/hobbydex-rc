@@ -5,3 +5,8 @@ name = "FR Spindles & Servo Saver, 1/18 Mid, Spr, EDM"
 name_source = "manual"
 documents = ["doc/1rc-racing/900-0006", "doc/1rc-racing/900-0008", "doc/1rc-racing/900-0012", "doc/1rc-racing/900-0013"]
 category = "steering"
+fits = [
+  { kit = "kit/1rc-racing/1-18-eastern-dirt-modified", releases = ["release/1rc-racing/1rc1110", "release/1rc-racing/1rc1111", "release/1rc-racing/1rc1112"], type = "replaces", source = "doc/1rc-racing/900-0013", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/1rc-racing/1-18-midget", releases = ["release/1rc-racing/1rc1030", "release/1rc-racing/1rc1031", "release/1rc-racing/1rc1031-b1"], type = "replaces", source = "doc/1rc-racing/900-0006", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/1rc-racing/1-18-sprint-car", releases = ["release/1rc-racing/1rc1060", "release/1rc-racing/1rc1061", "release/1rc-racing/1rc1092"], type = "replaces", source = "doc/1rc-racing/900-0008", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

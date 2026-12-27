@@ -2,10 +2,18 @@ id = "part/team-associated/7416"
 brand = "brand/team-associated"
 number = "7416"
 name = "Shock collar"
-category = "washer-shim"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
+category = "shock"
 documents = ["doc/team-associated/b44-1-manual-preflight", "doc/team-associated/cat-t4ft"]
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9034", "release/team-associated/9035", "release/team-associated/9037"] },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
 ]
 gtin = "784695074163"
 links = [
@@ -13,6 +21,3 @@ links = [
 ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
-
-[unstated]
-pack-count = "https://60years.associatedelectrics.com/ft-off-road-threaded-shock-collar-with-o-rings-black/"

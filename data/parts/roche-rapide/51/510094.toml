@@ -2,13 +2,18 @@ id = "part/roche-rapide/510094"
 brand = "brand/roche-rapide"
 number = "510094"
 name = "Aluminum M3x2.7 Thread Insert"
-seen_by = "2025-11-08"
-seen_by_source = "https://web.archive.org/web/20251108095439/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=3"
+seen_by = "2025-04-26"
+seen_by_source = "https://web.archive.org/web/20250426232050/https://www.rocherc.com/index.php?route=product/product&product_id=1681"
 name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095439/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=3", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1681" },
 ]
 pack_qty = 6
 pack_qty_basis = "name"
 material = "aluminium"
+applies_to = "Roche Rapide P12V2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12v2", type = "direct", source = "doc/roche-rapide/shop" },
+]

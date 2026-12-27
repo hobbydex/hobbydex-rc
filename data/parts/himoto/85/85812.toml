@@ -1,0 +1,16 @@
+id = "part/himoto/85812"
+brand = "brand/himoto"
+number = "85812"
+name = "Washer 6.5*3.0*0.5 (For Shock Shaft)"
+name_source = "manual"
+category = "washer-shim"
+pack_qty = 6
+pack_qty_basis = "manual"
+documents = ["doc/himoto/rxb-rxt-rst-1"]
+fits = [
+  { kit = "kit/himoto/rxb-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+  { kit = "kit/himoto/rxt-1", type = "direct", source = "doc/himoto/rxb-rxt-rst-1" },
+]
+equivalent_to = [
+  { spec = "spec/washer/3x6.5x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

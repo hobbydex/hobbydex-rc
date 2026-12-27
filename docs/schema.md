@@ -98,7 +98,7 @@ notes = "..."                            # the brand's description on the site (
 
 A date we keep but doubt gets `<field>_doubt` next to it, a short reason (`launched_doubt = "uncited on Wikipedia"`, `released_doubt = "year from the catalogue edition"`): for `launched` and `ended` on a brand, `released`, `year` and `announced` on a release. The site marks such a date with "?" and shows the reason. Not for `seen_by`, which is a bound, not a claim.
 
-`launched` and `ended`: when the brand started and when it died, as ISO date strings at the precision the source gives ("2016", "2016-06", "2016-06-01"), each with `<field>_source` (the URL of the page, or the `doc/` id of the document, that states it). Never guessed from the oldest or newest product. `ended` goes with status `gone` and is required for it. Every release and part of a gone brand has status `discontinued`.
+`launched` and `ended`: when the brand started and when it died, as ISO date strings at the precision the source gives ("2016", "2016-06", "2016-06-01"), each with `<field>_source` (the URL of the page, or the `doc/` id of the document, that states it). Never guessed from the oldest or newest product. `ended` goes with status `gone` and is required for it. Every release and part of a gone brand has status `discontinued`. A dormant brand whose own site no longer works (no `website`, or one with a `website_archive`) and that no other brand continues (`continued_as`) sells nothing either: its releases are `discontinued` too, never `released` (the invariant `dormant-brand-released`; a rule of the coordinator, 2026-12-26, not an owner decision). What counts is what the brand record says, not whether a site answers today. A release that a successor of the maker still sells stays `released` with the page of that shop as `sources.status`. The rule does not touch a dormant brand with a `website` and no `website_archive`.
 
 `continued_as` (optional): the brand this one was renamed to or continues as (Hot Bodies: `brand/hb-racing`), set only when a source states it: another `brand/` id, and a chain of them never loops. Not for a new owner that keeps the name. The site links the two brand pages to each other.
 
@@ -243,6 +243,13 @@ One sold product: a yearly edition, a Carpet or Dirt version, an RTR, a
 re-release. Keyed by manufacturer item number when there is one, otherwise by a
 slug (`xb4-2013`, `xb8e-2021`). `status` is
 announced | released | discontinued. A release whose `released` (or `year`) is still to come is `announced`, never `released`: validate.py checks it at year, month and day precision. Nothing flips the status by hand when the day passes: the site shows an announced release as released once the last day of its `released` period is over (hobbydex src/lib/data.ts statusOf, computed at build time by the daily deploy); the TOML is corrected on the next import. `name` does not repeat the brand: the site prints the brand in front, so "Hosim 16207 RTR" is stored as "16207 RTR" (validate.py checks it).
+
+`numbers` (optional): the other item numbers the same car is sold under, when the maker or its importer gives it a second one (Kyosho 30551R-B is KYOD49 in the USA). Only from a paper or page that says it is the same car: the same box in another country, a list that prints both numbers, a car the maker sells on unchanged under a new number. A colour, a build or another content is a release of its own; a version that differs only in the battery pack, the charger, the plug or the country is not: its number goes in `numbers`, and `notes` says what differs (58034-5 is 58034-1 with an AC charger). `number` is the one the maker's own list prints. No number names two releases of a brand, and none of them is a part (validate.py checks). `notes` says who uses which number. The list stands on one line.
+
+```toml
+number = "30551R-B"
+numbers = ["KYOD49"]
+```
 
 `kind` (optional: left out when no source states the build) is the build the buyer gets, one of kit | rtr | arr | roller | print:
 
@@ -745,7 +752,7 @@ Hobbydex, and the site shows it apart from the brand's own pages.
 links = [{ site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/13934-10004255", kind = "fan-site" }]
 ```
 
-`listed_as` (optional, a list of text strings): the exact forms a maker or a shop prints for this part when they are not part numbers: a store SKU with a space, slash or # ("STK-Bearing Set", "On/Off Switch", "#364-BK"), or a shop's own code ("RAR-RER01638"). `number` stays a valid part number (the cleaned form when the SKU has a space, slash or #). Each string is printable text with no line break; validate.py checks only that. The site search finds a part by these strings as it does by `number`. Set by tools/sources/sites/redcatracing-com.toml (store SKUs) and by an owner's statement in tools/sources/rules/redcat-owner-*.tsv (dated in notes).
+`listed_as` (optional, a list of text strings): the exact forms a maker or a shop prints for this part when they are not part numbers: a store SKU with a space, slash or # ("STK-Bearing Set", "On/Off Switch", "#364-BK"), or a shop's own code ("RAR-RER01638"). `number` stays a valid part number (the cleaned form when the SKU has a space, slash or #). Each string is printable text with no line break; validate.py checks only that. The site search finds a part by these strings as it does by `number`. Set by tools/sources/sites/redcatracing-com.toml (store SKUs) and by an owner's statement in tools/sources/rules/redcat-owner-*.tsv (dated in notes). On a release it holds a dealer's own order number of a car whose maker numbers it otherwise or states no number (Kawada's "M2100" for CARTEN's M210), with the dealer's page as a link of kind `dealer`; it is never the release's `number`.
 
 ```toml
 id = "part/redcat/STK-Bearing-Set"
@@ -779,9 +786,11 @@ former_ids = ["part/arrma/AR330538"]
 numbers = ["AR330538"]
 ```
 
+Tamiya's 8-digit numbers: Tamiya's own German article list (article 309804392, tools/data/tamiya_article_codes.tsv in hobbydex-tools) decides the number a part is keyed by, 09804392. Older service cards print it as 9804392 and newer ones as 19804392: these forms are entries of `numbers`, never records of their own.
+
 Renumber or revision (decided by the owner, 2026-11-09: "there is a difference between a part revision and a renumber"). A renumber is the same physical part under a new number: one record. Its current alternative numbers stay in `numbers` (the site: "also sold as"). A number the maker no longer uses goes in `former_numbers`. A revision is a changed part (material, design, "V2", "improved") whose old version may still exist or fit other cars: two records, each with its own facts and fits, and the newer one carries `supersedes`. Never merge a revision into one record, and never treat a printed old number as a revision without the maker's statement.
 
-`former_numbers` (optional): the numbers the maker no longer uses for this same part, a list of part numbers. Evidence is required: the maker prints the number as this part's old number (Himoto's "Old NO.: 82909" beside the current number) or says it was renumbered. Cite the maker page that states it in `sources.former_numbers` (https). The site shows "formerly 82909" after the part number, search finds the old number, and `/rc/parts/<brand>/<old>/` redirects to the part, as for `numbers`. validate.py refuses a former number that is the part's own number or one of its `numbers`, a number another part of the brand is sold under (a revision or a duplicate: report it), a retired id (data/retired.toml: a misread number is neither), a former id of another part, and a number listed twice.
+`former_numbers` (optional): the numbers the maker no longer uses for this same part, a list of part numbers. Evidence is required: the maker prints the number as this part's old number (Himoto's "Old NO.: 82909" beside the current number) or says it was renumbered. The maker's own older paper counts too when it prints the old number beside this part's words: a name, tooth count or size that agrees (Schumacher's "U229L (95t)" is U229, 95T Whisper Gear). A number is never joined by its likeness alone: U1300V is a carbon fibre suspension mount and U1300 axle grease, U1301W a tube of diff grease and U1301 a pot of diff lube, so each is a part of its own. Cite the maker page that states it in `sources.former_numbers` (https). The site shows "formerly 82909" after the part number, search finds the old number, and `/rc/parts/<brand>/<old>/` redirects to the part, as for `numbers`. validate.py refuses a former number that is the part's own number or one of its `numbers`, a number another part of the brand is sold under (a revision or a duplicate: report it), a retired id (data/retired.toml: a misread number is neither), a former id of another part, and a number listed twice.
 
 ```toml
 id = "part/himoto/282018"
@@ -836,7 +845,8 @@ sensored; a battery chemistry, cells, capacity, C rating and connector; an ESC c
 connector; a tyre rim size and compound; a wheel rim size, hex and offset; a pinion teeth, pitch and bore; a spur gear
 teeth and pitch; a bearing its size spec; a complete shock its length. Each fact is one or more fields of the part (or
 of a spec it is `equivalent_to`), or a link to a spec of a kind. Parts that are accessories of the category (a servo
-case, a motor rotor: the file's `exclude_name`) carry none.
+case, a motor rotor: the file's `exclude_name`) carry none; a servo sold with its horn or mount is the item itself
+(`include_name`).
 
 `unstated` (optional, part) records a required fact the part's source does not state: a table of fact id to the https
 page or the doc id that was read (an http page only on the part's brand's own website when the brand is

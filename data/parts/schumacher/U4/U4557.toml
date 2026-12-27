@@ -1,13 +1,14 @@
 id = "part/schumacher/U4557"
 brand = "brand/schumacher"
 number = "U4557"
-name = "Shock Seal Cap 1pr - Mi5evo,Mi7,FT8,Mi9 RU0335 Rush Mini Tire 36 deg Round Type"
+name = "Shock Seal Cap 1pr - Mi5evo,Mi7,FT8,Mi9"
 seen_by = "2014-12-31"
 seen_by_source = "https://web.archive.org/web/20141231102356/http://www.racing-cars.com:80/sp/category/New_Cars_and_Parts/subcategory/Mi5evo/templateid/12/searchbox7/Shock_Absorbers.html"
 gtin = "5051294086909"
 pack_qty = 2
 pack_qty_basis = "name"
-category = "tire"
+category = "shock"
+category_source = "curated"
 documents = ["doc/schumacher/ft9-manual", "doc/schumacher/neon-ft-manual", "doc/schumacher/neon-manual"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-touring/mi8/shock-seal-cap-1pr-mi5evo-mi7-ft8-u4557" } ]
 fits = [
@@ -15,8 +16,4 @@ fits = [
   { kit = "kit/schumacher/ft8", type = "direct", source = "doc/schumacher/ft8-exploded", notes = "Shown on the car's exploded diagram" },
   { kit = "kit/schumacher/mi8", type = "direct", source = "doc/schumacher/mi8-exploded", notes = "Shown on the car's exploded diagram" },
 ]
-mounting = "unmounted"
-
-compound = "36°"
-[unstated]
-size = "https://www.racing-cars.com/1-10th-touring/mi8/shock-seal-cap-1pr-mi5evo-mi7-ft8-u4557"
+shock_part = "rebuild-kit"

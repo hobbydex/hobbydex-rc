@@ -11,3 +11,6 @@ fits = [
   { kit = "kit/bmt/801gt-ep", type = "direct" },
 ]
 documents = ["doc/bmt/801-buggy-manual", "doc/bmt/801gt-manual"]
+equivalent_to = [
+  { spec = "spec/pin/2.5x16.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

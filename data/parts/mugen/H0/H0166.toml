@@ -2,6 +2,11 @@ id = "part/mugen/H0166"
 brand = "brand/mugen"
 number = "H0166"
 name = "AL. RADIO PLATE MOUNT"
+seen_by = "2000-03-09"
+seen_by_source = "https://web.archive.org/web/20000309035544/http://www.mugenseiki.com:80/h0166-67.htm"
 name_source = "manual"
 documents = ["doc/mugen/h0050-part-list-2-eu"]
 category = "chassis"
+fits = [
+  { kit = "kit/mugen/mrx2", releases = ["release/mugen/h0050"], type = "replaces", source = "doc/mugen/h0050-part-list-2-eu", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

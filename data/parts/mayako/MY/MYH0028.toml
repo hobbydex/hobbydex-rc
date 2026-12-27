@@ -2,10 +2,15 @@ id = "part/mayako/MYH0028"
 brand = "brand/mayako"
 number = "MYH0028"
 name = "M3 x 6mm Button Head"
+seen_by = "2024-05-22"
+seen_by_source = "https://web.archive.org/web/20240522042506/https://shop.mayako.com/myh0028-m3-x-6mm-button-head-10pcs-en"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 10
 links = [
-  { site = "Mayako", url = "https://shop.mayako.com/myh0028-m3-x-6mm-button-head-10pcs-en", kind = "maker" },
+  { site = "Mayako", url = "https://shop.mayako.com/myh0028-m3-x-6mm-button-head-10pcs-en" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x6-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

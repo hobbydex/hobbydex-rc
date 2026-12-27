@@ -1,18 +1,20 @@
 id = "part/tamiya/42307"
 brand = "brand/tamiya"
 number = "42307"
-name = "Upper Arm Spacer"
-seen_by = "2019-10-20"
-seen_by_source = "https://web.archive.org/web/20191020121812/https://www.tamiyausa.com/media/files/42315ml-949-ae70.pdf"
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
-name_source = "ocr"
+name = "TRF419X Upper Arm Spacers (0.5, 0.8mm)"
+status = "available"
+released = "2017-02-11"
+released_source = "https://www.tamiya.com/japan/products/42307/index.html"
+ocr_names = ["Upper Arm Spacer"]
+notes = "Release day in Japan from Tamiya's Japanese product page; Tamiya classes it as a regular product, made continuously"
+name_source = "manufacturer"
 category = "washer-shim"
 fits = [
   { kit = "kit/tamiya/ta07", releases = ["release/tamiya/42326"], type = "direct", source = "doc/tamiya/42307-product-page-ja" },
   { kit = "kit/tamiya/trf420x", releases = ["release/tamiya/42345"], type = "direct", source = "doc/tamiya/42307-product-page-ja" },
   { kit = "kit/tamiya/trf419", releases = ["release/tamiya/42301", "release/tamiya/42311", "release/tamiya/42316"], type = "direct", source = "doc/tamiya/42307-product-page-ja" },
 ]
-documents = ["doc/tamiya/42382-manual", "doc/tamiya/42307-product-page-ja"]
+documents = ["doc/tamiya/42382-manual", "doc/tamiya/42307-product-page-ja", "doc/tamiya/product-classes"]
 links = [ { site = "Tamiya", url = "https://www.tamiya.com/japan/products/42307/index.html" } ]
 
 [unstated]

@@ -2,6 +2,8 @@ id = "part/carisma/14761"
 brand = "brand/carisma"
 number = "14761"
 name = "GT14B 7.4V 2000mAh LiPo Battery"
+seen_by = "2010"
+seen_by_source = "doc/carisma/cml-gt14b-manual"
 name_source = "manual"
 documents = ["doc/carisma/cml-gt14b-manual"]
 category = "battery"
@@ -9,7 +11,15 @@ chemistry = "lipo"
 cells = 2
 voltage = 7.4
 
+fits = [
+  { kit = "kit/carisma/gt14b", type = "direct", source = "doc/carisma/cml-gt14b-manual", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+capacity_mah = 2000
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-2000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
 [unchecked]
-capacity = "doc/carisma/cml-gt14b-manual"
 c-rating = "doc/carisma/cml-gt14b-manual"
 connector = "doc/carisma/cml-gt14b-manual"

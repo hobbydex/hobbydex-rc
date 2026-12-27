@@ -2,14 +2,19 @@ id = "part/roche-rapide/530033"
 brand = "brand/roche-rapide"
 number = "530033"
 name = "M4 Locknut, Thin (steel)"
-seen_by = "2022-12-08"
-seen_by_source = "https://web.archive.org/web/20221208115522/http://www.rocherc.com/image/cache/data/Rapide%20F1%20EVO3/Spare%20Parts/530033-640x480.JPG"
+seen_by = "2022-06-26"
+seen_by_source = "https://web.archive.org/web/20220626000946/http://www.rocherc.com/index.php?route=product/product&product_id=1287"
 name_source = "manufacturer"
 category = "nut"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260421040705/https://www.rocherc.com/index.php?route=product/category&path=74&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1287" },
 ]
 material = "steel"
 equivalent_to = [
   { spec = "spec/nut/m4-lock-thin", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+applies_to = "Roche Rapide P10 WGTR"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
 ]

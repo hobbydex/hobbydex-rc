@@ -2,13 +2,21 @@ id = "part/carisma/14760"
 brand = "brand/carisma"
 number = "14760"
 name = "GT14B 7.2V 1200mAh NiMH Battery"
+seen_by = "2010"
+seen_by_source = "doc/carisma/cml-gt14b-manual"
 name_source = "manual"
 documents = ["doc/carisma/cml-gt14b-manual"]
 category = "battery"
 chemistry = "nimh"
 voltage = 7.2
 
+fits = [
+  { kit = "kit/carisma/gt14b", type = "direct", source = "doc/carisma/cml-gt14b-manual", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]
+capacity_mah = 1200
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-1200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 6
 [unchecked]
-cells = "doc/carisma/cml-gt14b-manual"
-capacity = "doc/carisma/cml-gt14b-manual"
 connector = "doc/carisma/cml-gt14b-manual"

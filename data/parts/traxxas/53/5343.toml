@@ -1,8 +1,11 @@
 id = "part/traxxas/5343"
 brand = "brand/traxxas"
 number = "5343"
-name = "5343"
+name = "Mount, steering arm/ steering stop (lower hinge pin retainer)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/56036-4-exploded-front-assembly", "doc/traxxas/56076-1-exploded-front-assembly", "doc/traxxas/56076-4-exploded-front-assembly"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/traxxas/56036-4-exploded-front-assembly", "doc/traxxas/56076-1-exploded-front-assembly", "doc/traxxas/56076-4-exploded-front-assembly", "doc/traxxas/5310-5310-parts-2007-0"]
+category = "steering"
+fits = [
+  { kit = "kit/traxxas/revo", type = "direct", source = "doc/traxxas/5310-5310-parts-2007-0" },
+]

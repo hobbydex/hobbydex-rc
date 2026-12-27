@@ -2,7 +2,12 @@ id = "part/tekno/TKR5578"
 brand = "brand/tekno"
 number = "TKR5578"
 name = "Driveshaft (SCT410, center, front, hardened steel)"
+seen_by = "2012-12-01"
+seen_by_source = "https://web.archive.org/web/20121201030734/http://www.teknorc.com:80/product-category/sct410-parts/"
 name_source = "manual"
 documents = ["doc/tekno/sct410instructions"]
 category = "drivetrain"
 material = "steel"
+fits = [
+  { kit = "kit/tekno/sct410", type = "replaces", source = "doc/tekno/sct410instructions", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

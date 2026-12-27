@@ -4,8 +4,10 @@ number = "KV3359"
 name = "KV5 Washer5x10x1"
 name_source = "manual"
 documents = ["doc/kraken-rc/kt7710-kraken-rc-vekta-artr-owners-manual", "doc/kraken-rc/kv7701-manual"]
-category = "misc"
-category_source = "fallback"
+category = "washer-shim"
 fits = [
   { kit = "kit/kraken-rc/vekta-5", type = "direct", source = "doc/kraken-rc/kv7701-manual" },
+]
+equivalent_to = [
+  { spec = "spec/washer/5x10x1", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

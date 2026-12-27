@@ -3,6 +3,8 @@ brand = "brand/rtrc"
 number = "RT097-V2"
 listed_as = ["RT097 V2"]
 name = "Servo RTRC V2"
+seen_by = "2026-12-23"
+seen_by_source = "https://rtrc-onlines.com/sitemap-1.xml"
 name_source = "manufacturer"
 category = "servo"
 fits = [
@@ -10,12 +12,20 @@ fits = [
   { kit = "kit/rtrc/rta-v3-1", type = "replaces" },
 ]
 links = [
-  { site = "RTRC", url = "https://rtrc-onlines.com/en/produit/rta-options-en/rta-spare-parts/servo-rtrc-v2-rt097-v2/", kind = "maker" },
+  { site = "RTRC", url = "https://rtrc-onlines.com/en/produit/rta-options-en/rta-spare-parts/servo-rtrc-v2-rt097-v2/" },
 ]
 
+performance = [
+  { voltage = 6, torque_kgcm = 2.2, torque_ozin = 30, speed_s = 0.066, source = "doc/rtrc/product-pages-rtrc-onlines-com" },
+  { voltage = 7.4, torque_kgcm = 2.6, torque_ozin = 36, speed_s = 0.058, source = "doc/rtrc/product-pages-rtrc-onlines-com" },
+  { voltage = 8.4, speed_s = 0.052, source = "doc/rtrc/product-pages-rtrc-onlines-com" },
+]
+voltage = 7.4
+torque_kgcm = 2.6
+speed_s = 0.058
+dimensions_mm = [20, 8, 17.8]
+equivalent_to = [
+  { spec = "spec/servo/micro", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (20x8x17.8 mm); spline not stated; check the mounting holes" },
+]
 [unstated]
-torque = "https://rtrc-onlines.com/en/produit/rta-options-en/rta-spare-parts/servo-rtrc-v2-rt097-v2/"
-speed = "https://rtrc-onlines.com/en/produit/rta-options-en/rta-spare-parts/servo-rtrc-v2-rt097-v2/"
-voltage = "https://rtrc-onlines.com/en/produit/rta-options-en/rta-spare-parts/servo-rtrc-v2-rt097-v2/"
 voltage-range = "https://rtrc-onlines.com/en/produit/rta-options-en/rta-spare-parts/servo-rtrc-v2-rt097-v2/"
-size = "https://rtrc-onlines.com/en/produit/rta-options-en/rta-spare-parts/servo-rtrc-v2-rt097-v2/"

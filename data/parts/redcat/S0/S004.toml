@@ -1,7 +1,7 @@
 id = "part/redcat/S004"
 brand = "brand/redcat"
 number = "S004"
-name = "Round Head Self Tapping Screw 3*18mm ~"
+name = "Round Head Self Tapping Screw 3*18mm"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925172937/https://dealer.redcatracing.com/manuals/Twister%20XB%20and%20XB%20PRO-2013-7-25.pdf"
 gtin = "609132471070"
@@ -14,4 +14,7 @@ links = [
 category = "screw"
 fits = [
   { kit = "kit/redcat/ridgerunner", type = "direct", source = "doc/redcat/store" },
+]
+rebrand_of = [
+  { part = "part/himoto/S004", certainty = "likely", notes = "Same number and name in Redcat's store and Himoto's parts list; Redcat's HSP-platform cars share Himoto's parts" },
 ]

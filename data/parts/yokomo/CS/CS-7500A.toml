@@ -2,8 +2,13 @@ id = "part/yokomo/CS-7500A"
 brand = "brand/yokomo"
 number = "CS-7500A"
 name = "Gear Diff Oil #7500"
+seen_by = "2020-08-05"
+seen_by_source = "https://web.archive.org/web/20200805220503/https://teamyokomo.com/parts/CS-7500A/"
 documents = ["doc/yokomo/bd11-manual"]
 notes = "Name as Yokomo prints it on the manual's step page, not in the store"
 name_ja = "ギヤデフオイル #7500"
 name_source = "manual"
 category = "oil-grease"
+equivalent_to = [
+  { spec = "spec/oil/silicone-7500cst", match = "functional", notes = "Viscosity number #7500 as the brand states it, on the cSt scale; measuring temperature not given" },
+]

@@ -2,6 +2,11 @@ id = "part/x-rider/BX4000-57"
 brand = "brand/x-rider"
 number = "BX4000-57"
 name = "Set Screw(M3*3)"
+seen_by = "2015"
+seen_by_source = "doc/x-rider/1fcd41e3bc7dccc256fc1e1531412082"
 name_source = "manual"
 documents = ["doc/x-rider/1fcd41e3bc7dccc256fc1e1531412082"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m3x3-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

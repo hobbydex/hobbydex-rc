@@ -2,11 +2,16 @@ id = "part/roche-rapide/210271"
 brand = "brand/roche-rapide"
 number = "210271"
 name = "Aluminium Standoff (7mm)"
-seen_by = "2024-03-04"
-seen_by_source = "https://web.archive.org/web/20240304025742/https://www.rocherc.com/index.php?route=product/search&tag=Rapide&page=3"
+seen_by = "2022-01-17"
+seen_by_source = "https://web.archive.org/web/20220117170546/http://www.rocherc.com/index.php?route=product/product&product_id=1195"
 name_source = "manufacturer"
 category = "chassis"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103535/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1195" },
 ]
 material = "aluminium"
+applies_to = "Roche Rapide P12 EVO2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+]

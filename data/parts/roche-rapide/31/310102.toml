@@ -2,14 +2,20 @@ id = "part/roche-rapide/310102"
 brand = "brand/roche-rapide"
 number = "310102"
 name = "Aluminum Front Lower Arm Tube, Countersunk Type"
-seen_by = "2016-12-21"
-seen_by_source = "https://web.archive.org/web/20161221031422/http://www.rocherc.com/image/cache/data/Rapide%20P12-2016/Spare%20Parts/310102-300x225.JPG"
+seen_by = "2016-08-16"
+seen_by_source = "https://web.archive.org/web/20160816231136/http://www.rocherc.com:80/index.php?route=product/product&product_id=485"
 name_source = "manufacturer"
 category = "screw"
 applies_to = "Roche Rapide P10"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095439/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=3", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=485" },
 ]
 pack_qty = 4
 pack_qty_basis = "name"
 material = "aluminium"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12", type = "direct", source = "doc/roche-rapide/shop" },
+]

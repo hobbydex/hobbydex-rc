@@ -2,15 +2,20 @@ id = "part/roche-rapide/530001"
 brand = "brand/roche-rapide"
 number = "530001"
 name = "4-40x1/4\" Cap Head Screw"
-seen_by = "2016-05-02"
-seen_by_source = "https://web.archive.org/web/20160502002208/http://www.rocherc.com/image/cache/data/Rapide%20P12/Spare%20Parts/530001-300x225.JPG"
+seen_by = "2015-05-15"
+seen_by_source = "https://web.archive.org/web/20150515174045/http://www.rocherc.com:80/index.php?route=product/product&product_id=195"
 name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023342/https://www.rocherc.com/index.php?route=product/manufacturer/info&manufacturer_id=14", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=195" },
 ]
 pack_qty = 10
 pack_qty_basis = "name"
 equivalent_to = [
   { spec = "spec/screw/unc-4-40x1-4in-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+applies_to = "Roche Rapide P12"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12", type = "direct", source = "doc/roche-rapide/shop" },
 ]

@@ -2,12 +2,13 @@ id = "part/roche-rapide/510072"
 brand = "brand/roche-rapide"
 number = "510072"
 name = "M3x4mm Aluminium Roundhead Screw, Black"
-seen_by = "2022-12-09"
-seen_by_source = "https://web.archive.org/web/20221209080011/http://www.rocherc.com/image/cache/data/Rapide%20P12%20EVO2/Spare%20Parts/510072-640x480.JPG"
+seen_by = "2022-06-25"
+seen_by_source = "https://web.archive.org/web/20220625231353/http://www.rocherc.com/index.php?route=product/product&product_id=1285"
 name_source = "manufacturer"
 category = "screw"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095814/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=7", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1285" },
 ]
 pack_qty = 5
 pack_qty_basis = "name"
@@ -17,3 +18,7 @@ equivalent_to = [
   { spec = "spec/screw/m3x4-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 finish = "black"
+applies_to = "Roche Rapide P12 EVO2"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+]

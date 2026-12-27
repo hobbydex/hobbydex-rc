@@ -2,6 +2,11 @@ id = "part/x-rider/BX4000-51"
 brand = "brand/x-rider"
 number = "BX4000-51"
 name = "Washer 6.2X 10X0.5"
+seen_by = "2015"
+seen_by_source = "doc/x-rider/1fcd41e3bc7dccc256fc1e1531412082"
 name_source = "manual"
 documents = ["doc/x-rider/1fcd41e3bc7dccc256fc1e1531412082"]
 category = "washer-shim"
+equivalent_to = [
+  { spec = "spec/washer/6.2x10x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

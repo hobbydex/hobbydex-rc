@@ -2,10 +2,12 @@ id = "part/hobao/18024"
 brand = "brand/hobao"
 number = "18024"
 name = "HYPER 18 CAP SCREWS 2.6 X 7MM FOR PULL STARTER"
-category = "merchandise"
-category_source = "curated"
+category = "screw"
 numbers = ["H18024"]
 documents = ["doc/hobao/cml-distribution-spares"]
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/18024-cap-screws-2-6-x-7mm-for-pull-starter" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m2.6x7-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

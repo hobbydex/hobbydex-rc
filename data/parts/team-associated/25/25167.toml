@@ -13,4 +13,7 @@ fits = [
   { kit = "kit/team-associated/mgt", releases = ["release/team-associated/20503", "release/team-associated/20504"], type = "replaces", source = "doc/team-associated/mgt4-60se-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
   { kit = "kit/team-associated/rc10r5", releases = ["release/team-associated/8021", "release/team-associated/8022"], type = "replaces", source = "doc/team-associated/cat-rc10r5o", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
   { kit = "kit/team-associated/rc12r5", releases = ["release/team-associated/4019", "release/team-associated/4020"], type = "replaces", source = "doc/team-associated/cat-12r5-1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/team-associated/mgt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20500"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4018"] },
+  { kit = "kit/team-associated/rival", type = "direct", source = "doc/team-associated/store" },
 ]

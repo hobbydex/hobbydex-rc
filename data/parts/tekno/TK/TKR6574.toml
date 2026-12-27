@@ -2,9 +2,14 @@ id = "part/tekno/TKR6574"
 brand = "brand/tekno"
 number = "TKR6574"
 name = "Driveshaft (front, hardened steel, 2pcs)"
+seen_by = "2018-02-03"
+seen_by_source = "https://web.archive.org/web/20180203053152/https://www.teknorc.com/shop/tkr6500-eb410-110th-4wd-competition-electric-buggy-kit/"
 name_source = "manual"
 documents = ["doc/tekno/eb410instructions-rev2"]
 category = "drivetrain"
 material = "steel"
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/tekno/eb410", type = "replaces", source = "doc/tekno/eb410instructions-rev2", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

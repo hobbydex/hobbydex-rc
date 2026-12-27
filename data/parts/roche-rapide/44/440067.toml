@@ -8,6 +8,13 @@ name_source = "manufacturer"
 category = "o-ring-seal"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108095709/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=5", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1771" },
 ]
 pack_qty = 4
 pack_qty_basis = "name"
+applies_to = "Roche Rapide P10W EVO, Roche Rapide P10W EVO2, Roche Rapide P10W3"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w3", type = "direct", source = "doc/roche-rapide/shop" },
+]

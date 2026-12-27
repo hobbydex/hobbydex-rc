@@ -1,13 +1,12 @@
 id = "part/hobao/85112"
 brand = "brand/hobao"
 number = "85112"
-name = "Alum 7075"
-notes = "Name read from a HoBao drawing label"
+name = "Alum 7075 flanged balls - 5.8mm"
+name_source = "manufacturer"
 material = "aluminium"
 material_grade = "7075"
 documents = ["doc/hobao/cml-hb-vste-c150gn-instruction-manual", "doc/hobao/cml-hb-vste-instruction-manual", "doc/hobao/cml-hobao-hyper-vs2-manual-instruction-manual"]
-category = "misc"
-category_source = "fallback"
+category = "ball-end"
 links = [
   { site = "HoBao", url = "https://hobaorc.myshopify.com/products/85112-alum-7075-flanged-balls-5-8mm" },
 ]
@@ -15,3 +14,14 @@ fits = [
   { kit = "kit/hobao/extreme-vte2-1-7", type = "direct", source = "doc/hobao/shop-1-7-vte2-parts", notes = "Listed for the 1/7 Extreme VTE2 on the maker's store" },
   { kit = "kit/hobao/extreme-vte2-v2", type = "direct", source = "doc/hobao/shop-1-7-vte2-v2-parts", notes = "Listed for the 1/7 Extreme VTE2-V2 on the maker's store" },
 ]
+equivalent_to = [
+  { spec = "spec/ball-end/5.8mm-through-hole", match = "functional" },
+]
+ball_mm = 5.8
+ball_type = "through-hole"
+
+notes = "Name read from a HoBao drawing label."
+provenance = "Colour read from the maker's product photo"
+color = "silver"
+[unstated]
+pack-count = "https://hobaorc.myshopify.com/products/85112-alum-7075-flanged-balls-5-8mm"

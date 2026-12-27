@@ -2,14 +2,19 @@ id = "part/roche-rapide/210117"
 brand = "brand/roche-rapide"
 number = "210117"
 name = "Rapide F1 EVO Aluminum Standoff Set, Short,10.8mm"
-seen_by = "2018-10-15"
-seen_by_source = "https://web.archive.org/web/20181015225118/http://www.rocherc.com/image/cache/data/Rapide%20F1%20EVO/Spare%20Parts/210117-300x225.JPG"
+seen_by = "2017-11-11"
+seen_by_source = "https://web.archive.org/web/20171111105631/http://www.rocherc.com:80/index.php?route=product/product&product_id=691"
 name_source = "manufacturer"
 category = "chassis"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023716/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=10", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=691" },
 ]
 material = "aluminium"
 fits = [
   { kit = "kit/roche-rapide/rapide-f1-evo", type = "replaces", source = "doc/roche-rapide/shop", notes = "Listed for the Roche Rapide Rapide F1 EVO (link_car_kits.py)" },
+  { kit = "kit/roche-rapide/rapide-f1-2016", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10-wgtr", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p10w3", type = "direct", source = "doc/roche-rapide/shop" },
 ]
+applies_to = "Roche Rapide F1 EVO, Roche Rapide F1-2016, Roche Rapide P10 WGTR, Roche Rapide P10W3"

@@ -2,6 +2,8 @@ id = "part/bmt/PA0241"
 brand = "brand/bmt"
 number = "PA0241"
 name = "CAP Screw 3x10mm"
+seen_by = "2021-05-11"
+seen_by_source = "https://web.archive.org/web/20210511225726/https://www.bmt-team.com/en/parts-bmt-984/290-pa0241-bmt-984-cap-screw-3x10mm-6pcs.html"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 6
@@ -16,6 +18,11 @@ fits = [
   { kit = "kit/bmt/801gt-ep", type = "direct" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/290-pa0241-bmt-984-cap-screw-3x10mm-6pcs.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/290-pa0241-bmt-984-cap-screw-3x10mm-6pcs.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x10-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"

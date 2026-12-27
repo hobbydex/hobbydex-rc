@@ -2,6 +2,8 @@ id = "part/team-associated/9269"
 brand = "brand/team-associated"
 number = "9269"
 name = "5-40x1/2 fhcs"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 gtin = "784695092693"
 category = "screw"
 documents = ["doc/team-associated/manual-b4-2rs", "doc/team-associated/cat-t4ft"]
@@ -9,6 +11,7 @@ pack_qty = 6
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
 ]
 equivalent_to = [
   { spec = "spec/screw/unc-5-40x1-2in-countersunk-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

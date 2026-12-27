@@ -2,6 +2,12 @@ id = "part/jq-products/JQS0018"
 brand = "brand/jq-products"
 number = "JQS0018"
 name = "Screw Bag (Complete Set 10pcs each)"
+seen_by = "2015-11-15"
+seen_by_source = "https://web.archive.org/web/20151115054718/http://eu.jqracing.com:80/product/306/the-jqracing-screw-bag-complete-set-10pcs-each"
 name_source = "manufacturer"
 category = "hardware-set"
 documents = ["doc/jq-products/retail-parts-list-2019"]
+fits = [
+  { kit = "kit/jq-products/the-car-white-edition", releases = ["release/jq-products/JQB0677"], type = "direct", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/jq-products/the-ecar-black-edition", releases = ["release/jq-products/JQE0777"], type = "direct", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

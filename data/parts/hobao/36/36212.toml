@@ -2,8 +2,7 @@ id = "part/hobao/36212"
 brand = "brand/hobao"
 number = "36212"
 name = "M2.6X12MM HEX SOCKET CAP HEAD SCREWS (PK 10)"
-category = "merchandise"
-category_source = "curated"
+category = "screw"
 numbers = ["H36212"]
 documents = ["doc/hobao/cml-distribution-spares"]
 links = [
@@ -14,3 +13,8 @@ pack_qty_basis = "name"
 fits = [
   { kit = "kit/hobao/extreme-vte2-1-7", type = "direct", source = "doc/hobao/shop-1-7-vte2-parts", notes = "Listed for the 1/7 Extreme VTE2 on the maker's store" },
 ]
+equivalent_to = [
+  { spec = "spec/screw/m2.6x12-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"

@@ -23,3 +23,7 @@ performance = [
   { voltage = 7.4, torque_kgcm = 7.5, speed_s = 0.06, source = "doc/meus-racing/shop" },
   { voltage = 8.4, torque_kgcm = 8.5, speed_s = 0.058, source = "doc/meus-racing/shop" },
 ]
+dimensions_mm = [23, 12, 27]
+equivalent_to = [
+  { spec = "spec/servo/micro-25t", match = "close", basis = "dimensions", source = "doc/meus-racing/shop", notes = "Size class from the case dimensions (23x12x27 mm); 25T spline stated on the maker's page; check the mounting holes" },
+]

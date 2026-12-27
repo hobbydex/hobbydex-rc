@@ -3,7 +3,11 @@ brand = "brand/bmt"
 kit = "kit/bmt/802gtx"
 name = "802GTX PRO"
 kind = "kit"
+power = "nitro"
+power_source = "part/bmt/PA0232"
 status = "released"
+announced = "2022-07-05"
+announced_source = "https://www.redrc.net/2022/07/bmt-802gtx-1-8-gt-chassis/"
 documents = ["doc/bmt/802gtx-manual"]
 contains = [
   { part = "part/bmt/PA0068", role = "kit", source = "doc/bmt/802gtx-manual" },
@@ -61,5 +65,6 @@ contains = [
   { part = "part/bmt/PA8147", role = "kit", source = "doc/bmt/802gtx-manual" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/rc-car-18-gt/625-rc-car-bmt-802gtx-pro-18-onroad.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/rc-car-18-gt/625-rc-car-bmt-802gtx-pro-18-onroad.html" },
+  { site = "Red RC", url = "https://www.redrc.net/2022/07/bmt-802gtx-1-8-gt-chassis/", kind = "press" },
 ]

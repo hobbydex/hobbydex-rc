@@ -2,6 +2,11 @@ id = "part/tekno/TKR5389"
 brand = "brand/tekno"
 number = "TKR5389"
 name = "Complete Rear Differential"
+seen_by = "2015-08-01"
+seen_by_source = "https://web.archive.org/web/20150801010702/http://www.teknorc.com:80/product-category/nb48-3-option-parts/"
 name_source = "manual"
 documents = ["doc/tekno/nb48-3-instructions-rev3", "doc/tekno/nb48-instructions"]
 category = "differential"
+fits = [
+  { kit = "kit/tekno/nb48-3", type = "replaces", source = "doc/tekno/nb48-3-instructions-rev3", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

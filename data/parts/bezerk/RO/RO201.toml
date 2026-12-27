@@ -2,9 +2,14 @@ id = "part/bezerk/RO201"
 brand = "brand/bezerk"
 number = "RO201"
 name = "MTS T2 Chassis"
+seen_by = "2022-10-29"
+seen_by_source = "https://web.archive.org/web/20221029194521/https://bezerk.com.au/mts-t2-chassis/"
 name_source = "manufacturer"
 category = "chassis"
 category_source = "curated"
 links = [
-  { site = "Bezerk RC", url = "https://bezerk.com.au/mts-t2-chassis/", kind = "maker" },
+  { site = "Bezerk RC", url = "https://bezerk.com.au/mts-t2-chassis/" },
+]
+fits = [
+  { kit = "kit/raceopt/mts-t2", type = "replaces" },
 ]

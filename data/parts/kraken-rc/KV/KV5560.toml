@@ -4,5 +4,9 @@ number = "KV5560"
 name = "KV5-ShockSpringAdjustingRing"
 name_source = "manual"
 documents = ["doc/kraken-rc/kvs303-kvs301-kraken-rc-vesla-c1e-manual", "doc/kraken-rc/kvs303-manual"]
-category = "misc"
-category_source = "fallback"
+category = "shock"
+fits = [
+  { kit = "kit/kraken-rc/kv5tt", releases = ["release/kraken-rc/KT7707", "release/kraken-rc/KT7710", "release/kraken-rc/KT7712"], type = "replaces", source = "doc/kraken-rc/kt7710-kraken-rc-vekta-artr-owners-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/kraken-rc/vekta-5", releases = ["release/kraken-rc/KV7701", "release/kraken-rc/KV7701Z32", "release/kraken-rc/KV7704", "release/kraken-rc/KV7705"], type = "replaces", source = "doc/kraken-rc/kt7710-kraken-rc-vekta-artr-owners-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/kraken-rc/vesla-5", releases = ["release/kraken-rc/KVS303", "release/kraken-rc/KVS304", "release/kraken-rc/KVS304Z32", "release/kraken-rc/KVS305"], type = "replaces", source = "doc/kraken-rc/kvs303-kvs301-kraken-rc-vesla-c1e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

@@ -2,6 +2,8 @@ id = "part/bmt/PA0058"
 brand = "brand/bmt"
 number = "PA0058"
 name = "C-Clip 13mm"
+seen_by = "2020-09-29"
+seen_by_source = "https://web.archive.org/web/20200929021212/https://www.bmt-team.com/en/parts-bmt-984/74-pa0058-bmt-984-c-clip-13mm-6pcs.html"
 name_source = "manufacturer"
 category = "clip"
 pack_qty = 6
@@ -10,6 +12,9 @@ fits = [
   { kit = "kit/bmt/902", type = "direct" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/74-pa0058-bmt-984-c-clip-13mm-6pcs.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/74-pa0058-bmt-984-c-clip-13mm-6pcs.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/circlip/13mm", match = "functional" },
+]

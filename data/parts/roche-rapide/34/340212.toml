@@ -2,13 +2,19 @@ id = "part/roche-rapide/340212"
 brand = "brand/roche-rapide"
 number = "340212"
 name = "13x1 O-ring"
-seen_by = "2022-12-05"
-seen_by_source = "https://web.archive.org/web/20221205234026/http://www.rocherc.com/index.php?route=product/manufacturer/info&manufacturer_id=14"
+seen_by = "2022-06-25"
+seen_by_source = "https://web.archive.org/web/20220625225252/http://www.rocherc.com/index.php?route=product/product&product_id=1290"
 name_source = "manufacturer"
 category = "o-ring-seal"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20260610023342/https://www.rocherc.com/index.php?route=product/manufacturer/info&manufacturer_id=14", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1290" },
 ]
 equivalent_to = [
   { spec = "spec/o-ring/13x1", match = "functional" },
+]
+applies_to = "Roche Rapide P10W EVO, Roche Rapide P12"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p10w-evo", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12", type = "direct", source = "doc/roche-rapide/shop" },
 ]

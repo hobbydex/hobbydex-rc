@@ -2,6 +2,8 @@ id = "part/bmt/PA0102"
 brand = "brand/bmt"
 number = "PA0102"
 name = "Button Head 3x12mm Screw"
+seen_by = "2022-05-25"
+seen_by_source = "https://web.archive.org/web/20220525163912/https://www.bmt-team.com/en/parts-bmt-984/124-pa0102-bmt-984-button-head-3x12mm-screw-6pcs.html"
 name_source = "manufacturer"
 category = "screw"
 pack_qty = 6
@@ -14,6 +16,11 @@ fits = [
   { kit = "kit/bmt/801gt-ep", type = "direct" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/124-pa0102-bmt-984-button-head-3x12mm-screw-6pcs.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/124-pa0102-bmt-984-button-head-3x12mm-screw-6pcs.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/screw/m3x12-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"

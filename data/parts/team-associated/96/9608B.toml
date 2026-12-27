@@ -2,15 +2,17 @@ id = "part/team-associated/9608B"
 brand = "brand/team-associated"
 number = "9608B"
 name = "Factory Blue B4/T4 Aluminum Wheel Spacer"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 gtin = "784695796089"
-seen_by = "2008-08-04"
-seen_by_source = "https://web.archive.org/web/20080804072117/http://www.teamassociated.com:80/enlarge/9608b.htm"
 name_source = "manual"
 category = "washer-shim"
 color = "blue"
 documents = ["doc/team-associated/cat-t4ft"]
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9034", "release/team-associated/9035", "release/team-associated/9037"] },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9061"] },
 ]
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/9608b-rear-axle-wheel-spacer-blue/" },

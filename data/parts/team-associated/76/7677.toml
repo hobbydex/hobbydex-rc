@@ -4,13 +4,33 @@ number = "7677"
 name = "GT/B4/T4 Diff Rebuild Kit"
 gtin = "784695076778"
 status = "discontinued"
-seen_by = "2025-12-15"
-seen_by_source = "https://web.archive.org/web/20251215184106/https://60years.associatedelectrics.com/diff-rebuild-kit/"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 name_source = "manual"
 category = "differential"
 documents = ["doc/team-associated/cat-t4ft"]
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
   { kit = "kit/team-associated/sr10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/dr10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/70025", "release/team-associated/70025C", "release/team-associated/70025C3", "release/team-associated/70026", "release/team-associated/70026C", "release/team-associated/70026C3", "release/team-associated/70027", "release/team-associated/70028", "release/team-associated/70028C", "release/team-associated/70028C3", "release/team-associated/70036", "release/team-associated/70036C", "release/team-associated/70036C3"] },
+  { kit = "kit/team-associated/pro2-dk10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/pro2-lt10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/pro2-rt10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/pro2-sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/70020", "release/team-associated/70020C", "release/team-associated/70021", "release/team-associated/70021C"] },
+  { kit = "kit/team-associated/prosc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rb10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/90031", "release/team-associated/90031C", "release/team-associated/90032", "release/team-associated/90032C"] },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10b5", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/90011", "release/team-associated/90012", "release/team-associated/90013", "release/team-associated/90023", "release/team-associated/90024", "release/team-associated/90029", "release/team-associated/90030"] },
+  { kit = "kit/team-associated/rc10b61", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8020"] },
+  { kit = "kit/team-associated/rc10sc5", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10sc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/70007", "release/team-associated/70008"] },
+  { kit = "kit/team-associated/rc10t6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/70002", "release/team-associated/70003"] },
+  { kit = "kit/team-associated/reflex-db10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7038", "release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
+  { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/trophy-rat", type = "direct", source = "doc/team-associated/store" },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/diff-rebuild-kit/" } ]

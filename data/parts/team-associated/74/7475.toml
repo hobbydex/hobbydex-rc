@@ -2,8 +2,8 @@ id = "part/team-associated/7475"
 brand = "brand/team-associated"
 number = "7475"
 name = "Front shock body"
-seen_by = "2025-11-12"
-seen_by_source = "https://web.archive.org/web/20251112045517/https://60years.associatedelectrics.com/ft-v2-89-threaded-bodies/"
+seen_by = "2010-09"
+seen_by_source = "doc/team-associated/b44-1-manual-preflight"
 category = "shock"
 documents = ["doc/team-associated/b44-1-manual-preflight"]
 gtin = "784695074750"
@@ -11,3 +11,6 @@ links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-v2-89-threaded-bodies/" },
 ]
 shock_part = "body"
+fits = [
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9034", "release/team-associated/9035", "release/team-associated/9037"] },
+]

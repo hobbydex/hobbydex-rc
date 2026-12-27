@@ -4,8 +4,9 @@ number = "86002"
 name = "Shock Absorbers"
 name_source = "ocr"
 category = "shock"
-documents = ["doc/himoto/option-parts"]
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/exm-16", type = "direct", source = "doc/himoto/option-parts" },
+  { kit = "kit/himoto/mini-cobra-rz1", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
 shock_part = "complete"

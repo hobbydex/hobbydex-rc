@@ -1,0 +1,18 @@
+id = "part/carten/NBA261"
+brand = "brand/carten"
+number = "NBA261"
+name = "8 Spoke Wheel +1mm (Gray)"
+name_source = "manual"
+category = "wheel"
+pack_qty = 4
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/m210", type = "direct", source = "doc/carten/m210-manual" },
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+]
+color = "gray"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for M210R are 12 mm" },
+]
+documents = ["doc/carten/m210-manual", "doc/carten/m210fwd-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/M_Chassis_Tires_wheels/2018/1013/153.html" } ]

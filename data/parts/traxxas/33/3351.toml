@@ -1,8 +1,18 @@
 id = "part/traxxas/3351"
 brand = "brand/traxxas"
 number = "3351"
-name = "3351"
+name = "Motor, Velineon 3500, brushless (assembled with 12-gauge wire and gold-plated bullet connectors)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/37076-3-exploded-transmission-assembly"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/traxxas/3608-090820-2408-parts-0", "doc/traxxas/3708-090820-3708-parts-0", "doc/traxxas/6807-parts-list"]
+category = "motor"
+motor_type = "brushless"
+fits = [
+  { kit = "kit/traxxas/bandit", type = "direct", source = "doc/traxxas/3608-090820-2408-parts-0" },
+  { kit = "kit/traxxas/rustler-2wd", type = "direct", source = "doc/traxxas/3708-090820-3708-parts-0" },
+  { kit = "kit/traxxas/slash-4x4", type = "direct", source = "doc/traxxas/6807-parts-list" },
+]
+
+[unstated]
+winding = "doc/traxxas/3608-090820-2408-parts-0"
+sensored = "doc/traxxas/3608-090820-2408-parts-0"

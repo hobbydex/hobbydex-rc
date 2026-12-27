@@ -4,8 +4,9 @@ number = "06056"
 name = "Chassis"
 name_source = "manual"
 category = "chassis"
-documents = ["doc/himoto/option-parts"]
+documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-10-truck-truggy-atv"]
 fits = [
+  { kit = "kit/himoto/mamba-xr1", type = "direct", source = "doc/himoto/manual-1-10-truck-truggy-atv" },
   { kit = "kit/himoto/python-xv3", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/viper-xst", releases = ["release/himoto/HI6103", "release/himoto/HI6103E", "release/himoto/HI6103M"], type = "direct", source = "doc/himoto/option-parts" },
 ]

@@ -1,10 +1,14 @@
 id = "part/kyosho/ORI40030"
 brand = "brand/kyosho"
 number = "ORI40030"
-name = "ORI40030"
+name = "Battery Wire Set C"
+name_source = "manual"
 seen_by = "2010-08"
 seen_by_source = "doc/kyosho/30843-dmt-ve-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30843-dmt-ve-im", "doc/kyosho/30877t1-t01-mp9e-tki3-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30843-dmt-ve-im", "doc/kyosho/30877t1-t01-mp9e-tki3-im", "doc/kyosho/30895-inferno-mp9e-p", "doc/kyosho/30973-t01-scorpion-xxl-ve-im"]
+category = "wire"
+numbers = ["40030"]
+former_ids = ["part/kyosho/40030"]
+fits = [
+  { kit = "kit/kyosho/inferno-mp9e", type = "replaces", source = "doc/kyosho/30895-inferno-mp9e-p" },
+]

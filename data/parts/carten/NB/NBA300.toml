@@ -1,0 +1,22 @@
+id = "part/carten/NBA300"
+brand = "brand/carten"
+number = "NBA300"
+name = "Spacer Set 3x6x2.5"
+seen_by = "2024-04-19"
+seen_by_source = "https://web.archive.org/web/20240419193734/http://carten-rc.com/a/Products/Parts/M210_Parts/2018/0906/140.html"
+name_source = "manual"
+category = "washer-shim"
+pack_qty = 4
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/carten/m210", type = "direct", source = "doc/carten/m210-manual" },
+  { kit = "kit/carten/m210fwd", type = "direct", source = "doc/carten/m210fwd-manual" },
+  { kit = "kit/carten/t410", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410r", type = "direct", source = "doc/carten/t410-manual" },
+  { kit = "kit/carten/t410fwd", type = "direct", source = "doc/carten/t410fwd-manual" },
+]
+equivalent_to = [
+  { spec = "spec/washer/3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+documents = ["doc/carten/m210-manual", "doc/carten/m210fwd-manual", "doc/carten/t410-manual"]
+links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/Parts/M210_Parts/2018/0906/140.html" } ]

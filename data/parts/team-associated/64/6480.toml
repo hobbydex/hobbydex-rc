@@ -2,15 +2,17 @@ id = "part/team-associated/6480"
 brand = "brand/team-associated"
 number = "6480"
 name = "Rear Spring, Green, 1.90lb"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 gtin = "784695064805"
-seen_by = "2026-07-15"
-seen_by_source = "https://web.archive.org/web/20260715011044/https://60years.associatedelectrics.com/rear-shock-springs-green-1-90-lb-in/"
 category = "shock-spring"
 color = "green"
 documents = ["doc/team-associated/b44-1-manual-preflight", "doc/team-associated/cat-t4ft"]
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
   { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
 ]
 rate_lb_in = 1.9
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rear-shock-springs-green-1-90-lb-in/" } ]

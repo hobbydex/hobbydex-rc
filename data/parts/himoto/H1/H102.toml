@@ -1,0 +1,16 @@
+id = "part/himoto/H102"
+brand = "brand/himoto"
+number = "H102"
+name = "Motor Gear (23T)"
+name_source = "manual"
+category = "pinion"
+category_source = "curated"
+documents = ["doc/himoto/manual-3178-3188-3198"]
+fits = [
+  { kit = "kit/himoto/megae-xb10", type = "direct", source = "doc/himoto/manual-3178-3188-3198" },
+]
+teeth = 23
+
+[unstated]
+pitch = "doc/himoto/manual-3178-3188-3198"
+bore = "doc/himoto/manual-3178-3188-3198"

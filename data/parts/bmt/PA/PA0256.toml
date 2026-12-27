@@ -2,6 +2,8 @@ id = "part/bmt/PA0256"
 brand = "brand/bmt"
 number = "PA0256"
 name = "Shim 5x8x0.5"
+seen_by = "2021-05-11"
+seen_by_source = "https://web.archive.org/web/20210511234021/https://www.bmt-team.com/en/parts-bmt-984/296-pa0256-bmt-shim-5x8x05-6.html"
 name_source = "manufacturer"
 category = "washer-shim"
 pack_qty = 6
@@ -12,6 +14,9 @@ fits = [
   { kit = "kit/bmt/902", type = "direct" },
 ]
 links = [
-  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/296-pa0256-bmt-shim-5x8x05-6.html", kind = "maker" },
+  { site = "BMT Team", url = "https://www.bmt-team.com/en/parts-bmt-984/296-pa0256-bmt-shim-5x8x05-6.html" },
 ]
 pack_qty_basis = "page"
+equivalent_to = [
+  { spec = "spec/washer/5x8x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

@@ -2,6 +2,13 @@ id = "part/jq-products/JQE0095"
 brand = "brand/jq-products"
 number = "JQE0095"
 name = "eCar Aluminium Centre Dogbone Front"
+seen_by = "2016-04-14"
+seen_by_source = "https://web.archive.org/web/20160414101808/http://eu.jqracing.com/product/285/the-jqracing-ecar-centre-dogbone-front"
 name_source = "manufacturer"
 category = "drivetrain"
 documents = ["doc/jq-products/retail-parts-list-2019"]
+material = "aluminium"
+fits = [
+  { kit = "kit/jq-products/the-car-white-edition", releases = ["release/jq-products/JQB0677"], type = "replaces", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/jq-products/the-ecar-black-edition", releases = ["release/jq-products/JQE0777"], type = "replaces", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

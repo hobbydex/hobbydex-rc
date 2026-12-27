@@ -2,12 +2,13 @@ id = "part/roche-rapide/310246"
 brand = "brand/roche-rapide"
 number = "310246"
 name = "Aluminium 4.8x12mm Ballstud, Reinforced"
-seen_by = "2022-12-08"
-seen_by_source = "https://web.archive.org/web/20221208222154/http://www.rocherc.com/image/cache/data/Rapide%20P12%20EVO2/Spare%20Parts/310246-640x480.JPG"
+seen_by = "2022-01-17"
+seen_by_source = "https://web.archive.org/web/20220117170252/http://www.rocherc.com/index.php?route=product/product&product_id=1210"
 name_source = "manufacturer"
 category = "ball-end"
 links = [
   { site = "Roche Rapide", url = "https://web.archive.org/web/20251108103535/https://www.rocherc.com/index.php?route=product/search&tag=Pan+Car&page=2", kind = "archive" },
+  { site = "Roche Rapide", url = "https://www.rocherc.com/index.php?route=product/product&product_id=1210" },
 ]
 pack_qty = 6
 pack_qty_basis = "name"
@@ -17,3 +18,8 @@ equivalent_to = [
 material = "aluminium"
 ball_mm = 4.8
 ball_type = "stud"
+applies_to = "Roche Rapide P12 EVO2, Roche Rapide P12V"
+fits = [
+  { kit = "kit/roche-rapide/rapide-p12-evo2", type = "direct", source = "doc/roche-rapide/shop" },
+  { kit = "kit/roche-rapide/rapide-p12v", type = "direct", source = "doc/roche-rapide/shop" },
+]

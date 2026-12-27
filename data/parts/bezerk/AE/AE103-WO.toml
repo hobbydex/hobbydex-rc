@@ -2,9 +2,14 @@ id = "part/bezerk/AE103-WO"
 brand = "brand/bezerk"
 number = "AE103-WO"
 name = "RC10 Battery Strap"
+seen_by = "2022-10-20"
+seen_by_source = "https://web.archive.org/web/20221020115446/https://bezerk.com.au/rc10-battery-strap/"
 name_source = "manufacturer"
 category = "chassis"
 category_source = "curated"
 links = [
-  { site = "Bezerk RC", url = "https://bezerk.com.au/rc10-battery-strap/", kind = "maker" },
+  { site = "Bezerk RC", url = "https://bezerk.com.au/rc10-battery-strap/" },
+]
+fits = [
+  { kit = "kit/team-associated/rc10", type = "replaces" },
 ]

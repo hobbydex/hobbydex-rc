@@ -7,10 +7,9 @@ kind = "rtr"
 power = "nitro"
 power_source = "part/traxxas/4146"
 status = "released"
-announced = "2012-12-04"
-announced_source = "https://www.redrc.net/2012/12/traxxas-nitro-slash-2wd-sc-truck/"
+seen_by = "2016-02"
+seen_by_source = "https://web.archive.org/web/20160227080007/http://www.amainhobbies.com:80/rc-cars-trucks/traxxas-nitro-slash-3.3-1-10-2wd-rtr-sc-truck-w-tq-2.4ghz-radio-tsm-battery-dc-charger-tra44056-3/p480677?"
 dimensions = { length_mm = 565, width_mm = 296, height_mm = 188, weight_g = 2610, source = "https://traxxas.com/nitro-slash-44056-3" }
-links = [{ site = "Red RC", url = "https://www.redrc.net/2012/12/traxxas-nitro-slash-2wd-sc-truck/", kind = "press" }]
 documents = ["doc/traxxas/44056-3-parts-list", "doc/traxxas/44056-3-owners-manual", "doc/traxxas/44056-3-product-page", "doc/traxxas/youtube-6RPrN-RI-Iw"]
 contains = [
   { part = "part/traxxas/1633", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
@@ -210,8 +209,8 @@ contains = [
   { part = "part/traxxas/4182", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
   { part = "part/traxxas/4184", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
   { part = "part/traxxas/4192", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
-  { part = "part/traxxas/4414X", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
-  { part = "part/traxxas/4418", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
+  { part = "part/traxxas/4414X", role = "listed", source = "doc/traxxas/44056-3-parts-list", notes = "One of the painted bodies 4414X, 4418; the parts list names them all, the box holds one" },
+  { part = "part/traxxas/4418", role = "listed", source = "doc/traxxas/44056-3-parts-list", notes = "One of the painted bodies 4414X, 4418; the parts list names them all, the box holds one" },
   { part = "part/traxxas/4422", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
   { part = "part/traxxas/4423", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
   { part = "part/traxxas/4428", role = "kit", source = "doc/traxxas/44056-3-parts-list" },
@@ -410,3 +409,4 @@ contains = [
   { part = "part/traxxas/9950", role = "option", source = "doc/traxxas/44056-3-parts-list" },
 ]
 notes = "on sale by: the manual's copyright line (c) 2025"
+range = "traxxas/44056-3-colours"

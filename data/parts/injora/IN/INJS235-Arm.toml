@@ -5,9 +5,17 @@ name = "INJS235 35KG Waterproof Brushless Servo Large Torque Digital Servo (INJS
 links = [
   { site = "Injora", url = "https://www.injora.com/products/injora-injs235-35kg-waterproof-brushless-servo-large-torque-digital-servo?variant=48257901101314" },
 ]
-category = "motor"
-motor_type = "brushless"
+category = "servo"
 
-[unstated]
-sensored = "https://www.injora.com/products/injora-injs235-35kg-waterproof-brushless-servo-large-torque-digital-servo?variant=48257901101314"
-winding = "https://www.injora.com/products/injora-injs235-35kg-waterproof-brushless-servo-large-torque-digital-servo?variant=48257901101314"
+torque_kgcm = 35
+performance = [
+  { voltage = 6, torque_kgcm = 25, speed_s = 0.1, source = "doc/injora/store" },
+  { voltage = 8.4, torque_kgcm = 35, speed_s = 0.07, source = "doc/injora/store" },
+]
+voltage = 8.4
+speed_s = 0.07
+dimensions_mm = [40.5, 20, 37.5]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40.5x20x37.5 mm); spline not stated; check the mounting holes" },
+]
+voltage_range = "4.8V - 8.4V"

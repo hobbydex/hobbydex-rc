@@ -3,6 +3,8 @@ brand = "brand/team-associated"
 number = "7664"
 name = "Diff Gear, 52T, 2.60:1"
 status = "discontinued"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 former_names = ["Diff gear 52T"]
 category = "differential"
 gtin = "784695076648"
@@ -11,5 +13,7 @@ links = [
 ]
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9036", "release/team-associated/9038", "release/team-associated/9039", "release/team-associated/9039C", "release/team-associated/9039LC", "release/team-associated/9040", "release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
 ]
 documents = ["doc/team-associated/cat-t4ft"]

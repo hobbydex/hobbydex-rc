@@ -2,13 +2,18 @@ id = "part/jq-products/JQR0033"
 brand = "brand/jq-products"
 number = "JQR0033"
 name = "Receiver Batt NIMH 1200mAh 6V"
+seen_by = "2020-06-05"
+seen_by_source = "https://stories.jqracing.com/wp-sitemap-posts-page-1.xml"
 name_source = "manufacturer"
 category = "battery"
 documents = ["doc/jq-products/retail-parts-list-2019"]
 chemistry = "nimh"
 voltage = 6.0
 
+capacity_mah = 1200
+equivalent_to = [
+  { spec = "spec/battery/nimh-5s-1200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+cells = 5
 [unstated]
-cells = "https://stories.jqracing.com/manuals-other-downloads/"
-capacity = "https://stories.jqracing.com/manuals-other-downloads/"
 connector = "https://stories.jqracing.com/manuals-other-downloads/"

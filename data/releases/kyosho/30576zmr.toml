@@ -4,9 +4,23 @@ brand = "brand/kyosho"
 number = "30576ZMR"
 name = "NISSAN SILVIA S15 equipped with GT Rear Wing Red Metallic"
 status = "discontinued"
+seen_by = "2019-07"
+seen_by_source = "https://web.archive.org/web/20190723154730/https://rc.kyosho.com/ja/discontinued/dis-rccar/miniz/30576zmr.html"
 depicts = { make = "Nissan", model = "Silvia S15" }
-seen_by = "2019-09"
-seen_by_source = "https://web.archive.org/web/20190915080159/https://rc.kyosho.com/en/30576zmr.html"
 gtin = "4548565157617"
 color = "red"
+dimensions = { length_mm = 127.5, height_mm = 43, wheelbase_mm = 90, weight_g = 135, source = "https://rc.kyosho.com/en/30576zmr.html" }
 documents = ["doc/kyosho/30576zmr-product-page"]
+contains = [
+  { part = "part/kyosho/BRG410", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MD006B", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MD007", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MD008B", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MD009P", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MD011", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MD012", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MDT001", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MZ8-1", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MZ8-3", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+  { part = "part/kyosho/MZ8-4", role = "listed", source = "doc/kyosho/30576zmr-product-page" },
+]
