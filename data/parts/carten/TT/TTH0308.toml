@@ -1,0 +1,14 @@
+id = "part/carten/TTH0308"
+brand = "brand/carten"
+number = "TTH0308"
+name = "64Ti (Gr5) CNC Titanium Screw Button Head M3x8"
+name_source = "manual"
+category = "screw"
+fits = [
+  { kit = "kit/carten/t410d", type = "direct", source = "doc/carten/t410d-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "titanium"
+documents = ["doc/carten/t410d-manual"]

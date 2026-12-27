@@ -13,12 +13,11 @@ category = "bearing"
 category_source = "curated"
 seal = "rubber"
 applies_to = "Traxxas Compatible Nitro Rustler .15"
+fits = [
+  { kit = "kit/traxxas/nitro-rustler", type = "direct", source = "doc/fast-eddy/store", notes = "Listed for the Traxxas Compatible Nitro Rustler .15" },
+]
 links = [
   { site = "Fast Eddy Bearings", url = "https://www.fasteddybearings.com/products/traxxas-nitro-rustler-15-sealed-bearing-kit" },
 ]
 pack_qty = 19
 pack_qty_basis = "includes"
-fits = [
-  { kit = "kit/traxxas/rustler-2wd", type = "family", source = "doc/fast-eddy/store", notes = "The part names only the rustler family (link_car_kits.py)" },
-  { kit = "kit/traxxas/rustler-4x4", type = "family", source = "doc/fast-eddy/store", notes = "The part names only the rustler family (link_car_kits.py)" },
-]
