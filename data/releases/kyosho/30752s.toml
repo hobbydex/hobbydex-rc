@@ -9,5 +9,27 @@ depicts = { make = "Daihatsu", model = "Copen" }
 provenance = "Discontinued: Kyosho's page lists it as discontinued, read 2026-12-27. Its title there is \"R/C EP COMPACT CAR DAIHATSU COPEN SILVER\"; the text names the MINI-Z Lit"
 kind = "rtr"
 status = "discontinued"
-dimensions = { length_mm = 100, height_mm = 26, weight_g = 100, source = "https://rc.kyosho.com/en/30752s.html" }
+seen_by = "2017-10"
+seen_by_source = "https://web.archive.org/web/20171031231250/http://rc.kyosho.com/media/catalog/product/cache/4/small_image/500x375/9df78eab33525d08d6e5fb8d27136e95/3/0/30752s_30752s_pc1_m.jpg"
+dimensions = { length_mm = 100, width_mm = { min = 48, max = 52 }, height_mm = 26, weight_g = 100, source = "https://rc.kyosho.com/en/30752s.html" }
 documents = ["doc/kyosho/30752s-product-page", "doc/kyosho/miniz-lit-m"]
+contains = [
+  { part = "part/kyosho/LT001", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT003", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT004", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT005", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT006", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT007", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT008", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT009", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT011", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT012", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT013", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT014", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LT015", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LTH002", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/LTT002", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/MCG002S", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/MV12", role = "listed", source = "doc/kyosho/30752s-product-page" },
+  { part = "part/kyosho/MZ8-1", role = "listed", source = "doc/kyosho/30752s-product-page" },
+]

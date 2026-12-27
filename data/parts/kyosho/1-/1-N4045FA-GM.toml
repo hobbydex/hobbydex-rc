@@ -9,12 +9,22 @@ pack_qty_basis = "page"
 name_ja = "ナット(M4x4.5)フランジ (アルミ/ガンメタ/4入)"
 name_source = "manual"
 gtin = "4548565293278"
-documents = ["doc/kyosho/v-one-r4-151117"]
+documents = ["doc/kyosho/v-one-r4-151117", "doc/kyosho/1-n4045fa-gm-product-page"]
 category = "nut"
 notes = "English translated by Hobbydex from the maker's Japanese name (name_ja)"
 color = "gun metal"
 fits = [
   { kit = "kit/kyosho/v-one-r4", type = "direct", source = "doc/kyosho/v-one-r4-151117", notes = "Marked for the R4 (standard part) in Kyosho's V-ONE R4 series parts acceptable list" },
+  { kit = "kit/kyosho/fazer-d2", type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp10e", releases = ["release/kyosho/34110", "release/kyosho/34116"], type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp11", type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp9", releases = ["release/kyosho/33011", "release/kyosho/33013", "release/kyosho/33021c"], type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp9e", releases = ["release/kyosho/34111c"], type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo-3-0", releases = ["release/kyosho/33012t3", "release/kyosho/33012t4"], type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/optima-mid", releases = ["release/kyosho/30622", "release/kyosho/30643"], type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/optima-pro", releases = ["release/kyosho/30620"], type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/turbo-optima", releases = ["release/kyosho/30623"], type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/ultima-pro", releases = ["release/kyosho/30626"], type = "direct", source = "doc/kyosho/1-n4045fa-gm-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 material = "aluminium"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/1-n4045fa-gm.html" } ]

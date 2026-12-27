@@ -43,7 +43,10 @@ on the branch first (the reason printed says so).
 Not regressions: values added; values that only differ in form (TOML layout,
 whitespace, letter form of a URL: https, no www, no trailing slash); a convention
 value (pack_qty without a stated basis, material "unknown") replaced by any value;
-a row that keeps every value and only gains some (a releases list that grows); and
+a row that keeps every value and only gains some (a releases list that grows); a
+contains row folded into another row of the same part that the base had too, one paper
+in place of two, while the record keeps the other paper in documents and no count or
+note is lost (see folded_into); and
 a replaces row of fits that link_upgrades.py derives (see derive_upgrades): it is
 recomputed from the stock and option rows, so it is a loss only when the head
 does not derive it and the basis is lost, which the stock and option rows show.
@@ -554,6 +557,13 @@ class Check:
                 left[c] -= 1
             else:
                 added.append(x)
+        if k == "contains":
+            into = [(r, folded_into(r, ov, nv, n.get("documents", []))) for r in removed]
+            for r, src in into:
+                if src:
+                    self.count(kind, k, "removed")
+                    self.event(kind, rid, k, "removed", r, MISSING, False, f"folded into the part's row of {src}")
+            removed = [r for r, src in into if not src]
         used = [False] * len(added)
         pure = []
         for r in removed:
@@ -676,6 +686,47 @@ def repointed(row, rows, supersedes):
                       and x.get("source") == row.get("source") for x in rows):
         return new_id
     return None
+
+
+def folded_into(row, old_rows, new_rows, documents):
+    """The source of the row that a removed contains row was folded into (hobbydex-tools tools/contains_rows.py), or
+    None when the removal is a loss. The row that stays names the same part, was in the old rows with its role and
+    source, and is of another paper in the same role, or an option or kit row where the removed one was listed. The
+    removed row's paper stays with the record, and its count and note are those of the rows that stay. A step is the
+    numbering of its own paper and goes with it."""
+    if not isinstance(row, dict) or not row.get("part") or not row.get("source"):
+        return None
+    part, role, src = row["part"], row.get("role"), row["source"]
+    old = [x for x in old_rows if isinstance(x, dict) and x.get("part") == part]
+    new = [x for x in new_rows if isinstance(x, dict) and x.get("part") == part]
+    if any((x.get("role"), x.get("source")) == (role, src) for x in new):
+        return None   # the paper still has a row: one of its own went
+    if src not in documents and not any(x.get("listed_in") == src for x in new):
+        return None
+    held = {(x.get("role"), x.get("source")) for x in old}
+    qty = _qty([x for x in old if (x.get("role"), x.get("source")) == (role, src)])
+    for x in new:
+        if not x.get("source") or (x.get("role"), x["source"]) not in held:
+            continue
+        if x.get("role") != role and not (role == "listed" and x.get("role") in ("kit", "option")):
+            continue
+        stay = [y for y in new if (y.get("role"), y.get("source")) == (x.get("role"), x["source"])]
+        if qty is not None and qty != _qty(stay):
+            continue
+        if row.get("notes") and row["notes"] not in {y.get("notes") for y in stay}:
+            continue
+        if row.get("listed_in") and not {y.get("listed_in") for y in stay} | {y["source"] for y in stay} >= {row["listed_in"]}:
+            continue
+        if set(row) - {"part", "role", "source", "qty", "step", "notes", "listed_in"}:
+            continue
+        return x["source"]
+    return None
+
+
+def _qty(rows):
+    """The count one paper gives for a part over its rows; None when no row states one."""
+    counts = [x["qty"] for x in rows if "qty" in x]
+    return sum(counts) if counts else None
 
 
 PROVENANCE = {"source", "sources"}
