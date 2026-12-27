@@ -2,16 +2,17 @@ id = "release/yokomo/dp-jzxa"
 kit = "kit/yokomo/drift-package"
 brand = "brand/yokomo"
 number = "DP-JZXA"
-name = "Drift Package (DP-JZXA)"
+name = "Drift Package KUNNY'Z JZX100 CHASER"
 kind = "kit"
 status = "discontinued"
-documents = ["doc/yokomo/dp-jzxa-product-page", "doc/yokomo/drift-package-type-b-manual", "doc/yokomo/drift-package-type-b-manual-english"]
-seen_by = "2026-10"
-seen_by_source = "https://www.teamyokomo.com/products/dp-jzxa"
+depicts = { make = "Toyota", model = "Chaser" }
+documents = ["doc/yokomo/dp-jzxa-product-page", "doc/yokomo/drift-package-type-b-manual", "doc/yokomo/drift-package-type-b-manual-english", "doc/yokomo/2006-yokomo-catalog"]
+seen_by = "2006-10"
+seen_by_source = "doc/yokomo/2006-yokomo-catalog"
 links = [
   { site = "Yokomo", url = "https://www.teamyokomo.com/products/dp-jzxa" },
 ]
-notes = "The store lists only the item number for this kit (no title, tags or status)"
+notes = "Yokomo's catalogues print DP-JZX (from 2006 to 2015); its store sells it as DP-JZXA"
 contains = [
   { part = "part/yokomo/SD-008HG", role = "listed", source = "doc/yokomo/drift-package-type-b-manual" },
   { part = "part/yokomo/SD-501SAS", role = "listed", source = "doc/yokomo/drift-package-type-b-manual" },
