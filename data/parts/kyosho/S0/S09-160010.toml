@@ -2,9 +2,17 @@ id = "part/kyosho/S09-160010"
 brand = "brand/kyosho"
 number = "S09-160010"
 name = "O-Ring 2x1 (2pcs/SIRIO S09)"
+seen_by = "2016-11-29"
+seen_by_source = "https://web.archive.org/web/20161129072403/http://rc.kyosho.com:80/ja/sirio/9engine.html"
+pack_qty = 2
+pack_qty_basis = "name"
 name_source = "manual"
 category = "o-ring-seal"
 documents = ["doc/kyosho/31010-kf01-parts-list-v01", "doc/kyosho/kf01_parts_list_v01"]
 fits = [
   { kit = "kit/kyosho/kf01", type = "direct", source = "doc/kyosho/31010-kf01-parts-list-v01" },
+  { kit = "kit/kyosho/spada-09l", type = "direct", source = "doc/kyosho/31003-spada-09l-p" },
+]
+equivalent_to = [
+  { spec = "spec/o-ring/2x1", match = "functional" },
 ]
