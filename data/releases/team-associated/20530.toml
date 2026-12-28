@@ -18,10 +18,10 @@ links = [
 ]
 documents = ["doc/team-associated/20530-page", "doc/team-associated/27201-324s-rtr-charger-manual", "doc/team-associated/lipo-safety-instructions-and-warnings", "doc/team-associated/pressrelease-020221-pro4-sc10-parts-list", "doc/team-associated/reedy-27110-27111-servos-press-release", "doc/team-associated/xp120-dvc-manual-waden-online", "doc/team-associated/20530-pro4-manual-1-28-2021", "doc/team-associated/907-reedy-motor-manual-sl4-web", "doc/team-associated/reedy-esc-sc600bl-manual", "doc/team-associated/20530c-page"]
 needs = [
-  { item = "battery", source = "doc/team-associated/20530-page" },
-  { item = "charger", source = "doc/team-associated/20530-page", note = "Radio control battery charger for battery used (#27201 Reedy balance Charger)" },
   { item = "battery", source = "doc/team-associated/20530c-page" },
   { item = "charger", source = "doc/team-associated/20530c-page", note = "Radio control battery charger for battery used (#27201 Reedy balance Charger)" },
+  { item = "battery", source = "doc/team-associated/20530-page" },
+  { item = "charger", source = "doc/team-associated/20530-page", note = "Radio control battery charger for battery used (#27201 Reedy balance Charger)" },
 ]
 contains = [
   { part = "part/team-associated/29203", role = "listed", source = "doc/team-associated/xp120-dvc-manual-waden-online" },
