@@ -60,6 +60,9 @@ number or model of the platform is not seen.
 
 Own numbers (`test_parts.py`, hard): `part-name-own-number` fails a part whose name starts with its own number ("02107 Clutch bell" of 004-02107), for the makers of `rules.OWN_NUMBER_IN_FRONT`.
 
+Shop numbers (`test_parts.py`, hard): `shop-number-twin` fails two parts with one barcode whose numbers are equal but for a
+prefix (SEHREEFS07 and REEFS07). The maker's number is the id, the shop's goes in `numbers`, the old id in `former_ids`.
+
 Tamiya's two number forms (`test_parts.py`, hard): `tamiya-number-twin` fails a spare held twice, as 9805629 and as
 19805629. The pairs held before 2026-12-27 are listed in `tests/invariants/tamiya-number-twins.toml`, which only gets shorter.
 
