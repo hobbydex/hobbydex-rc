@@ -7,10 +7,9 @@ seen_by = "2023-05-30"
 seen_by_source = "https://web.archive.org/web/20230530150557/https://rc.kyosho.com/en/umw509.html"
 gtin = "4548565087112"
 fits = [
-  { kit = "kit/kyosho/ultima-db", type = "direct", source = "doc/kyosho/30856-ultima-db-rs-p" },
+  { kit = "kit/kyosho/ultima-db", type = "replaces", source = "doc/kyosho/30856-ultima-db-rs-p" },
   { kit = "kit/kyosho/ultima-rb5", type = "direct", source = "doc/kyosho/30074sp-ultima-rb5-sp-p" },
   { kit = "kit/kyosho/ultima-sc", type = "replaces", source = "doc/kyosho/30850-ultima-sc-r-p", notes = "Also listed by doc/kyosho/30855-ultima-sc-rs-p" },
-  { kit = "kit/kyosho/ultima-db", type = "replaces", source = "doc/kyosho/30856-ultima-db-rs-p" },
 ]
 category = "chassis"
 documents = ["doc/kyosho/umw509-product-page", "doc/kyosho/30855-ultima-sc-rs-p", "doc/kyosho/30856-ultima-db-rs-p"]
