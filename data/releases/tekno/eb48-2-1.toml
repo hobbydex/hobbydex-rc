@@ -6,9 +6,10 @@ kind = "kit"
 status = "discontinued"
 announced = "2022-09-23"
 announced_source = "https://www.youtube.com/watch?v=dNBUxO92mv4"
-notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page; no item number or release date is stated"
+notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page"
 links = [
   { site = "Tekno RC", url = "https://www.teknorc.com/legacy-vehicles/" },
+  { site = "Tekno RC", url = "https://web.archive.org/web/20220929182258/https://www.teknorc.com/shop/tkr9003-eb48-2-1-1-8th-4wd-competition-electric-buggy-kit/", kind = "archive" },
 ]
 documents = ["doc/tekno/eb482-1-instructions", "doc/tekno/youtube-dNBUxO92mv4"]
 contains = [
@@ -116,7 +117,6 @@ contains = [
   { part = "part/tekno/TKR8727X", role = "option", source = "doc/tekno/eb482-1-instructions" },
   { part = "part/tekno/TKR8730", role = "kit", source = "doc/tekno/eb482-1-instructions" },
   { part = "part/tekno/TKR9002B", role = "kit", source = "doc/tekno/eb482-1-instructions" },
-  { part = "part/tekno/TKR9003", role = "kit", source = "doc/tekno/eb482-1-instructions" },
   { part = "part/tekno/TKR9010", role = "kit", source = "doc/tekno/eb482-1-instructions" },
   { part = "part/tekno/TKR9011", role = "kit", source = "doc/tekno/eb482-1-instructions" },
   { part = "part/tekno/TKR9017", role = "kit", source = "doc/tekno/eb482-1-instructions" },
@@ -207,3 +207,8 @@ contains = [
   { part = "part/tekno/TKRBB15214", role = "option", source = "doc/tekno/eb482-1-instructions" },
   { part = "part/tekno/TKR12215", role = "kit", source = "doc/tekno/eb482-1-instructions" },
 ]
+number = "TKR9003"
+gtin = "810020552799"
+
+[sources]
+number = "https://web.archive.org/web/20220929182258/https://www.teknorc.com/shop/tkr9003-eb48-2-1-1-8th-4wd-competition-electric-buggy-kit/"
