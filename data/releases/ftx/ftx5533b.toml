@@ -12,7 +12,7 @@ announced_source = "https://www.bigsquidrc.com/ftx-vantage-2-0-1-10-4wd-rtr-bugg
 links = [
   { site = "Big Squid RC", url = "https://www.bigsquidrc.com/ftx-vantage-2-0-1-10-4wd-rtr-buggy/", kind = "press" },
 ]
-documents = ["doc/ftx/ftx5533b-product-page", "doc/ftx/ftx5533b-ftx-vantage-2-0-manual", "doc/ftx/ftx5533b-vantage-2-0-optional-extras"]
+documents = ["doc/ftx/ftx5533b-product-page", "doc/ftx/ftx5533b-ftx-vantage-2-0-manual", "doc/ftx/ftx5533b-vantage-2-0-optional-extras", "doc/ftx/cml-vantage-2-manual"]
 contains = [
   { part = "part/ftx/FTX6201", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6202", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
@@ -82,21 +82,21 @@ contains = [
   { part = "part/ftx/FTX6273", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6275", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6278", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
-  { part = "part/ftx/FTX6280", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
-  { part = "part/ftx/FTX6281", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
-  { part = "part/ftx/FTX6282", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
+  { part = "part/ftx/FTX6280", role = "listed", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
+  { part = "part/ftx/FTX6281", role = "listed", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
+  { part = "part/ftx/FTX6282", role = "listed", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6285", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6286", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
-  { part = "part/ftx/FTX6287", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
+  { part = "part/ftx/FTX6287", role = "listed", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6289BL", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
-  { part = "part/ftx/FTX6289R", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
+  { part = "part/ftx/FTX6289R", role = "listed", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6290BL", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6290R", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6300B", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
-  { part = "part/ftx/FTX6300W", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
+  { part = "part/ftx/FTX6300W", role = "listed", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6301B", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
-  { part = "part/ftx/FTX6301W", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
-  { part = "part/ftx/FTX6305W", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
+  { part = "part/ftx/FTX6301W", role = "listed", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
+  { part = "part/ftx/FTX6305W", role = "listed", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6320", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6351", role = "option", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6352", role = "option", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
@@ -164,3 +164,5 @@ contains = [
   { part = "part/ftx/FTX6558", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
   { part = "part/ftx/FTX6559W", role = "kit", source = "doc/ftx/ftx5533b-ftx-vantage-2-0-manual" },
 ]
+former_ids = ["release/ftx/vantage-2"]
+color = "blue"
