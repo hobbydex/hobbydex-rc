@@ -12,3 +12,6 @@ fits = [
   { kit = "kit/yokomo/bd9", type = "direct", source = "doc/yokomo/mrtc-bd10-bd10-9-parts-list-v13", notes = "On the parts list of the BD9 2019" },
 ]
 category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/3x7x3", match = "close", notes = "Width not stated in the name; 3 mm is the standard width of a 3x7 bearing (MR73)" },
+]
