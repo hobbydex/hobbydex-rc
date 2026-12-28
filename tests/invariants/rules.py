@@ -116,7 +116,7 @@ def near_dup_key(model):
 
 # depicts-model-respelled: two names of one make that are the same letters in the same order and still two cars: "86 GT" is
 # the GT grade of the Japanese Toyota 86, "GT86" the car's European name.
-RESPELLED_KEPT = {("Toyota", "gt86")}
+RESPELLED_KEPT = {("Toyota", "86gt")}   # the sorted words
 
 
 def respelled_keys(model):
