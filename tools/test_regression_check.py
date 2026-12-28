@@ -131,6 +131,14 @@ class Derived(unittest.TestCase):
         releases[0]["contains"][1]["role"] = "listed"
         self.assertEqual(rc.derive_upgrades(parts, releases), {})
 
+    def test_the_makers_row_that_names_the_stock_part_derives_no_second_row(self):
+        parts, releases = upgrade_fixture()
+        own = {"kit": "kit/a/k", "type": "replaces", "source": "doc/a/store"}
+        parts["part/a/X1"]["fits"] = [own]
+        self.assertEqual(len(rc.derive_upgrades(parts, releases)["part/a/X1"]), 1)
+        parts["part/a/X1"]["fits"] = [dict(own, replaces="part/a/S1")]
+        self.assertEqual(rc.derive_upgrades(parts, releases), {})
+
     def test_gained_only(self):
         self.assertTrue(rc.gained_only({"k": 1, "releases": ["a"]}, {"k": 1, "releases": ["a", "b"]}))
         self.assertFalse(rc.gained_only({"k": 1, "releases": ["a"]}, {"k": 2, "releases": ["a", "b"]}))
@@ -208,6 +216,14 @@ class Repository(unittest.TestCase):
         # the stock part's renamed: that change is a regression of its own (a stated name changed); the fits row is not
         self.assertEqual([(e["id"], e["field"]) for e in ck.events if e["regression"]], [("part/a/S1", "name")])
         self.assertTrue(any(e["field"] == "fits" and "not derived" in e["reason"] for e in ck.events))
+
+    def test_the_stock_part_put_on_the_makers_own_row_is_no_loss(self):
+        own = '{ kit = "kit/a/k", type = "replaces", source = "doc/a/m", notes = "Listed by the maker" }'
+        derived = f'{{ kit = "kit/a/k", type = "replaces", replaces = "part/a/S1", source = "doc/a/m", notes = "{self.NOTE}" }}'
+        named = own.replace('"replaces",', '"replaces", replaces = "part/a/S1",')
+        for before in (own, f"{own}, {derived}"):
+            ck = self.check(self.files("Wheel Hex Adapter", before), self.files("Wheel Hex Adapter", named))
+            self.assertEqual([e for e in ck.events if e["regression"]], [], before)
 
     PART = 'id = "part/a/P1"\nbrand = "brand/a"\nname = "ESC"\nlinks = [ { url = "https://maker.example/p/1" } ]\n'
 

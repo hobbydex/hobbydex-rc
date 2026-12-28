@@ -639,8 +639,9 @@ def derive_upgrades(parts, releases):
     """part id -> {canon(row)}: the replaces rows link_upgrades.py derives. An upgrade X of a stock part S (same brand
     and base name, X aluminium, carbon, steel or titanium, S plastic or no material, or steel for titanium) gets a row
     for each kit K that holds S in its box and that X fits or is an option of, unless X's maker-stated direct or
-    modification row for K stands (maybe_derive). parts: id -> record; releases: the release
-    records. Same rules as tools/link_upgrades.py: change both together."""
+    modification row for K stands (maybe_derive) or a row of X that is not derived names S for K: the linker puts S on the
+    maker's own replaces row where that names no part. parts: id -> record; releases: the release records. Same rules as
+    hobbydex-tools rust/hobbydex-link upgrades.rs: change both together."""
     stock_in, option_in, box_in = collections.defaultdict(set), collections.defaultdict(dict), collections.defaultdict(set)
     for r in releases:
         for c in r.get("contains", []):
@@ -673,6 +674,9 @@ def derive_upgrades(parts, releases):
                 if s == x or parts[s].get("material") not in LINK_BETTER[mx]:
                     continue
                 for k in sorted(stock_in[s] & set(kits_x)):
+                    if any(f.get("kit") == k and f.get("replaces") == s and f.get("notes") != LINK_NOTE
+                           for f in parts[x].get("fits", [])):
+                        continue
                     if kits_x[k] and maybe_derive(parts[x].get("fits", []), k, k in box_in[x]):
                         out[x].add(canon(dict(kit=k, type="replaces", replaces=s, source=kits_x[k], notes=LINK_NOTE)))
     return out
