@@ -21,7 +21,6 @@ fits = [
   { kit = "kit/kyosho/lazer-zx-5", type = "direct", source = "doc/kyosho/30077-lazer-zx5-sp-p" },
   { kit = "kit/kyosho/nexxt", type = "direct", source = "doc/kyosho/30834-t01-nexxt-rs-spop" },
   { kit = "kit/kyosho/pure-ten-kx-one", type = "direct", source = "doc/kyosho/30101-kx-one-p" },
-  { kit = "kit/kyosho/sandmaster", type = "direct", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
   { kit = "kit/kyosho/spada-09l", type = "direct", source = "doc/kyosho/31003-spada-09l-p" },
   { kit = "kit/kyosho/tf-5", type = "direct", source = "doc/kyosho/30822-tf5-readyset-mm-p" },
   { kit = "kit/kyosho/tf-6", type = "direct", source = "doc/kyosho/30024-tf6-p" },
@@ -32,14 +31,15 @@ fits = [
   { kit = "kit/kyosho/v-one-r4", type = "direct", source = "doc/kyosho/v-one-r4-evo-parts-list-v02" },
   { kit = "kit/kyosho/v-one-rr", type = "direct", source = "doc/kyosho/31102-vone-rr-p" },
   { kit = "kit/kyosho/v-one-rr-evo", type = "direct", source = "doc/kyosho/31255-vonerr-evo-p" },
-  { kit = "kit/kyosho/v-one-rrr", type = "direct", source = "doc/kyosho/31256-vonerrr-p" },
+  { kit = "kit/kyosho/v-one-rrr", type = "direct", source = "doc/kyosho/31256-vonerrr-p", notes = "Also listed by doc/kyosho/31259-vonerrr-evo-p" },
   { kit = "kit/kyosho/v-one-s3", type = "direct", source = "doc/kyosho/31349-v-one-s3-evo-gt-r-p" },
-  { kit = "kit/kyosho/v-one-sr", type = "direct", source = "doc/kyosho/31588-t01-v-one-sr-gxr15-spop" },
+  { kit = "kit/kyosho/v-one-sr", type = "replaces", source = "doc/kyosho/31588-t01-v-one-sr-gxr15-spop" },
   { kit = "kit/kyosho/fantom-gp", type = "direct", source = "doc/kyosho/31041-fantom-sports-p" },
   { kit = "kit/kyosho/lazer-zx-s", type = "direct", source = "doc/kyosho/30075-lazerzx-evo-p" },
   { kit = "kit/kyosho/spada-09", type = "direct", source = "doc/kyosho/31321-spada09-m" },
   { kit = "kit/kyosho/ultima-rb5", type = "direct", source = "doc/kyosho/30074-ultima-rb5-m" },
+  { kit = "kit/kyosho/sandmaster", type = "replaces", source = "doc/kyosho/30831t4-t01-sanmaster-spop", notes = "Also listed by doc/kyosho/30831-t02-sandmaster-rs-spop" },
 ]
 category = "ball-end"
 ball_mm = 4.8
-documents = ["doc/kyosho/30024-tf6-p", "doc/kyosho/30025-tf6sp-t01-spop", "doc/kyosho/30026-t01-tf7-spop", "doc/kyosho/fw-05-060322"]
+documents = ["doc/kyosho/30024-tf6-p", "doc/kyosho/30025-tf6sp-t01-spop", "doc/kyosho/30026-t01-tf7-spop", "doc/kyosho/fw-05-060322", "doc/kyosho/30831t4-t01-sanmaster-spop", "doc/kyosho/30832t4-t01-sandmaster-spop", "doc/kyosho/31259-vonerrr-evo-p"]

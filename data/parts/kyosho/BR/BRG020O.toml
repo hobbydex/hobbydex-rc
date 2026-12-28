@@ -4,13 +4,15 @@ number = "BRG020O"
 name = "Open Bearing (4x8x2)"
 status = "discontinued"
 gtin = "4955439006696"
-seen_by = "2010"
-seen_by_source = "doc/kyosho/30850-ultima-sc-r-m"
+seen_by = "2008-07"
+seen_by_source = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m"
 name_source = "manual"
-documents = ["doc/kyosho/30850-ultima-sc-r-m", "doc/kyosho/30850-ultima-sc-r-p"]
+documents = ["doc/kyosho/30850-ultima-sc-r-m", "doc/kyosho/30850-ultima-sc-r-p", "doc/kyosho/31384-fazer-vauxhall-as-body-p", "doc/kyosho/31396-fazer-mclaren-f1-gtr-m"]
 category = "bearing"
 fits = [
   { kit = "kit/kyosho/ultima-sc", type = "direct", source = "doc/kyosho/30850-ultima-sc-r-m" },
+  { kit = "kit/kyosho/pureten-fazer-gp", type = "direct", source = "doc/kyosho/31384-fazer-vauxhall-as-body-p" },
+  { kit = "kit/kyosho/tf-5", type = "direct", source = "doc/kyosho/30822-tf5-readyset-mm-p" },
 ]
 
 equivalent_to = [
@@ -20,3 +22,5 @@ seal = "open"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/brg020o.html" } ]
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+pack_qty = 2
+pack_qty_basis = "manual"
