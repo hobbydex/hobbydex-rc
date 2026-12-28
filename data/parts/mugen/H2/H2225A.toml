@@ -6,3 +6,6 @@ name_source = "manufacturer"
 notes = "Revision letter of H2225: the parts lists print it small after the number"
 category = "gear"
 documents = ["doc/mugen/mrx6x-part-list-ja"]
+fits = [
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "replaces", source = "doc/mugen/mrx6x-part-list", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

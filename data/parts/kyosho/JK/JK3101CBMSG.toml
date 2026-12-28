@@ -5,9 +5,10 @@ name = "1/10 SHORT COURSE TOMAHAWK Medium Soft Glued Black"
 seen_by = "2026-11-24"
 seen_by_source = "https://rc.kyosho.com/en/jk3101cbmsg.html"
 gtin = "4548565536191"
-documents = ["doc/kyosho/rc-newitem-2026-12-parts"]
+documents = ["doc/kyosho/rc-newitem-2026-12-parts", "doc/kyosho/jk3101cbmsg-product-page"]
 fits = [
   { kit = "kit/kyosho/tomahawk", type = "direct", source = "doc/kyosho/rc-newitem-2026-12-parts" },
+  { kit = "kit/kyosho/2rsa", releases = ["release/kyosho/34364", "release/kyosho/34365"], type = "direct", source = "doc/kyosho/jk3101cbmsg-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 notes = "Kyosho lists it among the new items of December 2026"
 category = "tire"

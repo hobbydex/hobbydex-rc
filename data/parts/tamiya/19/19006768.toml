@@ -2,8 +2,14 @@ id = "part/tamiya/19006768"
 brand = "brand/tamiya"
 number = "19006768"
 name = "H Parts"
-seen_by = "2025-08-22"
-seen_by_source = "https://web.archive.org/web/20250822070943/https://www.tamiyausa.com/media/files/51622ml-1251-f6c1.pdf"
+seen_by = "2019-08"
+seen_by_source = "doc/tamiya/51622-manual"
 name_source = "manual"
 category = "parts-tree"
 documents = ["doc/tamiya/51622-manual"]
+links = [
+  { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/18689-19006768", kind = "fan-site" },
+]
+fits = [
+  { kit = "kit/tamiya/tt-02", releases = ["release/tamiya/57916", "release/tamiya/58674"], type = "replaces", source = "doc/tamiya/51622-toyota-gr-supra", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
