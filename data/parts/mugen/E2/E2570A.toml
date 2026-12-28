@@ -9,3 +9,7 @@ links = [
   { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/FRONT-DAMPER-STAY-CFRP-MBX-8T/E2570a" },
 ]
 material = "carbon"
+fits = [
+  { kit = "kit/mugen/mbx8t", releases = ["release/mugen/mbx8t"], type = "replaces", source = "doc/mugen/mbx8t-part-list", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/mugen/mbx8t-eco", releases = ["release/mugen/mbx8te"], type = "replaces", source = "doc/mugen/mbx8t-part-list", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

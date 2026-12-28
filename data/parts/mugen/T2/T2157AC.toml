@@ -6,3 +6,6 @@ name_source = "manufacturer"
 notes = "Revision letter of T2157A: the parts lists print it small after the number"
 category = "suspension"
 documents = ["doc/mugen/mtx7r-part-list-ja"]
+fits = [
+  { kit = "kit/mugen/mtx7", releases = ["release/mugen/t2006"], type = "replaces", source = "doc/mugen/mtx7r-part-list", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

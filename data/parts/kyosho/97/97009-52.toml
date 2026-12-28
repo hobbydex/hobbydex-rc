@@ -1,10 +1,10 @@
 id = "part/kyosho/97009-52"
 brand = "brand/kyosho"
 number = "97009-52"
-former_ids = ["part/kyosho/97009"]
+former_ids = ["part/kyosho/97009", "part/kyosho/BSW74"]
 name = "Shock Shaft (3x52mm/BSW74)"
-seen_by = "2021-10-27"
-seen_by_source = "https://web.archive.org/web/20211027101407/https://rc.kyosho.com/ja/97009-52.html"
+seen_by = "2004-12-04"
+seen_by_source = "https://web.archive.org/web/20041204132714/http://www.kyosho.com:80/manuals/31192-mp75sports-manual.pdf"
 gtin = "4548565109401"
 pack_qty = 2
 pack_qty_basis = "page"
@@ -16,17 +16,22 @@ fits = [
   { kit = "kit/kyosho/inferno-gt2-ve", type = "direct", source = "doc/kyosho/30935-mm01-infernogt2veracespec-spop" },
   { kit = "kit/kyosho/inferno-mp7-5", type = "direct", source = "doc/kyosho/31279-inferno-mp75-spo4-mm-p" },
   { kit = "kit/kyosho/nitro-tracker", type = "direct", source = "doc/kyosho/33101-nitro-tracker-spop" },
-  { kit = "kit/kyosho/dst", releases = ["release/kyosho/31097t2"], type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-gt", releases = ["release/kyosho/31815"], type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-us-sports", releases = ["release/kyosho/31277sg"], type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-ve", releases = ["release/kyosho/30875", "release/kyosho/30876m"], type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/dst", type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-gt", type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-us-sports", type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-ve", type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
   { kit = "kit/kyosho/rock-force", type = "direct", source = "doc/kyosho/97009-52-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/landmax-2", type = "replaces", source = "doc/kyosho/landmax2-060322", notes = "Marked for the Land Max 2 (option part) in Kyosho's Land Max 2 parts acceptable list" },
 ]
 category = "shock"
-documents = ["doc/kyosho/97009-52-product-page", "doc/kyosho/31279-inferno-mp75-spo4-mm-p"]
+documents = ["doc/kyosho/97009-52-product-page", "doc/kyosho/31279-inferno-mp75-spo4-mm-p", "doc/kyosho/30875-inferno-ve-im-p", "doc/kyosho/31081-inferno-mp75-p", "doc/kyosho/31097-dst-readyset-mm-p", "doc/kyosho/landmax2-060322"]
 shock_part = "shaft"
 shaft_mm = 3
 length_mm = 52
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/97009-52.html" },
 ]
+former_numbers = ["BSW74"]
+
+[sources]
+former_numbers = "https://rc.kyosho.com/en/97009-52.html"

@@ -2,6 +2,7 @@ id = "part/schumacher/U8585"
 brand = "brand/schumacher"
 number = "U8585"
 name = "Lockout 66T Spur Gear"
+gtin = "5051294157067"
 seen_by = "2024-02-05"
 seen_by_source = "https://www.racing-cars.com/sitemap_0.xml"
 applies_to = "ST, LD/2"
@@ -10,3 +11,6 @@ category = "spur-gear"
 teeth = 66
 documents = ["doc/schumacher/ld3-manual-v2"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/electric-truck/storm-st2/lockout-66t-spur-gear-st-ld-2-3-u8585" } ]
+fits = [
+  { kit = "kit/schumacher/storm-st2", type = "direct", source = "doc/schumacher/shop", notes = "Filed under the Storm ST2 in the maker's shop (https://www.racing-cars.com/electric-truck/storm-st2/lockout-66t-spur-gear-st-ld-2-3-u8585)" },
+]

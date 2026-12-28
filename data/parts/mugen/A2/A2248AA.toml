@@ -6,3 +6,6 @@ name_source = "manufacturer"
 notes = "Revision letter of A2248A: the parts lists print it small after the number"
 category = "drivetrain"
 documents = ["doc/mugen/mtc2r-part-list-ja"]
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2r"], type = "replaces", source = "doc/mugen/mtc2r-part-list", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
