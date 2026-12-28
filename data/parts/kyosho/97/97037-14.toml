@@ -1,10 +1,10 @@
 id = "part/kyosho/97037-14"
 brand = "brand/kyosho"
 number = "97037-14"
-former_ids = ["part/kyosho/97037"]
+former_ids = ["part/kyosho/97037", "part/kyosho/IF39"]
 name = "Pin (2.6x14mm/IF39)"
-seen_by = "2019-08-18"
-seen_by_source = "https://web.archive.org/web/20190818085458/https://rc.kyosho.com/en/97037-14.html"
+seen_by = "2003-07-09"
+seen_by_source = "https://web.archive.org/web/20030709073608/http://www.kyosho.com:80/manuals/kyoc0521-manual.pdf"
 gtin = "4548565146482"
 pack_qty = 10
 pack_qty_basis = "page"
@@ -24,12 +24,25 @@ fits = [
   { kit = "kit/kyosho/psycho-kruiser-ve", type = "direct", source = "doc/kyosho/30886-mm01-psycho-kruiser-ve-spop" },
   { kit = "kit/kyosho/usa-1-nitro", type = "direct", source = "doc/kyosho/33155-usa-1-nitro-readyset-exploded-view" },
   { kit = "kit/kyosho/inferno-ve", type = "direct", source = "doc/kyosho/30876-inferno-ve-rs-sp" },
+  { kit = "kit/kyosho/giga-crusher", type = "direct", source = "doc/kyosho/31441-gigacrusher-p" },
+  { kit = "kit/kyosho/inferno-gt", type = "direct", source = "doc/kyosho/31811-infgt-p" },
+  { kit = "kit/kyosho/inferno-mp7-5", type = "direct", source = "doc/kyosho/31081-inferno-mp75-p" },
+  { kit = "kit/kyosho/inferno-mp777", type = "direct", source = "doc/kyosho/31779-infmp777-sp2-p" },
+  { kit = "kit/kyosho/inferno-us-sports", type = "direct", source = "doc/kyosho/31277sg-inferno-us-sports2-p" },
+  { kit = "kit/kyosho/landmax-2", type = "direct", source = "doc/kyosho/31172-landmax2-p" },
+  { kit = "kit/kyosho/mad-armour", type = "direct", source = "doc/kyosho/31224-madarmour-p" },
+  { kit = "kit/kyosho/mad-force", type = "direct", source = "doc/kyosho/31221-madforce-p" },
+  { kit = "kit/kyosho/twin-force", type = "direct", source = "doc/kyosho/30521-b-twinforce-p" },
 ]
 category = "pin"
-documents = ["doc/kyosho/30885-madforce-kruiser-ve-sp", "doc/kyosho/30886-mm01-psycho-kruiser-ve-spop", "doc/kyosho/30887-mm01-fo-xx-ve-spop", "doc/kyosho/30888-mad-force-kr-2-spop"]
+documents = ["doc/kyosho/30885-madforce-kruiser-ve-sp", "doc/kyosho/30886-mm01-psycho-kruiser-ve-spop", "doc/kyosho/30887-mm01-fo-xx-ve-spop", "doc/kyosho/30888-mad-force-kr-2-spop", "doc/kyosho/30521-b-twinforce-p", "doc/kyosho/30522-b-twinforcecsp-p", "doc/kyosho/30875-inferno-ve-im-p"]
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/97037-14.html" } ]
 equivalent_to = [
   { spec = "spec/pin/2.6x14", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
 ]
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+former_numbers = ["IF39"]
+
+[sources]
+former_numbers = "https://rc.kyosho.com/en/97037-14.html"
