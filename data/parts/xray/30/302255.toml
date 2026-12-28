@@ -10,8 +10,7 @@ links = [
 category = "steering"
 documents = ["doc/xray/302255-product-page"]
 fits = [
-  { kit = "kit/xray/t1", releases = ["release/xray/300000", "release/xray/300004", "release/xray/300100"], type = "replaces", source = "doc/xray/portal-120" },
+  { kit = "kit/xray/t1", releases = ["release/xray/300000", "release/xray/300004", "release/xray/300100"], type = "replaces", source = "doc/xray/portal-120", replaces = "part/xray/302250", notes = "Same part in another material" },
   { kit = "kit/xray/t1", car = "T1M", type = "replaces", source = "doc/xray/portal-790" },
-  { kit = "kit/xray/t1", type = "replaces", replaces = "part/xray/302250", source = "doc/xray/portal-120", notes = "Same part in another material (link_upgrades.py)" },
 ]
 material = "aluminium"
