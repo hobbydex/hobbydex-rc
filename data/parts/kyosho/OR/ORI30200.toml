@@ -1,10 +1,13 @@
 id = "part/kyosho/ORI30200"
 brand = "brand/kyosho"
 number = "ORI30200"
-name = "ORI30200"
+name = "Team Orion Advantage IQ801 NiMH Charger"
 seen_by = "2014-06"
 seen_by_source = "doc/kyosho/30046-lazer-zx6-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30046-lazer-zx6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30046-lazer-zx6-im", "doc/kyosho/30859-ultima-sc6-im"]
+category = "charger"
+former_ids = ["part/kyosho/IQ801"]
+name_source = "manual"
+fits = [
+  { kit = "kit/kyosho/ultima-rb6", type = "direct", source = "doc/kyosho/30858-im-ultima-rb6-rs-spop" },
+]
