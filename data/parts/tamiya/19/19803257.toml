@@ -6,3 +6,6 @@ documents = ["doc/tamiya/56362-manual"]
 notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
 name_source = "ocr"
 category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/2x17", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]
