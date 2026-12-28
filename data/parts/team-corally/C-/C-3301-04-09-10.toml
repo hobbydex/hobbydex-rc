@@ -9,3 +9,7 @@ pack_qty_basis = "page"
 notes = "Name from the instruction manual of the FURAGO 6."
 documents = ["doc/team-corally/c-00276-furago-6-instruction-manual-en-fr-de-nl"]
 category = "washer-shim"
+material = "steel"
+equivalent_to = [
+  { spec = "spec/washer/4x9x1", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
