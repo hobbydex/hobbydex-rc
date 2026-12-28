@@ -2,6 +2,7 @@ id = "part/schumacher/U8379"
 brand = "brand/schumacher"
 number = "U8379"
 name = "Shock Set - Mi8,FT8 (pk4)"
+gtin = "5051294155001"
 seen_by = "2022-12-01"
 seen_by_source = "https://web.archive.org/web/20221201060759/https://www.racing-cars.com/content/files/icons/News_Tile_Master_U8379.jpg"
 pack_qty = 4
@@ -12,5 +13,8 @@ documents = ["doc/schumacher/vibe-tc-manual"]
 shock_part = "complete"
 
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-touring/mi8/shock-set-mi8-ft8-pk4-u8379" } ]
+fits = [
+  { kit = "kit/schumacher/mi8", type = "direct", source = "doc/schumacher/shop", notes = "Filed under the Mi8 in the maker's shop (https://www.racing-cars.com/1-10th-touring/mi8/shock-set-mi8-ft8-pk4-u8379)" },
+]
 [unstated]
 length = "doc/schumacher/vibe-tc-manual"

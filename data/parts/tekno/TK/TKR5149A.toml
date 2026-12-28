@@ -16,3 +16,6 @@ documents = ["doc/tekno/mt410-2-0-manual", "doc/tekno/sct410-2-0-manual-rev02"]
 links = [ { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/tekno-rc-llc-differential-cross-pins-aluminum-6-requires-tkr5150/TKR5149A.html", kind = "dealer" } ]
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+fits = [
+  { kit = "kit/tekno/mt410", type = "replaces", replaces = "part/tekno/TKR5149", source = "doc/tekno/mt410-2-0-manual", notes = "Same part in another material (link_upgrades.py)" },
+]
