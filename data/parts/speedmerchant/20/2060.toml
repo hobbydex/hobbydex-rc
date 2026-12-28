@@ -16,3 +16,9 @@ documents = ["doc/speedmerchant/parts-list-2012"]
 equivalent_to = [
   { spec = "spec/screw/unc-2-56x1-4in-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+fits = [
+  { kit = "kit/speedmerchant/rev-5", type = "direct", source = "doc/speedmerchant/rev5-manual" },
+  { kit = "kit/speedmerchant/rev-5-lipo", type = "direct", source = "doc/speedmerchant/rev5-lipo-manual" },
+  { kit = "kit/speedmerchant/speedspec-ii", type = "direct", source = "doc/speedmerchant/speedspec-ii-manual" },
+  { kit = "kit/speedmerchant/world-gt", type = "direct", source = "doc/speedmerchant/formula-world-gt-manual" },
+]
