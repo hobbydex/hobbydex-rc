@@ -22,9 +22,11 @@ category = "screw"
 color = "black"
 provenance = "Colour read from the maker's product photo"
 equivalent_to = [
-  { spec = "spec/screw/m3x16-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+  { spec = "spec/screw/m3x16-low-head-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 former_names = ["3x16mm LP SHCS"]
 
+former_ids = ["part/element-rc/41092"]
+documents = ["doc/element-rc/40113-enduro-knightrunner", "doc/element-rc/manual-enduro-knightrunner-rtr-blue"]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/screws-lp-low-profile-m3x16mm-shcs/"
