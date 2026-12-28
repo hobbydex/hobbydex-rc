@@ -1,10 +1,10 @@
 id = "part/hobao/94018"
 brand = "brand/hobao"
 number = "94018"
-name = "Set Screw M5x4"
-notes = "Name read from a HoBao drawing label"
-category = "screw"
-equivalent_to = [
-  { spec = "spec/screw/m5x4-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+name = "Wheel hex hub & anti-loose nut"
+category = "drivetrain"
+documents = ["doc/hobao/cml-hobao-hyper-vs2-manual-instruction-manual", "doc/hobao/cml-hobao-hyper-vs2e-manual-instruction-manual", "doc/hobao/hb-vte2-20230309132722-vte2-part-list-2"]
+name_source = "manual"
+fits = [
+  { kit = "kit/hobao/extreme-vte2-1-7", type = "direct", source = "doc/hobao/hb-vte2-20230309132722-vte2-part-list-2" },
 ]
-documents = ["doc/hobao/cml-hobao-hyper-vs2-manual-instruction-manual", "doc/hobao/cml-hobao-hyper-vs2e-manual-instruction-manual"]

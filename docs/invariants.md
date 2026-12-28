@@ -47,6 +47,10 @@ ratchet `fact-<category>-<fact>` counts the parts that lack the fact and mark it
 "Required facts"); `required-fact-unstated-valid` (hard) checks the markers. A new category or fact in the file needs
 its count in baseline.toml (the run names it).
 
+A parts list without rows (`test_releases.py`, ratchet): `parts-list-without-rows` lists a release with no `contains`
+although at least five parts of its platform cite its own parts list. Write the rows from the list: `kit` and `option`
+where the list is the car's own and parts the two, else `listed`. A list for cars of several platforms is not counted.
+
 Contents of another car (`test_releases.py`, ratchet): `contents-of-another-car` lists a release whose contents come
 only from papers that name another car of its platform by item number or model (an RD1.0 with the RD2.0 manual) and
 not this one. Read the paper: give the car its own, or list the paper in `tests/invariants/reviewed-papers.toml` with
