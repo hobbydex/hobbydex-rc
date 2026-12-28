@@ -3,31 +3,46 @@ brand = "brand/kyosho"
 number = "97006"
 name = "Linkage Set (FD65)"
 status = "discontinued"
-seen_by = "2021-10-16"
-seen_by_source = "https://web.archive.org/web/20211016022841/https://rc.kyosho.com/ja/97006.html"
+seen_by = "1998-12-05"
+seen_by_source = "https://web.archive.org/web/19981205151536/http://www.kyosho.com:80/cars/kwc99/kwcparts.html"
 gtin = "4548565109395"
 fits = [
   { kit = "kit/kyosho/fo-xx", type = "direct", source = "doc/kyosho/33151-fo-xx-spop" },
   { kit = "kit/kyosho/mad-force-kruiser", type = "direct", source = "doc/kyosho/31229-mad-force-kruiser-2-spop" },
-  { kit = "kit/kyosho/blizzard", releases = ["release/kyosho/30983"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-gt", releases = ["release/kyosho/31815"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-gt2", releases = ["release/kyosho/31816", "release/kyosho/31817", "release/kyosho/31827", "release/kyosho/31828", "release/kyosho/31830s24", "release/kyosho/31833", "release/kyosho/31834", "release/kyosho/31835", "release/kyosho/31836", "release/kyosho/31838"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-mp7-5", releases = ["release/kyosho/31279t1"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-mp9", releases = ["release/kyosho/31889t1"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-neo", releases = ["release/kyosho/31280t1", "release/kyosho/31295t1j", "release/kyosho/31295t2j", "release/kyosho/31682m", "release/kyosho/31682mj"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-neo-2-0", releases = ["release/kyosho/31684t1", "release/kyosho/31684t2"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-neo-st", releases = ["release/kyosho/31683t1", "release/kyosho/31683t2"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-st", releases = ["release/kyosho/31354sg"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-us-sports", releases = ["release/kyosho/31277sg"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-ve", releases = ["release/kyosho/30876m"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/v-one-s3", releases = ["release/kyosho/31334t", "release/kyosho/31340", "release/kyosho/31341", "release/kyosho/31341t", "release/kyosho/31343t", "release/kyosho/31344", "release/kyosho/31344t", "release/kyosho/31349", "release/kyosho/31349t", "release/kyosho/31350t"], type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/blizzard", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-gt", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-gt2", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp7-5", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-mp9", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo-2-0", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo-st", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-st", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-us-sports", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-ve", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/v-one-s3", type = "direct", source = "doc/kyosho/97006-product-page", notes = "Listed on the maker's Compatible Kits page" },
   { kit = "kit/kyosho/rock-force", type = "direct", source = "doc/kyosho/30984-rockforce-p" },
   { kit = "kit/kyosho/mad-crusher", type = "direct", source = "doc/kyosho/33152-mad-crusher-spop" },
+  { kit = "kit/kyosho/fantom-gp", type = "direct", source = "doc/kyosho/31041-fantom-sports-p" },
+  { kit = "kit/kyosho/gp-tr-15-rally", type = "direct", source = "doc/kyosho/31061-tr15-rally-p" },
+  { kit = "kit/kyosho/inferno-tr-15", type = "direct", source = "doc/kyosho/31091-inferno-tr15-p" },
+  { kit = "kit/kyosho/landmax-2", type = "direct", source = "doc/kyosho/31172-landmax2-p" },
+  { kit = "kit/kyosho/mad-armour", type = "direct", source = "doc/kyosho/31224-madarmour-p" },
+  { kit = "kit/kyosho/mad-force", type = "direct", source = "doc/kyosho/31221-madforce-p" },
+  { kit = "kit/kyosho/megaforce-jr", type = "direct", source = "doc/kyosho/31231-megaforcejr-p" },
+  { kit = "kit/kyosho/superten", type = "direct", source = "doc/kyosho/31001-superten-p" },
+  { kit = "kit/kyosho/tr-15-monster-touring", type = "direct", source = "doc/kyosho/31213-xanavinismo-gtr-p" },
+  { kit = "kit/kyosho/tr-15-stadium-force", type = "direct", source = "doc/kyosho/31095-tr15-stadiumforce-mt-p" },
 ]
 category = "suspension"
-documents = ["doc/kyosho/97006-product-page"]
+documents = ["doc/kyosho/97006-product-page", "doc/kyosho/30875-inferno-ve-im-p", "doc/kyosho/30876-inferno-ve-rs-sp", "doc/kyosho/31061-tr15-rally-p", "doc/kyosho/v-one-s-060322"]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/97006.html" },
 ]
 name_source = "manufacturer"
 former_names = ["Linkage Set (for GP cars)"]
+former_ids = ["part/kyosho/FD65"]
+former_numbers = ["FD65"]
+
+[sources]
+former_numbers = "https://rc.kyosho.com/en/97006.html"

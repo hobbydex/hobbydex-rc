@@ -6,3 +6,6 @@ name_source = "manual"
 category = "suspension"
 material = "aluminium"
 documents = ["doc/redcat/gen8-scout-ii-manual", "doc/redcat/gen8-axe-manual", "doc/redcat/gen8-pack-manual"]
+fits = [
+  { kit = "kit/redcat/gen8", type = "replaces", replaces = "part/redcat/RER11335", source = "doc/redcat/gen8-axe-manual", notes = "Same part in another material (link_upgrades.py)" },
+]

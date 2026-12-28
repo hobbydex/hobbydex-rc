@@ -2,11 +2,13 @@ id = "part/kyosho/FA554B"
 brand = "brand/kyosho"
 number = "FA554B"
 name = "TC Short Oil Shock Set FZ02"
+gtin = "4548565500918"
 name_source = "manual"
 fits = [
   { kit = "kit/kyosho/fazer-mk2", type = "direct", source = "doc/kyosho/fz02-fz02l-t04-spop" },
+  { kit = "kit/kyosho/fw-06", releases = ["release/kyosho/33208", "release/kyosho/33209", "release/kyosho/33210", "release/kyosho/33212", "release/kyosho/33213", "release/kyosho/33214"], type = "direct", source = "doc/kyosho/fa554b-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
-documents = ["doc/kyosho/fz02-fz02l-t04-spop"]
+documents = ["doc/kyosho/fz02-fz02l-t04-spop", "doc/kyosho/fa554b-product-page"]
 category = "shock"
 shock_part = "complete"
 
