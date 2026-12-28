@@ -1,14 +1,16 @@
 id = "part/kyosho/IF345-1"
 brand = "brand/kyosho"
 number = "IF345-1"
-name = "IF345-1"
+name = "HG Air Cleaner Sponge"
 pack_qty = 2
 pack_qty_basis = "page"
 status = "discontinued"
 seen_by = "2019-01-06"
 seen_by_source = "https://web.archive.org/web/20190106004900/http://rc.kyosho.com/media/catalog/product/cache/4/thumbnail/160x120/9df78eab33525d08d6e5fb8d27136e95/_/i/_if345-1.jpg"
 gtin = "4955439030059"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/if345-1.html" } ]
-category = "misc"
-category_source = "fallback"
+category = "engine-fuel"
+name_source = "manual"
+fits = [
+  { kit = "kit/kyosho/inferno-st", type = "direct", source = "doc/kyosho/31353-infstrr-m" },
+]
