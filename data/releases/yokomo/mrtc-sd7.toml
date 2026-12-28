@@ -5,13 +5,15 @@ number = "MRTC-SD7"
 name = "MR-4TC SD CGM Special"
 kind = "kit"
 status = "discontinued"
-seen_by = "2004-01"
-seen_by_source = "https://web.archive.org/web/20040125135559/http://www.teamyokomo.com:80/japan/photo_mrtc-sd7.jpg"
 links = [
   { site = "Yokomo", url = "https://www.teamyokomo.com/pages/manural" },
 ]
 notes = "In Yokomo's 2006 catalogue only; chassis kit without body, tyres, motor or electronics"
 documents = ["doc/yokomo/2006-yokomo-catalog"]
+released = "2004-01-24"
+released_source = "https://web.archive.org/web/20060611070252/http://www.teamyokomo.com/japan/newproducts/index_2004.html"
+gtin = "639342052677"
+
 contains = [
   { part = "part/yokomo/SD-001", role = "kit", source = "doc/yokomo/2006-yokomo-catalog" },
   { part = "part/yokomo/SD-001W", role = "option", source = "doc/yokomo/2006-yokomo-catalog" },
@@ -207,3 +209,5 @@ contains = [
   { part = "part/yokomo/SD-BBC", role = "option", source = "doc/yokomo/2006-yokomo-catalog" },
   { part = "part/yokomo/SD-D1", role = "option", source = "doc/yokomo/2006-yokomo-catalog" },
 ]
+[sources]
+gtin = "https://web.archive.org/web/20060611070252/http://www.teamyokomo.com/japan/newproducts/index_2004.html"
