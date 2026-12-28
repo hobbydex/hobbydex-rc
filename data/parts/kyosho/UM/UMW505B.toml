@@ -7,13 +7,13 @@ seen_by = "2020-10-30"
 seen_by_source = "https://web.archive.org/web/20201030042538/https://rc.kyosho.com/media/catalog/product/cache/565e2e66b92886db835602310db16cb8/u/m/umw505b_umw505b_pc1_m.jpg"
 gtin = "4548565133376"
 fits = [
-  { kit = "kit/kyosho/ultima-db", type = "direct", source = "doc/kyosho/30856-ultima-db-rs-p" },
-  { kit = "kit/kyosho/ultima-rb5", type = "direct", source = "doc/kyosho/30067-t01-ultimarb5-sp2-wc-ltd-spop" },
+  { kit = "kit/kyosho/ultima-db", type = "replaces", source = "doc/kyosho/30856-ultima-db-rs-p" },
+  { kit = "kit/kyosho/ultima-rb5", type = "replaces", source = "doc/kyosho/30067-t01-ultimarb5-sp2-wc-ltd-spop" },
   { kit = "kit/kyosho/ultima-rt5", type = "replaces", source = "doc/kyosho/30065-ultima-rt5-sp" },
-  { kit = "kit/kyosho/ultima-sc", type = "replaces", source = "doc/kyosho/30850-ultima-sc-r-p" },
+  { kit = "kit/kyosho/ultima-sc", type = "replaces", source = "doc/kyosho/30850-ultima-sc-r-p", notes = "Also listed by doc/kyosho/30855-ultima-sc-rs-p" },
 ]
 category = "chassis"
-documents = ["doc/kyosho/umw505b-product-page"]
+documents = ["doc/kyosho/umw505b-product-page", "doc/kyosho/30067-t01-ultimarb5-sp2-wc-ltd-spop", "doc/kyosho/30855-ultima-sc-rs-p", "doc/kyosho/30856-ultima-db-rs-p"]
 material = "plastic"
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/umw505b.html" },

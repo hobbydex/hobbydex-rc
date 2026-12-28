@@ -11,6 +11,5 @@ documents = ["doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", "doc/ser
 category = "steering"
 material = "titanium"
 fits = [
-  { kit = "kit/serpent/cobra-gt", type = "replaces", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres" },
-  { kit = "kit/serpent/cobra-gt", type = "replaces", replaces = "part/serpent/600186", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-gt", type = "replaces", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", replaces = "part/serpent/600186", notes = "Same part in another material" },
 ]
