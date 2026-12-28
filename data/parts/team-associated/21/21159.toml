@@ -1,0 +1,15 @@
+id = "part/team-associated/21159"
+brand = "brand/team-associated"
+number = "21159"
+name = "RC18 17T Pinion w/set screw"
+name_source = "manual"
+category = "pinion"
+documents = ["doc/team-associated/cat-rc18t2-b2rtr"]
+teeth = 17
+fits = [
+  { kit = "kit/team-associated/rc18r", type = "direct", source = "doc/team-associated/cat-18r" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/cat-rc18t2-b2rtr" },
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/cat-rc18t2-b2rtr" },
+  { kit = "kit/team-associated/sc18", type = "direct", source = "doc/team-associated/cat-sc18" },
+  { kit = "kit/team-associated/rc18lm", type = "direct", source = "doc/team-associated/rc18lm-catalog" },
+]

@@ -18,6 +18,14 @@ performance = [
 voltage = 7.4
 speed_s = 0.14
 gtin = "784695271111"
+former_ids = ["part/team-associated/ASC27111"]
+numbers = ["ASC27111"]
+weight_g = 56
+dimensions_mm = [41, 20, 38]
+voltage_range = "6.0V - 7.4V"
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (41x20x38 mm); spline not stated; check the mounting holes" },
+]
 [unchecked]
 voltage-range = "doc/team-associated/5-series-manual-2020"
 size = "doc/team-associated/5-series-manual-2020"

@@ -1,8 +1,10 @@
 id = "part/team-associated/1704"
 brand = "brand/team-associated"
 number = "1704"
-name = "1704"
-notes = "Named by its number only: the name on the scanned team-associated manual page was not clear enough to take"
+name = "NTC3 Solid Front/Rear Axle"
 documents = ["doc/team-associated/valkyrie-ntc3-factory-team-2033-manual"]
-category = "misc"
-category_source = "fallback"
+category = "drivetrain"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]
+name_source = "manual"

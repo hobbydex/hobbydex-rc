@@ -1,8 +1,10 @@
 id = "part/team-associated/3989"
 brand = "brand/team-associated"
 number = "3989"
-name = "3989"
-notes = "Named by its number only: the name on the scanned team-associated manual page was not clear enough to take"
+name = "24 mm Pro-Line Wheel"
 documents = ["doc/team-associated/valkyrie-ntc3-factory-team-2033-manual"]
-category = "misc"
-category_source = "fallback"
+category = "wheel"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]
+name_source = "manual"

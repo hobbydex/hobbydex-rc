@@ -1,8 +1,10 @@
 id = "part/team-associated/3988"
 brand = "brand/team-associated"
 number = "3988"
-name = "3988"
-notes = "Named by its number only: the name on the scanned team-associated manual page was not clear enough to take"
+name = "TC3/NTC3 Tuning Spring Set, 9 pairs"
 documents = ["doc/team-associated/valkyrie-ntc3-factory-team-2033-manual"]
-category = "misc"
-category_source = "fallback"
+category = "shock-spring"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]
+name_source = "manual"
