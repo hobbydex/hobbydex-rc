@@ -1,14 +1,14 @@
 id = "part/kyosho/97027"
 brand = "brand/kyosho"
 number = "97027"
-name = "Engine Mount 368 &"
+name = "Engine Mount"
 gtin = "4548565129461"
 seen_by = "2013-03"
 seen_by_source = "doc/kyosho/31588-t01-v-one-sr-gxr15-im"
-notes = "Name read by OCR from a scanned kyosho manual; verify before relying on exact wording"
-name_source = "ocr"
+name_source = "manual"
 category = "chassis"
-documents = ["doc/kyosho/31588-t01-v-one-sr-gxr15-im"]
+documents = ["doc/kyosho/31588-t01-v-one-sr-gxr15-im", "doc/kyosho/fw-06-kt-231p-spop-2"]
 fits = [
   { kit = "kit/kyosho/nitro-tracker", type = "direct", source = "doc/kyosho/33101-nitro-tracker-spop" },
+  { kit = "kit/kyosho/fw-06", type = "direct", source = "doc/kyosho/fw-06-kt-231p-spop-2" },
 ]
