@@ -34,13 +34,20 @@ fits = [
   { kit = "kit/kyosho/usa-1-ve", type = "direct", source = "doc/kyosho/34257-usa-1-ve-readyset-spare-and-option-parts" },
   { kit = "kit/kyosho/mad-force-kruiser", type = "direct", source = "doc/kyosho/31229-mad-force-kruiser-2-spop" },
   { kit = "kit/kyosho/mad-force-kruiser-ve", type = "direct", source = "doc/kyosho/30888-mad-force-kr-2-spop" },
+  { kit = "kit/kyosho/2rsa", type = "replaces", source = "doc/kyosho/34361t1-t2-outlaw-rampage-spop" },
+  { kit = "kit/kyosho/kb10l", type = "direct", source = "doc/kyosho/34703-kb10l-tacoma-spop" },
+  { kit = "kit/kyosho/mad-wagon", type = "direct", source = "doc/kyosho/34701-t01-mad-wagon-ve-spop" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/82273.html" },
+  { site = "Big Squid RC", url = "https://www.bigsquidrc.com/kyosho-inferno-mp9-tki4-readyset/", kind = "press" },
 ]
 
 voltage_range = "4.8V - 6.0V"
+former_ids = ["part/kyosho/KS5031-09MW"]
+documents = ["doc/kyosho/30874t1-inferno-mp9e-tki-rs-spop", "doc/kyosho/30888-mad-force-kr-2-spop", "doc/kyosho/31229-mad-force-kruiser-2-spop"]
 [unstated]
 torque = "https://rc.kyosho.com/en/82273.html"
 speed = "https://rc.kyosho.com/en/82273.html"
 voltage = "https://rc.kyosho.com/en/82273.html"
+size = "https://www.bigsquidrc.com/kyosho-inferno-mp9-tki4-readyset/"

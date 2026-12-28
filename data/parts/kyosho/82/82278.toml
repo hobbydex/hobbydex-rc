@@ -13,6 +13,8 @@ category = "servo"
 size_class = "mini"
 fits = [
   { kit = "kit/kyosho/fantom-ep-4wd", type = "replaces", source = "doc/kyosho/30644-mm01-spop" },
+  { kit = "kit/kyosho/fantom-pzf", type = "replaces", source = "doc/kyosho/30640-mm01-spop" },
+  { kit = "kit/kyosho/plazma-mk3", type = "replaces", source = "doc/kyosho/30639-mm01-rev1-spop" },
 ]
 voltage_range = "4.8V - 6.0V"
 torque_kgcm = 4.5
@@ -20,3 +22,10 @@ speed_s = 0.13
 equivalent_to = [
   { spec = "spec/servo/mini", match = "functional", basis = "maker", notes = "Size class mini stated by the maker; spline not stated; check the mounting holes" },
 ]
+former_ids = ["part/kyosho/KS3031-04M"]
+documents = ["doc/kyosho/30637-mm02-spop", "doc/kyosho/30639-mm01-rev1-spop", "doc/kyosho/30640-mm01-spop"]
+
+[unstated]
+torque = "doc/kyosho/30637-mm02-spop"
+speed = "doc/kyosho/30637-mm02-spop"
+voltage = "doc/kyosho/30637-mm02-spop"
