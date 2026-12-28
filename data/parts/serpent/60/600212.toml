@@ -11,6 +11,8 @@ documents = ["doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", "doc/ser
 category = "washer-shim"
 fits = [
   { kit = "kit/serpent/cobra-gt", type = "direct", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres" },
+  { kit = "kit/serpent/cobra-811", type = "direct", source = "doc/serpent/600014-spares" },
+  { kit = "kit/serpent/cobra-811-be", type = "direct", source = "doc/serpent/600016-spares" },
 ]
 equivalent_to = [
   { spec = "spec/washer/14x15.5x0.65", match = "functional", notes = "Size parsed from the manufacturer's description" },
