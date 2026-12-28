@@ -23,7 +23,7 @@ numbers = ["ASC27364"]
 weight_g = 205
 dimensions_mm = [96, 47, 25]
 equivalent_to = [
-  { spec = "spec/battery/lihv-2s-4800mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+  { spec = "spec/battery/lihv-2s-4800mah", match = "functional", source = "doc/reedy/product-pages-associatedelectrics-com", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
 ]
 case = "hard"
 [unchecked]
