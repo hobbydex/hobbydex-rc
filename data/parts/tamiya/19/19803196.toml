@@ -2,12 +2,17 @@ id = "part/tamiya/19803196"
 brand = "brand/tamiya"
 number = "19803196"
 name = "1.2x6mm Tapping Screw"
+pack_qty = 10
+pack_qty_basis = "page"
 seen_by = "2019-05"
 seen_by_source = "doc/tamiya/56043-manual-de"
 documents = ["doc/tamiya/56042-56042", "doc/tamiya/56043-manual-de"]
 name_source = "manual"
-category = "misc"
-category_source = "fallback"
+category = "screw"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/17845-19803196", kind = "fan-site" },
+  { site = "tamico.de", url = "https://tamico.de/Tamiya-19803196-AP12x6mmTAPPING-SCREW10pcs-56042", kind = "dealer" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m1.2x6-pan-jis-tapping", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

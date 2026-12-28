@@ -6,3 +6,7 @@ name_source = "manufacturer"
 notes = "Revision letter of H2163: the parts lists print it small after the number"
 category = "suspension"
 documents = ["doc/mugen/mrx6x-part-list-ja"]
+fits = [
+  { kit = "kit/mugen/mrx6", releases = ["release/mugen/mrx6x"], type = "replaces", source = "doc/mugen/mrx6x-part-list", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/mugen/mrx7", releases = ["release/mugen/h2009"], type = "replaces", source = "doc/mugen/h2009-part-list-eu", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

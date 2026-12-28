@@ -6,8 +6,10 @@ seen_by = "2019-05"
 seen_by_source = "doc/tamiya/56043-manual-de"
 documents = ["doc/tamiya/56042-56042", "doc/tamiya/56043-manual-de"]
 name_source = "manual"
-category = "misc"
-category_source = "fallback"
+category = "motor"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/17816-17435122", kind = "fan-site" },
+]
+equivalent_to = [
+  { spec = "spec/motor/brushed-380-2.3mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
 ]
