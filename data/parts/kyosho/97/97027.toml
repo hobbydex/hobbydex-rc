@@ -1,14 +1,18 @@
 id = "part/kyosho/97027"
 brand = "brand/kyosho"
 number = "97027"
-name = "Engine Mount"
+name = "Engine Mount (FD20)"
 gtin = "4548565129461"
 seen_by = "2013-03"
 seen_by_source = "doc/kyosho/31588-t01-v-one-sr-gxr15-im"
-name_source = "manual"
+name_source = "manufacturer"
 category = "chassis"
 documents = ["doc/kyosho/31588-t01-v-one-sr-gxr15-im", "doc/kyosho/fw-06-kt-231p-spop-2"]
 fits = [
   { kit = "kit/kyosho/nitro-tracker", type = "direct", source = "doc/kyosho/33101-nitro-tracker-spop" },
   { kit = "kit/kyosho/fw-06", type = "direct", source = "doc/kyosho/fw-06-kt-231p-spop-2" },
+]
+former_names = ["Engine Mount"]
+links = [
+  { site = "Kyosho (Internet Archive)", url = "https://web.archive.org/web/20190722013925/https://rc.kyosho.com/en/97027.html", kind = "archive" },
 ]

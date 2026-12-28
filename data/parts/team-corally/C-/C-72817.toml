@@ -2,8 +2,20 @@ id = "part/team-corally/C-72817"
 brand = "brand/team-corally"
 number = "C-72817"
 name = "M1.0 Pinion - Hardened Steel - 17 T - Shaft Diameter 5mm"
+pack_qty = 2
+pack_qty_basis = "photo"
 seen_by = "2026-12"
 seen_by_source = "doc/team-corally/c-00296-syncro-4-rs-instruction-manual-en-fr-de-nl"
 notes = "Name from the instruction manual of the SYNCRO-4 RS."
+provenance = "Colour read from the maker's product photo"
 documents = ["doc/team-corally/c-00296-syncro-4-rs-instruction-manual-en-fr-de-nl"]
 category = "pinion"
+links = [ { site = "Team Corally", url = "https://corally.com/en/product/C-72817/" } ]
+color = "black"
+teeth = 17
+module = 1
+material = "steel"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-17t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5

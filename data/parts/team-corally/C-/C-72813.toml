@@ -2,8 +2,17 @@ id = "part/team-corally/C-72813"
 brand = "brand/team-corally"
 number = "C-72813"
 name = "M1.0 Pinion - Short - Hardened Steel - 13 Teeth - Shaft Dia. 5mm"
+pack_qty = 2
+pack_qty_basis = "photo"
 notes = "Name from the Corally web shop, https://corally.com/en/product/C-72813"
 links = [
   { site = "Team Corally", url = "https://corally.com/en/product/C-72813" },
 ]
 category = "pinion"
+teeth = 13
+module = 1
+material = "steel"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-13t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
