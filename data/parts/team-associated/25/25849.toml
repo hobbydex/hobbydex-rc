@@ -17,5 +17,6 @@ color = "black"
 wheel_size = "2.2\"/3.0\""
 offset_mm = 3
 
-[unstated]
-hex = "https://60years.associatedelectrics.com/fifteen52-turbomac-hd-wheels-2-2-3-0-3mm-offset-black/"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for Pro4 SC10 Brushless RTR are 12 mm" },
+]
