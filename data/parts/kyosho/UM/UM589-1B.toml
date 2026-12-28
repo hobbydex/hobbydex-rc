@@ -4,11 +4,12 @@ number = "UM589-1B"
 name = "Shock Plastic Parts Set(for Ultima SB)"
 gtin = "4548565470730"
 category = "shock"
-documents = ["doc/kyosho/um589-1b-product-page", "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts"]
+documents = ["doc/kyosho/um589-1b-product-page", "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts", "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts"]
 material = "plastic"
 fits = [
   { kit = "kit/kyosho/lazer-sb", type = "direct", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts" },
   { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
+  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34312"], type = "replaces", source = "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/um589-1b.html" },

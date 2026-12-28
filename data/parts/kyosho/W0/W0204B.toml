@@ -8,7 +8,7 @@ pack_qty = 4
 pack_qty_basis = "page"
 gtin = "4548565466825"
 category = "ball-end"
-documents = ["doc/kyosho/w0204b-product-page"]
+documents = ["doc/kyosho/w0204b-product-page", "doc/kyosho/33028-inferno-mp11-spare-and-option-parts", "doc/kyosho/34119-inferno-mp11e-spare-and-option-parts"]
 ball_mm = 4.8
 ball_type = "through-hole"
 fits = [
@@ -19,6 +19,8 @@ fits = [
   { kit = "kit/kyosho/inferno-neo-3-0", type = "direct", source = "doc/kyosho/33012-05-inf-neo-3-0-kt-231p-spop" },
   { kit = "kit/kyosho/inferno-neo-4-0", type = "direct", source = "doc/kyosho/33029t1s-inferno-neo-4-0-readyset-spare-and-option-parts" },
   { kit = "kit/kyosho/inferno-neo-4-0-ve", type = "direct", source = "doc/kyosho/34118t1s-inferno-neo-4-0-ve-readyset-parts-list-with-photo" },
+  { kit = "kit/kyosho/inferno-mp11", releases = ["release/kyosho/33028"], type = "direct", source = "doc/kyosho/33028-inferno-mp11-spare-and-option-parts" },
+  { kit = "kit/kyosho/inferno-mp11e", releases = ["release/kyosho/34119"], type = "direct", source = "doc/kyosho/34119-inferno-mp11e-spare-and-option-parts" },
 ]
 equivalent_to = [
   { spec = "spec/ball-end/6.8mm-through-hole-h4.8", match = "functional" },

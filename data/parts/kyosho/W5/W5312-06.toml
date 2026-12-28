@@ -6,9 +6,10 @@ pack_qty = 2
 pack_qty_basis = "page"
 gtin = "4548565524693"
 category = "shock"
-documents = ["doc/kyosho/w5312-06-product-page"]
+documents = ["doc/kyosho/w5312-06-product-page", "doc/kyosho/34331-lazer-zx7-5-spare-and-option-parts"]
 fits = [
   { kit = "kit/kyosho/lazer-zx7-5", type = "replaces", source = "doc/kyosho/34331-lazer-zx7-5-spare-and-option-parts" },
+  { kit = "kit/kyosho/lazer-zx7-5", releases = ["release/kyosho/34331"], type = "replaces", source = "doc/kyosho/34331-lazer-zx7-5-spare-and-option-parts" },
 ]
 shock_part = "piston"
 links = [

@@ -5,13 +5,14 @@ name = "Spur Gear (48P-78T)"
 gtin = "4548565494859"
 former_names = ["Spur Gear -78T"]
 category = "spur-gear"
-documents = ["doc/kyosho/ub050-78-product-page"]
+documents = ["doc/kyosho/ub050-78-product-page", "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts"]
 teeth = 78
 pitch_dp = 48
 fits = [
   { kit = "kit/kyosho/lazer-sb", type = "direct", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts" },
   { kit = "kit/kyosho/ultima-rb7-5", type = "replaces", source = "doc/kyosho/34305-t02-ultima-rb7-5-spop" },
   { kit = "kit/kyosho/ultima-sb", type = "replaces", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
+  { kit = "kit/kyosho/lazer-sb", releases = ["release/kyosho/34321"], type = "replaces", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/ub050-78.html" },

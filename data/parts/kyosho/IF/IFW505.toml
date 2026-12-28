@@ -7,11 +7,12 @@ seen_by_source = "https://web.archive.org/web/20211203162132/https://rc.kyosho.c
 name_ja = "アルミサーボマウント"
 gtin = "4548565409754"
 category = "chassis"
-documents = ["doc/kyosho/ifw505-t02-aluminiumservomount", "doc/kyosho/ifw505-product-page"]
+documents = ["doc/kyosho/ifw505-t02-aluminiumservomount", "doc/kyosho/ifw505-product-page", "doc/kyosho/34115-t01-inf-mp10te-im", "doc/kyosho/34113t1-inferno-mp10e-kit-spare-and-option-parts"]
 material = "aluminium"
 fits = [
   { kit = "kit/kyosho/inferno-mp10e", type = "replaces", source = "doc/kyosho/34113t1-inf-mp10e-spop" },
   { kit = "kit/kyosho/inferno-mp10te", type = "replaces", source = "doc/kyosho/34115-t01-inf-mp10te-spop" },
+  { kit = "kit/kyosho/inferno-mp10e", releases = ["release/kyosho/34113t1"], type = "replaces", source = "doc/kyosho/34113t1-inferno-mp10e-kit-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/ifw505.html" },

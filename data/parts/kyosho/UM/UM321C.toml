@@ -16,13 +16,14 @@ fits = [
   { kit = "kit/kyosho/ultima-rb6-6", type = "replaces", source = "doc/kyosho/34302-ultima-rb6-6-spop" },
   { kit = "kit/kyosho/ultima-rb7", type = "replaces", source = "doc/kyosho/34303-ultima-rb7-spop" },
   { kit = "kit/kyosho/ultima-sc6", type = "direct", source = "doc/kyosho/30859-ultima-sc6-spop" },
+  { kit = "kit/kyosho/ultima-sc6", type = "replaces", source = "doc/kyosho/30859-ultima-sc6-spop" },
 ]
 equivalent_to = [
   { spec = "spec/pinion/48dp-21t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]
 material = "steel"
 category = "pinion"
-documents = ["doc/kyosho/um321c-product-page", "doc/kyosho/vintage-160304-2-jp"]
+documents = ["doc/kyosho/um321c-product-page", "doc/kyosho/vintage-160304-2-jp", "doc/kyosho/30859-ultima-sc6-spop"]
 teeth = 21
 pitch_dp = 48
 links = [

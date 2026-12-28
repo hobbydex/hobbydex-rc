@@ -7,9 +7,10 @@ seen_by_source = "https://web.archive.org/web/20231003204025/https://rc.kyosho.c
 gtin = "4548565450169"
 fits = [
   { kit = "kit/kyosho/inferno-mp10", type = "replaces", source = "doc/kyosho/33025t1s-inferno-mp10-readyset-spare-and-option-parts" },
+  { kit = "kit/kyosho/inferno-mp10", releases = ["release/kyosho/33025t1s"], type = "replaces", source = "doc/kyosho/33025t1s-inferno-mp10-readyset-spare-and-option-parts" },
 ]
 category = "body"
-documents = ["doc/kyosho/ifb025h-product-page"]
+documents = ["doc/kyosho/ifb025h-product-page", "doc/kyosho/33025t1s-inferno-mp10-readyset-spare-and-option-parts"]
 scale = "1/8"
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/ifb025h.html" },

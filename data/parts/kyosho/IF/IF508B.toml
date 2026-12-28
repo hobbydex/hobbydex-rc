@@ -4,9 +4,10 @@ number = "IF508B"
 name = "Battery Cushion (t=2.0/VE)"
 gtin = "4548565491490"
 category = "chassis"
-documents = ["doc/kyosho/if508b-product-page"]
+documents = ["doc/kyosho/if508b-product-page", "doc/kyosho/34118t1s-inferno-neo-4-0-ve-readyset-spare-and-option-parts"]
 fits = [
   { kit = "kit/kyosho/inferno-neo-4-0-ve", type = "direct", source = "doc/kyosho/34118t1s-inferno-neo-4-0-ve-readyset-parts-list-with-photo" },
+  { kit = "kit/kyosho/inferno-neo-4-0-ve", releases = ["release/kyosho/34118t1s"], type = "replaces", source = "doc/kyosho/34118t1s-inferno-neo-4-0-ve-readyset-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/if508b.html" },

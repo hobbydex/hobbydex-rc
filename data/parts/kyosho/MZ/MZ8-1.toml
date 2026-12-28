@@ -6,7 +6,7 @@ seen_by = "2004-12-04"
 seen_by_source = "https://web.archive.org/web/20041204132107/http://www.kyosho.com:80/manuals/mini-z-overland-manual.pdf"
 gtin = "4955439732571"
 category = "gear"
-documents = ["doc/kyosho/mz8-1-product-page"]
+documents = ["doc/kyosho/mz8-1-product-page", "doc/kyosho/mini-z-awd-readyset-kt-531p-2026-spare-and-option-parts"]
 fits = [
   { kit = "kit/kyosho/mini-z-awd", type = "direct", source = "doc/kyosho/mini-z-awd-readyset-kt-531p-2026-spare-and-option-parts" },
   { kit = "kit/kyosho/mini-z-f1", type = "direct", source = "doc/kyosho/mf015asf-t11-formula-sp" },
@@ -19,6 +19,7 @@ fits = [
   { kit = "kit/kyosho/mini-z-overland", type = "direct", source = "doc/kyosho/mv01s-t01-overland-sports-sp" },
   { kit = "kit/kyosho/mini-z-ma-020s", type = "direct", source = "doc/kyosho/ma020s-t02-sp" },
   { kit = "kit/kyosho/mini-z-lit", type = "direct", source = "doc/kyosho/miniz-lit-m" },
+  { kit = "kit/kyosho/mini-z-awd", releases = ["release/kyosho/mini-z-awd-readyset-2026"], type = "replaces", source = "doc/kyosho/mini-z-awd-readyset-kt-531p-2026-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/mz8-1.html" },
