@@ -1,5 +1,7 @@
 """Documents: one record per product page and per video, and the fields every document needs."""
-from rules import NON_ENGLISH, OWN_LANGUAGE_FILES, placeholder_title
+import json
+
+from rules import NON_ENGLISH, OWN_LANGUAGE_FILES, foreign_kits, placeholder_title
 
 
 
@@ -47,6 +49,29 @@ def test_manual_shared_through_unknown_kit(hard):
             WHERE d.kind = 'doc' AND json_extract(d.data, '$.publisher') = 'company/rcscrapyard')
         SELECT doc AS record, count(*) || ' releases of ' || kit || ' share it' AS problem
         FROM listed JOIN unknown ON unknown.id = listed.release GROUP BY doc, kit HAVING count(*) > 1""", name="manual-shared-through-unknown-kit")
+
+
+def test_manual_kit_of_no_release(hard, db):
+    """A manual or exploded view that lists releases names no kit that is foreign to it: a kit of `kits` is the kit of one
+    of its releases, or the document's title, id, file or address says the kit's name or a number of it. A parts list
+    may cover a brand's whole range and is not held to this."""
+    kits = dict(db.execute("SELECT id, coalesce(json_extract(data, '$.name'), '') FROM records WHERE kind = 'kit'"))
+    kit_of, numbers, own = {}, {}, {}
+    for rid, kit, number, docs in db.execute("""SELECT id, json_extract(data, '$.kit'), json_extract(data, '$.number'),
+            json_extract(data, '$.documents') FROM records WHERE kind = 'release'"""):
+        kit_of[rid] = kit
+        if number:
+            numbers.setdefault(kit, set()).add(number)
+        for d in json.loads(docs or "[]"):
+            own.setdefault(d, set()).add(kit)
+    rows = []
+    for did, data in db.execute("""SELECT id, data FROM records WHERE kind = 'doc' AND json_extract(data, '$.kits') IS NOT NULL
+            AND json_extract(data, '$.kind') IN ('manual', 'exploded_view', 'supplement')"""):
+        doc = json.loads(data)
+        mine = own.get(did, set()) | {kit_of.get(r) for r in doc.get("releases") or []}
+        if mine - {None}:
+            rows += [(did, f"names {k}, which none of its releases has") for k in foreign_kits(doc, mine, kits, numbers)]
+    hard(rows, name="manual-kit-of-no-release")
 
 
 def test_horizon_doc_no_page(ratchet):

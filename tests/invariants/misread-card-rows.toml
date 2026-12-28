@@ -1,4 +1,4 @@
-# Numbers read wrongly on a parts card, where the number read is a real part too ("50504", a gear case, for 50594, a
+# Numbers read wrongly on a parts card or parts list, where the number read is a real part too ("50504", a gear case, for 50594, a
 # 2x10mm shaft): test_releases.py, misread-card-row. Each row was looked at on the page. No car takes `not` from `paper`.
 # Not here: 50585 on 58203-manual-de and 13451416 on 58726-manual. Each of these pages prints both numbers, 50585 beside
 # 4x10mm Step Screw and 50595 beside Nylon Band w/Metal Hook, 13451415 beside Motor Mount and 13451416 beside 67mm Propeller Shaft.
@@ -272,4 +272,9 @@ rows = [
   { paper = "doc/tamiya/47498-manual", page = 32, not = "part/tamiya/22051", prints = "part/tamiya/22081" },
   { paper = "doc/tamiya/48216-manual", page = 20, not = "part/tamiya/19400930", prints = "part/tamiya/19400938" },
   { paper = "doc/tamiya/56047-manual-usa", page = 51, not = "part/tamiya/11255084", prints = "part/tamiya/11255094" },
+  # Kyosho prints the end of a number on a second line ("VZH003" above "BK"): the number was read without it.
+  { paper = "doc/kyosho/31262-v-one-rrr-evo2-m", page = 34, not = "part/kyosho/FM530", prints = "part/kyosho/FM530-3" },
+  { paper = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m", page = 4, not = "part/kyosho/VZH003", prints = "part/kyosho/VZH003BK" },
+  { paper = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m", page = 4, not = "part/kyosho/VZH003", prints = "part/kyosho/VZH003GL" },
+  { paper = "doc/kyosho/31396-fazer-mclaren-f1-gtr-m", page = 4, not = "part/kyosho/VZH003", prints = "part/kyosho/VZH003S" },
 ]
