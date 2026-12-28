@@ -1,14 +1,17 @@
 id = "part/kyosho/1704KY"
 brand = "brand/kyosho"
 number = "1704KY"
-name = "1704KY"
+name = "Fluorescent Ni-Cd Strap (Pink/Yellow)"
 status = "discontinued"
 seen_by = "1998-12-05"
 seen_by_source = "https://web.archive.org/web/19981205151536/http://www.kyosho.com:80/cars/kwc99/kwcparts.html"
 gtin = "4955439654118"
 pack_qty = 6
 pack_qty_basis = "page"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/1704ky.html" } ]
 category = "misc"
 category_source = "fallback"
+name_source = "manual"
+fits = [
+  { kit = "kit/kyosho/blizzard", type = "direct", source = "doc/kyosho/30981-blizzard-ev-p" },
+]
