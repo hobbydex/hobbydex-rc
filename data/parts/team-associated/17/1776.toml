@@ -2,7 +2,12 @@ id = "part/team-associated/1776"
 brand = "brand/team-associated"
 number = "1776"
 name = "RPM-tuned Rear-Exhaust Muffler, black"
+seen_by = "2002-04"
+seen_by_source = "doc/team-associated/cat-ntc3"
 name_source = "manual"
 documents = ["doc/team-associated/cat-ntc3"]
 category = "engine-fuel"
 color = "black"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]

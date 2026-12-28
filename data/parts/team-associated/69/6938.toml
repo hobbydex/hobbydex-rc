@@ -2,8 +2,8 @@ id = "part/team-associated/6938"
 brand = "brand/team-associated"
 number = "6938"
 name = "4-40 X ½” F.H.S. SCREW, ALUMINUM"
-seen_by = "2025-12-12"
-seen_by_source = "https://web.archive.org/web/20251212215822/https://60years.associatedelectrics.com/ft-screws-blue-aluminum-4-40-x-1-2-in-fhcs/"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695069381"
 name_source = "manual"
 pack_qty = 6
@@ -12,6 +12,9 @@ category = "screw"
 documents = ["doc/team-associated/cat-10l4o"]
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8020"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
 ]
 material = "aluminium"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-screws-blue-aluminum-4-40-x-1-2-in-fhcs/" } ]

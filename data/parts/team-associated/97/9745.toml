@@ -1,16 +1,20 @@
 id = "part/team-associated/9745"
 brand = "brand/team-associated"
 number = "9745"
-name = "4-40x.625” setscrew"
+name = "Servo Link, with ball cups"
+seen_by = "2010-09"
+seen_by_source = "doc/team-associated/b44-1-manual-preflight"
 gtin = "784695097452"
-category = "screw"
+category = "steering"
 documents = ["doc/team-associated/b44-1-manual-preflight"]
-equivalent_to = [
-  { spec = "spec/screw/unc-4-40x5-8in-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
-]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/servo-link-with-ball-cups/" } ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
 
-[unstated]
-pack-count = "https://60years.associatedelectrics.com/servo-link-with-ball-cups/"
+fits = [
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060"] },
+]
+name_source = "manufacturer"
+includes = [
+  { spec = "spec/screw/unc-4-40x5-8in-set-hex", source = "doc/team-associated/b44-1-manual-preflight" },
+]

@@ -5,9 +5,19 @@ name = "FT Blue Aluminum Shock Bushings, short"
 seen_by = "2025-04-18"
 seen_by_source = "https://web.archive.org/web/20250418032003/https://60years.associatedelectrics.com/ft-blue-aluminum-shock-bushings-short/"
 gtin = "784695017818"
-documents = ["doc/team-associated/valkyrie-sc10-rs-race-spec-rtr-7046-7047-7048-7049-manual"]
+pack_qty = 4
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/valkyrie-sc10-rs-race-spec-rtr-7046-7047-7048-7049-manual", "doc/team-associated/manual-b4-2rs"]
 category = "shock"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-blue-aluminum-shock-bushings-short/" } ]
 name_source = "manufacturer"
 material = "aluminium"
 color = "blue"
+fits = [
+  { kit = "kit/team-associated/gt2", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7058", "release/team-associated/7058C"] },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
+  { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
+]

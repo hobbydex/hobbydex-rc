@@ -274,6 +274,34 @@ def test_tamiya_item_no_link(ratchet, db):
                                     and not any(l.get("kind") == "dealer" for l in links)], blocking=False)
 
 
+# the shop of one record gives another maker's record the same barcode; the maker's own number is not settled
+SHOP_NUMBER_REVIEWED = {frozenset(("part/agama/7207", "part/agama/27207"))}
+
+
+def shop_number_twins(parts):
+    """[(id, id)] of the parts, of any brand, with one barcode whose numbers are equal, or equal but for a prefix
+    (SEHREEFS07 and REEFS07, CSE010006506 and 010-0065-06). `parts`: (id, number, barcode) rows."""
+    by_code = {}
+    for pid, number, gtin in parts:
+        by_code.setdefault(gtin, []).append((re.sub(r"[^A-Z0-9]", "", str(number).upper()), pid))
+    out = []
+    for rows in by_code.values():
+        for (a, i), (b, j) in itertools.combinations(sorted(rows, key=lambda r: (len(r[0]), r)), 2):
+            if a and b.endswith(a) and frozenset((i, j)) not in SHOP_NUMBER_REVIEWED:
+                out.append((i, j))
+    return out
+
+
+def test_shop_number_twin(hard, db):
+    """One part held twice: under the maker's number and under a shop's spelling of it (Horizon's SEH, CSE and ASC), or
+    under two brands of one maker. The record of the maker's number stays, with the shop's number in `numbers` and the
+    other id in `former_ids`. A barcode a maker uses for several numbers is no fault here."""
+    rows = db.execute("""SELECT id, json_extract(data, '$.number'), json_extract(data, '$.gtin') FROM records
+        WHERE kind = 'part' AND truthy(json_extract(data, '$.number')) AND truthy(json_extract(data, '$.gtin'))""").fetchall()
+    assert shop_number_twins([("a", "SEHREEFS07", "1"), ("b", "REEFS07", "1"), ("c", "REEFS08", "1"), ("d", "REEFS07", "2")]) == [("b", "a")]
+    hard([(j, f"the same part as {i}") for i, j in shop_number_twins(rows)], name="shop-number-twin")
+
+
 def test_twin_parts(ratchet, db):
     """The same part number and name under two brands is shared only when the brands are related and each record
     cites its own brand's source (or one names the other in rebrand_of, or they state different measures). A copy
@@ -312,11 +340,12 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tamiya-numbe
 def test_tamiya_number_twin(hard, db):
     """A Tamiya spare has one record: 9805629 and 19805629 are the number an older and a newer list print for it. Put the
     rows on the record that is held and the printed number in its `numbers` (hobbydex-tools: tools/tamiya_numbers.py).
+    Two records of the very same number are the matter of numbers-used-twice.toml.
     The pairs held before 2026-12-27 are in tamiya-number-twins.toml; a pair that is gone leaves that list."""
-    by_seven = collections.defaultdict(list)
+    by_seven = collections.defaultdict(set)
     for (number,) in db.execute("""SELECT json_extract(data, '$.number') FROM records WHERE kind = 'part'
             AND id LIKE 'part/tamiya/%' AND json_extract(data, '$.number') REGEXP '^[01]?[0-9]{7}$'"""):
-        by_seven[number[-7:]].append(number)
+        by_seven[number[-7:]].add(number)
     pairs = {frozenset(p) for v in by_seven.values() for p in itertools.combinations(v, 2)}
     rows = []
     for pair in sorted(map(sorted, pairs - TAMIYA_TWINS)):
@@ -324,6 +353,62 @@ def test_tamiya_number_twin(hard, db):
     rows += [(f"part/tamiya/{p[0]}", f"no longer beside {p[1]}: remove the row from tamiya-number-twins.toml")
              for p in sorted(map(sorted, TAMIYA_TWINS - pairs))]
     hard(rows, name="tamiya-number-twin")
+
+
+def test_tamiya_number_blurred_eight(hard, db):
+    """No Tamiya number begins 1960 or 1990: it is a 1980 number whose 8 was read as 6 or 9. Take the printed number."""
+    hard([(pid, f"no Tamiya number begins {number[:4]}: look for 1980{number[4:]} on the card") for pid, number in db.execute(
+        """SELECT id, json_extract(data, '$.number') FROM records WHERE kind = 'part' AND id LIKE 'part/tamiya/%'
+           AND (json_extract(data, '$.number') LIKE '1960____' OR json_extract(data, '$.number') LIKE '1990____')""")],
+        name="tamiya-number-blurred-eight")
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "near-number-folds.toml"), "rb") as _f:
+    NEAR_FOLDS = tomllib.load(_f)["folds"]
+
+# names that every car's list has under a number of its own
+COMMON_NAME = re.compile(
+    r"(?i)^(?:(?:front|rear|upper|lower|left|right|main|inner|outer|\d+|[a-z]{1,2}) )*(?:[a-z]{1,2}\d? parts?|parts? [a-z]{1,2}|"
+    r"body(?: (?:set|shell|parts))?|chassis(?: setting guide)?|deck|(?:screw|metal(?: parts)?|press(?: parts)?|gear|parts?|decal|"
+    r"hardware) bag(?: [a-z])?|(?:masking )?(?:stickers?|decals?|seal)|instructions?(?: manual)?|(?:operation |instruction )?manual|"
+    r"wheels?|ty?i?res?|screws?|shaft|spring|spacer|washer|gears?)$")
+
+
+def near_number(a, b):
+    """Two numbers of one length that differ in one or two places, not only in the first (Tamiya's leading 0 or 1)."""
+    a, b = a.lower(), b.lower()
+    return len(a) == len(b) and 1 <= sum(x != y for x, y in zip(a, b)) <= 2 and a[1:] != b[1:]
+
+
+def common_name(name):
+    return bool(COMMON_NAME.match(re.sub(r"\s*[(,].*$", "", name or "").strip()))
+
+
+def test_near_number_fold(hard, db):
+    """A number folded into a part (its former_ids, or replaced_by in retired.toml) one or two figures off is a misreading only
+    when something other than the name shows it: every car has its own Body, H Parts, Screw Bag B and Instructions. Look at the
+    page that prints the number: when it prints the fold's number, the two are different parts (data/confirmed-distinct.toml);
+    when it prints the other one, say so in near-number-folds.toml. A number in the part's `numbers` is no misreading."""
+    parts = {}
+    folds = set()
+    for pid, number, name, former, numbers in db.execute("""SELECT id, json_extract(data, '$.number'), json_extract(data, '$.name'),
+            json_extract(data, '$.former_ids'), json_extract(data, '$.numbers') FROM records WHERE kind = 'part'"""):
+        parts[pid] = (str(number or ""), name, json.loads(numbers or "[]"))
+        folds |= {(old, pid) for old in json.loads(former or "[]")}
+    with open(os.path.join(RC, "data", "retired.toml"), "rb") as fh:
+        folds |= {(r["id"], r["replaced_by"]) for r in tomllib.load(fh).get("retired", []) if isinstance(r.get("replaced_by"), str)}
+    rows, seen = [], set()
+    for old, pid in sorted(folds):
+        if pid not in parts or not old.startswith(pid.rsplit("/", 1)[0] + "/"):
+            continue
+        number, name, numbers = parts[pid]
+        was = old.rsplit("/", 1)[1]
+        if near_number(was, number) and common_name(name) and was not in numbers:
+            seen.add(old)
+            if not NEAR_FOLDS.get(old):
+                rows.append((pid, f"{old} is folded into it by the name {name!r} alone: look at the page that prints it"))
+    rows += [(old, "is no such fold any more: remove its row from near-number-folds.toml") for old in sorted(set(NEAR_FOLDS) - seen)]
+    hard(rows, name="near-number-fold")
 
 
 PAGE_STEM = re.compile(r"/([^/?#]+?)(?:\.(?:html?|php|aspx))?/?(?:[?#].*)?$")

@@ -10,6 +10,11 @@ category = "tire"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/18mt-tires-and-inserts/" } ]
 mounting = "unmounted"
 
+fits = [
+  { kit = "kit/team-associated/rc18lm", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18mt", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20111"] },
+]
 [unstated]
 compound = "https://60years.associatedelectrics.com/18mt-tires-and-inserts/"
 size = "https://60years.associatedelectrics.com/18mt-tires-and-inserts/"

@@ -3,8 +3,13 @@ brand = "brand/team-associated"
 number = "4699"
 name = "LiPo standoff"
 gtin = "784695046993"
+pack_qty = 5
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/rc12r5-2-manual-and-catalog-7-16-2012"]
 category = "chassis"
 chemistry = "lipo"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/12r5-1-ft-lipo-standoffs/" } ]
 
+fits = [
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4019"] },
+]

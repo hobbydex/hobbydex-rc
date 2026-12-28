@@ -1,11 +1,13 @@
 id = "part/tamiya/19400784"
 brand = "brand/tamiya"
 number = "19400784"
-name = "19400784"
-notes = "Named by its number only: the name on the scanned tamiya manual page was not clear enough to take"
-documents = ["doc/tamiya/84110-manual-de"]
-category = "misc"
-category_source = "fallback"
+name = "3x15mm Countersunk Screw"
+documents = ["doc/tamiya/84110-manual-de", "doc/tamiya/49497-trf-801xt"]
+category = "screw"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/11723-19400784", kind = "fan-site" },
+]
+name_source = "manual"
+equivalent_to = [
+  { spec = "spec/screw/m3x15-countersunk-jis", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

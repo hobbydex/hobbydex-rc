@@ -14,6 +14,9 @@ links = [
 ]
 fits = [
   { kit = "kit/team-associated/rc8t4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+  { kit = "kit/team-associated/rival-mt10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20517C"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/cat-rc8t" },
 ]
 equivalent_to = [
   { spec = "spec/screw/m4x12-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

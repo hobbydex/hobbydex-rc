@@ -18,5 +18,13 @@ c_rating = 115
 chemistry = "lihv"
 balance_connector = "JST-XH"
 balance_connector_basis = "maker"
+former_ids = ["part/team-associated/ASC27364"]
+numbers = ["ASC27364"]
+weight_g = 205
+dimensions_mm = [96, 47, 25]
+equivalent_to = [
+  { spec = "spec/battery/lihv-2s-4800mah", match = "functional", source = "doc/reedy/product-pages-associatedelectrics-com", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+case = "hard"
 [unchecked]
 connector = "doc/team-associated/90033-b6-builders-kit-9-30-2021"

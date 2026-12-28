@@ -244,6 +244,13 @@ re-release. Keyed by manufacturer item number when there is one, otherwise by a
 slug (`xb4-2013`, `xb8e-2021`). `status` is
 announced | released | discontinued. A release whose `released` (or `year`) is still to come is `announced`, never `released`: validate.py checks it at year, month and day precision. Nothing flips the status by hand when the day passes: the site shows an announced release as released once the last day of its `released` period is over (hobbydex src/lib/data.ts statusOf, computed at build time by the daily deploy); the TOML is corrected on the next import. `name` does not repeat the brand: the site prints the brand in front, so "Hosim 16207 RTR" is stored as "16207 RTR" (validate.py checks it).
 
+`numbers` (optional): the other item numbers the same car is sold under, when the maker or its importer gives it a second one (Kyosho 30551R-B is KYOD49 in the USA). Only from a paper or page that says it is the same car: the same box in another country, a list that prints both numbers, a car the maker sells on unchanged under a new number. A colour, a build or another content is a release of its own; a version that differs only in the battery pack, the charger, the plug or the country is not: its number goes in `numbers`, and `notes` says what differs (58034-5 is 58034-1 with an AC charger). `number` is the one the maker's own list prints. No number names two releases of a brand, and none of them is a part (validate.py checks). `notes` says who uses which number. The list stands on one line.
+
+```toml
+number = "30551R-B"
+numbers = ["KYOD49"]
+```
+
 `kind` (optional: left out when no source states the build) is the build the buyer gets, one of kit | rtr | arr | roller | print:
 
 - `kit`: built by the buyer; the electronics are usually bought separately.
@@ -778,6 +785,8 @@ name = "Front Shock Spring"
 former_ids = ["part/arrma/AR330538"]
 numbers = ["AR330538"]
 ```
+
+Tamiya's 8-digit numbers: Tamiya's own German article list (article 309804392, tools/data/tamiya_article_codes.tsv in hobbydex-tools) decides the number a part is keyed by, 09804392. Older service cards print it as 9804392 and newer ones as 19804392: these forms are entries of `numbers`, never records of their own.
 
 Renumber or revision (decided by the owner, 2026-11-09: "there is a difference between a part revision and a renumber"). A renumber is the same physical part under a new number: one record. Its current alternative numbers stay in `numbers` (the site: "also sold as"). A number the maker no longer uses goes in `former_numbers`. A revision is a changed part (material, design, "V2", "improved") whose old version may still exist or fit other cars: two records, each with its own facts and fits, and the newer one carries `supersedes`. Never merge a revision into one record, and never treat a printed old number as a revision without the maker's statement.
 

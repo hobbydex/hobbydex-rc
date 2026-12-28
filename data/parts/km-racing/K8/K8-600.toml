@@ -1,0 +1,36 @@
+id = "part/km-racing/K8-600"
+brand = "brand/km-racing"
+number = "K8-600"
+name = "Clutch System Set"
+name_source = "manufacturer"
+seen_by = "2014-08"
+seen_by_source = "doc/km-racing/k8-spare-parts-2014-08"
+category = "engine-fuel"
+documents = ["doc/km-racing/k8-spare-parts-2014-08"]
+includes = [
+  { part = "part/km-racing/K8-601", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-602-16T", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-603-20T", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-604", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK605-7", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK606", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-607", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-608", qty = 3, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-609", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-610Y", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/K8-611", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK612", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK613", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK614", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK925", qty = 1, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK972A", qty = 2, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK972B", qty = 2, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK972C", qty = 2, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK972D", qty = 2, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK972E", qty = 2, source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { part = "part/km-racing/HK-B5104", qty = 2, source = "doc/km-racing/k8-spare-parts-2014-08" },
+]
+fits = [
+  { kit = "kit/km-racing/k8", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08" },
+  { kit = "kit/mugen/mrx5", type = "direct", source = "doc/km-racing/k8-spare-parts-2014-08", notes = "Listed as compatible with \"Mugen MRX5\"" },
+]

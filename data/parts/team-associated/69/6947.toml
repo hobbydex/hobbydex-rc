@@ -2,6 +2,8 @@ id = "part/team-associated/6947"
 brand = "brand/team-associated"
 number = "6947"
 name = "4-40 X 3/8\" BUTTON HEAD CAP Screws, blue"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695069473"
 name_source = "manual"
 pack_qty = 6
@@ -11,6 +13,14 @@ color = "blue"
 documents = ["doc/team-associated/cat-10l4o"]
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10gt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7056", "release/team-associated/7060", "release/team-associated/7061", "release/team-associated/7065", "release/team-associated/7068", "release/team-associated/7076", "release/team-associated/7090", "release/team-associated/7091"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30103"] },
+  { kit = "kit/team-associated/tc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30106"] },
 ]
 equivalent_to = [
   { spec = "spec/screw/unc-4-40x3-8in-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

@@ -1,10 +1,15 @@
 id = "part/kyosho/ORI30153"
 brand = "brand/kyosho"
 number = "ORI30153"
-name = "ORI30153"
+name = "Advantage Twin Spec Charger"
+name_source = "manual"
 seen_by = "2012-02"
 seen_by_source = "doc/kyosho/30025-tf6sp-t01-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30025-tf6sp-t01-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30025-tf6sp-t01-im", "doc/kyosho/30422-t02-plazma-ra-spop", "doc/kyosho/30877t1-mm01-mp9e-tki3-spop"]
+category = "charger"
+numbers = ["30153"]
+former_ids = ["part/kyosho/30153"]
+fits = [
+  { kit = "kit/kyosho/inferno-mp9e", type = "direct", source = "doc/kyosho/30877t1-mm01-mp9e-tki3-spop" },
+  { kit = "kit/kyosho/plazma-ra", type = "direct", source = "doc/kyosho/30422-t02-plazma-ra-spop" },
+]

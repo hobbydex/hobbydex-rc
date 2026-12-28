@@ -4,11 +4,14 @@ number = "31698"
 name = "TC7 SHOCK SPRING CUPS"
 gtin = "784695316980"
 numbers = ["AS31698"]
-documents = ["doc/team-associated/cml-distribution-spares"]
+pack_qty = 4
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/cml-distribution-spares", "doc/team-associated/manual-30120-tc7"]
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/shock-spring-cups/" },
 ]
 category = "shock-spring"
 fits = [
   { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/cml-distribution-spares", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
 ]

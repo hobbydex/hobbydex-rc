@@ -4,11 +4,13 @@ number = "53643"
 name = "5mm Aluminum Ball Connector (Red,.)"
 seen_by = "2004-08-21"
 seen_by_source = "https://web.archive.org/web/20040821101843/http://www.tamiyausa.com:80/pdf/49297.pdf"
+pack_qty = 10
+pack_qty_basis = "manual"
 notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
 name_source = "ocr"
 category = "ball-end"
 color = "red"
-documents = ["doc/tamiya/58404-anleitung-db-01"]
+documents = ["doc/tamiya/58404-anleitung-db-01", "doc/tamiya/49353-parts-list-usa", "doc/tamiya/49400-parts-list-usa"]
 ball_mm = 5.0
 links = [
   { site = "Tamiya (Internet Archive)", url = "https://web.archive.org/web/20160815003042/http://www.tamiyausa.com:80/product/item.php?product-id=53643", kind = "archive", gone = "2026-11-01" },
@@ -22,4 +24,6 @@ fits = [
   { kit = "kit/tamiya/tb-evolution-iv", type = "replaces", replaces = "part/tamiya/50592", source = "doc/tamiya/58331-parts-list-usa", notes = "Same part in another material (link_upgrades.py)" },
   { kit = "kit/tamiya/ta05", type = "replaces", replaces = "part/tamiya/50875", source = "doc/tamiya/49400-parts-list-usa", notes = "Same part in another material (link_upgrades.py)" },
   { kit = "kit/tamiya/tb-evolution-iv", type = "replaces", replaces = "part/tamiya/50875", source = "doc/tamiya/58331-parts-list-usa", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/tamiya/tb-03", type = "replaces", replaces = "part/tamiya/19804205", source = "doc/tamiya/58425-manual-de", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/tamiya/wt-01", type = "replaces", replaces = "part/tamiya/50592", source = "doc/tamiya/57729-manual-de", notes = "Same part in another material (link_upgrades.py)" },
 ]

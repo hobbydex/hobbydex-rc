@@ -7,5 +7,10 @@ gtin = "784695006188"
 links = [
   { site = "Reedy", url = "https://60years.associatedelectrics.com/reedy-1600-series-7-2v-flat-micro-pack/" },
 ]
-category = "misc"
-category_source = "fallback"
+category = "battery"
+fits = [
+  { kit = "kit/team-associated/apex-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20113"] },
+  { kit = "kit/team-associated/reflex-18", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20112"] },
+]
+voltage = 7.2

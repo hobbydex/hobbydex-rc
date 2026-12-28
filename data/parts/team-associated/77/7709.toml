@@ -2,14 +2,15 @@ id = "part/team-associated/7709"
 brand = "brand/team-associated"
 number = "7709"
 name = "Wire Ties, 4 in, nylon"
-seen_by = "2025-07-20"
-seen_by_source = "https://web.archive.org/web/20250720104758/https://60years.associatedelectrics.com/wire-ties-4-in-nylon/"
+seen_by = "1997-02"
+seen_by_source = "doc/team-associated/valkyrie-rc10b2-9000-9011-catalog"
 gtin = "784695077096"
 name_source = "manual"
 documents = ["doc/team-associated/valkyrie-ntc3-factory-team-2033-manual", "doc/team-associated/valkyrie-rc10b2-9000-9011-catalog"]
-category = "misc"
-category_source = "fallback"
+category = "electronics"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/wire-ties-4-in-nylon/" } ]
 fits = [
   { kit = "kit/team-associated/pro2-sc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
 ]
+material = "plastic"

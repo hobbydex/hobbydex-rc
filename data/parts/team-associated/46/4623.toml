@@ -3,11 +3,17 @@ brand = "brand/team-associated"
 number = "4623"
 name = "Upper hinge pin"
 gtin = "784695046238"
+pack_qty = 2
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/rc12r5-2-manual-and-catalog-7-16-2012"]
 category = "pin"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/upper-hinge-pins/" } ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8021"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/cat-12r5" },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/upper-hinge-pins/"

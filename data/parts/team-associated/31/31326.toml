@@ -5,9 +5,11 @@ name = "VCS3 Shock Collar"
 gtin = "784695313262"
 seen_by = "2011-11-27"
 seen_by_source = "https://web.archive.org/web/20111127150953/http://teamassociated.com/factoryteam/parts/details/31326/"
-category = "washer-shim"
-documents = ["doc/team-associated/cat-tc6"]
+category = "shock"
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/cat-tc6", "doc/team-associated/tc6-1-manual-and-catalog-7-9-2013"]
 links = [ { site = "Associated Electrics", url = "https://teamassociated.com/factoryteam/parts/details/31326/" } ]
-
-[unstated]
-pack-count = "https://teamassociated.com/factoryteam/parts/details/31326/"
+fits = [
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+]

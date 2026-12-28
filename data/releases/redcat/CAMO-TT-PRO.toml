@@ -11,7 +11,7 @@ seen_by = "2019-11"
 seen_by_source = "https://web.archive.org/web/20191123014823/https://www.amainhobbies.com/redcat-camo-tt-1-10-brushless-electric-trophy-truck-rercamo-tt-pro/p792361"
 notes = "Release year unknown"
 provenance = "not in the Redcat store's catalogue (products.json) when read (2026-10-13); read from a Wayback Machine capture of its product page (2020-05-28)"
-documents = ["doc/redcat/CAMO-TT-PRO-page", "doc/redcat/camo-tt-pro-manual"]
+documents = ["doc/redcat/CAMO-TT-PRO-page", "doc/redcat/camo-tt-pro-manual", "doc/redcat/store"]
 links = [
   { site = "Redcat Racing (Wayback Machine)", url = "https://web.archive.org/web/20200528050449/https://www.redcatracing.com/products/camo-tt-pro", kind = "archive" },
 ]
@@ -119,8 +119,8 @@ contains = [
   { part = "part/redcat/70706", role = "kit", source = "doc/redcat/camo-tt-pro-manual" },
   { part = "part/redcat/70707", role = "kit", source = "doc/redcat/camo-tt-pro-manual" },
   { part = "part/redcat/70709", role = "kit", source = "doc/redcat/camo-tt-pro-manual" },
-  { part = "part/redcat/70791", role = "kit", source = "doc/redcat/camo-tt-pro-manual" },
-  { part = "part/redcat/70792", role = "kit", source = "doc/redcat/camo-tt-pro-manual" },
+  { part = "part/redcat/70791", role = "listed", source = "doc/redcat/camo-tt-pro-manual" },
+  { part = "part/redcat/70792", role = "listed", source = "doc/redcat/camo-tt-pro-manual" },
   { part = "part/redcat/82046", role = "kit", source = "doc/redcat/camo-tt-pro-manual", listed_in = "doc/redcat/store" },
   { part = "part/redcat/82047", role = "listed", source = "doc/redcat/store" },
   { part = "part/redcat/82048", role = "kit", source = "doc/redcat/camo-tt-pro-manual" },
@@ -137,5 +137,4 @@ contains = [
   { part = "part/redcat/RER15247", role = "listed", source = "doc/redcat/store" },
   { part = "part/redcat/RER15248", role = "listed", source = "doc/redcat/store" },
   { part = "part/redcat/RER21283", role = "listed", source = "doc/redcat/store" },
-  { part = "part/redcat/70513", role = "listed", source = "doc/redcat/store" },
 ]

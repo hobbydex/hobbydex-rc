@@ -2,6 +2,8 @@ id = "part/team-associated/7413"
 brand = "brand/team-associated"
 number = "7413"
 name = "4-40x3/4” bhcs"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 gtin = "784695074132"
 category = "screw"
 documents = ["doc/team-associated/b44-1-manual-preflight", "doc/team-associated/cat-t4ft"]
@@ -9,6 +11,13 @@ pack_qty = 6
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
+  { kit = "kit/team-associated/tc4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30103"] },
 ]
 equivalent_to = [
   { spec = "spec/screw/unc-4-40x3-4in-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

@@ -2,6 +2,8 @@ id = "part/team-associated/8431"
 brand = "brand/team-associated"
 number = "8431"
 name = "Springs, .022 in"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695084315"
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/springs-022-in/" },
@@ -11,5 +13,8 @@ pack_qty = 2
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8021", "release/team-associated/8022"] },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80914", "release/team-associated/80935"] },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80917", "release/team-associated/80937"] },
 ]
 documents = ["doc/team-associated/cat-10l4o"]

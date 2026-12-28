@@ -1,19 +1,18 @@
 id = "part/team-associated/21215"
 brand = "brand/team-associated"
 number = "21215"
-name = "M3 locknut"
+name = "FT Rear Threaded Shock Bodies with Collars"
 gtin = "784695212152"
 seen_by = "2005-03-15"
 seen_by_source = "https://web.archive.org/web/20050315100227/http://www.rc10.com:80/enlarge/21215.htm"
-category = "nut"
-equivalent_to = [
-  { spec = "spec/nut/m3-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
-]
-documents = ["doc/team-associated/6049-rc10-ft-race-kit-manual-10-12-2026", "doc/team-associated/6058-rc10-ft-race-kit-manual-10-12-2026", "doc/team-associated/rc10t-ft-race-kit-manual-7-20-2026"]
+category = "shock"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-rear-threaded-shock-bodies-with-collars/" } ]
 fits = [
-  { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20106", "release/team-associated/20108"] },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/reflex-18", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store" },
 ]
 
-[unstated]
-pack-count = "https://60years.associatedelectrics.com/ft-rear-threaded-shock-bodies-with-collars/"
+name_source = "manufacturer"
+notes = "The manuals of the RC10 (6049, 6058, 6062) and the RC10T (7004) print 21215 beside the M3 locknut; their hardware pages give it as 25215"

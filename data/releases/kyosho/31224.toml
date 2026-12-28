@@ -2,10 +2,12 @@ id = "release/kyosho/31224"
 kit = "kit/kyosho/mad-armour"
 brand = "brand/kyosho"
 number = "31224"
+numbers = ["KYOC0522"]
 name = "MAD ARMOUR"
 power = "nitro"
 power_source = "kit"
 status = "released"
+notes = "Sold in the USA as KYOC0522, Mad Armor"
 seen_by = "2002-11"
 seen_by_source = "doc/kyosho/31224-madarmour-m"
 documents = ["doc/kyosho/31224-madarmour-m", "doc/kyosho/31224-madarmour-p", "doc/kyosho/31224-madarmour-t"]
@@ -128,7 +130,6 @@ contains = [
   { part = "part/kyosho/1708", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
   { part = "part/kyosho/1790", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
   { part = "part/kyosho/1876", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/92304", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
   { part = "part/kyosho/92304-1", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
   { part = "part/kyosho/92304-2", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
   { part = "part/kyosho/96531", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
@@ -148,15 +149,28 @@ contains = [
   { part = "part/kyosho/96755", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
   { part = "part/kyosho/96756", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
   { part = "part/kyosho/96757", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/BSW75", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/BSW85", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/IF101", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/MA012", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/MA013", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/MA019", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/MA020", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/MA027", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/MA031-01", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/MA022", role = "listed", source = "doc/kyosho/31224-madarmour-m" },
-  { part = "part/kyosho/MA011", role = "option", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/MA011", role = "kit", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/92304", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/BSW75", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/BSW85", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/IF101", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/MA012", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/MA013", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/MA019", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/MA020", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/MA027", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/MA031-01", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/MA022", role = "kit", source = "doc/kyosho/31224-madarmour-p", listed_in = "doc/kyosho/31224-madarmour-m" },
+  { part = "part/kyosho/IF137-1", role = "kit", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/MA021", role = "kit", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/MA030", role = "kit", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/MA031", role = "kit", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/IF137", role = "kit", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/39673", role = "option", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/71211", role = "option", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/92213", role = "option", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/96422", role = "option", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/IF23", role = "option", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/MAW008", role = "option", source = "doc/kyosho/31224-madarmour-p" },
+  { part = "part/kyosho/W0201", role = "option", source = "doc/kyosho/31224-madarmour-p" },
 ]

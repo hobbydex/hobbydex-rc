@@ -14,8 +14,13 @@ chemistry = "lipo"
 cells = 1
 capacity_mah = 520
 c_rating = 10
-documents = ["doc/reedy/lipo-manual-5-31-17-english-french"]
+documents = ["doc/reedy/lipo-manual-5-31-17-english-french", "doc/element-rc/pressrelease-062520-enduro24-parts-list"]
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/wolfpack-lipo-520mah-10c-3-7v/" },
+  { site = "Element RC", url = "https://www.associatedelectrics.com/reedy/parts/details/27357-ASC27357-woldfpack_520mah_3_7v_10c_lipo_battery/" },
 ]
 voltage = 3.7
+fits = [
+  { kit = "kit/element-rc/enduro24", type = "direct", source = "doc/team-associated/store" },
+]
+former_ids = ["part/element-rc/27357"]

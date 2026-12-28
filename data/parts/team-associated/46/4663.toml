@@ -3,9 +3,15 @@ brand = "brand/team-associated"
 number = "4663"
 name = "Micro VCS o-ring"
 gtin = "784695046634"
+pack_qty = 8
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/rc12r5-2-manual-and-catalog-7-16-2012"]
 category = "o-ring-seal"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-micro-vcs-o-rings/" } ]
 
+fits = [
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4019"] },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/cat-rc10r5" },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/ft-micro-vcs-o-rings/"

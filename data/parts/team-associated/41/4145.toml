@@ -2,9 +2,9 @@ id = "part/team-associated/4145"
 brand = "brand/team-associated"
 number = "4145"
 name = "4-40 X 5/16” S.H. CAP SCREW, ALUMINUM"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695041455"
-seen_by = "2026-06-18"
-seen_by_source = "https://web.archive.org/web/20260618181442/https://60years.associatedelectrics.com/ft-screws-4-40-x-5-16-in-shcs-blue/"
 name_source = "manual"
 pack_qty = 6
 pack_qty_basis = "manual"
@@ -12,6 +12,9 @@ category = "screw"
 documents = ["doc/team-associated/cat-10l4o"]
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10gt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7056", "release/team-associated/7060", "release/team-associated/7061", "release/team-associated/7065", "release/team-associated/7068", "release/team-associated/7076", "release/team-associated/7090", "release/team-associated/7091"] },
+  { kit = "kit/team-associated/rc12l3", type = "direct", source = "doc/team-associated/store", car = "RC12L3O" },
 ]
 equivalent_to = [
   { spec = "spec/screw/unc-4-40x5-16in-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

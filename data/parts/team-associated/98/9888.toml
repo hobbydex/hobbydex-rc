@@ -1,10 +1,17 @@
 id = "part/team-associated/9888"
 brand = "brand/team-associated"
 number = "9888"
-name = "0.5mm gear"
+name = "Gear Diff Shims"
 gtin = "784695098886"
-category = "gear"
+category = "washer-shim"
+pack_qty = 2
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/manual-b4-2rs"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/gear-diff-shims-13-3x5-2x-05-mm/" } ]
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+fits = [
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9063"] },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7026", "release/team-associated/7027", "release/team-associated/7028", "release/team-associated/7028C", "release/team-associated/7029", "release/team-associated/7029c", "release/team-associated/7030", "release/team-associated/7030C", "release/team-associated/7031", "release/team-associated/7032", "release/team-associated/7032c", "release/team-associated/7034", "release/team-associated/7038", "release/team-associated/7040", "release/team-associated/7041", "release/team-associated/7042", "release/team-associated/7043", "release/team-associated/7044", "release/team-associated/7046", "release/team-associated/7046C", "release/team-associated/7047", "release/team-associated/7048", "release/team-associated/7048C", "release/team-associated/7049", "release/team-associated/7049C", "release/team-associated/7050", "release/team-associated/7050C", "release/team-associated/7051", "release/team-associated/7054", "release/team-associated/7054C", "release/team-associated/7055"] },
+]
+name_source = "manufacturer"

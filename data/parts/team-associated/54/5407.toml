@@ -3,8 +3,8 @@ brand = "brand/team-associated"
 number = "5407"
 name = "O-rings, red, silicone"
 status = "discontinued"
-seen_by = "2024-10-04"
-seen_by_source = "https://web.archive.org/web/20241004202027/https://60years.associatedelectrics.com/o-rings-red-silicone/"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 gtin = "784695054073"
 former_names = ["O-Ring, Red"]
 category = "o-ring-seal"
@@ -18,6 +18,13 @@ fits = [
   { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/2042-page" },
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/8019-page" },
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/element-rc/enduro", type = "direct", source = "doc/team-associated/store", releases = ["release/element-rc/40110", "release/element-rc/40111", "release/element-rc/40111C"] },
+  { kit = "kit/team-associated/apex2", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30127", "release/team-associated/30127C", "release/team-associated/30128", "release/team-associated/30128C"] },
+  { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/6001", "release/team-associated/6010"] },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30121"] },
 ]
 pack_qty = 8
 pack_qty_basis = "manual"

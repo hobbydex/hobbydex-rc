@@ -9,10 +9,15 @@ equivalent_to = [
   { spec = "spec/screw/m3x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 category = "screw"
-documents = ["doc/team-associated/6057-rc10-sprint-car-manual-10-12-2026"]
+pack_qty = 20
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/6057-rc10-sprint-car-manual-10-12-2026", "doc/team-associated/sc10-4x4-manual-and-catalog-1-4-2012"]
 links = [
   { site = "Team Associated", url = "https://teamassociated.com/parts/details/25658/" },
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/screws-m3x6-mm-shcs/" },
 ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
+fits = [
+  { kit = "kit/team-associated/mgt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20502", "release/team-associated/20504"] },
+]

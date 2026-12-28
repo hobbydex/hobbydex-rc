@@ -8,3 +8,9 @@ color = "green"
 documents = ["doc/team-associated/cat-tc6", "doc/team-associated/30114d-apex-lexus-and-scion-manual"]
 rate_lb_in = 12
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-tc-springs-green-12-0-lb/" } ]
+fits = [
+  { kit = "kit/team-associated/tc3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30109"] },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]

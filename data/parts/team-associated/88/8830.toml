@@ -2,7 +2,14 @@ id = "part/team-associated/8830"
 brand = "brand/team-associated"
 number = "8830"
 name = "Anti roll bar pivots"
+seen_by = "2010-09"
+seen_by_source = "doc/team-associated/b44-1-manual-preflight"
 gtin = "784695088306"
 category = "suspension"
 documents = ["doc/team-associated/b44-1-manual-preflight"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/roll-bar-pivots-aluminum/" } ]
+fits = [
+  { kit = "kit/team-associated/nds", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30103"] },
+]

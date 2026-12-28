@@ -8,6 +8,7 @@ released = "2012-06"
 kind = "rtr"
 status = "discontinued"
 gtin = "4548565199945"
+dimensions = { length_mm = 395, width_mm = 245, height_mm = 140, weight_g = 1500, source = "https://rc.kyosho.com/en/30831t2.html" }
 documents = ["doc/kyosho/30831t2-product-page", "doc/kyosho/30831-t02-sandmaster-rs-spop", "doc/kyosho/30831-t02-sandmaster-rs-ex", "doc/kyosho/30831-t02-sandmaster-rs-im"]
 released_source = "https://rc.kyosho.com/en/30831t2.html"
 color = "yellow"
@@ -31,8 +32,8 @@ contains = [
   { part = "part/kyosho/EZ002", role = "kit", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
   { part = "part/kyosho/EZ003", role = "kit", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
   { part = "part/kyosho/EZ004", role = "kit", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
-  { part = "part/kyosho/EZ005BL", role = "kit", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
-  { part = "part/kyosho/EZ005R", role = "kit", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
+  { part = "part/kyosho/EZ005BL", role = "listed", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
+  { part = "part/kyosho/EZ005R", role = "listed", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
   { part = "part/kyosho/EZ005Y", role = "kit", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
   { part = "part/kyosho/EZ006", role = "kit", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
   { part = "part/kyosho/EZ007", role = "kit", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
@@ -78,8 +79,6 @@ contains = [
   { part = "part/kyosho/XGS004", role = "listed", source = "doc/kyosho/30831-t02-sandmaster-rs-im" },
   { part = "part/kyosho/XGS005", role = "listed", source = "doc/kyosho/30831-t02-sandmaster-rs-im" },
   { part = "part/kyosho/XGS006", role = "listed", source = "doc/kyosho/30831-t02-sandmaster-rs-im" },
-  { part = "part/kyosho/W5196", role = "option", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
-  { part = "part/kyosho/W5201", role = "option", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
   { part = "part/kyosho/W5181-09", role = "option", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },
   { part = "part/kyosho/EZ005", role = "listed", source = "doc/kyosho/30831-t02-sandmaster-rs-ex" },
   { part = "part/kyosho/FAH201BK", role = "option", source = "doc/kyosho/30831-t02-sandmaster-rs-spop" },

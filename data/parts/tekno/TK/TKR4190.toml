@@ -8,7 +8,11 @@ links = [
   { site = "Horizon Hobby", url = "https://www.teknorc.com/shop/tkr4190-m5-pinion-gear-30t-mod1-5mm-bore-m5-set-screw/" },
 ]
 gtin = "815076010934"
-category = "screw"
+category = "pinion"
 
-[unstated]
-pack-count = "https://www.teknorc.com/shop/tkr4190-m5-pinion-gear-30t-mod1-5mm-bore-m5-set-screw/"
+equivalent_to = [
+  { spec = "spec/pinion/mod1-30t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+bore_mm = 5
+teeth = 30
+module = 1.0

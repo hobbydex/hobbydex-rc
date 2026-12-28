@@ -6,9 +6,15 @@ gtin = "784695895362"
 seen_by = "2011-11-28"
 seen_by_source = "https://web.archive.org/web/20111128101357/http://teamassociated.com/factoryteam/parts/details/89536/"
 category = "ball-end"
+pack_qty = 4
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/rc8-2e-manual-and-catalog-9-15-2011"]
 ball_type = "set-screw"
 links = [ { site = "Associated Electrics", url = "https://teamassociated.com/factoryteam/parts/details/89536/" } ]
 
+fits = [
+  { kit = "kit/team-associated/nomad-db8", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80933", "release/team-associated/80934"] },
+]
 [unstated]
 pack-count = "https://teamassociated.com/factoryteam/parts/details/89536/"

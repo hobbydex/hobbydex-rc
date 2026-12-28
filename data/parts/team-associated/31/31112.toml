@@ -6,6 +6,8 @@ gtin = "784695311121"
 seen_by = "2010-11-28"
 seen_by_source = "https://web.archive.org/web/20101128200918/http://teamassociated.com/pictures/products/31112/31112_sm.jpg"
 category = "pin"
+pack_qty = 8
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/manual-tc7-2-30122"]
 links = [
   { site = "Team Associated", url = "https://teamassociated.com/parts/details/31112/" },
@@ -15,6 +17,7 @@ color = "silver"
 provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30103"] },
 ]
 
 [unstated]

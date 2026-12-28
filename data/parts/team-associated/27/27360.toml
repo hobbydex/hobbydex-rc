@@ -18,5 +18,10 @@ c_rating = 115
 chemistry = "lihv"
 balance_connector = "JST-XH"
 balance_connector_basis = "maker"
+former_ids = ["part/team-associated/ASC27360"]
+numbers = ["ASC27360"]
+equivalent_to = [
+  { spec = "spec/battery/lihv-2s-6000mah", match = "functional", source = "doc/reedy/product-pages-associatedelectrics-com", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
 [unchecked]
 connector = "doc/team-associated/rb10-rtr-manual-2024-2"

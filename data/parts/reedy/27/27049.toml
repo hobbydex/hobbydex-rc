@@ -7,5 +7,14 @@ gtin = "784695270497"
 links = [
   { site = "Reedy", url = "https://60years.associatedelectrics.com/reedy-power-racer-pack-1-28-stock/" },
 ]
-category = "misc"
-category_source = "fallback"
+category = "electronics"
+fits = [
+  { kit = "kit/team-associated/rc28f", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc28r", type = "direct", source = "doc/team-associated/store" },
+]
+includes = [
+  { part = "part/reedy/27045", qty = 1, source = "doc/team-associated/store" },
+  { part = "part/reedy/27503", qty = 1, source = "doc/team-associated/store" },
+  { part = "part/reedy/27175", qty = 1, source = "doc/team-associated/store" },
+  { part = "part/reedy/27620", qty = 1, source = "doc/team-associated/store" },
+]

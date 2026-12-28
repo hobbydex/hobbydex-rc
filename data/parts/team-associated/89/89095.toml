@@ -6,6 +6,15 @@ gtin = "784695890954"
 seen_by = "2010-11-29"
 seen_by_source = "https://web.archive.org/web/20101129071718/http://teamassociated.com/pictures/products/89095/89095_sm.jpg"
 category = "drivetrain"
-documents = ["doc/team-associated/rc8-2e-manual-and-catalog-9-15-2011"]
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/rc8-2e-manual-and-catalog-9-15-2011", "doc/team-associated/manual-80914-rc8b3-team"]
 material = "aluminium"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-wheel-hexes-aluminum/" } ]
+fits = [
+  { kit = "kit/team-associated/nomad-db8", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80914", "release/team-associated/80916"] },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80917", "release/team-associated/80918"] },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80933", "release/team-associated/80934"] },
+]

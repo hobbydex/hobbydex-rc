@@ -20,7 +20,14 @@ weight_g = 320
 connector = "XT90"
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/zappers-dr-7200mah-130c-7-6v-shorty-soft-w-xt90/" },
+  { site = "Team Associated", url = "https://www.associatedelectrics.com/reedy/parts/details/27376/" },
 ]
 balance_connector = "JST-XH"
 balance_connector_basis = "convention"
 voltage = 7.6
+fits = [
+  { kit = "kit/team-associated/dr10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/70029"] },
+]
+former_ids = ["part/team-associated/27376"]
+documents = ["doc/team-associated/pressrelease-030422-70029-dr10m-parts-list"]
+status = "discontinued"

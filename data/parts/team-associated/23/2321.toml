@@ -1,8 +1,14 @@
 id = "part/team-associated/2321"
 brand = "brand/team-associated"
 number = "2321"
-name = "3mm bhcs"
+name = "Clutch Shims and Screws"
 gtin = "784695023215"
 documents = ["doc/team-associated/sc10-gt-rtr-manual-and-catalog-3-13-2012"]
-category = "screw"
+category = "engine-fuel"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/clutch-shims-and-screws/" } ]
+fits = [
+  { kit = "kit/team-associated/gt2", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/store" },
+]
+name_source = "manufacturer"
+category_source = "curated"

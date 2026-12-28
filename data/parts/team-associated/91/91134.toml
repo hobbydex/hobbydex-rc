@@ -5,11 +5,17 @@ name = "FT shock mount pins (FT ONLY)"
 seen_by = "2011-11-27"
 seen_by_source = "https://web.archive.org/web/20111127161021/http://teamassociated.com/factoryteam/parts/details/91134/"
 gtin = "784695911345"
+pack_qty = 4
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/sc10-4x4-manual-and-catalog-1-4-2012"]
 category = "pin"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-shock-mount-pins-aluminum/" } ]
 color = "blue"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80906", "release/team-associated/80907", "release/team-associated/80908", "release/team-associated/80908C", "release/team-associated/80909"] },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80917", "release/team-associated/80918"] },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/ft-shock-mount-pins-aluminum/"

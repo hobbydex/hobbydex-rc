@@ -11,3 +11,8 @@ links = [
   { site = "Team Associated", url = "https://60years.associatedelectrics.com/ft-blue-titanium-turnbuckles-m3x29-mm-1-13-in/" },
 ]
 color = "blue"
+fits = [
+  { kit = "kit/team-associated/tc3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30104", "release/team-associated/30105"] },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]

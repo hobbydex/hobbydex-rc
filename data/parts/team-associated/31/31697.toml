@@ -3,12 +3,12 @@ brand = "brand/team-associated"
 number = "31697"
 name = "Shock Collars"
 name_source = "dealer"
-category = "washer-shim"
+category = "shock"
 gtin = "784695316973"
 notes = "known from the distributor RUDDOG"
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/shock-collars/" },
 ]
-
-[unstated]
-pack-count = "https://60years.associatedelectrics.com/shock-collars/"
+fits = [
+  { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30120"] },
+]

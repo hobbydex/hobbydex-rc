@@ -2,6 +2,8 @@ id = "part/team-associated/6934"
 brand = "brand/team-associated"
 number = "6934"
 name = "4-40 X 3/8” F.H.S. SCREW, BLUE ALUMINUM"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695069343"
 name_source = "manual"
 pack_qty = 6
@@ -11,6 +13,11 @@ color = "blue"
 documents = ["doc/team-associated/cat-10l4o"]
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8020"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc12l3", type = "direct", source = "doc/team-associated/store", car = "RC12L3O" },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30103"] },
+  { kit = "kit/team-associated/tc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30106"] },
 ]
 material = "aluminium"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-screws-blue-aluminum-4-40-x-3-8-in-fhcs/" } ]

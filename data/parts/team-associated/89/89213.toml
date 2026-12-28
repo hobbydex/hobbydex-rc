@@ -6,8 +6,14 @@ gtin = "784695892132"
 seen_by = "2010-11-29"
 seen_by_source = "https://web.archive.org/web/20101129080449/http://teamassociated.com/pictures/products/89213/89213_sm.jpg"
 category = "screw"
-documents = ["doc/team-associated/manual-nomaddb8-80941", "doc/team-associated/manual-nomaddb8-80941-2", "doc/team-associated/sc8-2e-rtr-manual-and-catalog-6-8-2012"]
+pack_qty = 10
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/manual-nomaddb8-80941", "doc/team-associated/manual-nomaddb8-80941-2", "doc/team-associated/sc8-2e-rtr-manual-and-catalog-6-8-2012", "doc/team-associated/rc8-2e-manual-and-catalog-9-15-2011"]
 equivalent_to = [
   { spec = "spec/screw/m4x6-countersunk-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/screws-m4x6-mm-fhcs/" } ]
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/cat-rc8t" },
+]

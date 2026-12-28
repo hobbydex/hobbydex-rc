@@ -4,7 +4,7 @@ brand = "brand/kyosho"
 number = "31312"
 name = "Half 8 ST 09 Mini Inferno"
 power = "nitro"
-power_source = "part/kyosho/GP09"
+power_source = "part/kyosho/625041"
 status = "discontinued"
 provenance = "Discontinued: Kyosho lists 31312AR, 31312T1 under past models on rc.kyosho.com (read 2026-10-28); no page for 31312 itself (404 on 2026-10-22)"
 seen_by = "2006-12"
@@ -16,11 +16,8 @@ contains = [
   { part = "part/kyosho/96441B", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/BRG002", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/BRG003", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
-  { part = "part/kyosho/BRG007", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
-  { part = "part/kyosho/BRG007F", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/BRG022", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/BRG029", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
-  { part = "part/kyosho/GP09", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/IH04B", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/IH09", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/IH100", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
@@ -76,29 +73,24 @@ contains = [
   { part = "part/kyosho/IH32", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/IH34", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/IH36", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
-  { part = "part/kyosho/SIRI009", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/1700BK", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/1708", role = "listed", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-m" },
   { part = "part/kyosho/36209", role = "listed", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-m" },
   { part = "part/kyosho/36217", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/39308", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
-  { part = "part/kyosho/71650", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/71911", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/72511", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/73001", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/73111", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/73112", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
-  { part = "part/kyosho/82204", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/96162", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/96169", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/96180", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/96421B", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/96508", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/96625", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
-  { part = "part/kyosho/BRG003", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
-  { part = "part/kyosho/BRG007", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
-  { part = "part/kyosho/BRG007F", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
-  { part = "part/kyosho/IH215", role = "listed", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-m" },
+  { part = "part/kyosho/BRG007", role = "listed", source = "doc/kyosho/31312-half8-st-optionalparts-p", notes = "Two of the maker's papers disagree: one lists it as in the box, the other as an option" },
+  { part = "part/kyosho/BRG007F", role = "listed", source = "doc/kyosho/31312-half8-st-optionalparts-p", notes = "Two of the maker's papers disagree: one lists it as in the box, the other as an option" },
   { part = "part/kyosho/IHTH30", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/IHW05", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
   { part = "part/kyosho/IHW09", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
@@ -120,5 +112,10 @@ contains = [
   { part = "part/kyosho/IH230-22", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
   { part = "part/kyosho/1790", role = "listed", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-t" },
   { part = "part/kyosho/IH232-20", role = "listed", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-t" },
-  { part = "part/kyosho/IHB254", role = "listed", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-t" },
+  { part = "part/kyosho/625041", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
+  { part = "part/kyosho/S09-200110", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
+  { part = "part/kyosho/IH215", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p", listed_in = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-m" },
+  { part = "part/kyosho/IHB254", role = "option", source = "doc/kyosho/31312-half8-st-optionalparts-p" },
+  { part = "part/kyosho/IH03", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
+  { part = "part/kyosho/IH216", role = "kit", source = "doc/kyosho/31312-half-8-st-09-mini-inferno-inst-p" },
 ]

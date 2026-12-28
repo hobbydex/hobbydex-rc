@@ -2,9 +2,14 @@ id = "part/team-associated/1731"
 brand = "brand/team-associated"
 number = "1731"
 name = "FT Bearings for HD One-Way"
+seen_by = "2010-09"
+seen_by_source = "doc/team-associated/b44-1-manual-preflight"
 name_source = "manual"
 documents = ["doc/team-associated/b44-1-manual-preflight-2", "doc/team-associated/b44-1-manual-preflight", "doc/team-associated/cat-b44-1ft"]
 category = "bearing"
 
+fits = [
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/cat-b44" },
+]
 [unchecked]
 size = "doc/team-associated/b44-1-manual-preflight-2"

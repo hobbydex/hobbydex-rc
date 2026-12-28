@@ -6,7 +6,9 @@ gtin = "784695316898"
 seen_by = "2019-08-23"
 seen_by_source = "https://web.archive.org/web/20190823052659/https://www.associatedelectrics.com/teamassociated/parts/details/31689-ASC31689-shock_pistons_3x1_1/"
 numbers = ["AS31689"]
-documents = ["doc/team-associated/cml-distribution-spares"]
+pack_qty = 4
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/cml-distribution-spares", "doc/team-associated/manual-30120-tc7"]
 links = [
   { site = "Team Associated", url = "https://www.associatedelectrics.com/teamassociated/parts/details/31689-ASC31689-shock_pistons_3x1_1/" },
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/shock-pistons-3x1-1/" },
@@ -15,4 +17,5 @@ category = "shock"
 shock_part = "piston"
 fits = [
   { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/cml-distribution-spares", notes = "Car named in the part's name or product page (link_car_names.py)" },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
 ]

@@ -9,3 +9,9 @@ documents = ["doc/team-associated/20110-drawing-18b-mt-t"]
 category = "suspension"
 links = [{ site = "Associated Electrics", url = "https://www.teamassociated.com/parts/details/21053/" }, { site = "Team Associated", url = "https://60years.associatedelectrics.com/suspension-linkage/" }]
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/team-associated/rc18lm", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20100", "release/team-associated/20102"] },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20111"] },
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/cat-18b-mt-t" },
+]

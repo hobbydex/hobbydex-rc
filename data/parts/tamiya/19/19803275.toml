@@ -1,7 +1,7 @@
 id = "part/tamiya/19803275"
 brand = "brand/tamiya"
 number = "19803275"
-name = "Steening Post *4 7mm Susponeion Ball (Black)"
+name = "7mm Suspension Ball (Black)"
 gtin = "4005299009440"
 seen_by = "2023-10-25"
 seen_by_source = "https://web.archive.org/web/20231025201645/https://www.tamiyausa.com/media/files/58719ml-1367-debf.pdf"
@@ -9,7 +9,6 @@ pack_qty = 4
 pack_qty_basis = "page"
 ocr_names = ["17mm Suspension Ball (Black)", "7mm Suspension Ball (Elack)", "Suspension Ball (Black)"]
 color = "black"
-notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
 category = "ball-end"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/18501-19803275", kind = "fan-site" },
@@ -17,5 +16,9 @@ links = [
   { site = "Tamiya USA", url = "https://www.tamiyausa.com/shop/7-digit-spare-parts/rc-suspension-ball-58681/", kind = "maker" },
 ]
 ball_type = "through-hole"
-name_source = "ocr"
+name_source = "manual"
 ball_mm = 7.0
+documents = ["doc/tamiya/47481-manual-de"]
+equivalent_to = [
+  { spec = "spec/ball-end/7mm-through-hole", match = "functional" },
+]

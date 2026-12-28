@@ -1,13 +1,15 @@
 id = "part/tamiya/19804898"
 brand = "brand/tamiya"
 number = "19804898"
-name = "19804898"
+name = "2.6x18mm Screw"
 seen_by = "2019-05"
 seen_by_source = "doc/tamiya/56043-manual-de"
-notes = "Named by its number only: the name on the scanned tamiya manual page was not clear enough to take"
-documents = ["doc/tamiya/56043-manual-de"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/tamiya/56043-manual-de", "doc/tamiya/56042-56042"]
+category = "screw"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/17851-19804898", kind = "fan-site" },
+]
+name_source = "manual"
+equivalent_to = [
+  { spec = "spec/screw/m2.6x18-pan-jis", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

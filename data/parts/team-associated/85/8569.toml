@@ -13,5 +13,9 @@ equivalent_to = [
   { spec = "spec/screw/m3x27-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80906", "release/team-associated/80907", "release/team-associated/80908", "release/team-associated/80908C", "release/team-associated/80909"] },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80933", "release/team-associated/80934"] },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/ft-screws-blue-aluminum-m3x27-mm-shcs/"

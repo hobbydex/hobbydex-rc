@@ -6,8 +6,13 @@ gtin = "784695894303"
 seen_by = "2010-09-13"
 seen_by_source = "https://web.archive.org/web/20100913055921/http://www.teamassociated.com:80/parts/details/89430/"
 category = "body"
-documents = ["doc/team-associated/90008-sc104x4-manual"]
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/90008-sc104x4-manual", "doc/team-associated/sc10-4x4-manual-and-catalog-1-4-2012"]
 links = [
   { site = "Team Associated", url = "https://www.teamassociated.com/parts/details/89430/" },
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/mud-flaps-part-89430/" },
+]
+fits = [
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80920", "release/team-associated/80921", "release/team-associated/80922", "release/team-associated/80923", "release/team-associated/80924", "release/team-associated/80925", "release/team-associated/80931", "release/team-associated/80931-25", "release/team-associated/80931-28", "release/team-associated/80932"] },
 ]

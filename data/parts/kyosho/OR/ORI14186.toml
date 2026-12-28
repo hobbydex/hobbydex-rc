@@ -2,9 +2,21 @@ id = "part/kyosho/ORI14186"
 brand = "brand/kyosho"
 number = "ORI14186"
 name = "TS RocketSports Lipo3500IBS 7.4V/25C/Deans Plug"
-name_source = "manual"
+name_source = "ocr"
+connector = "Deans"
+voltage = 7.4
+chemistry = "lipo"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+c_rating = 25
+capacity_mah = 3500
+cells = 2
+numbers = ["14186"]
+former_ids = ["part/kyosho/14186"]
+fits = [
+  { kit = "kit/kyosho/plazma-lm", type = "direct", source = "doc/kyosho/30962-plazma-lm-spop" },
+]
 seen_by = "2014"
 seen_by_source = "doc/kyosho/30070-ultima-sc6-im"
-documents = ["doc/kyosho/30070-ultima-sc6-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30070-ultima-sc6-im", "doc/kyosho/30962-plazma-lm-spop"]
+category = "battery"

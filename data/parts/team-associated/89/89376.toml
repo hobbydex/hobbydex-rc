@@ -10,3 +10,7 @@ documents = ["doc/team-associated/80917-rc8t3-manual"]
 links = [ { site = "Associated Electrics", url = "https://www.teamassociated.com/parts/details/89376/" } ]
 color = "silver"
 provenance = "Colour read from the maker's product photo"
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80906", "release/team-associated/80909"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/cat-rc8t" },
+]

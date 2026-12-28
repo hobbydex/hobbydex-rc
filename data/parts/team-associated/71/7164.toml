@@ -4,12 +4,15 @@ number = "7164"
 name = "3 x 6mm Washer"
 gtin = "784695071643"
 category = "washer-shim"
+pack_qty = 10
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/5-series-manual-2020", "doc/team-associated/5-series-rtr-manual-10-11-2021"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/washers-3x6x0-5-mm/" } ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/team-associated/pro2-sc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival", type = "direct", source = "doc/team-associated/store" },
 ]
 
 [unstated]

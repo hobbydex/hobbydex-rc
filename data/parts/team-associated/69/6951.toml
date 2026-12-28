@@ -2,6 +2,8 @@ id = "part/team-associated/6951"
 brand = "brand/team-associated"
 number = "6951"
 name = "4-40x1/8” setscrew"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695069510"
 category = "screw"
 documents = ["doc/team-associated/b44-1-manual-preflight", "doc/team-associated/cat-t4ft", "doc/team-associated/cat-10l4o"]
@@ -11,6 +13,7 @@ fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
   { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/nds", type = "direct", source = "doc/team-associated/store" },
 ]
 equivalent_to = [
   { spec = "spec/screw/unc-4-40x1-8in-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },

@@ -7,3 +7,9 @@ documents = ["doc/team-associated/rc10r5-1-manual-and-catalog-3-8-2013"]
 category = "differential"
 color = "silver"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/diff-thrust-cone-belleville-washer/" } ]
+fits = [
+  { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8020", "release/team-associated/8021"] },
+  { kit = "kit/team-associated/rc12l3", type = "direct", source = "doc/team-associated/store", car = "RC12L3O" },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/cat-12r5" },
+]

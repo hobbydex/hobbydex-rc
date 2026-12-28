@@ -6,3 +6,9 @@ gtin = "784695022300"
 category = "body-accessory"
 documents = ["doc/team-associated/cat-tc6"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/body-mounts-front-and-rear-part-2230/" } ]
+fits = [
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4018"] },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30104", "release/team-associated/30105"] },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]

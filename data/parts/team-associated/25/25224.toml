@@ -6,6 +6,8 @@ gtin = "784695252240"
 seen_by = "2011-11-25"
 seen_by_source = "https://web.archive.org/web/20111125213032/http://teamassociated.com/parts/details/25224/"
 category = "screw"
+pack_qty = 20
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/80918-rc8t3e-manual"]
 links = [
   { site = "Team Associated", url = "https://teamassociated.com/parts/details/25224/" },
@@ -17,5 +19,9 @@ equivalent_to = [
 color = "black"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/mgt", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80937"] },
+]
 [unstated]
 pack-count = "https://teamassociated.com/parts/details/25224/"

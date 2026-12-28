@@ -1,11 +1,13 @@
 id = "part/tamiya/19404999"
 brand = "brand/tamiya"
 number = "19404999"
-name = "19404999"
-notes = "Named by its number only: the name on the scanned tamiya manual page was not clear enough to take"
-documents = ["doc/tamiya/84110-manual-de"]
-category = "misc"
-category_source = "fallback"
+name = "1050 Ball Bearing"
+documents = ["doc/tamiya/84110-manual-de", "doc/tamiya/49497-trf-801xt"]
+category = "bearing"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/12199-19404999", kind = "fan-site" },
+]
+name_source = "manual"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "exact", source = "doc/tamiya/42220-product-page-de", notes = "Tamiya size code 1050: 5x10x4 mm bore x outer x width as the Tamiya page states it" },
 ]

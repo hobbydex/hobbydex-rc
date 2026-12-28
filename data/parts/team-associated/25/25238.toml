@@ -6,7 +6,9 @@ gtin = "784695252387"
 seen_by = "2010-12-18"
 seen_by_source = "https://web.archive.org/web/20101218194307/http://teamassociated.com/pictures/products/25238/25238_sm.jpg"
 category = "bearing"
-documents = ["doc/team-associated/90008-sc104x4-manual"]
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/90008-sc104x4-manual", "doc/team-associated/90003-rc10b5m-team-manual"]
 equivalent_to = [
   { spec = "spec/bearing/6x12x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
@@ -14,5 +16,10 @@ links = [ { site = "Associated Electrics", url = "https://60years.associatedelec
 color = "silver"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/mgt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20500", "release/team-associated/20502", "release/team-associated/20504"] },
+  { kit = "kit/team-associated/mgt-3-0", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival", type = "direct", source = "doc/team-associated/store" },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/bearings-6x12x4-mm/"

@@ -1,11 +1,13 @@
 id = "part/team-associated/7975"
 brand = "brand/team-associated"
 number = "7975"
-name = "Set collar"
+name = "Linkage Kit"
 gtin = "784695079755"
 documents = ["doc/team-associated/sc10-gt-rtr-manual-and-catalog-3-13-2012"]
-category = "washer-shim"
+category = "steering"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/linkage-kit/" } ]
 
-[unstated]
-pack-count = "https://60years.associatedelectrics.com/linkage-kit/"
+fits = [
+  { kit = "kit/team-associated/gt2", type = "direct", source = "doc/team-associated/store" },
+]
+name_source = "manufacturer"

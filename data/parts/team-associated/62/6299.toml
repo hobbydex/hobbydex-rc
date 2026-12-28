@@ -3,8 +3,8 @@ brand = "brand/team-associated"
 number = "6299"
 name = "E-Clips, 1/8 in"
 status = "discontinued"
-seen_by = "2024-10-04"
-seen_by_source = "https://web.archive.org/web/20241004195540/https://60years.associatedelectrics.com/e-clips-1-8-in/"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 pack_qty = 10
 pack_qty_basis = "owner"
 gtin = "784695062993"
@@ -19,6 +19,15 @@ fits = [
   { kit = "kit/team-associated/gt2", type = "direct", source = "doc/team-associated/7080-page" },
   { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/4019-page" },
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/element-rc/enduro", type = "direct", source = "doc/team-associated/store", releases = ["release/element-rc/40110", "release/element-rc/40111", "release/element-rc/40111C"] },
+  { kit = "kit/team-associated/mgt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20500"] },
+  { kit = "kit/team-associated/nds", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/6001", "release/team-associated/6010"] },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060"] },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30104", "release/team-associated/30105"] },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/cat-rc10r5" },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
 ]
 equivalent_to = [
   { spec = "spec/eclip/3.175mm", match = "functional", notes = "Shaft size from the name" },

@@ -6,5 +6,10 @@ gtin = "784695891036"
 seen_by = "2011-11-27"
 seen_by_source = "https://web.archive.org/web/20111127073801/http://teamassociated.com/parts/details/89103/"
 category = "drivetrain"
+pack_qty = 2
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/rc8-2e-manual-and-catalog-9-15-2011"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/center-cva-bones/" } ]
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+]

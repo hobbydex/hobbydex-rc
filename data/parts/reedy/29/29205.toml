@@ -7,12 +7,19 @@ seen_by_source = "https://web.archive.org/web/20201031170855/https://www.associa
 name_source = "manufacturer"
 gtin = "784695292055"
 category = "esc"
-motor_type = "brushless"
+motor_type = "brushed"
 links = [
   { site = "Reedy", url = "https://60years.associatedelectrics.com/reedy-sc200d-esc-rx-all-in-one/" },
 ]
 
 
+fits = [
+  { kit = "kit/team-associated/apex-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20113"] },
+  { kit = "kit/team-associated/reflex-18", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20112"] },
+]
+former_ids = ["part/team-associated/29205"]
+documents = ["doc/team-associated/manual-reflex-20109-rival-20112-apex-20113"]
 [unstated]
 cells = "https://60years.associatedelectrics.com/reedy-sc200d-esc-rx-all-in-one/"
 connector = "https://60years.associatedelectrics.com/reedy-sc200d-esc-rx-all-in-one/"

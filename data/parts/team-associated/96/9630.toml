@@ -4,12 +4,24 @@ number = "9630"
 name = "Ballstud washer"
 gtin = "784695096301"
 status = "discontinued"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 category = "washer-shim"
 documents = ["doc/team-associated/b44-1-manual-preflight", "doc/team-associated/manual-b4-2rs", "doc/team-associated/cat-t4ft"]
 pack_qty = 10
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/nomad-db8", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060"] },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8020"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4019"] },
+  { kit = "kit/team-associated/rc12r6", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20105"] },
+  { kit = "kit/team-associated/rc18lm", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18mt", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20100", "release/team-associated/20102"] },
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30104"] },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ballstud-washers/" } ]
 color = "silver"

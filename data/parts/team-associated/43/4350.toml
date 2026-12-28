@@ -2,11 +2,16 @@ id = "part/team-associated/4350"
 brand = "brand/team-associated"
 number = "4350"
 name = "AXLE HEIGHT ADJUSTER, #2 offset"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695043503"
 name_source = "manual"
 category = "drivetrain"
 documents = ["doc/team-associated/cat-10l4o"]
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8022"] },
+  { kit = "kit/team-associated/rc12l3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4015"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4018", "release/team-associated/4020"] },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/axle-height-adjusters-2-offset/" } ]

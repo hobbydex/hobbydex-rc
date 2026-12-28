@@ -2,6 +2,8 @@ id = "part/team-associated/8427"
 brand = "brand/team-associated"
 number = "8427"
 name = ".018” SPRING"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695084278"
 name_source = "manual"
 pack_qty = 2
@@ -10,5 +12,8 @@ category = "shock-spring"
 documents = ["doc/team-associated/cat-10l4o"]
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8021"] },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80914", "release/team-associated/80935"] },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80917", "release/team-associated/80937"] },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/springs-018-in/" } ]

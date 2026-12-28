@@ -3,6 +3,8 @@ brand = "brand/team-associated"
 number = "6284"
 name = "4-40 x 1/4 shcs"
 gtin = "784695062849"
+pack_qty = 12
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/rc12r5-2-manual-and-catalog-7-16-2012"]
 category = "screw"
 equivalent_to = [
@@ -13,5 +15,11 @@ color = "blue"
 provenance = "Colour read from the maker's product photo"
 material = "aluminium"
 
+fits = [
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10gt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7056", "release/team-associated/7060", "release/team-associated/7061", "release/team-associated/7065", "release/team-associated/7068", "release/team-associated/7076", "release/team-associated/7090", "release/team-associated/7091"] },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8020"] },
+  { kit = "kit/team-associated/rc12r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4019"] },
+]
 [sources]
 material = "https://60years.associatedelectrics.com/ft-screws-blue-aluminum-4-40-x-1-4-in-shcs/"

@@ -9,6 +9,13 @@ notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/13694-19808016", kind = "fan-site" },
   { site = "Tamiya USA", url = "https://www.tamiyausa.com/shop/7-digit-spare-parts/rc-steering-post-58345/", kind = "maker" },
+  { site = "AsiaTees", url = "https://www.asiatees.com/display?Tamiya-TA05-Parts-Hop-Ups-Upgrades&brand=Tamiya&model=TA05&id=74758&pid=1", kind = "dealer" },
 ]
 name_source = "ocr"
 category = "steering"
+applies_to = "TA05"
+numbers = ["9808016"]
+former_ids = ["part/tamiya/9808016"]
+fits = [
+  { kit = "kit/tamiya/ta05", type = "replaces", source = "doc/tamiya/asiatees" },
+]

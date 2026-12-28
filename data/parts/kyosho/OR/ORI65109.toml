@@ -1,10 +1,20 @@
 id = "part/kyosho/ORI65109"
 brand = "brand/kyosho"
 number = "ORI65109"
-name = "ORI65109"
+name = "Vortex R10 5.5 Brushless ESC (90A, 2-3S)"
+name_source = "manual"
 seen_by = "2012"
 seen_by_source = "doc/kyosho/30412-plazma-formula-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30412-plazma-formula-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30412-plazma-formula-im", "doc/kyosho/30412-plazma-formula-spop"]
+category = "esc"
+motor_type = "brushless"
+current_a = 90
+lipo_cells = [2, 3]
+numbers = ["65109"]
+former_ids = ["part/kyosho/65109"]
+fits = [
+  { kit = "kit/kyosho/plazma-formula", type = "replaces", source = "doc/kyosho/30412-plazma-formula-spop" },
+]
+
+[unstated]
+connector = "doc/kyosho/30412-plazma-formula-spop"

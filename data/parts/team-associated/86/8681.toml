@@ -4,11 +4,16 @@ number = "8681"
 name = "Flanged Bearing, .250x.375x.125”"
 gtin = "784695086814"
 category = "bearing"
+pack_qty = 4
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/12r6-manual"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-flanged-bearings-250-x-3-in/" } ]
 color = "silver"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+]
 [unstated]
 size = "https://60years.associatedelectrics.com/ft-flanged-bearings-250-x-3-in/"
 pack-count = "https://60years.associatedelectrics.com/ft-flanged-bearings-250-x-3-in/"

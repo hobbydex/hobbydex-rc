@@ -1,12 +1,23 @@
 id = "part/team-associated/21139"
 brand = "brand/team-associated"
 number = "21139"
-name = "TC7 Rear Anti-Roll Bar, 1.3mm (gray)"
+name = "Washers, 2.6x6 mm"
 gtin = "784695211391"
-name_source = "manual"
+name_source = "manufacturer"
 seen_by = "2005-03-06"
 seen_by_source = "https://web.archive.org/web/20050306231001/http://www.rc10.com:80/enlarge/21139.htm"
-documents = ["doc/team-associated/20110-drawing-18b-mt-t"]
-category = "suspension"
-color = "gray"
+pack_qty = 20
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/20110-drawing-18b-mt-t", "doc/team-associated/manual-30120-tc7"]
+category = "washer-shim"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/washers-2-6x6-mm-part-21139/" } ]
+fits = [
+  { kit = "kit/team-associated/apex-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20119"] },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+  { kit = "kit/team-associated/rc12r6", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc18b", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20106", "release/team-associated/20108"] },
+  { kit = "kit/team-associated/rc18t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20101", "release/team-associated/20103", "release/team-associated/20104"] },
+  { kit = "kit/team-associated/rival-18", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20111"] },
+  { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30121"] },
+  { kit = "kit/team-associated/rc18r", type = "direct", source = "doc/team-associated/cat-18r" },
+]

@@ -2,6 +2,7 @@ id = "release/kyosho/3023"
 kit = "kit/kyosho/hanging-on-racer"
 brand = "brand/kyosho"
 number = "3023"
+numbers = ["KYOC0341"]
 name = "Hanging On Racer Honda NSR500 1/8 EP"
 kind = "kit"
 status = "discontinued"
@@ -17,3 +18,7 @@ links = [
   { site = "Kyosho", url = "https://web.archive.org/web/20020111063016/http://www.kyosho.com:80/cars/kyoc0341.html", kind = "archive" },
 ]
 notes = "US stock number KYOC0341"
+contains = [
+  { part = "part/kyosho/1934", role = "listed", source = "doc/kyosho/3023-product-page" },
+  { part = "part/kyosho/GP4", role = "listed", source = "doc/kyosho/3023-product-page" },
+]

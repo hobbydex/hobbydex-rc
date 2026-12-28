@@ -1,13 +1,21 @@
 id = "part/team-associated/89137"
 brand = "brand/team-associated"
 number = "89137"
-name = "Clutch Shoe Shim"
+name = "RC8 Clutch Shims"
 gtin = "784695891371"
 seen_by = "2010-12-18"
 seen_by_source = "https://web.archive.org/web/20101218223219/http://teamassociated.com/pictures/products/89137/89137_sm.jpg"
 category = "washer-shim"
+pack_qty = 4
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/80917-rc8t3-manual"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc8-clutch-shoes/" } ]
 
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902"] },
+  { kit = "kit/team-associated/sc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80920", "release/team-associated/80921", "release/team-associated/80922", "release/team-associated/80923", "release/team-associated/80924", "release/team-associated/80925"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/cat-rc8t" },
+]
+name_source = "manual"
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/rc8-clutch-shoes/"

@@ -1,5 +1,5 @@
 """Releases: names, dates and categories (the data-only checks of the daily audit, under their audit names)."""
-import collections, functools, json, os, re, tomllib
+import collections, functools, glob, json, os, pathlib, re, tomllib
 
 from rules import HW, LIVERY_MARKET_DAYS, MARKET_DAYS, complete_diff, edition_pair, market_bucket, is_body_set_doc, is_service_pack, norm_name, number_relation, same_product_record
 from snapshot import RC
@@ -11,6 +11,24 @@ def test_date_marker_question(hard):
     hard("""SELECT id AS record, 'has a *_doubt field' AS problem FROM records WHERE kind = 'release'
         AND (json_type(data, '$.year_doubt') IS NOT NULL OR json_type(data, '$.released_doubt') IS NOT NULL
           OR json_type(data, '$.announced_doubt') IS NOT NULL)""", name="date-marker-question")
+
+
+def broken_numbers(root):
+    """The release files under root whose `numbers` list goes on over the next line."""
+    return [f for f in sorted(glob.glob(os.path.join(root, "data", "releases", "*", "*.toml")))
+            if re.search(r"(?m)^numbers\s*=\s*\[[^\]\n]*$", pathlib.Path(f).read_text(encoding="utf-8"))]
+
+
+def test_release_numbers_on_one_line(hard):
+    """A release's `numbers` stand on one line: hobbydex-tools looks a number up in the files line by line (launch_leads.py)."""
+    hard([("release/" + "/".join(f[:-len(".toml")].split(os.sep)[-2:]), "numbers goes on over more lines: write it on one") for f in broken_numbers(RC)])
+
+
+def test_release_numbers_on_one_line_finds_a_broken_list(tmp_path):
+    for name, text in {"a": 'numbers = ["1", "2"]\n', "b": 'numbers = [\n  "1",\n]\n', "c": 'numbers = ["1",\n  "2"]\n'}.items():
+        (tmp_path / "data" / "releases" / "x").mkdir(parents=True, exist_ok=True)
+        (tmp_path / "data" / "releases" / "x" / f"{name}.toml").write_text(text)
+    assert [os.path.basename(f) for f in broken_numbers(str(tmp_path))] == ["b.toml", "c.toml"]
 
 
 def test_duplicate_release_name(hard, db):
@@ -497,6 +515,24 @@ def _key(text):
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
+COLOUR_TYPE = re.compile(r"([a-z]*\d{4,})t\d{1,2}")   # LOS03010T2, 34703T1: a colour of LOS03010, of 34703
+
+
+def _model_number(number, suffix=""):
+    """The number a maker's paper prints for all colours of a car: los03010 of LOS03010T2, 78086-4 of 78086-4-BLUE by the
+    brand's `colour_suffix`; "" when it has none."""
+    plain = re.sub(f"(?:{suffix})$", "", number) if suffix else number
+    m = COLOUR_TYPE.fullmatch(_key(number))
+    return _key(plain) if plain != number else m[1] if m else ""
+
+
+def test_model_number():
+    colour = "-[A-Z][A-Z0-9]{2,3}"
+    assert _model_number("LOS03010T2") == "los03010" and _model_number("34703T1", "") == "34703"
+    assert _model_number("78086-4-BLUE", colour) == "780864" == _model_number("78086-4-A51", colour)
+    assert _model_number("78086-4", colour) == _model_number("78086-4-BLUE") == ""
+
+
 def _models(text):
     """The model words of a name or title (RD2.0, YZ-4SF, B6.1), "TT-01 Type-E" read as TT-01E, RC10B6.1 as B6.1."""
     return {re.sub(r"^rc10(?=[a-z])", "", _key(m)) for m in MODEL.findall(re.sub(r"(?i)\s*type[- ]([a-z])\b", r"\1", text))}
@@ -511,13 +547,15 @@ def _paper_words(doc_id, doc):
 def test_contents_of_another_car(ratchet, db):
     """A release whose contents come only from papers that name another car of its platform (by item number or model)
     and not this one: read the paper, then take the car's own, or list the paper in reviewed-papers.toml with what
-    states that it covers the platform's cars. A wrong parts list is worse than none."""
+    states that it covers the platform's cars. A paper that prints the number without the colour type (LOS03010 for
+    LOS03010T1 and T2, 78086-4 for 78086-4-BLUE) names every colour. A wrong parts list is worse than none."""
     docs = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'doc'")}
     cars = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'release'")}
     sources, platform = collections.defaultdict(set), collections.defaultdict(list)
     for owner, src in db.execute("""SELECT DISTINCT owner, json_extract(row, '$.source') FROM list_rows
             WHERE field = 'contains' AND json_extract(row, '$.role') IN ('kit', 'listed')"""):
         sources[owner].add(src)
+    suffix = dict(db.execute("SELECT id, json_extract(data, '$.colour_suffix') FROM records WHERE kind = 'brand'"))
     words = functools.cache(lambda d: _paper_words(d, docs[d]))
     models = functools.cache(lambda d: _models(docs[d].get("title") or ""))
     number = functools.cache(lambda r: _key(str(cars[r].get("number") or "")))
@@ -525,7 +563,8 @@ def test_contents_of_another_car(ratchet, db):
 
     def names(d, r):
         n = number(r)
-        return bool(n and (n in words(d) or re.fullmatch(r"[a-z]+\d{4,}", n) and n.lstrip("abcdefghijklmnopqrstuvwxyz") in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
+        base = _model_number(str(cars[r].get("number") or ""), suffix.get(cars[r].get("brand")) or "")
+        return bool(base and base in words(d) or n and (n in words(d) or re.fullmatch(r"[a-z]+\d{4,}", n) and n.lstrip("abcdefghijklmnopqrstuvwxyz") in words(d) or len(n) >= 5 and any(w.startswith(n) for w in words(d)))
                     or models(d) & named(r))
 
     for r, car in cars.items():
@@ -545,9 +584,78 @@ def test_contents_of_another_car(ratchet, db):
     ratchet("contents-of-another-car", rows)
 
 
+def test_parts_list_without_rows(ratchet, db):
+    """A release without contents whose own parts list is held and read: at least five parts of its platform cite the
+    list (a fit or `documents`), so the rows were left behind. A list for the cars of several platforms (a price or
+    option list of the brand, a compatibility table) does not say what one car holds and is no part of this."""
+    ratchet("parts-list-without-rows", [(r, f"no contents, but {n} parts of its platform cite {doc}") for r, doc, n in db.execute("""
+        WITH own AS (
+            SELECT v.owner AS doc, r.id AS release, json_extract(r.data, '$.kit') AS kit, truthy(json_extract(r.data, '$.contains')) AS has
+            FROM docs d JOIN list_values v ON v.owner = d.id AND v.field = 'releases' JOIN records r ON r.id = v.value
+            WHERE d.kind = 'part_list'),
+        one AS (SELECT doc, MIN(kit) AS kit FROM own GROUP BY doc HAVING COUNT(DISTINCT kit) = 1 AND MIN(has) = 0),
+        cited AS (
+            SELECT owner AS part, json_extract(row, '$.source') AS doc FROM list_rows WHERE field = 'fits'
+            UNION SELECT v.owner, v.value FROM list_values v JOIN records p ON p.id = v.owner AND p.kind = 'part' WHERE v.field = 'documents'),
+        fit AS (SELECT DISTINCT owner AS part, json_extract(row, '$.kit') AS kit FROM list_rows WHERE field = 'fits'),
+        n AS (SELECT one.doc, COUNT(*) AS n FROM one JOIN cited ON cited.doc = one.doc
+            JOIN fit ON fit.part = cited.part AND fit.kit = one.kit GROUP BY one.doc HAVING COUNT(*) >= 5)
+        SELECT own.release, n.doc, n.n FROM n JOIN own ON own.doc = n.doc AND NOT own.has ORDER BY 1, 2""")])
+
+
+# Numbers in the makers' own addresses, printed on nearly every manual, that are numbers of real parts too: the address
+# and the platforms the part is for. A list, as the data holds no printed lines; "Portal drive" and OCR noise ("ME 51604")
+# read like addresses too.
+ADDRESS_NUMBERS = {
+    "part/hpi/92610": ("Foothill Ranch, CA 92610", set()),
+    "part/hpi/92618": ("Irvine, CA 92618", set()),
+    "part/team-associated/92630": ("Lake Forest, CA 92630", {"rc10b7", "rc10b71", "rc10sc7", "rc10t7"}),
+    "part/team-associated/21062": ("21062 Bake Parkway", {"rc18b", "rc18t"}),
+    "part/traxxas/6250": ("6250 Traxxas Way", {"trx-4m"}),
+}
+
+
+def test_address_number_as_part(hard, db):
+    """A line of the maker's address is no part of the car: the ZIP code of "Lake Forest, CA 92630" is also the number
+    of the RC10B7.1's steering block arms, and stood on 18 other cars. Neither `contains` nor `fits` takes such a number
+    outside the part's own platforms."""
+    marks = ",".join("?" * len(ADDRESS_NUMBERS))
+    held = db.execute(f"""SELECT l.owner, json_extract(l.row, '$.part'), json_extract(r.data, '$.kit') FROM list_rows l
+        JOIN records r ON r.id = l.owner WHERE l.field = 'contains' AND json_extract(l.row, '$.part') IN ({marks})""",
+                      list(ADDRESS_NUMBERS)).fetchall()
+    held += db.execute(f"""SELECT owner, owner, json_extract(row, '$.kit') FROM list_rows
+        WHERE field = 'fits' AND owner IN ({marks})""", list(ADDRESS_NUMBERS)).fetchall()
+    hard([(owner, f"{part} on {kit}: the maker's address there is \"{ADDRESS_NUMBERS[part][0]}\"")
+          for owner, part, kit in held if (kit or "").split("/")[-1] not in ADDRESS_NUMBERS[part][1]],
+         name="address-number-as-part")
+
+
 def test_miniz_body_as_release(hard):
     """Kyosho's MZ numbers (MZP, MZN, MZG, MZB...) are Mini-Z bodies and parts: "a spare body set and cannot be run".
     Such an item is held under data/parts/kyosho, never as a release."""
     hard("""SELECT id AS record, 'a Mini-Z body or part number: ' || json_extract(data, '$.number') AS problem FROM records
         WHERE kind = 'release' AND id LIKE 'release/kyosho/%' AND json_extract(data, '$.number') LIKE 'MZ%'""",
          name="miniz-body-as-release")
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "misread-card-rows.toml"), "rb") as _f:
+    MISREAD_ROWS = tomllib.load(_f)["rows"]
+
+
+def test_misread_card_row(hard, db):
+    """A contents row takes no number that was read wrongly on its paper (misread-card-rows.toml: the page was looked at
+    and prints another number). Take the printed number; a part a car has under both numbers keeps the printed one."""
+    prints = {(r["paper"], r["not"]): r for r in MISREAD_ROWS}
+    rows = []
+    for owner, paper, part in db.execute("""SELECT owner, json_extract(row, '$.source'), json_extract(row, '$.part')
+            FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.part') LIKE 'part/tamiya/%'"""):
+        r = prints.get((paper, part))
+        if r:
+            rows.append((owner, f"contains {part} from {paper}, whose page {r['page']} prints {r['prints']}"))
+    hard(rows, name="misread-card-row")
+
+
+def test_a_count_is_at_least_one(hard, db):
+    """A contents row says how many of the part the car takes, or has no `qty`: a 0 says nothing. Leave `qty` out."""
+    hard("""SELECT owner AS record, json_extract(row, '$.part') || ' has qty ' || json_extract(row, '$.qty') AS problem
+        FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.qty') < 1""", name="contents-count-zero")

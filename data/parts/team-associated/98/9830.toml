@@ -1,14 +1,15 @@
 id = "part/team-associated/9830"
 brand = "brand/team-associated"
 number = "9830"
-name = "2x8mm round end pin"
+name = "SC10 Gear Diff Outdrives"
 gtin = "784695098305"
-category = "pin"
+category = "differential"
 documents = ["doc/team-associated/manual-b4-2rs"]
-equivalent_to = [
-  { spec = "spec/pin/2x8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
-]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/sc10-gear-diff-outdrives/" } ]
 
-[unstated]
-pack-count = "https://60years.associatedelectrics.com/sc10-gear-diff-outdrives/"
+fits = [
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9036", "release/team-associated/9038", "release/team-associated/9039", "release/team-associated/9039C", "release/team-associated/9039LC", "release/team-associated/9040"] },
+  { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7023", "release/team-associated/7036", "release/team-associated/7037", "release/team-associated/7037C", "release/team-associated/7037LC"] },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7038"] },
+]
+name_source = "manufacturer"

@@ -6,6 +6,8 @@ gtin = "784695313743"
 seen_by = "2012-04-14"
 seen_by_source = "https://web.archive.org/web/20120414082520/http://teamassociated.com:80/parts/details/31374/"
 category = "ball-end"
+pack_qty = 2
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/manual-30120-tc7"]
 equivalent_to = [
   { spec = "spec/ball-end/3.25mm-stud", match = "functional" },
@@ -16,4 +18,7 @@ color = "gold"
 provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
+  { kit = "kit/team-associated/rc12r6", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30107", "release/team-associated/30108"] },
 ]

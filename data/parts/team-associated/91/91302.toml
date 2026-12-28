@@ -9,5 +9,12 @@ category = "shock"
 shock_part = "body"
 bore_mm = 12
 length_mm = 36
-documents = ["doc/team-associated/t4-2-ft-manual-and-catalog-3-6-2013"]
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/t4-2-ft-manual-and-catalog-3-6-2013", "doc/team-associated/manual-rc10t4-3-7058"]
 links = [ { site = "Associated Electrics", url = "https://www.teamassociated.com/parts/details/91302/" } ]
+fits = [
+  { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7058", "release/team-associated/7058C"] },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
+  { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
+]

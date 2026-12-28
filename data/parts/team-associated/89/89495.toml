@@ -9,3 +9,8 @@ category = "spur-gear"
 documents = ["doc/team-associated/rc8-2ft-manual"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-rc8-light-spur-gear-44t-mod-1p/" } ]
 teeth = 44
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80900", "release/team-associated/80902", "release/team-associated/80905"] },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80914"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80912", "release/team-associated/80915"] },
+]

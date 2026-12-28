@@ -5,9 +5,14 @@ name = "12x23mm shock bodies (front)"
 seen_by = "2012-09-18"
 seen_by_source = "https://web.archive.org/web/20120918163805/http://www.teamassociated.com:80/parts/details/91299/"
 gtin = "784695912991"
-documents = ["doc/team-associated/b44-2-manual-and-catalog-2-6-2013"]
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/b44-2-manual-and-catalog-2-6-2013", "doc/team-associated/manual-b4-2rs"]
 category = "shock"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-12x23-mm-threaded-shock-bodies/" } ]
 shock_part = "body"
 bore_mm = 12
 length_mm = 23
+fits = [
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+]

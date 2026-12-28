@@ -14,7 +14,7 @@ announced = "2024-09"
 announced_source = "https://img2.associatedelectrics.com/pdf/cars_and_trucks/RC10_Jay_Halsey_Edition/PressRelease_091224_6008_RC10_Jay_Halsey_Edition.pdf"
 documents = ["doc/team-associated/6008-page", "doc/team-associated/rc10-jay-halsey-manual-10-7-2024", "doc/team-associated/pressrelease-091224-6008-rc10-jay-halsey-edition", "doc/team-associated/pressrelease-6008-jay-halsey-parts", "doc/team-associated/youtube-vQaym_DdznM"]
 contains = [
-  { part = "part/team-associated/1596", role = "kit", qty = 3, step = "Transmission Build - Bag C - Step 10; Chassis Build - Bag H - Step 1", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
+  { part = "part/team-associated/1596", role = "listed", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/31531", role = "kit", qty = 2, step = "Electronics Build - Bag I - Step 5", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/5407", role = "kit", qty = 2, step = "Shocks Build - Bag G - Step 2", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/6159", role = "kit", qty = 1, step = "Wheels / Tires and Body - Bag J - Step 4", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
@@ -35,10 +35,9 @@ contains = [
   { part = "part/team-associated/6392", role = "kit", qty = 2, step = "Chassis Build - Bag H - Step 1", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/6393", role = "kit", qty = 2, step = "Wheels / Tires and Body - Bag J - Step 1", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/6394", role = "kit", qty = 2, step = "Wheels / Tires and Body - Bag J - Step 1", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
-  { part = "part/team-associated/6395", role = "listed", source = "doc/team-associated/pressrelease-6008-jay-halsey-parts" },
-  { part = "part/team-associated/6396", role = "listed", source = "doc/team-associated/pressrelease-6008-jay-halsey-parts" },
+  { part = "part/team-associated/6395", role = "kit", source = "doc/team-associated/pressrelease-6008-jay-halsey-parts" },
+  { part = "part/team-associated/6396", role = "kit", source = "doc/team-associated/pressrelease-6008-jay-halsey-parts" },
   { part = "part/team-associated/6397", role = "kit", qty = 2, step = "Wheels / Tires and Body - Bag J - Step 7; Wheels / Tires and Body - Bag J - Step 8", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
-  { part = "part/team-associated/6398", role = "kit", qty = 1, step = "Wheels / Tires and Body - Bag J - Step 6", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/6420", role = "kit", qty = 3, step = "Shocks Build - Bag G - Step 1; Shocks Build - Bag G - Step 2", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/6462", role = "kit", qty = 3, step = "Shocks Build - Bag G - Step 1; Shocks Build - Bag G - Step 2", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/6608", role = "kit", qty = 1, step = "Electronics Build - Bag I - Step 5", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
@@ -56,6 +55,7 @@ contains = [
   { part = "part/team-associated/6931", role = "kit", qty = 1, step = "Nose Plate / Steering Build - Bag A - Step 1", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/7811", role = "kit", qty = 6, step = "Nose Plate / Steering Build - Bag A - Step 1; Rear Bulkhead Build - Bag D - Step 4; Chassis Build - Bag H - Step 1; Electronics Build - Bag I - Step 1; Electronics Build - Bag I - Step 2", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
   { part = "part/team-associated/89007", role = "kit", qty = 1, step = "Electronics Build - Bag I - Step 2", source = "doc/team-associated/rc10-jay-halsey-manual-10-7-2024" },
+  { part = "part/team-associated/6398", role = "option", source = "doc/team-associated/pressrelease-6008-jay-halsey-parts" },
 ]
 needs = [
   { item = "battery", source = "doc/team-associated/6008-page", note = "6-cell NiMH or 2S LiPo for radio-controlled car" },

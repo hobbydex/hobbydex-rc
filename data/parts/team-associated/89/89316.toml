@@ -10,5 +10,9 @@ documents = ["doc/team-associated/cat-rc8e", "doc/team-associated/cat-rc8te"]
 links = [ { site = "Associated Electrics", url = "https://www.teamassociated.com/parts/details/89316/" } ]
 shock_part = "complete"
 
+fits = [
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/cat-rc8t" },
+]
 [unstated]
 length = "https://www.teamassociated.com/parts/details/89316/"

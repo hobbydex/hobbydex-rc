@@ -12,8 +12,21 @@ links = [
 ]
 fits = [
   { kit = "kit/team-associated/rb10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/mt12", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/40007C", "release/team-associated/40008C"] },
+  { kit = "kit/team-associated/pro2-dk10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/pro2-lt10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/pro2-rt10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc8", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80902", "release/team-associated/80904"] },
+  { kit = "kit/team-associated/rc8b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80945", "release/team-associated/80945RWB"] },
+  { kit = "kit/team-associated/rc8t", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80912", "release/team-associated/80915"] },
+  { kit = "kit/team-associated/rc8t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80948"] },
+  { kit = "kit/team-associated/reflex-14b", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/20186"] },
+  { kit = "kit/team-associated/sr10", type = "direct", source = "doc/team-associated/store" },
 ]
 color = "silver"
+pack_qty = 10
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/20175c-reflex14-manual-11-18-2019"]
 
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/locknuts-m2-5x0-4-shock-piston-silver/"

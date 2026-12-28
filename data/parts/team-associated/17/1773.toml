@@ -2,7 +2,12 @@ id = "part/team-associated/1773"
 brand = "brand/team-associated"
 number = "1773"
 name = "FT Torque-Tuned Side Exhaust Tuned Pipe, black"
+seen_by = "2002-04"
+seen_by_source = "doc/team-associated/cat-ntc3"
 name_source = "manual"
 documents = ["doc/team-associated/cat-ntc3", "doc/team-associated/sc10-gt-rtr-manual-and-catalog-3-13-2012"]
 category = "engine-fuel"
 color = "black"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]

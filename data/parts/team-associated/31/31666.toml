@@ -3,8 +3,13 @@ brand = "brand/team-associated"
 number = "31666"
 name = "TC7 steering bellcrank"
 category = "steering"
+pack_qty = 2
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/manual-30120-tc7"]
 gtin = "784695316669"
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/steering-bellcranks/" },
+]
+fits = [
+  { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30121"] },
 ]

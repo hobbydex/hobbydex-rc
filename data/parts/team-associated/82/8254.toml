@@ -2,6 +2,8 @@ id = "part/team-associated/8254"
 brand = "brand/team-associated"
 number = "8254"
 name = "17 TOOTH 48 PITCH PINION"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695082540"
 name_source = "manual"
 category = "pinion"
@@ -10,6 +12,19 @@ fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
   { kit = "kit/team-associated/rc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b5", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10sc5", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10t5", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc12l3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/4015"] },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7038", "release/team-associated/7081", "release/team-associated/7081C", "release/team-associated/7082", "release/team-associated/7082C"] },
+  { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/tc6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30109"] },
+  { kit = "kit/team-associated/tc7", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30120"] },
 ]
 teeth = 17
 pitch_dp = 48

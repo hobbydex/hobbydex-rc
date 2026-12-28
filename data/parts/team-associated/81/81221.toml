@@ -7,11 +7,14 @@ pack_qty_basis = "owner"
 seen_by = "2019-02-17"
 seen_by_source = "https://web.archive.org/web/20190217100257/https://www.teamassociated.com/pictures/news/articles/1877/supporting_photos/81221.ps_md.jpg"
 former_names = ["Spring Collar O-Ring, 20mm", "Spring Collar, 20mm"]
-category = "washer-shim"
+category = "shock"
 gtin = "784695812215"
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/shock-collars-16-mm/" },
 ]
 fits = [
   { kit = "kit/team-associated/rc8t4", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc8b3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80914", "release/team-associated/80916"] },
+  { kit = "kit/team-associated/rc8b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80945", "release/team-associated/80945RWB"] },
+  { kit = "kit/team-associated/rc8t3", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/80917", "release/team-associated/80918"] },
 ]

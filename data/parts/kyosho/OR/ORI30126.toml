@@ -1,9 +1,14 @@
 id = "part/kyosho/ORI30126"
 brand = "brand/kyosho"
 number = "ORI30126"
-name = "Advantage Clubman Li-Po Charger"
+name = "Advantage Clubman LiPo Charger"
 name_source = "manual"
 seen_by = "2009-07-07"
 seen_by_source = "https://web.archive.org/web/20090707014630/http://www.kyosho.com/jpn/event/2008/shizuoka_hobby/img/ORI30126.jpg"
-documents = ["doc/kyosho/30025-tf6sp-t01-im"]
+documents = ["doc/kyosho/30025-tf6sp-t01-im", "doc/kyosho/30895-inferno-mp9e-p", "doc/kyosho/31007-kf01-im"]
 category = "charger"
+numbers = ["30126"]
+former_ids = ["part/kyosho/30126"]
+fits = [
+  { kit = "kit/kyosho/inferno-mp9e", type = "direct", source = "doc/kyosho/30895-inferno-mp9e-p" },
+]

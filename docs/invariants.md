@@ -47,15 +47,43 @@ ratchet `fact-<category>-<fact>` counts the parts that lack the fact and mark it
 "Required facts"); `required-fact-unstated-valid` (hard) checks the markers. A new category or fact in the file needs
 its count in baseline.toml (the run names it).
 
+A parts list without rows (`test_releases.py`, ratchet): `parts-list-without-rows` lists a release with no `contains`
+although at least five parts of its platform cite its own parts list. Write the rows from the list: `kit` and `option`
+where the list is the car's own and parts the two, else `listed`. A list for cars of several platforms is not counted.
+
 Contents of another car (`test_releases.py`, ratchet): `contents-of-another-car` lists a release whose contents come
 only from papers that name another car of its platform by item number or model (an RD1.0 with the RD2.0 manual) and
 not this one. Read the paper: give the car its own, or list the paper in `tests/invariants/reviewed-papers.toml` with
-the cars it covers and what states that. A paper that names no item number or model of the platform is not seen.
+the cars it covers and what states that. A paper that prints
+the number without the colour type (LOS03010 for LOS03010T1 and T2) is the paper of every colour. A paper that names no item
+number or model of the platform is not seen.
 
 Own numbers (`test_parts.py`, hard): `part-name-own-number` fails a part whose name starts with its own number ("02107 Clutch bell" of 004-02107), for the makers of `rules.OWN_NUMBER_IN_FRONT`.
 
+Shop numbers (`test_parts.py`, hard): `shop-number-twin` fails two parts with one barcode whose numbers are equal but for a
+prefix (SEHREEFS07 and REEFS07). The maker's number is the id, the shop's goes in `numbers`, the old id in `former_ids`.
+
 Tamiya's two number forms (`test_parts.py`, hard): `tamiya-number-twin` fails a spare held twice, as 9805629 and as
 19805629. The pairs held before 2026-12-27 are listed in `tests/invariants/tamiya-number-twins.toml`, which only gets shorter.
+
+Retired records (`test_records.py`, hard): `retired-once` fails an id with more than one entry in `data/retired.toml`.
+Blurred numbers (`test_parts.py`, hard): `tamiya-number-blurred-eight` fails a Tamiya part whose 8-digit number begins 1960
+or 1990. No such number exists; the card prints 1980.
+
+Folds by a near number (`test_parts.py`, hard): `near-number-fold` fails a number folded into a part one or two figures off
+(`former_ids`, or `replaced_by` in `data/retired.toml`) when the name is one every car has (Body, H Parts, Screw Bag B,
+Instructions). Look at the page: two real numbers go to `data/confirmed-distinct.toml` as two parts; a misreading gets a row in
+`tests/invariants/near-number-folds.toml` that says which page prints what.
+
+The maker's address read as parts (`test_releases.py`, hard): `address-number-as-part` fails a `contains` or `fits` row with a
+number of the address that the maker prints on its manuals (HPI 92610 and 92618, Associated 92630 and 21062, Traxxas 6250) outside the platforms that the
+real part of that number is for (`ADDRESS_NUMBERS`).
+
+Numbers misread on a card (`test_releases.py`, hard): `misread-card-row` fails a contents row with a number that its paper
+does not print, for the readings in `tests/invariants/misread-card-rows.toml` (paper, page, the number read, the number printed).
+A reading that turns out wrong gets its row there with the data fix, so the next import cannot bring it back.
+
+Counts in a car's contents (`test_releases.py`, hard): `contents-count-zero` fails a contents row with a `qty` below 1.
 
 Number suffixes (`test_parts.py`, hard): `part-name-led-by-number-suffix` fails a Kyosho part whose name starts with the
 end of a sub-item's number ("01 Shock Cap" on IFW140 while IFW140-01 exists).
@@ -179,5 +207,6 @@ A class of data bug we fix gets an invariant, so it cannot come back.
 3. Run it. No hit: keep it hard. Hits that the same change cannot fix: make it a ratchet and put its count in
    baseline.toml.
 
-Budget: the whole run takes about a minute on the full tree; it warns over 120 s and fails over 300 s.
+Budget: the whole run takes about a minute on the full tree; it warns over 120 s and fails over 300 s, when
+both the clock and the computing time (the run and its workers together) are over it: a busy computer does not fail it.
 `--durations=5` names the slow tests.

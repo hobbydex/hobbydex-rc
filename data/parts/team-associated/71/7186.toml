@@ -7,10 +7,14 @@ equivalent_to = [
   { spec = "spec/screw/m2x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 category = "screw"
+pack_qty = 10
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/40137-rc10tt-manual-07-15-2025", "doc/team-associated/70027-dr10-kit-manual"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/screws-m2x6-mm-shcs/" } ]
 color = "black"
 provenance = "Colour read from the maker's product photo"
 fits = [
   { kit = "kit/team-associated/mt12", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/prorally", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10f6", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8023"] },
 ]

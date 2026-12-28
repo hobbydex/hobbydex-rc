@@ -2,11 +2,15 @@ id = "part/team-associated/1766"
 brand = "brand/team-associated"
 number = "1766"
 name = "B4/GT/T4 Lightweight Outdrive Set"
+seen_by = "2004-05"
+seen_by_source = "doc/team-associated/cat-t4ft"
 gtin = "784695017665"
 name_source = "manual"
 category = "drivetrain"
 documents = ["doc/team-associated/cat-t4ft"]
 fits = [
   { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/cat-t4ft" },
+  { kit = "kit/team-associated/rc10gt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7056", "release/team-associated/7060", "release/team-associated/7061", "release/team-associated/7065", "release/team-associated/7068", "release/team-associated/7076", "release/team-associated/7090", "release/team-associated/7091"] },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-lightweight-outdrive-set/" } ]

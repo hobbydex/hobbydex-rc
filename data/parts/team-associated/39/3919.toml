@@ -1,13 +1,15 @@
 id = "part/team-associated/3919"
 brand = "brand/team-associated"
 number = "3919"
-name = "Input shaft pin"
+name = "Input Shaft Hardware Set"
+seen_by = "2010-09"
+seen_by_source = "doc/team-associated/b44-1-manual-preflight"
 gtin = "784695039193"
-seen_by = "2026-03-16"
-seen_by_source = "https://web.archive.org/web/20260316185945/https://60years.associatedelectrics.com/input-shaft-hardware-set/"
-category = "pin"
+category = "drivetrain"
 documents = ["doc/team-associated/b44-1-manual-preflight"]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/input-shaft-hardware-set/" } ]
 
-[unstated]
-pack-count = "https://60years.associatedelectrics.com/input-shaft-hardware-set/"
+fits = [
+  { kit = "kit/team-associated/tc5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/30104", "release/team-associated/30105"] },
+]
+name_source = "manufacturer"

@@ -1,8 +1,12 @@
 id = "part/team-associated/7473"
 brand = "brand/team-associated"
 number = "7473"
-name = "Thumb knob"
+name = "T4.1 RTR Battery Strap Set"
 gtin = "784695074736"
-category = "misc"
-category_source = "fallback"
+category = "chassis"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/t4-1-rtr-battery-strap-set/" } ]
+fits = [
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9036", "release/team-associated/9038", "release/team-associated/9039", "release/team-associated/9039C", "release/team-associated/9039LC", "release/team-associated/9040"] },
+  { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7023", "release/team-associated/7036", "release/team-associated/7037", "release/team-associated/7037C", "release/team-associated/7037LC"] },
+]
+name_source = "manufacturer"

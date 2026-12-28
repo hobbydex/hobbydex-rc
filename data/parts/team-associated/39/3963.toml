@@ -2,6 +2,8 @@ id = "part/team-associated/3963"
 brand = "brand/team-associated"
 number = "3963"
 name = "BLUE ANODIZED THREADED SHOCK BODY"
+seen_by = "2002-12"
+seen_by_source = "doc/team-associated/cat-10l4o"
 gtin = "784695039636"
 name_source = "manual"
 category = "shock"
@@ -9,6 +11,7 @@ color = "blue"
 documents = ["doc/team-associated/cat-10l4o"]
 fits = [
   { kit = "kit/team-associated/rc10l4", type = "direct", source = "doc/team-associated/cat-10l4o" },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
 ]
 shock_part = "body"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-anodized-threaded-shock-bodies-collars/" } ]

@@ -6,6 +6,8 @@ gtin = "784695098909"
 status = "discontinued"
 seen_by = "2026-06-11"
 seen_by_source = "https://web.archive.org/web/20260611033303/https://60years.associatedelectrics.com/ft-12-mm-alum-clamping-wheel-hexes-buggy-rear-part-9890/"
+pack_qty = 2
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/b44-2-manual-and-catalog-2-6-2013"]
 category = "drivetrain"
 equivalent_to = [
@@ -13,3 +15,9 @@ equivalent_to = [
 ]
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-12-mm-alum-clamping-wheel-hexes-buggy-rear-part-9890/" } ]
 material = "aluminium"
+fits = [
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9036", "release/team-associated/9038", "release/team-associated/9039", "release/team-associated/9039C", "release/team-associated/9039LC", "release/team-associated/9040", "release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9061"] },
+]
+former_ids = ["part/team-associated/ASC9890"]
+numbers = ["ASC9890"]

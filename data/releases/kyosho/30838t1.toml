@@ -9,6 +9,7 @@ year = 2013
 released = "2013-12"
 status = "discontinued"
 gtin = "4548565230969"
+dimensions = { length_mm = 410, width_mm = 230, height_mm = 140, weight_g = 1500, source = "https://rc.kyosho.com/en/30838t1.html" }
 documents = ["doc/kyosho/30838t1-product-page", "doc/kyosho/30838t1-axxe-kit-spop", "doc/kyosho/30838t1-axxe-kit-ex", "doc/kyosho/30838t1-axxe-kit-im", "doc/kyosho/youtube-URGUOcoWAfU"]
 contains = [
   { part = "part/kyosho/1-E040", role = "kit", source = "doc/kyosho/30838t1-axxe-kit-spop" },
@@ -43,8 +44,8 @@ contains = [
   { part = "part/kyosho/EZ018", role = "kit", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/EZ023", role = "kit", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/EZ024", role = "kit", source = "doc/kyosho/30838t1-axxe-kit-spop" },
-  { part = "part/kyosho/EZ025BK", role = "kit", source = "doc/kyosho/30838t1-axxe-kit-spop" },
-  { part = "part/kyosho/EZ025R", role = "kit", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/EZ025BK", role = "listed", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/EZ025R", role = "listed", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/EZ025W", role = "kit", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/13307S", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/13307V", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
@@ -57,7 +58,6 @@ contains = [
   { part = "part/kyosho/97008-40H", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/97008-50H", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/EZW001", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
-  { part = "part/kyosho/EZW003", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/EZW003BL", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/EZW004", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/EZW005", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
@@ -72,13 +72,8 @@ contains = [
   { part = "part/kyosho/SIL0300", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/UM112", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/VZW226", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
-  { part = "part/kyosho/W5196", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/W5201W", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
-  { part = "part/kyosho/XGS001", role = "listed", source = "doc/kyosho/30838t1-axxe-kit-im" },
-  { part = "part/kyosho/XGS002", role = "listed", source = "doc/kyosho/30838t1-axxe-kit-im" },
-  { part = "part/kyosho/XGS004", role = "listed", source = "doc/kyosho/30838t1-axxe-kit-im" },
   { part = "part/kyosho/XGS006", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
-  { part = "part/kyosho/W5201", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/EZW016-25", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/W5181-09", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
   { part = "part/kyosho/FAH201BK", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
@@ -86,6 +81,19 @@ contains = [
   { part = "part/kyosho/1708", role = "listed", source = "doc/kyosho/30838t1-axxe-kit-ex" },
   { part = "part/kyosho/EZ005", role = "listed", source = "doc/kyosho/30838t1-axxe-kit-ex" },
   { part = "part/kyosho/W5196V", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/EZW003GL", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/EZW003R", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/XGS001", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/XGS002", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/XGS004", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/W5181-55", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/W5181-60", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/W5181-65", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/W5181-75", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/W6065-29", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/W6065-31", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/XGS003", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
+  { part = "part/kyosho/XGS005", role = "option", source = "doc/kyosho/30838t1-axxe-kit-spop" },
 ]
 color = "white"
 former_ids = ["release/kyosho/30838"]

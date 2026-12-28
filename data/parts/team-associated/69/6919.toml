@@ -5,7 +5,9 @@ name = "Screws, 4-40 x 5/16 in BHCS"
 gtin = "784695069190"
 seen_by = "1994"
 seen_by_source = "doc/team-associated/6002-dirtburners"
-documents = ["doc/team-associated/6002-dirtburners"]
+pack_qty = 6
+pack_qty_basis = "manual"
+documents = ["doc/team-associated/6002-dirtburners", "doc/team-associated/b44-3-manual-update"]
 category = "screw"
 name_source = "manufacturer"
 links = [
@@ -17,5 +19,9 @@ equivalent_to = [
 color = "black"
 provenance = "Colour read from the maker's product photo"
 
+fits = [
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/screws-4-40-x-5-16-in-bhcs/"

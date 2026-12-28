@@ -3,9 +3,25 @@ brand = "brand/team-associated"
 number = "7499"
 name = "Low friction ball cup"
 gtin = "784695074996"
+pack_qty = 12
+pack_qty_basis = "manual"
 documents = ["doc/team-associated/b44-3-manual-update"]
 category = "rod-end"
 links = [ { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/ft-low-friction-ball-cups/" } ]
 
+fits = [
+  { kit = "kit/team-associated/gt2", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b2", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10b4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9034", "release/team-associated/9035", "release/team-associated/9036", "release/team-associated/9037", "release/team-associated/9038", "release/team-associated/9039", "release/team-associated/9039C", "release/team-associated/9039LC", "release/team-associated/9040", "release/team-associated/9041", "release/team-associated/9042", "release/team-associated/9042C"] },
+  { kit = "kit/team-associated/rc10b44", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/9060", "release/team-associated/9061", "release/team-associated/9062"] },
+  { kit = "kit/team-associated/rc10gt", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7056", "release/team-associated/7060", "release/team-associated/7061", "release/team-associated/7065", "release/team-associated/7068", "release/team-associated/7076", "release/team-associated/7090", "release/team-associated/7091"] },
+  { kit = "kit/team-associated/rc10r5", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/8022"] },
+  { kit = "kit/team-associated/rc10t3", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/rc10t4", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/7022", "release/team-associated/7023", "release/team-associated/7024", "release/team-associated/7025", "release/team-associated/7036", "release/team-associated/7037", "release/team-associated/7037C", "release/team-associated/7037LC", "release/team-associated/7039", "release/team-associated/7039C", "release/team-associated/7058", "release/team-associated/7058C"] },
+  { kit = "kit/team-associated/sc10", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
+  { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
+]
 [unstated]
 pack-count = "https://60years.associatedelectrics.com/ft-low-friction-ball-cups/"
