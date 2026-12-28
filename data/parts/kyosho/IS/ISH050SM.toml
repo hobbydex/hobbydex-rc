@@ -6,12 +6,15 @@ seen_by = "2008-12-01"
 seen_by_source = "https://web.archive.org/web/20081201143916/http://www.kyosho.com/jpn/support/faq/car_inf_st/index.html"
 name_source = "manual"
 category = "wheel"
-documents = ["doc/kyosho/31071-dmt-spop"]
+documents = ["doc/kyosho/31071-dmt-spop", "doc/kyosho/30843-dmt-ve-spop"]
 
 fits = [
   { kit = "kit/kyosho/dmt", type = "direct", source = "doc/kyosho/31071-dmt-spop" },
   { kit = "kit/kyosho/inferno-st", type = "replaces", source = "doc/kyosho/31353-infstrr-m" },
 ]
+former_ids = ["part/kyosho/ISH050"]
+pack_qty = 4
+pack_qty_basis = "manual"
 [unstated]
 size = "doc/kyosho/31071-dmt-spop"
 hex = "doc/kyosho/31071-dmt-spop"
