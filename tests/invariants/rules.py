@@ -1141,3 +1141,20 @@ ROW_RESEARCH = re.compile(r"(?ix)" + PROCESS)   # fits and includes rows: the li
 def without_own_website(rid, d):
     """Record d of id rid without its website field when that is the address OWN_WEBSITE allows it, else d as it is."""
     return {k: v for k, v in d.items() if not (k == "website" and rid in OWN_WEBSITE and v == OWN_WEBSITE[rid])}
+
+
+def foreign_kits(doc, own, kits, numbers):
+    """The kits a car manual names that none of its releases has and that its own words do not name: the kit's name, id
+    or a release's number, spelled without spaces and hyphens ("M-04M" in "Tamiya M04M chassis")."""
+    plain = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())   # noqa: E731
+    text = " ".join(str(doc.get(k) or "") for k in ("title", "id", "file", "url", "page", "notes"))
+    words, whole = set(re.findall(r"[a-z0-9]{2,}", text.lower())), plain(text)
+    out = []
+    for k in doc.get("kits") or []:
+        name, tail = kits.get(k, ""), k.rsplit("/", 1)[-1]
+        if k in own or {w for w in re.findall(r"[a-z0-9]{2,}", f"{name} {tail}".lower())} & words:
+            continue
+        if any(len(p) >= 3 and p in whole for p in (plain(name), plain(tail), *map(plain, numbers.get(k, ())))):
+            continue
+        out.append(k)
+    return out
