@@ -1,0 +1,15 @@
+id = "part/mugen/SB-6C"
+brand = "brand/mugen"
+number = "SB-6C"
+name = "Spur gear"
+name_source = "manual"
+category = "spur-gear"
+documents = ["doc/mugen/2wd-sport-part-list-eu", "doc/mugen/sport-part-list-eu", "doc/mugen/sport-seven-part-list-eu"]
+fits = [
+  { kit = "kit/mugen/sport-2wd", type = "direct", source = "doc/mugen/2wd-sport-part-list-eu" },
+  { kit = "kit/mugen/sport", type = "direct", source = "doc/mugen/sport-part-list-eu" },
+]
+
+[unstated]
+teeth = "doc/mugen/2wd-sport-part-list-eu"
+pitch = "doc/mugen/2wd-sport-part-list-eu"
