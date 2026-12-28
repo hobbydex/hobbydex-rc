@@ -653,3 +653,9 @@ def test_misread_card_row(hard, db):
         if r:
             rows.append((owner, f"contains {part} from {paper}, whose page {r['page']} prints {r['prints']}"))
     hard(rows, name="misread-card-row")
+
+
+def test_a_count_is_at_least_one(hard, db):
+    """A contents row says how many of the part the car takes, or has no `qty`: a 0 says nothing. Leave `qty` out."""
+    hard("""SELECT owner AS record, json_extract(row, '$.part') || ' has qty ' || json_extract(row, '$.qty') AS problem
+        FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.qty') < 1""", name="contents-count-zero")
