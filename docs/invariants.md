@@ -47,6 +47,10 @@ ratchet `fact-<category>-<fact>` counts the parts that lack the fact and mark it
 "Required facts"); `required-fact-unstated-valid` (hard) checks the markers. A new category or fact in the file needs
 its count in baseline.toml (the run names it).
 
+Kit of no release (`test_documents.py`, hard): `manual-kit-of-no-release` fails a manual, supplement or exploded view that
+lists releases and names in `kits` a kit that is not the kit of one of them, unless the document's title, id, file, address
+or notes say the kit's name or a number of it. Remove the kit, or add the release the paper is also for.
+
 A parts list without rows (`test_releases.py`, ratchet): `parts-list-without-rows` lists a release with no `contains`
 although at least five parts of its platform cite its own parts list. Write the rows from the list: `kit` and `option`
 where the list is the car's own and parts the two, else `listed`. A list for cars of several platforms is not counted.
