@@ -8,9 +8,10 @@ power_source = "part/tekno/TKR5350"
 status = "discontinued"
 announced = "2019-09-17"
 announced_source = "https://www.youtube.com/watch?v=bsju8-RVyYU"
-notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page; no item number or release date is stated"
+notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page"
 links = [
   { site = "Tekno RC", url = "https://www.teknorc.com/legacy-vehicles/" },
+  { site = "Tekno RC", url = "https://web.archive.org/web/20190915063156/https://www.teknorc.com/shop/tkr9300-nb48-2-0-1-8th-4wd-competition-nitro-buggy-kit/", kind = "archive" },
 ]
 documents = ["doc/tekno/nb482-0-instructions-rev2a", "doc/tekno/youtube-bsju8-RVyYU"]
 contains = [
@@ -189,7 +190,6 @@ contains = [
   { part = "part/tekno/TKR9286XT", role = "kit", source = "doc/tekno/nb482-0-instructions-rev2a" },
   { part = "part/tekno/TKR9295", role = "kit", source = "doc/tekno/nb482-0-instructions-rev2a" },
   { part = "part/tekno/TKR9296", role = "kit", source = "doc/tekno/nb482-0-instructions-rev2a" },
-  { part = "part/tekno/TKR9300", role = "kit", source = "doc/tekno/nb482-0-instructions-rev2a" },
   { part = "part/tekno/TKR9303", role = "kit", source = "doc/tekno/nb482-0-instructions-rev2a" },
   { part = "part/tekno/TKR9310", role = "kit", source = "doc/tekno/nb482-0-instructions-rev2a" },
   { part = "part/tekno/TKR9314", role = "kit", source = "doc/tekno/nb482-0-instructions-rev2a" },
@@ -217,3 +217,7 @@ contains = [
   { part = "part/tekno/TKRBB12215", role = "option", source = "doc/tekno/nb482-0-instructions-rev2a" },
   { part = "part/tekno/TKRBB15214", role = "kit", source = "doc/tekno/nb482-0-instructions-rev2a" },
 ]
+number = "TKR9300"
+
+[sources]
+number = "https://web.archive.org/web/20190915063156/https://www.teknorc.com/shop/tkr9300-nb48-2-0-1-8th-4wd-competition-nitro-buggy-kit/"
