@@ -1,7 +1,7 @@
 """Kits (platforms): names and releases (the data-only checks of the daily audit, under their audit names)."""
 import collections, glob, hashlib, json, os, re
 
-from rules import NEAR_DUP_KEPT, YEAR, depicts_listing_text, kit_model_code, model_numbers, depicts_slug_model, near_dup_key, norm_name
+from rules import NEAR_DUP_KEPT, YEAR, depicts_listing_text, kit_model_code, model_numbers, depicts_slug_model, near_dup_key, norm_name, RESPELLED_KEPT, respelled_keys
 
 
 def test_platform_year_name(ratchet, db):
@@ -99,6 +99,24 @@ def test_near_duplicate_model(ratchet, db):
     groups = {k: v for k, v in near.items() if k[1] and len(v) > 1 and k not in NEAR_DUP_KEPT}
     ratchet("near-duplicate-model", [(rid, f"{make}: " + " | ".join(sorted(s for sp in groups[(make, near_dup_key(model or ''))].values() for s in sp)))
                                      for rid, make, model in items if (make, near_dup_key(model or "")) in groups])
+
+
+def test_depicts_model_respelled(hard, db):
+    """One real car has one spelling per make: no two depicts models that are the same words in another order, spacing,
+    hyphen, accent or capitals ("JLU Wrangler" and "Wrangler JLU"). The car maker's own spelling stays, and the site's
+    vehicle-moves table sends the other page there."""
+    held = collections.defaultdict(list)
+    for rid, make, model in db.execute("""SELECT id, json_extract(data, '$.depicts.make'), json_extract(data, '$.depicts.model')
+            FROM records WHERE kind IN ('release', 'part') AND truthy(json_extract(data, '$.depicts.make'))
+              AND truthy(json_extract(data, '$.depicts.model'))"""):
+        for key in set(respelled_keys(model)):
+            held[(make, key)].append((rid, model))
+    rows = {}
+    for (make, key), items in held.items():
+        spellings = sorted({model for _, model in items})
+        if len(spellings) > 1 and (make, key) not in RESPELLED_KEPT:
+            rows.update({rid: f"{make}: " + " | ".join(spellings) for rid, _ in items})
+    hard(sorted(rows.items()), name="depicts-model-respelled")
 
 
 def test_depicts_model_listing_text(hard, db):
