@@ -84,14 +84,11 @@ contains = [
   { part = "part/kyosho/APP02-2", role = "option", source = "doc/kyosho/31007-kf01-op" },
   { part = "part/kyosho/IFW122", role = "option", source = "doc/kyosho/31007-kf01-op" },
   { part = "part/kyosho/IFW330", role = "option", source = "doc/kyosho/31007-kf01-op" },
-  { part = "part/kyosho/KF004", role = "listed", source = "doc/kyosho/31007-kf01-im" },
   { part = "part/kyosho/KF008W", role = "option", source = "doc/kyosho/31007-kf01-op" },
   { part = "part/kyosho/KF009W", role = "option", source = "doc/kyosho/31007-kf01-op" },
   { part = "part/kyosho/KF010", role = "listed", source = "doc/kyosho/31007-kf01-im" },
   { part = "part/kyosho/KF017", role = "listed", source = "doc/kyosho/31007-kf01-im" },
   { part = "part/kyosho/KF018", role = "listed", source = "doc/kyosho/31007-kf01-im" },
-  { part = "part/kyosho/KF020", role = "listed", source = "doc/kyosho/31007-kf01-im" },
-  { part = "part/kyosho/KF024", role = "listed", source = "doc/kyosho/31007-kf01-im" },
   { part = "part/kyosho/KFD002", role = "option", source = "doc/kyosho/31007-kf01-op" },
   { part = "part/kyosho/KFH001W", role = "option", source = "doc/kyosho/31007-kf01-op" },
   { part = "part/kyosho/KFH002W", role = "option", source = "doc/kyosho/31007-kf01-op" },
@@ -168,5 +165,8 @@ contains = [
   { part = "part/kyosho/ORI43321", role = "option", source = "doc/kyosho/31007-kf01-im" },
   { part = "part/kyosho/ORI43325", role = "option", source = "doc/kyosho/31007-kf01-im" },
   { part = "part/kyosho/S09-140021", role = "kit", source = "doc/kyosho/kf01_parts_list_v01" },
+  { part = "part/kyosho/KF004", role = "kit", source = "doc/kyosho/31007-kf01-sp", listed_in = "doc/kyosho/31007-kf01-im" },
+  { part = "part/kyosho/KF020", role = "kit", source = "doc/kyosho/31007-kf01-sp", listed_in = "doc/kyosho/31007-kf01-im" },
+  { part = "part/kyosho/KF024", role = "kit", source = "doc/kyosho/31007-kf01-sp", listed_in = "doc/kyosho/31007-kf01-im" },
 ]
 former_names = ["1/10 GP 2WD KIT KF01 With T90 Body"]
