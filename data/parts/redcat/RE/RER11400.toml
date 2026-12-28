@@ -2,7 +2,12 @@ id = "part/redcat/RER11400"
 brand = "brand/redcat"
 number = "RER11400"
 name = "Center Skid Plate (Aluminum)"
+seen_by = "2019-03-29"
+seen_by_source = "https://web.archive.org/web/20190329115515/http://www.redcatracing.com:80/RER11400"
 name_source = "manual"
 category = "chassis"
 material = "aluminium"
 documents = ["doc/redcat/gen8-scout-ii-manual", "doc/redcat/gen8-pack-manual"]
+fits = [
+  { kit = "kit/redcat/gen8", type = "replaces", replaces = "part/redcat/RER11325", source = "doc/redcat/gen8-scout-ii-manual", notes = "Same part in another material (link_upgrades.py)" },
+]

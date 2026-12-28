@@ -2,8 +2,14 @@ id = "part/tamiya/11056936"
 brand = "brand/tamiya"
 number = "11056936"
 name = "Instructions"
-seen_by = "2025-08-22"
-seen_by_source = "https://web.archive.org/web/20250822070932/https://www.tamiyausa.com/media/files/51653ml-1235-0283.pdf"
+seen_by = "2020-07"
+seen_by_source = "doc/tamiya/51653-manual"
 name_source = "manual"
 category = "manual"
 documents = ["doc/tamiya/51653-manual"]
+links = [
+  { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/18842-11056936", kind = "fan-site" },
+]
+fits = [
+  { kit = "kit/tamiya/tt-02", releases = ["release/tamiya/58682", "release/tamiya/58699"], type = "direct", source = "doc/tamiya/51653-audi-v8-touring-91", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
