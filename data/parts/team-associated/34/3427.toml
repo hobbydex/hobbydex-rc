@@ -1,0 +1,16 @@
+id = "part/team-associated/3427"
+brand = "brand/team-associated"
+number = "3427"
+name = "Spur Gear, 48T"
+category = "spur-gear"
+category_source = "curated"
+name_source = "manual"
+teeth = 48
+documents = ["doc/team-associated/4001-rc12i-manual", "doc/team-associated/valkyrie-rc12l-manual"]
+fits = [
+  { kit = "kit/team-associated/rc12", type = "direct", source = "doc/team-associated/4001-rc12i-manual" },
+  { kit = "kit/team-associated/rc12l", type = "direct", source = "doc/team-associated/valkyrie-rc12l-manual" },
+]
+
+[unstated]
+pitch = "doc/team-associated/4001-rc12i-manual"
