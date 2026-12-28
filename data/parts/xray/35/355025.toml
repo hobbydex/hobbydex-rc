@@ -14,4 +14,8 @@ documents = ["doc/xray/gtx8-2020-part-list", "doc/xray/xb8-2021-part-list", "doc
 fits = [
   { kit = "kit/xray/gtx8", type = "replaces", replaces = "part/xray/355020", source = "doc/xray/gtx8-2020-part-list", notes = "Same part in another material (link_upgrades.py)" },
   { kit = "kit/xray/gtx8", type = "replaces", replaces = "part/xray/355022", source = "doc/xray/gtx8-2020-part-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb8", type = "replaces", replaces = "part/xray/355020", source = "doc/xray/xb8-2021-part-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb8e", type = "replaces", replaces = "part/xray/355020", source = "doc/xray/xb8e-2021-part-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb8", type = "replaces", replaces = "part/xray/355022", source = "doc/xray/xb8-2021-part-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb8e", type = "replaces", replaces = "part/xray/355022", source = "doc/xray/xb8e-2021-part-list", notes = "Same part in another material (link_upgrades.py)" },
 ]

@@ -6,11 +6,16 @@ seen_by = "2022"
 seen_by_source = "doc/kyosho/34701-t01-mad-wagon-ve-im"
 gtin = "4548565417100"
 name_source = "manual"
+can = "3668"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/70616.html" } ]
 category = "motor"
+motor_type = "brushless"
 fits = [
   { kit = "kit/kyosho/kb10l", type = "direct", source = "doc/kyosho/34703-kb10l-tacoma-spop" },
   { kit = "kit/kyosho/mad-wagon", type = "direct", source = "doc/kyosho/34701-t01-mad-wagon-ve-spop" },
 ]
 former_ids = ["part/kyosho/KV2850"]
 documents = ["doc/kyosho/34701-t01-mad-wagon-ve-im"]
+
+[unchecked]
+sensored = "https://rc.kyosho.com/en/70616.html"

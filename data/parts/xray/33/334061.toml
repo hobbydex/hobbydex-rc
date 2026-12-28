@@ -12,6 +12,7 @@ documents = ["doc/xray/334061-product-page", "doc/xray/nt1-2010-specs-parts-list
 fits = [
   { kit = "kit/xray/nt1", releases = ["release/xray/330000", "release/xray/330002", "release/xray/330007", "release/xray/330015", "release/xray/330100"], type = "replaces", source = "doc/xray/portal-2271" },
   { kit = "kit/xray/rx8", releases = ["release/xray/340000", "release/xray/340007"], type = "replaces", source = "doc/xray/portal-3905" },
+  { kit = "kit/xray/nt1", type = "replaces", replaces = "part/xray/334060", source = "doc/xray/portal-2271", notes = "Same part in another material (link_upgrades.py)" },
 ]
 material = "aluminium"
 material_grade = "7075-T6"

@@ -4,7 +4,11 @@ number = "ORI28809"
 name = "Vortex 10 Brushless Motor"
 name_source = "manual"
 category = "motor"
+motor_type = "brushless"
 documents = ["doc/kyosho/30843-dmt-ve-spop", "doc/kyosho/31047-dbx-dst-drt-drx-dbx-ve-parts-compati091020"]
 fits = [
   { kit = "kit/kyosho/dmt", type = "direct", source = "doc/kyosho/30843-dmt-ve-spop" },
 ]
+
+[unchecked]
+sensored = "doc/kyosho/30843-dmt-ve-spop"
