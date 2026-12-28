@@ -340,11 +340,12 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tamiya-numbe
 def test_tamiya_number_twin(hard, db):
     """A Tamiya spare has one record: 9805629 and 19805629 are the number an older and a newer list print for it. Put the
     rows on the record that is held and the printed number in its `numbers` (hobbydex-tools: tools/tamiya_numbers.py).
+    Two records of the very same number are the matter of numbers-used-twice.toml.
     The pairs held before 2026-12-27 are in tamiya-number-twins.toml; a pair that is gone leaves that list."""
-    by_seven = collections.defaultdict(list)
+    by_seven = collections.defaultdict(set)
     for (number,) in db.execute("""SELECT json_extract(data, '$.number') FROM records WHERE kind = 'part'
             AND id LIKE 'part/tamiya/%' AND json_extract(data, '$.number') REGEXP '^[01]?[0-9]{7}$'"""):
-        by_seven[number[-7:]].append(number)
+        by_seven[number[-7:]].add(number)
     pairs = {frozenset(p) for v in by_seven.values() for p in itertools.combinations(v, 2)}
     rows = []
     for pair in sorted(map(sorted, pairs - TAMIYA_TWINS)):
