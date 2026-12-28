@@ -12,3 +12,7 @@ pack_qty_basis = "manual"
 category = "chassis"
 material = "titanium"
 documents = ["doc/xray/xb8-2026-part-list", "doc/xray/xb8e-2026-part-list"]
+fits = [
+  { kit = "kit/xray/xb8", type = "replaces", replaces = "part/xray/358048", source = "doc/xray/xb8-2026-part-list", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/xb8e", type = "replaces", replaces = "part/xray/358048", source = "doc/xray/xb8e-2026-part-list", notes = "Same part in another material (link_upgrades.py)" },
+]
