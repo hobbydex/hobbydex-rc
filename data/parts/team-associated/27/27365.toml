@@ -13,6 +13,19 @@ voltage = 7.6
 capacity_mah = 4100
 cells = 2
 c_rating = 85
+former_ids = ["part/team-associated/ASC27365"]
+numbers = ["ASC27365"]
+equivalent_to = [
+  { spec = "spec/battery/lihv-2s-4100mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+case = "shorty"
+gtin = "784695273658"
+chemistry = "lihv"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+links = [
+  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/team-associated-7.6v-4100mah-2s-85c-zappers-sg4-shorty-lihv-battery/ASC27365.html", kind = "dealer" },
+  { site = "Team Associated (Internet Archive)", url = "https://web.archive.org/web/20210410182108/https://www.associatedelectrics.com/reedy/parts/details/27365-ASC27365-zappers_sg4_4100mah_85c_7_6v_lp_shorty/", kind = "archive" },
+]
 [unchecked]
-chemistry = "doc/team-associated/90033-b6-builders-kit-9-30-2021"
 connector = "doc/team-associated/90033-b6-builders-kit-9-30-2021"

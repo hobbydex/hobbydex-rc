@@ -18,12 +18,16 @@ equivalent_to = [
   { spec = "spec/motor/brushless-3650-3.175mm", match = "functional", notes = "Derived from Reedy's dimensions (diameter 35.9 mm, length 50.3 mm, shaft 3.175 mm)" },
 ]
 notes = "Bearings (Reedy's specifications): 1/8 x 3/8 x 5/32 (x1), 1/8 x 5/16 x 9/64 (x1)"
-documents = ["doc/reedy/sonic-540-m4-manual-online"]
+documents = ["doc/reedy/sonic-540-m4-manual-online", "doc/team-associated/pressrelease-030422-70029-dr10m-parts-list"]
 links = [
   { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/reedy-sonic-540-m4-motor-4-5/" },
+  { site = "Team Associated", url = "https://www.associatedelectrics.com/reedy/parts/details/27452" },
 ]
 sensored = true
 fits = [
   { kit = "kit/team-associated/dr10", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/70029"] },
   { kit = "kit/team-associated/rc10b74", type = "direct", source = "doc/team-associated/store", releases = ["release/team-associated/90036", "release/team-associated/90037"] },
 ]
+former_ids = ["part/team-associated/27452"]
+status = "discontinued"
+can = "540"
