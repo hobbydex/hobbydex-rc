@@ -1,0 +1,15 @@
+id = "part/yokomo/ZC-BH36A"
+brand = "brand/yokomo"
+number = "ZC-BH36A"
+name = "Aluminium Button Head Screw (M3 x 6mm)"
+name_ja = "アルミ製 ボタンヘッド スクリュー （M3 × 6mm）"
+documents = ["doc/yokomo/mrtc-bd10-bd10-9-parts-list-v13"]
+notes = "English translated by Hobbydex from Yokomo's Japanese name (name_ja); Yokomo's store sells ZC-BH36AA, \"アルミ製 M3x6mm ボタンヘッド ソケット スクリュー(4本入)\", while its SD1.0 LTS manual still prints ZC-BH36A; no source says that they are the same part"
+pack_qty = 4
+pack_qty_basis = "manual"
+material = "aluminium"
+fits = [
+  { kit = "kit/yokomo/bd10", type = "direct", source = "doc/yokomo/mrtc-bd10-bd10-9-parts-list-v13", notes = "On the parts list of the BD10" },
+  { kit = "kit/yokomo/bd9", type = "direct", source = "doc/yokomo/mrtc-bd10-bd10-9-parts-list-v13", notes = "On the parts list of the BD9 2019" },
+]
+category = "screw"
