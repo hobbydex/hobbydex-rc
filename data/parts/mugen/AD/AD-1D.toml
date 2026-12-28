@@ -1,0 +1,11 @@
+id = "part/mugen/AD-1D"
+brand = "brand/mugen"
+number = "AD-1D"
+name = "Light weight chassis"
+name_source = "manual"
+category = "chassis"
+documents = ["doc/mugen/2wd-sport-part-list-eu", "doc/mugen/sport-part-list-eu"]
+fits = [
+  { kit = "kit/mugen/sport-2wd", type = "direct", source = "doc/mugen/2wd-sport-part-list-eu" },
+  { kit = "kit/mugen/sport", type = "direct", source = "doc/mugen/sport-part-list-eu" },
+]

@@ -584,6 +584,25 @@ def test_contents_of_another_car(ratchet, db):
     ratchet("contents-of-another-car", rows)
 
 
+def test_parts_list_without_rows(ratchet, db):
+    """A release without contents whose own parts list is held and read: at least five parts of its platform cite the
+    list (a fit or `documents`), so the rows were left behind. A list for the cars of several platforms (a price or
+    option list of the brand, a compatibility table) does not say what one car holds and is no part of this."""
+    ratchet("parts-list-without-rows", [(r, f"no contents, but {n} parts of its platform cite {doc}") for r, doc, n in db.execute("""
+        WITH own AS (
+            SELECT v.owner AS doc, r.id AS release, json_extract(r.data, '$.kit') AS kit, truthy(json_extract(r.data, '$.contains')) AS has
+            FROM docs d JOIN list_values v ON v.owner = d.id AND v.field = 'releases' JOIN records r ON r.id = v.value
+            WHERE d.kind = 'part_list'),
+        one AS (SELECT doc, MIN(kit) AS kit FROM own GROUP BY doc HAVING COUNT(DISTINCT kit) = 1 AND MIN(has) = 0),
+        cited AS (
+            SELECT owner AS part, json_extract(row, '$.source') AS doc FROM list_rows WHERE field = 'fits'
+            UNION SELECT v.owner, v.value FROM list_values v JOIN records p ON p.id = v.owner AND p.kind = 'part' WHERE v.field = 'documents'),
+        fit AS (SELECT DISTINCT owner AS part, json_extract(row, '$.kit') AS kit FROM list_rows WHERE field = 'fits'),
+        n AS (SELECT one.doc, COUNT(*) AS n FROM one JOIN cited ON cited.doc = one.doc
+            JOIN fit ON fit.part = cited.part AND fit.kit = one.kit GROUP BY one.doc HAVING COUNT(*) >= 5)
+        SELECT own.release, n.doc, n.n FROM n JOIN own ON own.doc = n.doc AND NOT own.has ORDER BY 1, 2""")])
+
+
 # Numbers in the makers' own addresses, printed on nearly every manual, that are numbers of real parts too: the address
 # and the platforms the part is for. A list, as the data holds no printed lines; "Portal drive" and OCR noise ("ME 51604")
 # read like addresses too.
