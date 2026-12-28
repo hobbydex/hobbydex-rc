@@ -13,3 +13,7 @@ documents = ["doc/schumacher/cat-pbr-manual"]
 equivalent_to = [
   { spec = "spec/bearing/3x7x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-pb/ball-bearing-3x7x3-red-seal-pr-u9204?returnurl=%2F1-10th-4wd-buggy%2Fcat-pb%2F" } ]
+fits = [
+  { kit = "kit/schumacher/cat-pb", type = "direct", source = "doc/schumacher/catpb-exploded-v2", notes = "Shown on the car's exploded diagram" },
+]
