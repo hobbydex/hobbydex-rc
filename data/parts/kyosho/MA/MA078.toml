@@ -9,3 +9,7 @@ documents = ["doc/kyosho/ma078-product-page"]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/ma078.html" },
 ]
+fits = [
+  { kit = "kit/kyosho/mad-force-kruiser", releases = ["release/kyosho/31226"], type = "replaces", source = "doc/kyosho/31226-mad-force-kruiser_mm", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/kyosho/mad-force-kruiser-ve", releases = ["release/kyosho/30885", "release/kyosho/30885s"], type = "replaces", source = "doc/kyosho/30885-madforce-kruiser-ve-mm", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
