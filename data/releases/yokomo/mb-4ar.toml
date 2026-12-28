@@ -5,13 +5,15 @@ number = "MB-4AR"
 name = "MB-4 ARR"
 kind = "arr"
 status = "discontinued"
-seen_by = "2005-10-29"
-seen_by_source = "https://web.archive.org/web/20051029090621/http://www.teamyokomo.com:80/japan/newproducts_eng/products2005_10_en.htm"
 links = [
   { site = "Yokomo", url = "https://www.teamyokomo.com/pages/manural" },
 ]
 notes = "In Yokomo's 2006 catalogue only; clear body and 7.2 V battery, no electronics"
 documents = ["doc/yokomo/2006-yokomo-catalog"]
+released = "2005-10-01"
+released_source = "https://web.archive.org/web/20051029090621/http://www.teamyokomo.com:80/japan/newproducts_eng/products2005_10_en.htm"
+gtin = "639342061648"
+
 contains = [
   { part = "part/yokomo/M-258357", role = "kit", source = "doc/yokomo/2006-yokomo-catalog" },
   { part = "part/yokomo/M-258360", role = "listed", source = "doc/yokomo/2006-yokomo-catalog" },
@@ -144,3 +146,5 @@ contains = [
   { part = "part/yokomo/M-258355", role = "kit", source = "doc/yokomo/2006-yokomo-catalog" },
   { part = "part/yokomo/M-258356", role = "kit", source = "doc/yokomo/2006-yokomo-catalog" },
 ]
+[sources]
+gtin = "https://web.archive.org/web/20051029090621/http://www.teamyokomo.com:80/japan/newproducts_eng/products2005_10_en.htm"
