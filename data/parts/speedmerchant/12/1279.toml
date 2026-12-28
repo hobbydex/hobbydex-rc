@@ -6,3 +6,9 @@ name_source = "manufacturer"
 category = "shock-spring"
 pack_quantity = 2
 documents = ["doc/speedmerchant/parts-list-2012"]
+fits = [
+  { kit = "kit/speedmerchant/rev-5", type = "direct", source = "doc/speedmerchant/rev5-manual" },
+  { kit = "kit/speedmerchant/rev-5-lipo", type = "direct", source = "doc/speedmerchant/rev5-lipo-manual" },
+  { kit = "kit/speedmerchant/speedspec-ii", type = "direct", source = "doc/speedmerchant/speedspec-ii-manual" },
+  { kit = "kit/speedmerchant/world-gt", type = "direct", source = "doc/speedmerchant/formula-world-gt-manual" },
+]
