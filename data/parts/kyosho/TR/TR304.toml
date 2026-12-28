@@ -6,3 +6,7 @@ seen_by = "2010-01-02"
 seen_by_source = "https://web.archive.org/web/20100102024215/http://kyosho.com/jpn/products/rc/parts_images/TR304.jpg"
 category = "chassis"
 documents = ["doc/kyosho/31047-dbx-dst-drt-drx-dbx-ve-parts-compati091020"]
+fits = [
+  { kit = "kit/kyosho/dbx", releases = ["release/kyosho/30842", "release/kyosho/31096f"], type = "replaces", source = "doc/kyosho/30842-dbxve-rs-ex", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/kyosho/drx", releases = ["release/kyosho/31047"], type = "replaces", source = "doc/kyosho/31047-dbx-dst-drt-drx-dbx-ve-parts-compati091020", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
