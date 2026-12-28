@@ -1,8 +1,11 @@
 id = "part/team-associated/1712"
 brand = "brand/team-associated"
 number = "1712"
-name = "1712"
-notes = "Named by its number only: the name on the scanned team-associated manual page was not clear enough to take"
+name = "NTC3 FT Main Drive Shaft, blue aluminum"
 documents = ["doc/team-associated/valkyrie-ntc3-factory-team-2033-manual"]
-category = "misc"
-category_source = "fallback"
+category = "drivetrain"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]
+name_source = "manual"
+color = "blue"

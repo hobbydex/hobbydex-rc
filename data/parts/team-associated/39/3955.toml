@@ -1,8 +1,10 @@
 id = "part/team-associated/3955"
 brand = "brand/team-associated"
 number = "3955"
-name = "3955"
-notes = "Named by its number only: the name on the scanned team-associated manual page was not clear enough to take"
+name = "TC3 Pro-Line V-Rage Tires & Inserts (S2)"
 documents = ["doc/team-associated/valkyrie-ntc3-factory-team-2033-manual"]
-category = "misc"
-category_source = "fallback"
+category = "tire"
+fits = [
+  { kit = "kit/team-associated/ntc3", type = "direct", source = "doc/team-associated/cat-ntc3" },
+]
+name_source = "manual"
