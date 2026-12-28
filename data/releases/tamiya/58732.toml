@@ -9,7 +9,7 @@ kind = "kit"
 status = "released"
 depicts = { make = "Alfa Romeo", model = "Giulia Sprint GTA Club Racer" }
 dimensions = { length_mm = 385, width_mm = 168, height_mm = 132, wheelbase_mm = 225, track_mm = 140, source = "https://www.tamiya.com/japan/products/58732/index.html" }
-documents = ["doc/tamiya/58732-manual", "doc/tamiya/58732-product-page", "doc/tamiya/58732-product-page-ja", "doc/tamiya/newitems-month", "doc/tamiya/product-classes", "doc/tamiya/58732-anleitung-instruction-alfa-romeo-giulia-gta-club-racer-mb-01"]
+documents = ["doc/tamiya/58732-manual", "doc/tamiya/58732-product-page", "doc/tamiya/58732-product-page-ja", "doc/tamiya/newitems-month", "doc/tamiya/product-classes", "doc/tamiya/58732-anleitung-instruction-alfa-romeo-giulia-gta-club-racer-mb-01", "doc/tamiya/47499-mb01-parts-catalog"]
 notes = "Release day in Japan from Tamiya's Japanese product page"
 contains = [
   { part = "part/tamiya/10445623", role = "kit", source = "doc/tamiya/58732-manual" },
@@ -60,7 +60,7 @@ contains = [
   { part = "part/tamiya/51724", role = "kit", source = "doc/tamiya/58732-manual" },
   { part = "part/tamiya/51725", role = "kit", source = "doc/tamiya/58732-manual" },
   { part = "part/tamiya/51726", role = "kit", source = "doc/tamiya/58732-manual", step = "MA13" },
-  { part = "part/tamiya/51729", role = "kit", source = "doc/tamiya/58732-manual" },
+  { part = "part/tamiya/51729", role = "listed", source = "doc/tamiya/58732-manual", notes = "The kit's own body is pre-painted; this set holds the transparent one" },
   { part = "part/tamiya/84195", role = "kit", source = "doc/tamiya/58732-manual", step = "MB6" },
   { part = "part/tamiya/87099", role = "kit", source = "doc/tamiya/58732-manual" },
   { part = "part/tamiya/89835", role = "kit", source = "doc/tamiya/58732-manual", step = "MC10" },
