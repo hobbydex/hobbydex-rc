@@ -159,6 +159,12 @@ Vehicle models (`test_kits.py`, hard): `depicts-model-slug` fails a release or p
 more words all in lower case, as a shop address writes them ("s13 silvia pandem v3"); the vehicles linker gives such
 words the spelling they have in other models ("Silvia S13 Pandem V3").
 
+Vehicle models (`test_kits.py`, hard): `depicts-model-respelled` fails two `depicts.model` of one make that are the same
+words in another order, spacing, hyphen, accent or capitals ("JLU Wrangler" and "Wrangler JLU", "C-10" and "C10"). The car
+maker's own spelling stays (the Wikipedia title where the record has one). Give the other spelling a `model_forms` row in
+hobbydex-tools `tools/vehicle_makes.toml`, and its page a line in the site's `src/lib/vehicle-moves.ts`. Two real cars that
+only look alike (Toyota "86 GT" and "GT86", Corvette "ZR-1" and "ZR1") stand in `RESPELLED_KEPT` in `tests/invariants/rules.py`.
+
 Model-number kits (`test_kits.py`, blocking ratchet): `kit-model-number-twin` fails a kit whose name prints the model
 number of a kit of its brand that is named by it (kit/heng-long/3818, 3888A, 3818-1-6), at the same scale or with a scale
 missing ("Tank German Tiger I 3818" beside kit/heng-long/3818). The new-cars importer of hobbydex-tools puts a release whose
