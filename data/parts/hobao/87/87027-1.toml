@@ -5,7 +5,7 @@ name = "Wheel hub pin 2.5x16.8mm (4)"
 name_source = "manufacturer"
 category = "pin"
 category_source = "curated"
-documents = ["doc/hobao/cml-hyper-7-tq2-buggy-complete-kit-parts-reference", "doc/hobao/cml-hyper-sse-parts-list", "doc/hobao/cml-hb-vste-c150gn-instruction-manual"]
+documents = ["doc/hobao/cml-hyper-7-tq2-buggy-complete-kit-parts-reference", "doc/hobao/cml-hyper-sse-parts-list", "doc/hobao/cml-hb-vste-c150gn-instruction-manual", "doc/hobao/hb-vte2-20230309132722-vte2-part-list-2"]
 links = [ { site = "HoBao", url = "https://hobaorc.myshopify.com/products/87027-1-wheel-hub-pin-2-5x16-8mm-4-pcs" } ]
 pack_qty = 4
 pack_qty_basis = "name"
@@ -15,3 +15,6 @@ equivalent_to = [
 notes = "Name read from a HoBao drawing label."
 provenance = "Colour read from the maker's product photo"
 color = "silver"
+fits = [
+  { kit = "kit/hobao/extreme-vte2-1-7", type = "direct", source = "doc/hobao/hb-vte2-20230309132722-vte2-part-list-2" },
+]

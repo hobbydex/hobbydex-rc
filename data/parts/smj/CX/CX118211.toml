@@ -15,3 +15,7 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m2.6x8-countersunk-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
+documents = ["doc/sworkz/smj1024-cx11-partlist-en"]
+fits = [
+  { kit = "kit/sworkz/smj-cx11", type = "direct", source = "doc/sworkz/smj1024-cx11-partlist-en" },
+]
