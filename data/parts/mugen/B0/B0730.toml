@@ -33,5 +33,8 @@ documents = ["doc/mugen/mbx-5-part-list", "doc/mugen/mbx-5t-part-list", "doc/mug
 links = [ { site = "Mugen Seiki Europe", url = "https://www.mugenshop.eu/en/M3X8-B-H-SCREW/B0730" } ]
 
 name_source = "manufacturer"
+equivalent_to = [
+  { spec = "spec/screw/m3x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
 [unstated]
 pack-count = "https://www.mugenshop.eu/en/M3X8-B-H-SCREW/B0730"
