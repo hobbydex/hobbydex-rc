@@ -9,3 +9,6 @@ provenance = "the OCR engines agree"
 category = "chassis"
 material = "carbon"
 documents = ["doc/ftx/cml-colt-manual"]
+fits = [
+  { kit = "kit/ftx/colt", type = "replaces", replaces = "part/ftx/FTX6833", source = "doc/ftx/cml-colt-manual", notes = "Same part in another material (link_upgrades.py)" },
+]
