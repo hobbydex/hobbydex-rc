@@ -274,6 +274,34 @@ def test_tamiya_item_no_link(ratchet, db):
                                     and not any(l.get("kind") == "dealer" for l in links)], blocking=False)
 
 
+# the shop of one record gives another maker's record the same barcode; the maker's own number is not settled
+SHOP_NUMBER_REVIEWED = {frozenset(("part/agama/7207", "part/agama/27207"))}
+
+
+def shop_number_twins(parts):
+    """[(id, id)] of the parts, of any brand, with one barcode whose numbers are equal, or equal but for a prefix
+    (SEHREEFS07 and REEFS07, CSE010006506 and 010-0065-06). `parts`: (id, number, barcode) rows."""
+    by_code = {}
+    for pid, number, gtin in parts:
+        by_code.setdefault(gtin, []).append((re.sub(r"[^A-Z0-9]", "", str(number).upper()), pid))
+    out = []
+    for rows in by_code.values():
+        for (a, i), (b, j) in itertools.combinations(sorted(rows, key=lambda r: (len(r[0]), r)), 2):
+            if a and b.endswith(a) and frozenset((i, j)) not in SHOP_NUMBER_REVIEWED:
+                out.append((i, j))
+    return out
+
+
+def test_shop_number_twin(hard, db):
+    """One part held twice: under the maker's number and under a shop's spelling of it (Horizon's SEH, CSE and ASC), or
+    under two brands of one maker. The record of the maker's number stays, with the shop's number in `numbers` and the
+    other id in `former_ids`. A barcode a maker uses for several numbers is no fault here."""
+    rows = db.execute("""SELECT id, json_extract(data, '$.number'), json_extract(data, '$.gtin') FROM records
+        WHERE kind = 'part' AND truthy(json_extract(data, '$.number')) AND truthy(json_extract(data, '$.gtin'))""").fetchall()
+    assert shop_number_twins([("a", "SEHREEFS07", "1"), ("b", "REEFS07", "1"), ("c", "REEFS08", "1"), ("d", "REEFS07", "2")]) == [("b", "a")]
+    hard([(j, f"the same part as {i}") for i, j in shop_number_twins(rows)], name="shop-number-twin")
+
+
 def test_twin_parts(ratchet, db):
     """The same part number and name under two brands is shared only when the brands are related and each record
     cites its own brand's source (or one names the other in rebrand_of, or they state different measures). A copy
