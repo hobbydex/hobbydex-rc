@@ -9,10 +9,9 @@ power_source = "doc/element-rc/40107-page"
 status = "released"
 announced = "2022-11-09"
 announced_source = "https://img2.associatedelectrics.com/pdf/cars_and_trucks/Enduro/SE_Sendero/PressRelease_100322_40107-Enduro-SE-Sendero.pdf"
-documents = ["doc/element-rc/40107-page", "doc/element-rc/40107c-fs-g4p-bs-flysky-radio-usermanual-20211023", "doc/element-rc/enduro-handout-2019-1", "doc/element-rc/enduro-handout-2019-2", "doc/element-rc/enduro-se-sendero-manual-8-22-22", "doc/element-rc/fs-r4d-bs-receiver-usermanual-20220708", "doc/element-rc/reedy-esc-sc480x-manual-online-r2", "doc/element-rc/scale-mini-boxes-enduro", "doc/element-rc/pressrelease-100322-40107-enduro-se-sendero"]
+documents = ["doc/element-rc/40107-page", "doc/element-rc/40107c-fs-g4p-bs-flysky-radio-usermanual-20211023", "doc/element-rc/enduro-handout-2019-1", "doc/element-rc/enduro-handout-2019-2", "doc/element-rc/enduro-se-sendero-manual-8-22-22", "doc/element-rc/fs-r4d-bs-receiver-usermanual-20220708", "doc/element-rc/reedy-esc-sc480x-manual-online-r2", "doc/element-rc/scale-mini-boxes-enduro", "doc/element-rc/pressrelease-100322-40107-enduro-se-sendero", "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list"]
 contains = [
   { part = "part/team-associated/42180", role = "listed", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
-  { part = "part/element-rc/42310", role = "listed", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/team-associated/1336", role = "kit", qty = 1, step = "Gate 04 Stealth Xf", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/team-associated/2308", role = "kit", qty = 1, step = "Gate 04 Links", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/team-associated/25187", role = "kit", qty = 4, step = "Gate 02 Front Axle; Gate 05 Front Axle; Gate 02 Links", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
@@ -77,7 +76,6 @@ contains = [
   { part = "part/element-rc/42328", role = "kit", qty = 11, step = "Gate 01 Wheel/Tire Build; Gate 02 Wheel/Tire Build", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/element-rc/42329", role = "kit", qty = 2, step = "Gate 01 Wheel/Tire Build", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/element-rc/42330", role = "kit", qty = 2, step = "Gate 03 Front Axle", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
-  { part = "part/element-rc/42331", role = "kit", qty = 1, step = "Gate 01 Body", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/team-associated/42332", role = "kit", qty = 34, step = "Gate 02 Stealth Xf; Gate 05 / 01 Stealth Xf; Gate 01 Wheel/Tire Build", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/element-rc/42335", role = "kit", qty = 4, step = "Gate 01 Front Axle; Gate 01 Rear Axle", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/team-associated/4673", role = "kit", qty = 4, step = "Gate 01 Front Axle; Gate 01 Rear Axle", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
@@ -97,6 +95,9 @@ contains = [
   { part = "part/team-associated/91563", role = "kit", qty = 2, step = "Gate 01 Stealth Xf; Gate 02 Front Axle", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/team-associated/91567", role = "kit", qty = 1, step = "Gate 01 Rear Axle", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
   { part = "part/team-associated/2661", role = "kit", qty = 2, step = "Gate 01 Shock", source = "doc/element-rc/enduro-se-sendero-manual-8-22-22" },
+  { part = "part/element-rc/42310", role = "kit", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
+  { part = "part/element-rc/42331", role = "option", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
+  { part = "part/element-rc/42334", role = "option", source = "doc/element-rc/pressrelease-111422-40107-se-sendero-parts-list" },
 ]
 links = [
   { site = "Associated Electrics", url = "https://www.associatedelectrics.com/element/cars_and_trucks/Enduro/SE_Sendero/" },
