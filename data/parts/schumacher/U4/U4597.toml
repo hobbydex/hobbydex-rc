@@ -13,3 +13,7 @@ pack_qty = 2
 pack_qty_basis = "name"
 shock_part = "shaft"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-touring/mi6evo/shock-shaft-titanium-ti-nitride-pr-mi5evo-mi6-evo-u4597" } ]
+fits = [
+  { kit = "kit/schumacher/mi5-evo", type = "direct", source = "doc/schumacher/mi5evo-exploded-iss1", notes = "Shown on the car's exploded diagram" },
+  { kit = "kit/schumacher/mi6evo", type = "direct", source = "doc/schumacher/mi6evo-exploded", notes = "Shown on the car's exploded diagram" },
+]

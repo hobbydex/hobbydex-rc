@@ -11,5 +11,6 @@ category = "differential"
 fits = [
   { kit = "kit/schumacher/atom-3", releases = ["release/schumacher/k202", "release/schumacher/k207"], type = "replaces", source = "doc/schumacher/atom3-exploded-diagram", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
   { kit = "kit/schumacher/icon-2", type = "replaces", source = "doc/schumacher/icon2-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/schumacher/icon-2", type = "direct", source = "doc/schumacher/icon2-exploded", notes = "Shown on the car's exploded diagram" },
 ]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/gt12/atom-3/machined-spur-gear-64t-48dp-icon-2-a3-u8357" } ]
