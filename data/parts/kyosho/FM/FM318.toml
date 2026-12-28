@@ -1,10 +1,13 @@
 id = "part/kyosho/FM318"
 brand = "brand/kyosho"
 number = "FM318"
-name = "FM318"
+name = "Front One-touch Stopper"
 seen_by = "2004-12-04"
 seen_by_source = "https://web.archive.org/web/20041204153419/http://www.kyosho.com:80/manuals/31283-evolva2003-manual.pdf"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
 documents = ["doc/kyosho/31284-evolva2005-m"]
 category = "misc"
 category_source = "fallback"
+name_source = "manual"
+fits = [
+  { kit = "kit/kyosho/fantom-gp", type = "direct", source = "doc/kyosho/31041-fantom-sports-p" },
+]
