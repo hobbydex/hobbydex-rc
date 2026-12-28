@@ -2,13 +2,13 @@ id = "part/kyosho/BRG012O"
 brand = "brand/kyosho"
 number = "BRG012O"
 name = "Open Bearing(8x16x4)"
-seen_by = "2016-11-29"
-seen_by_source = "https://web.archive.org/web/20161129011713/http://rc.kyosho.com:80/ja/screwnut/bearing.html"
+seen_by = "2004-12-04"
+seen_by_source = "https://web.archive.org/web/20041204132714/http://www.kyosho.com:80/manuals/31192-mp75sports-manual.pdf"
 pack_qty = 2
 pack_qty_basis = "name"
 gtin = "4955439758953"
 category = "bearing"
-documents = ["doc/kyosho/brg012o-product-page", "doc/kyosho/inferno-gt-060322", "doc/kyosho/mp75-777-060322"]
+documents = ["doc/kyosho/brg012o-product-page", "doc/kyosho/inferno-gt-060322", "doc/kyosho/mp75-777-060322", "doc/kyosho/30077-lazer-zx5-sp-p", "doc/kyosho/31276-mm01-mp75sp2-p", "doc/kyosho/31278-inferno-mp75-sports3-mm-p"]
 equivalent_to = [
   { spec = "spec/bearing/8x16x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
@@ -17,15 +17,22 @@ links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/brg012o.html" },
 ]
 fits = [
-  { kit = "kit/kyosho/inferno-gt", type = "direct", source = "doc/kyosho/inferno-gt-060322", notes = "Marked for the Inferno GT (standard part) in Kyosho's Inferno GT parts acceptable list" },
+  { kit = "kit/kyosho/inferno-gt", type = "direct", source = "doc/kyosho/inferno-gt-060322", notes = "Also listed by doc/kyosho/31811-infgt-p; Marked for the Inferno GT (standard part) in Kyosho's Inferno GT parts acceptable list" },
   { kit = "kit/kyosho/inferno-mp7-5", releases = ["release/kyosho/31192"], type = "direct", source = "doc/kyosho/mp75-777-060322", notes = "Marked for the 7.5 SPORTS (standard part) in Kyosho's Inferno MP-7.5 / MP-777 parts acceptable list" },
-  { kit = "kit/kyosho/inferno-mp777", type = "direct", source = "doc/kyosho/mp75-777-060322", notes = "Marked for the MP-777 (standard part) in Kyosho's Inferno MP-7.5 / MP-777 parts acceptable list" },
+  { kit = "kit/kyosho/inferno-mp777", type = "direct", source = "doc/kyosho/mp75-777-060322", notes = "Also listed by doc/kyosho/31777-infernomp777-p; Marked for the MP-777 (standard part) in Kyosho's Inferno MP-7.5 / MP-777 parts acceptable list" },
   { kit = "kit/kyosho/inferno-neo-4-0", releases = ["release/kyosho/33029t1s"], type = "direct", source = "doc/kyosho/33029t1s-inferno-neo-4-0-readyset-spare-and-option-parts" },
   { kit = "kit/kyosho/inferno-mp7-5", releases = ["release/kyosho/31279t1"], type = "direct", source = "doc/kyosho/brg012o-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-neo", releases = ["release/kyosho/31280t1", "release/kyosho/31295t1j", "release/kyosho/31295t2j"], type = "direct", source = "doc/kyosho/brg012o-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-neo-2-0", releases = ["release/kyosho/31684t1", "release/kyosho/31684t2"], type = "direct", source = "doc/kyosho/brg012o-product-page", notes = "Listed on the maker's Compatible Kits page" },
-  { kit = "kit/kyosho/inferno-neo-3-0", releases = ["release/kyosho/33012t1", "release/kyosho/33012t2", "release/kyosho/33012t3", "release/kyosho/33012t4", "release/kyosho/33012t5", "release/kyosho/33012t6"], type = "direct", source = "doc/kyosho/brg012o-product-page", notes = "Listed on the maker's Compatible Kits page" },
   { kit = "kit/kyosho/inferno-neo-4-0", releases = ["release/kyosho/33029t2s"], type = "direct", source = "doc/kyosho/brg012o-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/fw-05t", type = "direct", source = "doc/kyosho/31360-p-05tplus-chas-p" },
+  { kit = "kit/kyosho/inferno-mp7-5", type = "direct", source = "doc/kyosho/31276-mm01-mp75sp2-p" },
+  { kit = "kit/kyosho/inferno-neo", type = "direct", source = "doc/kyosho/31295-inferno-neo-sp", notes = "Also listed by doc/kyosho/brg012o-product-page" },
+  { kit = "kit/kyosho/inferno-neo-2-0", type = "direct", source = "doc/kyosho/31684-mm01-inferno-neo-2-spop", notes = "Also listed by doc/kyosho/brg012o-product-page" },
+  { kit = "kit/kyosho/inferno-neo-3-0", type = "direct", source = "doc/kyosho/33012-05-inf-neo-3-0-kt-231p-spop", notes = "Also listed by doc/kyosho/brg012o-product-page" },
+  { kit = "kit/kyosho/inferno-neo-4-0", type = "direct", source = "doc/kyosho/33029t1s-inferno-neo-4-0-readyset-spare-and-option-parts" },
+  { kit = "kit/kyosho/lazer-zx-5", type = "direct", source = "doc/kyosho/30077-lazer-zx5-sp-p" },
+  { kit = "kit/kyosho/pureten-fazer-gp", type = "direct", source = "doc/kyosho/31384-fazer-vauxhall-as-body-p" },
+  { kit = "kit/kyosho/tf-5", type = "direct", source = "doc/kyosho/30822-tf5-readyset-mm-p" },
+  { kit = "kit/kyosho/v-one-s3", type = "direct", source = "doc/kyosho/31341-vone-s3evo-xanaviz-p" },
 ]
 color = "silver"
 provenance = "Colour read from the maker's product photo"
