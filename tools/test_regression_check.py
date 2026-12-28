@@ -139,6 +139,15 @@ class Derived(unittest.TestCase):
         parts["part/a/X1"]["fits"] = [dict(own, replaces="part/a/S1")]
         self.assertEqual(rc.derive_upgrades(parts, releases), {})
 
+    def test_a_row_for_a_release_without_the_stock_part_in_its_box_derives_none(self):
+        parts, releases = upgrade_fixture()
+        for i, r in enumerate(releases):
+            r["id"] = f"release/a/{i}"
+        releases.append({"id": "release/a/other", "kit": "kit/a/k", "contains": [{"part": "part/a/Z", "role": "kit"}]})
+        for named, rows in ((["release/a/other"], 0), (["release/a/no-contents"], 1), (["release/a/other", "release/a/0"], 1)):
+            parts["part/a/X1"]["fits"] = [{"kit": "kit/a/k", "type": "replaces", "releases": named, "source": "doc/a/store"}]
+            self.assertEqual(len(rc.derive_upgrades(parts, releases).get("part/a/X1", [])), rows, named)
+
     def test_gained_only(self):
         self.assertTrue(rc.gained_only({"k": 1, "releases": ["a"]}, {"k": 1, "releases": ["a", "b"]}))
         self.assertFalse(rc.gained_only({"k": 1, "releases": ["a"]}, {"k": 2, "releases": ["a", "b"]}))
