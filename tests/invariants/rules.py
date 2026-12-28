@@ -1,6 +1,6 @@
 """The word rules and small helpers the invariants share: data-shape rules (what a name, title or date may look like),
 nothing about fetching. Each pattern says which invariant reads it."""
-import collections, os, re, sys, tomllib, urllib.parse
+import collections, os, re, sys, tomllib, unicodedata, urllib.parse
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
 from required_facts import PACK_COUNT, sold_in_packs, unstated  # noqa: E402,F401 (sold_in_packs: read from here by the tests)
@@ -112,6 +112,18 @@ NEAR_DUP_KEPT = {("Nissan", "sunny"), ("Toyota", "fj45"), ("Toyota", "landcruise
 
 def near_dup_key(model):
     return re.sub(r"[^a-z0-9]+", "", NEAR_DUP_WORDS.sub(" ", model.lower()))
+
+
+# depicts-model-respelled: two names of one make that are the same letters in the same order and still two cars: "86 GT" is
+# the GT grade of the Japanese Toyota 86, "GT86" the car's European name.
+RESPELLED_KEPT = {("Toyota", "gt86")}
+
+
+def respelled_keys(model):
+    """What stays the same when a name is only written another way: (its letters and digits in a row, its words sorted),
+    accents, capitals, spaces and punctuation aside. "JLU Wrangler" and "Wrangler JLU" share the second, "C-10" and "C10" both."""
+    plain = unicodedata.normalize("NFKD", model).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "", plain), "".join(sorted(re.findall(r"[a-z]+|[0-9]+", plain)))
 
 
 # release-suffix-twin: the tail that makes one item number the other plus a suffix (34902 / 34902D, 10428 / 10428-2)
