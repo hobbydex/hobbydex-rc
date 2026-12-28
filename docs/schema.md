@@ -336,7 +336,11 @@ evidence is lost. Only a row from the maker's own list (store, spares list
 or manual of the same brand) changes so; a row from another maker's or a
 dealer's document stays `listed`. `listed_in` is an existing document other than `source` (the store or spares list the row was read from need not be among the release's `documents`).
 A `kit` or `option` row is never changed by a manual, and a row is never
-downgraded to `listed`.
+downgraded to `listed`, with one exception for every brand: `kit` from a page of
+a shop only is lowered to `listed` when no paper of the car has it (its printed
+parts list, drawings, building steps, bag lists or a page that names what is in
+the box). A shop's spare parts page grows with later parts, so it gives
+`listed`; the car's own paper decides `kit` and `option` in both directions.
 
 Rows read from a build manual also carry `qty`, the number of pieces the car
 uses (summed over the steps that use the part), and `step`, the manual's

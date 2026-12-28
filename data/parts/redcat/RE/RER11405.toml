@@ -2,7 +2,13 @@ id = "part/redcat/RER11405"
 brand = "brand/redcat"
 number = "RER11405"
 name = "Portal Center Gearbox Housing (Aluminum)"
+seen_by = "2018-12-10"
+seen_by_source = "https://web.archive.org/web/20181210120040/http://www.redcatracing.com:80/RER11405"
 name_source = "manual"
 category = "drivetrain"
 material = "aluminium"
 documents = ["doc/redcat/gen8-scout-ii-manual", "doc/redcat/gen8-axe-manual", "doc/redcat/gen8-pack-manual"]
+fits = [
+  { kit = "kit/redcat/gen8", type = "replaces", replaces = "part/redcat/RER11339", source = "doc/redcat/gen8-axe-manual", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/redcat/gen8", type = "replaces", replaces = "part/redcat/RER11819", source = "doc/redcat/gen8-axe-manual", notes = "Same part in another material (link_upgrades.py)" },
+]

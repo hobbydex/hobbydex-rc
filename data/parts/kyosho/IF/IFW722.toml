@@ -6,9 +6,10 @@ seen_by = "2026-12-18"
 seen_by_source = "https://rc.kyosho.com/en/ifw722.html"
 first_seen = "2026-12-18"
 gtin = "4548565533756"
-documents = ["doc/kyosho/rc-newitem-2026-12-parts"]
+documents = ["doc/kyosho/rc-newitem-2026-12-parts", "doc/kyosho/ifw722-product-page"]
 fits = [
   { kit = "kit/kyosho/inferno-mp11", type = "direct", source = "doc/kyosho/rc-newitem-2026-12-parts" },
+  { kit = "kit/kyosho/inferno-mp11te", type = "direct", source = "doc/kyosho/ifw722-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 notes = "Kyosho lists it among the new items of December 2026"
 category = "steering"
