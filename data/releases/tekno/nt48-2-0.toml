@@ -8,10 +8,11 @@ power_source = "part/tekno/TKR5350"
 status = "discontinued"
 announced = "2021-11-17"
 announced_source = "https://www.bigsquidrc.com/tekno-rc-nt48-2-0-now-available-for-pre-order/"
-notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page; no item number or release date is stated"
+notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page"
 links = [
   { site = "Big Squid RC", url = "https://www.bigsquidrc.com/tekno-rc-nt48-2-0-now-available-for-pre-order/", kind = "press" },
   { site = "Tekno RC", url = "https://www.teknorc.com/legacy-vehicles/" },
+  { site = "Tekno RC", url = "https://web.archive.org/web/20240423015437/https://wwwcdn.teknorc.com/shop/tkr9400-nt48-2-0-4wd-nitro-1-8th-scale-competition-truggy-kit/", kind = "archive" },
 ]
 documents = ["doc/tekno/nt482-0-instructions"]
 contains = [
@@ -167,7 +168,6 @@ contains = [
   { part = "part/tekno/TKR9363", role = "kit", source = "doc/tekno/nt482-0-instructions" },
   { part = "part/tekno/TKR9392", role = "kit", source = "doc/tekno/nt482-0-instructions" },
   { part = "part/tekno/TKR9397", role = "kit", source = "doc/tekno/nt482-0-instructions" },
-  { part = "part/tekno/TKR9400", role = "kit", source = "doc/tekno/nt482-0-instructions" },
   { part = "part/tekno/TKR9402", role = "kit", source = "doc/tekno/nt482-0-instructions" },
   { part = "part/tekno/TKR9412", role = "kit", source = "doc/tekno/nt482-0-instructions" },
   { part = "part/tekno/TKR9415", role = "kit", source = "doc/tekno/nt482-0-instructions" },
@@ -208,3 +208,8 @@ contains = [
   { part = "part/tekno/TKRBB08165F", role = "kit", source = "doc/tekno/nt482-0-instructions" },
   { part = "part/tekno/TKRBB15214", role = "kit", source = "doc/tekno/nt482-0-instructions" },
 ]
+number = "TKR9400"
+gtin = "810020552218"
+
+[sources]
+number = "https://web.archive.org/web/20240423015437/https://wwwcdn.teknorc.com/shop/tkr9400-nt48-2-0-4wd-nitro-1-8th-scale-competition-truggy-kit/"
