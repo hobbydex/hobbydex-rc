@@ -7,3 +7,6 @@ notes = "Revision letter of A2427: the parts lists print it small after the numb
 category = "body-accessory"
 documents = ["doc/mugen/mtc2-fwd-part-list-ja", "doc/mugen/mtc2-part-list-ja"]
 material = "aluminium"
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2-fwd"], type = "replaces", source = "doc/mugen/mtc2-fwd-part-list", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

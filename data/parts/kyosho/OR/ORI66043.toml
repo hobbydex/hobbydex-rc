@@ -4,7 +4,11 @@ number = "ORI66043"
 name = "Vortex 10 Brushless Combo"
 name_source = "manual"
 category = "motor"
+motor_type = "brushless"
 documents = ["doc/kyosho/30842-dbxve-rs-p"]
 fits = [
   { kit = "kit/kyosho/dbx", type = "direct", source = "doc/kyosho/30842-dbxve-rs-p" },
 ]
+
+[unstated]
+sensored = "doc/kyosho/30842-dbxve-rs-p"

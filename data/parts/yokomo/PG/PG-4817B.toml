@@ -14,3 +14,10 @@ seen_by = "2006-10"
 seen_by_source = "doc/yokomo/2006-yokomo-catalog"
 teeth = 17
 pitch_dp = 48
+material = "steel"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-17t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unstated]
+bore = "doc/yokomo/2006-yokomo-catalog"
