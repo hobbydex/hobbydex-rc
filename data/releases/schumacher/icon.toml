@@ -4,13 +4,13 @@ brand = "brand/schumacher"
 name = "Icon"
 kind = "kit"
 status = "discontinued"
-seen_by = "2005-12"
-seen_by_source = "https://web.archive.org/web/20051214112908/http://www.racing-cars.com:80/images/log_icon.gif"
+seen_by = "2020-11-29"
+seen_by_source = "https://web.archive.org/web/20201129011434/https://www.racing-cars.com/icon-formula-kit-k189"
 links = [
   { site = "Schumacher", url = "https://www.racing-cars.com/technical-information-icon" },
 ]
 documents = ["doc/schumacher/icon-exploded", "doc/schumacher/icon-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR024", role = "listed", source = "doc/schumacher/icon-manual" },
   { part = "part/schumacher/CR035", role = "listed", source = "doc/schumacher/icon-manual" },
@@ -328,3 +328,7 @@ contains = [
   { part = "part/schumacher/U8137", role = "listed", source = "doc/schumacher/icon-manual" },
   { part = "part/schumacher/U8160", role = "listed", source = "doc/schumacher/icon-manual" },
 ]
+number = "K189"
+
+[sources]
+number = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Icon_manual.pdf"
