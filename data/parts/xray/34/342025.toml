@@ -10,8 +10,7 @@ links = [
 category = "chassis"
 documents = ["doc/xray/342025-product-page", "doc/xray/rx8-p2-part-list"]
 fits = [
-  { kit = "kit/xray/rx8", releases = ["release/xray/340007"], type = "replaces", source = "doc/xray/portal-7400" },
-  { kit = "kit/xray/rx8", type = "replaces", replaces = "part/xray/342020", source = "doc/xray/portal-7400", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/xray/rx8", releases = ["release/xray/340007"], type = "replaces", source = "doc/xray/portal-7400", replaces = "part/xray/342020", notes = "Same part in another material" },
 ]
 material = "aluminium"
 material_grade = "7075-T6"
