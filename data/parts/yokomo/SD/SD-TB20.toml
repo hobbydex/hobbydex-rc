@@ -1,0 +1,15 @@
+id = "part/yokomo/SD-TB20"
+brand = "brand/yokomo"
+number = "SD-TB20"
+name = "Steel Turnbuckle (20mm)"
+name_ja = "ターンバックル （20mm・スチール製）"
+documents = ["doc/yokomo/mrtc-bd10-bd10-9-parts-list-v13"]
+notes = "English translated by Hobbydex from Yokomo's Japanese name (name_ja); Yokomo's store sells SD-TB20A, \"20mm ターンバックル(対辺4mm)\", while its RD2.0 manual still prints SD-TB20; no source says that they are the same part"
+pack_qty = 2
+pack_qty_basis = "manual"
+material = "steel"
+fits = [
+  { kit = "kit/yokomo/bd10", type = "direct", source = "doc/yokomo/mrtc-bd10-bd10-9-parts-list-v13", notes = "On the parts list of the BD10" },
+  { kit = "kit/yokomo/bd9", type = "direct", source = "doc/yokomo/mrtc-bd10-bd10-9-parts-list-v13", notes = "On the parts list of the BD9 2019" },
+]
+category = "turnbuckle"

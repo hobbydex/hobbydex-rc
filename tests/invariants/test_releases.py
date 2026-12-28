@@ -659,3 +659,23 @@ def test_a_count_is_at_least_one(hard, db):
     """A contents row says how many of the part the car takes, or has no `qty`: a 0 says nothing. Leave `qty` out."""
     hard("""SELECT owner AS record, json_extract(row, '$.part') || ' has qty ' || json_extract(row, '$.qty') AS problem
         FROM list_rows WHERE field = 'contains' AND json_extract(row, '$.qty') < 1""", name="contents-count-zero")
+
+
+ELECTRIC = re.compile(r"(?i)\d[a-z]*e\b|\belectric\b|\beco\b")
+NITRO_STEP = re.compile(r"(?i)\(([^)]*\bnitro\b[^)]*)\)")
+
+
+def test_nitro_step_on_an_electric_car(hard, db):
+    """A manual for the nitro and the electric version marks the steps of one of them ("Step 1 (RC8T4 Nitro)"). Those
+    steps are not the electric car's: no kit row of a release that its name (RC8T4e, Electric, ECO) or its `power`
+    states as electric may name one. A mark that names the electric version too is fine."""
+    rows = []
+    for rid, name, power, part, step in db.execute("""
+            SELECT r.id, json_extract(r.data, '$.name'), json_extract(r.data, '$.power'), json_extract(l.row, '$.part'), json_extract(l.row, '$.step')
+            FROM list_rows l JOIN records r ON r.id = l.owner AND r.kind = 'release'
+            WHERE l.field = 'contains' AND json_extract(l.row, '$.role') = 'kit' AND json_extract(l.row, '$.step') LIKE '%nitro%'"""):
+        if power in ("brushed", "brushless") or power not in ("nitro", "gas") and ELECTRIC.search(name or "") or re.search(r"\d[a-z]*e\b", name or ""):
+            other = [m for m in NITRO_STEP.findall(step) if not ELECTRIC.search(m)]
+            if other:
+                rows.append((rid, f"{part} comes from a step of the nitro car ({other[0]})"))
+    hard(rows, name="nitro-step-on-electric-car")
