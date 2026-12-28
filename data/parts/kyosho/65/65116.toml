@@ -5,11 +5,13 @@ name = "Brushless ESC (130A/2-4S)"
 fits = [
   { kit = "kit/kyosho/fo-xx-ve", type = "direct", source = "doc/kyosho/34251-fo-xx-ve-spop" },
   { kit = "kit/kyosho/inferno-ve", type = "direct", source = "doc/kyosho/34101t2-inferno-ve-rs-kt-231p-spop" },
+  { kit = "kit/kyosho/inferno-gt2-ve", type = "direct", source = "doc/kyosho/34102-mm02-inferno-gt2-ve-spop" },
 ]
 category = "esc"
 motor_type = "brushless"
 lipo_cells = [2, 4]
 documents = ["doc/kyosho/34101t2-inferno-ve-rs-kt-231p-spop", "doc/kyosho/34251-fo-xx-ve-spop"]
 
+numbers = ["ORI65116"]
 [unstated]
 connector = "doc/kyosho/34101t2-inferno-ve-rs-kt-231p-spop"
