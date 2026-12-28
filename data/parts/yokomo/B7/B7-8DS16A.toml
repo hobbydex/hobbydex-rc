@@ -1,0 +1,16 @@
+id = "part/yokomo/B7-8DS16A"
+brand = "brand/yokomo"
+number = "B7-8DS16A"
+name = "Silicone Diaphragm for SLF Short II Shocks"
+name_ja = "SLF ショートⅡ用 シリコン製 ダイヤフラム"
+name_source = "manual"
+category = "shock"
+category_source = "curated"
+pack_qty = 4
+pack_qty_basis = "manual"
+fits = [
+  { kit = "kit/yokomo/bd12", releases = ["release/yokomo/msr-bd12a-1"], type = "direct", source = "doc/yokomo/msr-bd12-1-bd12-manual", notes = "On the parts list of the car's manual" },
+  { kit = "kit/yokomo/bdfwd", releases = ["release/yokomo/msr-bdfwd"], type = "direct", source = "doc/yokomo/bd-fwd-manual", notes = "On the parts list of the car's manual" },
+]
+documents = ["doc/yokomo/msr-bd12-1-bd12-manual", "doc/yokomo/bd-fwd-manual"]
+notes = "English translated by Hobbydex from Yokomo's Japanese name (name_ja)"
