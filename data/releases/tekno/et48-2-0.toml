@@ -6,9 +6,10 @@ kind = "kit"
 status = "discontinued"
 announced = "2021-02-26"
 announced_source = "https://www.youtube.com/watch?v=csyegLIPYCY"
-notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page; no item number or release date is stated"
+notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page"
 links = [
   { site = "Tekno RC", url = "https://www.teknorc.com/legacy-vehicles/" },
+  { site = "Tekno RC", url = "https://web.archive.org/web/20210513215929/https://www.teknorc.com/shop/tkr9600-et48-2-0-1-8th-4wd-competition-electric-truggy-kit/", kind = "archive" },
 ]
 documents = ["doc/tekno/et482-0-instructions-rev4", "doc/tekno/youtube-csyegLIPYCY"]
 contains = [
@@ -168,7 +169,6 @@ contains = [
   { part = "part/tekno/TKR9494", role = "option", source = "doc/tekno/et482-0-instructions-rev4" },
   { part = "part/tekno/TKR9495", role = "kit", source = "doc/tekno/et482-0-instructions-rev4" },
   { part = "part/tekno/TKR9496", role = "option", source = "doc/tekno/et482-0-instructions-rev4" },
-  { part = "part/tekno/TKR9600", role = "kit", source = "doc/tekno/et482-0-instructions-rev4" },
   { part = "part/tekno/TKR9601", role = "kit", source = "doc/tekno/et482-0-instructions-rev4" },
   { part = "part/tekno/TKR9645A", role = "kit", source = "doc/tekno/et482-0-instructions-rev4" },
   { part = "part/tekno/TKR9646", role = "kit", source = "doc/tekno/et482-0-instructions-rev4" },
@@ -184,3 +184,8 @@ contains = [
   { part = "part/tekno/TKRBB08165F", role = "kit", source = "doc/tekno/et482-0-instructions-rev4" },
   { part = "part/tekno/TKRBB15214", role = "kit", source = "doc/tekno/et482-0-instructions-rev4" },
 ]
+number = "TKR9600"
+gtin = "810020552041"
+
+[sources]
+number = "https://web.archive.org/web/20210513215929/https://www.teknorc.com/shop/tkr9600-et48-2-0-1-8th-4wd-competition-electric-truggy-kit/"

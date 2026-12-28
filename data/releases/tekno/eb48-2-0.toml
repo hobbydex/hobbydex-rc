@@ -6,9 +6,10 @@ kind = "kit"
 status = "discontinued"
 announced = "2020-02-07"
 announced_source = "https://www.youtube.com/watch?v=T7sdZaWMBBg"
-notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page; no item number or release date is stated"
+notes = "Legacy vehicle: the maker's parts menu lists it under Legacy Vehicles with its standard and option parts pages, and its instruction manual is on the maker's instruction-manuals page"
 links = [
   { site = "Tekno RC", url = "https://www.teknorc.com/legacy-vehicles/" },
+  { site = "Tekno RC", url = "https://web.archive.org/web/20200815131007/https://www.teknorc.com/shop/tkr9000-eb48-2-0-1-8th-4wd-competition-electric-buggy-kit/", kind = "archive" },
 ]
 documents = ["doc/tekno/eb482-0-instructions-rev2", "doc/tekno/youtube-T7sdZaWMBBg"]
 contains = [
@@ -121,7 +122,6 @@ contains = [
   { part = "part/tekno/TKR8768", role = "option", source = "doc/tekno/eb482-0-instructions-rev2" },
   { part = "part/tekno/TKR8769", role = "option", source = "doc/tekno/eb482-0-instructions-rev2" },
   { part = "part/tekno/TKR8770", role = "option", source = "doc/tekno/eb482-0-instructions-rev2" },
-  { part = "part/tekno/TKR9000", role = "kit", source = "doc/tekno/eb482-0-instructions-rev2" },
   { part = "part/tekno/TKR9002", role = "kit", source = "doc/tekno/eb482-0-instructions-rev2" },
   { part = "part/tekno/TKR9010", role = "kit", source = "doc/tekno/eb482-0-instructions-rev2" },
   { part = "part/tekno/TKR9011", role = "kit", source = "doc/tekno/eb482-0-instructions-rev2" },
@@ -212,3 +212,8 @@ contains = [
   { part = "part/tekno/TKRBB12215", role = "option", source = "doc/tekno/eb482-0-instructions-rev2" },
   { part = "part/tekno/TKRBB15214", role = "kit", source = "doc/tekno/eb482-0-instructions-rev2" },
 ]
+number = "TKR9000"
+gtin = "810020551402"
+
+[sources]
+number = "https://web.archive.org/web/20200815131007/https://www.teknorc.com/shop/tkr9000-eb48-2-0-1-8th-4wd-competition-electric-buggy-kit/"
