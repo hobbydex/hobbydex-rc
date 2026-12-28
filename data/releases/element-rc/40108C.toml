@@ -10,7 +10,7 @@ status = "released"
 announced = "2023-06-05"
 announced_source = "https://img2.associatedelectrics.com/pdf/cars_and_trucks/Enduro/Utron_SE/PressRelease_053022_40108-Enduro-Utron-SE.pdf"
 color = "silver"
-documents = ["doc/element-rc/40108-page", "doc/element-rc/40108c-fs-g4p-bs-flysky-radio-usermanual-20211023", "doc/element-rc/enduro-handout-2019-1", "doc/element-rc/enduro-handout-2019-2", "doc/element-rc/enduro-se-utron-rtr", "doc/element-rc/scale-mini-boxes-enduro", "doc/element-rc/youtube-gY5Dp_IxURg", "doc/element-rc/pressrelease-053022-40108-enduro-utron-se"]
+documents = ["doc/element-rc/40108-page", "doc/element-rc/40108c-fs-g4p-bs-flysky-radio-usermanual-20211023", "doc/element-rc/enduro-handout-2019-1", "doc/element-rc/enduro-handout-2019-2", "doc/element-rc/enduro-se-utron-rtr", "doc/element-rc/scale-mini-boxes-enduro", "doc/element-rc/youtube-gY5Dp_IxURg", "doc/element-rc/pressrelease-053022-40108-enduro-utron-se", "doc/element-rc/pressrelease-061323-40108-enduro-utron-parts-list"]
 contains = [
   { part = "part/team-associated/42180", role = "listed", source = "doc/element-rc/enduro-se-utron-rtr" },
   { part = "part/element-rc/42310", role = "listed", source = "doc/element-rc/enduro-se-utron-rtr" },
@@ -85,7 +85,6 @@ contains = [
   { part = "part/element-rc/42346", role = "kit", qty = 8, step = "Gate 03 Chassis; Gate 04 Chassis", source = "doc/element-rc/enduro-se-utron-rtr" },
   { part = "part/element-rc/42348", role = "kit", qty = 7, step = "Gate 04 Chassis; Gate 05 Chassis; Gate 06 Chassis; Gate 01 Shock", source = "doc/element-rc/enduro-se-utron-rtr" },
   { part = "part/element-rc/42349", role = "kit", qty = 1, step = "Gate 01 Wheel/Tire Build", source = "doc/element-rc/enduro-se-utron-rtr" },
-  { part = "part/element-rc/42351", role = "kit", qty = 1, step = "Gate 01 Body", source = "doc/element-rc/enduro-se-utron-rtr" },
   { part = "part/element-rc/42352", role = "kit", qty = 7, step = "Gate 01 Body", source = "doc/element-rc/enduro-se-utron-rtr" },
   { part = "part/element-rc/42353", role = "kit", qty = 2, step = "Gate 01 Bumper; Gate 02 Bumper Build", source = "doc/element-rc/enduro-se-utron-rtr" },
   { part = "part/team-associated/4673", role = "kit", qty = 2, step = "Gate 01 Rear Axle", source = "doc/element-rc/enduro-se-utron-rtr" },
@@ -106,6 +105,8 @@ contains = [
   { part = "part/team-associated/91563", role = "kit", qty = 2, step = "Gate 01 Stealth Xf; Gate 06 Chassis", source = "doc/element-rc/enduro-se-utron-rtr" },
   { part = "part/team-associated/91567", role = "kit", qty = 2, step = "Gate 02 Chassis; Gate 01 Rear Axle", source = "doc/element-rc/enduro-se-utron-rtr" },
   { part = "part/team-associated/2661", role = "kit", qty = 2, step = "Gate 01 Shock", source = "doc/element-rc/enduro-se-utron-rtr" },
+  { part = "part/element-rc/42351", role = "option", source = "doc/element-rc/pressrelease-061323-40108-enduro-utron-parts-list" },
+  { part = "part/element-rc/42350", role = "kit", source = "doc/element-rc/pressrelease-061323-40108-enduro-utron-parts-list" },
 ]
 links = [
   { site = "Associated Electrics", url = "https://www.associatedelectrics.com/element/cars_and_trucks/Enduro/Utron_SE/" },
