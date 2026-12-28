@@ -13,3 +13,6 @@ material_grade = "7075-T6"
 color = "black"
 range = "xray/334061-colours"
 documents = ["doc/xray/nt1-2027-part-list", "doc/xray/rx8-2026-part-list"]
+fits = [
+  { kit = "kit/xray/nt1", type = "replaces", replaces = "part/xray/334060", source = "doc/xray/nt1-2027-part-list", notes = "Same part in another material (link_upgrades.py)" },
+]
