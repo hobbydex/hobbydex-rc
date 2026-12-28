@@ -12,10 +12,37 @@ links = [
 ]
 power = "brushless"
 power_source = "doc/speed-passion/rs1-product-page"
-documents = ["doc/speed-passion/rs1-product-page"]
+documents = ["doc/speed-passion/rs1-product-page", "doc/speed-passion/rs1-optional-parts-20110405", "doc/speed-passion/rs1-spare-parts-20121127"]
 depicts = { make = "Honda", model = "Civic" }
 provenance = "The body and the word RTR from the page of Schumacher, the distributor in the United Kingdom"
 
+contains = [
+  { part = "part/speed-passion/RS-00023", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00027", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00029", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00036", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00041", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00044", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00045", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00051", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00083", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00105", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00108", role = "listed", source = "doc/speed-passion/rs1-product-page" },
+  { part = "part/speed-passion/RS-00281", role = "listed", source = "doc/speed-passion/rs1-spare-parts-20121127" },
+  { part = "part/speed-passion/RS-00301", role = "listed", source = "doc/speed-passion/rs1-spare-parts-20121127" },
+  { part = "part/speed-passion/RS-00302", role = "listed", source = "doc/speed-passion/rs1-spare-parts-20121127" },
+  { part = "part/speed-passion/RS-00310", role = "listed", source = "doc/speed-passion/rs1-spare-parts-20121127" },
+  { part = "part/speed-passion/RS-00313", role = "listed", source = "doc/speed-passion/rs1-spare-parts-20121127" },
+  { part = "part/speed-passion/RS-00314", role = "listed", source = "doc/speed-passion/rs1-spare-parts-20121127" },
+  { part = "part/speed-passion/RS-10001", role = "listed", source = "doc/speed-passion/rs1-spare-parts-20121127" },
+  { part = "part/speed-passion/RS-10002", role = "listed", source = "doc/speed-passion/rs1-spare-parts-20121127" },
+  { part = "part/speed-passion/RS-00309", role = "option", source = "doc/speed-passion/rs1-optional-parts-20110405" },
+  { part = "part/speed-passion/RS-00321", role = "option", source = "doc/speed-passion/rs1-optional-parts-20110405" },
+  { part = "part/speed-passion/RS-00322", role = "option", source = "doc/speed-passion/rs1-optional-parts-20110405" },
+  { part = "part/speed-passion/RS-00323", role = "option", source = "doc/speed-passion/rs1-optional-parts-20110405" },
+  { part = "part/speed-passion/RS-00324", role = "option", source = "doc/speed-passion/rs1-optional-parts-20110405" },
+  { part = "part/speed-passion/RS-10000", role = "option", source = "doc/speed-passion/rs1-optional-parts-20110405" },
+]
 [sources]
 kind = "https://web.archive.org/web/20110618071625/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Speed_Passion_RS1/RS10030.html"
 name = "https://web.archive.org/web/20110618071625/http://www.racing-cars.com:80/pp/New_Cars_and_Parts/Speed_Passion_RS1/RS10030.html"
