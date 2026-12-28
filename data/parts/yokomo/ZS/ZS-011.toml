@@ -1,0 +1,17 @@
+id = "part/yokomo/ZS-011"
+brand = "brand/yokomo"
+number = "ZS-011"
+name = "Wheel Mounting Parts Set"
+name_ja = "ホイール取付パーツセット"
+name_source = "manual"
+category = "drivetrain"
+category_source = "curated"
+fits = [
+  { kit = "kit/yokomo/sd12-tr", releases = ["release/yokomo/sd-12tr1"], type = "direct", source = "doc/yokomo/2008-yokomo-catalog", notes = "On the SD12 parts list of the 2008 catalogue" },
+  { kit = "kit/yokomo/sd12-tv", releases = ["release/yokomo/sd-12tv1"], type = "direct", source = "doc/yokomo/2008-yokomo-catalog", notes = "On the SD12 parts list of the 2008 catalogue" },
+  { kit = "kit/yokomo/bd5", releases = ["release/yokomo/mrtc-bd5"], type = "direct", source = "doc/yokomo/2009-yokomo-catalog", notes = "On the MR-4TC BD5 parts list of the 2009 catalogue" },
+]
+documents = ["doc/yokomo/2008-yokomo-catalog", "doc/yokomo/2009-yokomo-catalog"]
+notes = "English translated by Hobbydex from Yokomo's Japanese name (name_ja)"
+seen_by = "2008-05"
+seen_by_source = "doc/yokomo/2008-yokomo-catalog"
