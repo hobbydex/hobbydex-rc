@@ -7,3 +7,6 @@ category = "chassis"
 documents = ["doc/mugen/mtc2-part-list-ja"]
 name_source = "manufacturer"
 weight_g = 12
+fits = [
+  { kit = "kit/mugen/mtc2", releases = ["release/mugen/mtc2", "release/mugen/mtc2r"], type = "direct", source = "doc/mugen/mtc2-part-list", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

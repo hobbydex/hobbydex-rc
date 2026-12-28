@@ -4,11 +4,14 @@ brand = "brand/traxxas"
 number = "58394-4"
 name = "Ford F-150 Raptor 2WD BL-2s RTR (58394-4)"
 kind = "rtr"
+power = "brushless"
+power_source = "part/traxxas/3383"
 status = "discontinued"
+seen_by = "2024-05"
+seen_by_source = "doc/traxxas/58394-4-owners-manual"
+depicts = { make = "Ford", model = "F-150 Raptor" }
 provenance = "Status discontinued: Traxxas' own page of the car sells it no longer"
-seen_by = "2024-10-02"
-seen_by_source = "https://web.archive.org/web/20241002111619/https://traxxas.com/products/landing/raptor-2wd-bl-2s/images/lazy/58394-4_FOX-specs-front.jpg"
-documents = ["doc/traxxas/58394-4-parts-list", "doc/traxxas/58394-4-owners-manual"]
+documents = ["doc/traxxas/58394-4-product-page", "doc/traxxas/58394-4-parts-list", "doc/traxxas/58394-4-owners-manual", "doc/traxxas/youtube-dJEhGa_aNtw"]
 contains = [
   { part = "part/traxxas/1552", role = "option", source = "doc/traxxas/58394-4-parts-list" },
   { part = "part/traxxas/1589", role = "kit", source = "doc/traxxas/58394-4-parts-list" },

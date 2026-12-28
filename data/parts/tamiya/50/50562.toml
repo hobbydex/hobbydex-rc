@@ -7,6 +7,12 @@ seen_by_source = "https://web.archive.org/web/20010207212044/http://www.tamiya.c
 notes = "Name from Tamiya's archived spare parts list; TamiyaBase files the number as a Lola T94/00 bumper wing"
 links = [
   { site = "Tamiya (Internet Archive)", url = "https://web.archive.org/web/20080417211738/http://www.tamiyausa.com:80/product/item.php?product-id=50562", kind = "archive", gone = "2026-10-27" },
+  { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/1224-50562", kind = "fan-site" },
 ]
 category = "body"
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/tamiya/dt-02", releases = ["release/tamiya/58511"], type = "replaces", source = "doc/tamiya/300058511-bauanleitung", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/tamiya/ta02t", releases = ["release/tamiya/58495"], type = "replaces", source = "doc/tamiya/58495-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/tamiya/tgx-mk-1", releases = ["release/tamiya/44015"], type = "replaces", source = "doc/tamiya/44015-manual-usa", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
