@@ -1,0 +1,12 @@
+id = "part/redcat/BS903-102"
+brand = "brand/redcat"
+number = "BS903-102"
+name = "Brake Set"
+name_source = "manual"
+category = "drivetrain"
+documents = ["doc/redcat/aftershock-3-5-manual", "doc/redcat/backdraft-3-5-manual", "doc/redcat/earthquake-3-5-manual"]
+fits = [
+  { kit = "kit/redcat/aftershock", type = "direct", source = "doc/redcat/aftershock-3-5-manual" },
+  { kit = "kit/redcat/backdraft", type = "direct", source = "doc/redcat/backdraft-3-5-manual" },
+  { kit = "kit/redcat/earthquake", type = "direct", source = "doc/redcat/earthquake-3-5-manual" },
+]
