@@ -10,7 +10,7 @@ dimensions = { length_mm = 447, width_mm = 204, height_mm = 233, wheelbase_mm = 
 notes = "Release date from Tamiya's Japanese page; Tamiya classes it as an R/C special-project product, made in planned runs with gaps; Tamiya's Japanese page gives 2023-01-21, the day of its latest run"
 provenance = "Not on Tamiya's current R/C car listings (read 2026-10); taken as discontinued"
 color = "blue/gray"
-documents = ["doc/tamiya/47483-product-page-ja", "doc/tamiya/product-classes", "doc/tamiya/58705-manual", "doc/tamiya/youtube-T6jsYvuWl_w", "doc/tamiya/youtube-8Hxj_jCKl_4", "doc/tamiya/youtube-a4qaE-BYsFs", "doc/tamiya/58736-58705"]
+documents = ["doc/tamiya/47483-product-page-ja", "doc/tamiya/product-classes", "doc/tamiya/58705-manual", "doc/tamiya/youtube-T6jsYvuWl_w", "doc/tamiya/youtube-8Hxj_jCKl_4", "doc/tamiya/youtube-a4qaE-BYsFs", "doc/tamiya/58736-58705", "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022"]
 contains = [
   { part = "part/tamiya/10015091", role = "kit", source = "doc/tamiya/58705-manual" },
   { part = "part/tamiya/10115936", role = "kit", source = "doc/tamiya/58705-manual" },
@@ -35,13 +35,9 @@ contains = [
   { part = "part/tamiya/19006751", role = "kit", source = "doc/tamiya/58705-manual" },
   { part = "part/tamiya/19007377", role = "kit", source = "doc/tamiya/58705-manual" },
   { part = "part/tamiya/19808112", role = "kit", source = "doc/tamiya/58705-manual", step = "MB9" },
-  { part = "part/tamiya/19009206", role = "kit", source = "doc/tamiya/58705-manual", step = "MA15, MA16, MA17" },
-  { part = "part/tamiya/19116664", role = "kit", source = "doc/tamiya/58705-manual" },
-  { part = "part/tamiya/19116863", role = "kit", source = "doc/tamiya/58705-manual" },
   { part = "part/tamiya/19335825", role = "kit", source = "doc/tamiya/58705-manual", step = "GR1, GR2, GR3" },
   { part = "part/tamiya/19400462", role = "kit", source = "doc/tamiya/58705-manual" },
   { part = "part/tamiya/19490068", role = "kit", source = "doc/tamiya/58705-manual" },
-  { part = "part/tamiya/19801208", role = "kit", source = "doc/tamiya/58705-manual" },
   { part = "part/tamiya/19803135", role = "kit", source = "doc/tamiya/58705-manual", step = "MC5" },
   { part = "part/tamiya/19803206", role = "kit", source = "doc/tamiya/58705-manual", step = "MA15, MA16, MA17" },
   { part = "part/tamiya/19803207", role = "kit", source = "doc/tamiya/58705-manual" },
@@ -76,7 +72,6 @@ contains = [
   { part = "part/tamiya/19805898", role = "kit", source = "doc/tamiya/58705-manual", step = "MB4", notes = "Kit needs 4 of this pack" },
   { part = "part/tamiya/19805385", role = "kit", source = "doc/tamiya/58705-manual" },
   { part = "part/tamiya/19805662", role = "kit", source = "doc/tamiya/58705-manual", step = "MD6" },
-  { part = "part/tamiya/19806666", role = "kit", source = "doc/tamiya/58705-manual", step = "MC3" },
   { part = "part/tamiya/19805758", role = "kit", source = "doc/tamiya/58705-manual", notes = "Kit needs 3 of this pack" },
   { part = "part/tamiya/19805786", role = "kit", source = "doc/tamiya/58705-manual", step = "MD19" },
   { part = "part/tamiya/19805823", role = "kit", source = "doc/tamiya/58705-manual" },
@@ -112,6 +107,14 @@ contains = [
   { part = "part/tamiya/19804163", role = "kit", source = "doc/tamiya/58705-manual" },
   { part = "part/tamiya/19006750", role = "kit", source = "doc/tamiya/58736-58705" },
   { part = "part/tamiya/50583", role = "kit", source = "doc/tamiya/58736-58705" },
+  { part = "part/tamiya/19805556", role = "kit", source = "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022", step = "MC3" },
+  { part = "part/tamiya/19803212", role = "kit", source = "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022", notes = "Kit needs 2 of this pack" },
+  { part = "part/tamiya/19005859", role = "kit", source = "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022" },
+  { part = "part/tamiya/19805886", role = "kit", source = "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022", step = "MB10" },
+  { part = "part/tamiya/19808167", role = "kit", source = "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022", step = "MC21" },
+  { part = "part/tamiya/50576", role = "kit", source = "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022", step = "MA7" },
+  { part = "part/tamiya/19115553", role = "kit", source = "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022" },
+  { part = "part/tamiya/19115554", role = "kit", source = "doc/tamiya/300058705-anleitung-instruction-ford-bronco-2021-cc-02m-06-2022" },
 ]
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/tamiya-models/47483", kind = "fan-site" },
