@@ -10,6 +10,7 @@ category = "suspension"
 fits = [
   { kit = "kit/yokomo/bd10", type = "direct", source = "doc/yokomo/store", notes = "Yokomo's store lists it for BD10" },
   { kit = "kit/yokomo/bd8", type = "direct", source = "doc/yokomo/store", notes = "Yokomo's store lists it for BD8 2018" },
+  { kit = "kit/yokomo/bd9", type = "replaces", replaces = "part/yokomo/B9-008FA", source = "doc/yokomo/mrtc-bd10-bd10-9-parts-list-v13", notes = "Same part in another material (link_upgrades.py)" },
 ]
 links = [
   { site = "Yokomo", url = "https://www.teamyokomo.com/products/b9-008fga" },
