@@ -5,6 +5,7 @@ name = "1/10 Soft Rear Closed Cell Insert"
 status = "discontinued"
 links = [
   { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/aka-products-inc.-1-10-soft-rear-closed-cell-insert-2-buggy/AKA33012.html" },
+  { site = "Kyosho", url = "https://rc.kyosho.com/en/aka33012.html" },
 ]
 pack_qty = 2
 pack_qty_basis = "page"
@@ -16,3 +17,16 @@ vehicle = "buggy"
 compound = "Soft"
 universal = true
 universal_basis = "size"
+gtin = "4548565196302"
+documents = ["doc/kyosho/aka33012-product-page", "doc/kyosho/34302-ultima-rb6-6-im"]
+fits = [
+  { kit = "kit/kyosho/ultima-rb6", type = "replaces", source = "doc/kyosho/30068-t03-ultima-rb6-spop" },
+  { kit = "kit/kyosho/lazer-zx6-6", type = "direct", source = "doc/kyosho/aka33012-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/ultima-rb6-6", type = "direct", source = "doc/kyosho/aka33012-product-page", notes = "Listed on the maker's Compatible Kits page" },
+]
+seen_by = "2016-07"
+seen_by_source = "doc/kyosho/34302-ultima-rb6-6-im"
+former_names = ["1:10 BUGGY REAR CLOSED CELL INSERT (SOFT)"]
+
+[unstated]
+size = "https://rc.kyosho.com/en/aka33012.html"
