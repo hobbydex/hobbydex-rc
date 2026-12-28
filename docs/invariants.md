@@ -85,6 +85,10 @@ A reading that turns out wrong gets its row there with the data fix, so the next
 
 Counts in a car's contents (`test_releases.py`, hard): `contents-count-zero` fails a contents row with a `qty` below 1.
 
+Steps of the nitro car (`test_releases.py`, hard): `nitro-step-on-electric-car` fails a kit row of an electric car
+(its name says so, "RC8T4e", or its `power` is brushed or brushless) whose step is marked for the nitro version only
+("Step 1 (RC8T4 Nitro)").
+
 Number suffixes (`test_parts.py`, hard): `part-name-led-by-number-suffix` fails a Kyosho part whose name starts with the
 end of a sub-item's number ("01 Shock Cap" on IFW140 while IFW140-01 exists).
 
