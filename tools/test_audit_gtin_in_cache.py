@@ -35,7 +35,8 @@ def test_holes_file_is_read_and_absent_file_is_none():
 def test_missing_holes_file_says_which_command_writes_it():
     fix = audit.GTIN_HOLES_MISSING
     assert "run python3 -I tools/gtin_sweep.py scan, then python3 -I tools/gtin_sweep.py report" in fix
-    assert audit.load_gtin_holes(tempfile.mkdtemp()) is None
+    with tempfile.TemporaryDirectory() as d:
+        assert audit.load_gtin_holes(d) is None
 
 
 if __name__ == "__main__":
