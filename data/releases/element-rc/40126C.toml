@@ -10,9 +10,8 @@ status = "released"
 announced = "2024-01-25"
 announced_source = "https://img2.associatedelectrics.com/pdf/cars_and_trucks/Enduro/Trail_Truck_Bushido_Plus/PressRelease_011024_40126-Enduro-Bushido-Plus-blue.pdf"
 color = "blue"
-documents = ["doc/element-rc/40126-page", "doc/element-rc/40126c-fs-g4p1-bsfs-r4d-esc-dip-switches-user-manual", "doc/element-rc/enduro-bushido-plus-2023", "doc/element-rc/enduro-handout-2019-1", "doc/element-rc/enduro-handout-2019-2", "doc/element-rc/fs-r4d-bs-receiver-manual", "doc/element-rc/scale-mini-boxes-enduro", "doc/element-rc/pressrelease-011024-40126-enduro-bushido-plus-blue"]
+documents = ["doc/element-rc/40126-page", "doc/element-rc/40126c-fs-g4p1-bsfs-r4d-esc-dip-switches-user-manual", "doc/element-rc/enduro-bushido-plus-2023", "doc/element-rc/enduro-handout-2019-1", "doc/element-rc/enduro-handout-2019-2", "doc/element-rc/fs-r4d-bs-receiver-manual", "doc/element-rc/scale-mini-boxes-enduro", "doc/element-rc/pressrelease-011024-40126-enduro-bushido-plus-blue", "doc/element-rc/pressrelease-013124-bushido-plus-parts-list2"]
 contains = [
-  { part = "part/element-rc/42198", role = "listed", source = "doc/element-rc/enduro-bushido-plus-2023" },
   { part = "part/team-associated/1336", role = "kit", qty = 1, step = "Bag 4 - Gate 04 Gearbox", source = "doc/element-rc/enduro-bushido-plus-2023" },
   { part = "part/team-associated/21173", role = "kit", qty = 2, step = "Bag 11 - Gate 02 Body", source = "doc/element-rc/enduro-bushido-plus-2023" },
   { part = "part/team-associated/2308", role = "kit", qty = 1, step = "Bag 7 - Gate 02 Links", source = "doc/element-rc/enduro-bushido-plus-2023" },
@@ -107,6 +106,9 @@ contains = [
   { part = "part/team-associated/91560", role = "kit", qty = 11, step = "Bag 4 - Gate 02 Gearbox; Bag 5 - Gate 01 Front Axle; Bag 5 - Gate 02 Front Axle; Bag 5 - Gate 03 Front Axle; Bag 6 - Gate 02 Rear Axle", source = "doc/element-rc/enduro-bushido-plus-2023" },
   { part = "part/team-associated/91563", role = "kit", qty = 5, step = "Bag 4 - Gate 01 Gearbox; Bag 4 - Gate 02 Gearbox; Bag 5 - Gate 02 Front Axle", source = "doc/element-rc/enduro-bushido-plus-2023" },
   { part = "part/team-associated/9654", role = "kit", qty = 1, step = "Bag 4 - Gate 03 Gearbox", source = "doc/element-rc/enduro-bushido-plus-2023" },
+  { part = "part/element-rc/42198", role = "kit", source = "doc/element-rc/pressrelease-013124-bushido-plus-parts-list2" },
+  { part = "part/element-rc/42196", role = "kit", source = "doc/element-rc/pressrelease-013124-bushido-plus-parts-list2" },
+  { part = "part/element-rc/42197", role = "kit", source = "doc/element-rc/pressrelease-013124-bushido-plus-parts-list2" },
 ]
 links = [
   { site = "Associated Electrics", url = "https://www.associatedelectrics.com/element/cars_and_trucks/Enduro/Trail_Truck_Bushido_Plus" },
