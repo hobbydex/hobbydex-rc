@@ -1,15 +1,15 @@
-id = "release/thunder-tiger/6539-F"
+id = "release/thunder-tiger/6539-F-4"
 kit = "kit/thunder-tiger/phoenix-st-ii"
 brand = "brand/thunder-tiger"
-number = "6539-F"
-name = "Phoenix ST II 6539-F"
+number = "6539-F*4"
+name = "Phoenix ST II RTR, green/purple"
 status = "discontinued"
-provenance = "Discontinued: 6539-F is not among the products of Thunder Tiger's shop (https://shop.thundertiger.com, read 2026-10-27)"
 seen_by = "2009-10"
 seen_by_source = "https://web.archive.org/web/20091010211251/http://www.thundertiger.com/product/6539-F.html"
-power = "brushless"
-power_source = "doc/thunder-tiger/6539-part-list-jd7232v3"
-notes = "Release year unknown; known from Thunder Tiger's car downloads page; kind from the item number (Thunder Tiger's -F items are RTRs)"
+power = "brushed"
+power_source = "part/thunder-tiger/PD7338"
+notes = "The list prints 6539-F*4: the * stands for figures that differ per country, as in 6539-F074"
+provenance = "Discontinued: 6539-F is not among the products of Thunder Tiger's shop (https://shop.thundertiger.com, read 2026-10-27)"
 documents = ["doc/thunder-tiger/6539-f-manual-jd7231", "doc/thunder-tiger/6539-part-list-jd7232v3"]
 contains = [
   { part = "part/thunder-tiger/PD0460", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
@@ -47,7 +47,7 @@ contains = [
   { part = "part/thunder-tiger/PD6737", role = "option", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD6738", role = "option", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD6739", role = "option", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
-  { part = "part/thunder-tiger/PD7041", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
+  { part = "part/thunder-tiger/PD7041", role = "listed", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD7043", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD7048", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD7049", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
@@ -160,12 +160,12 @@ contains = [
   { part = "part/thunder-tiger/PD7350", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD7945", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD8233", role = "option", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
-  { part = "part/thunder-tiger/PD8238", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
-  { part = "part/thunder-tiger/PD8239", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
-  { part = "part/thunder-tiger/PD8240", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
+  { part = "part/thunder-tiger/PD8238", role = "listed", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
+  { part = "part/thunder-tiger/PD8239", role = "listed", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
+  { part = "part/thunder-tiger/PD8240", role = "listed", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD8241", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
-  { part = "part/thunder-tiger/PD8242", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
-  { part = "part/thunder-tiger/PD8243", role = "kit", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
+  { part = "part/thunder-tiger/PD8242", role = "listed", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
+  { part = "part/thunder-tiger/PD8243", role = "listed", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD8904", role = "option", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD8905", role = "option", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
   { part = "part/thunder-tiger/PD8916", role = "option", source = "doc/thunder-tiger/6539-part-list-jd7232v3" },
@@ -179,4 +179,9 @@ contains = [
 ]
 links = [
   { site = "Thunder Tiger (Internet Archive)", url = "https://web.archive.org/web/20091010211251/http://www.thundertiger.com/product/6539-F.html", kind = "archive" },
+  { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/thunder-tiger-phoenix-st-ii-green-6539-f.htm", kind = "fan-site" },
 ]
+numbers = ["6539-F074"]
+kind = "rtr"
+color = "green/purple"
+range = "thunder-tiger/phoenix-st-ii-colours"
