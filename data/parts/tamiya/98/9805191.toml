@@ -6,8 +6,10 @@ seen_by = "2005-04-20"
 seen_by_source = "https://web.archive.org/web/20050420123850/http://www.tamiyausa.com:80/product/rcpss.php?command=kits&part_id=9805191"
 documents = ["doc/tamiya/43514-manual-usa", "doc/tamiya/57102-tamtech-gear-gb-01"]
 name_source = "manual"
-category = "misc"
-category_source = "fallback"
+category = "clip"
 links = [
   { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/13474-19805191", kind = "fan-site" },
+]
+equivalent_to = [
+  { spec = "spec/eclip/1.5mm", match = "functional", notes = "Shaft size from the name" },
 ]
