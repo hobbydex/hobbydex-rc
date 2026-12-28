@@ -1,13 +1,19 @@
 id = "part/kyosho/IFW327BL"
 brand = "brand/kyosho"
 number = "IFW327BL"
-name = "Wheel Hub (M)"
-seen_by = "2019-08-19"
-seen_by_source = "https://web.archive.org/web/20190819094446/https://rc.kyosho.com/en/ifw327bl.html"
-name_source = "manual"
+name = "Wheel Hub(M/ST-R/Blue)"
+seen_by = "2007-08"
+seen_by_source = "doc/kyosho/31353-infstrr-m"
+gtin = "4955439011522"
+name_source = "manufacturer"
 category = "drivetrain"
 documents = ["doc/kyosho/31353-infstrr-m"]
 fits = [
   { kit = "kit/kyosho/inferno-st", type = "replaces", source = "doc/kyosho/31353-infstrr-m" },
   { kit = "kit/kyosho/inferno-neo-st", type = "direct", source = "doc/kyosho/31683-inferno-neo-st-rs-sp" },
 ]
+links = [{ site = "Kyosho", url = "https://rc.kyosho.com/en/ifw327bl.html" }, { site = "Kyosho (Internet Archive)", url = "https://web.archive.org/web/20190819094446/https://rc.kyosho.com/en/ifw327bl.html", kind = "archive" }]
+former_names = ["Wheel Hub (M)"]
+pack_qty = 4
+pack_qty_basis = "page"
+range = "kyosho/ifw327-colours"

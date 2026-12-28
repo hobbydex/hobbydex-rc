@@ -2,8 +2,14 @@ id = "part/tamiya/11056757"
 brand = "brand/tamiya"
 number = "11056757"
 name = "Body Set Instructions"
-seen_by = "2025-08-25"
-seen_by_source = "https://web.archive.org/web/20250825161820/https://www.tamiyausa.com/media/files/51619ml-1252-678d.pdf"
+seen_by = "2019-07"
+seen_by_source = "doc/tamiya/51619-manual"
 name_source = "manual"
 category = "manual"
 documents = ["doc/tamiya/51619-manual"]
+links = [
+  { site = "TamiyaBase", url = "https://www.tamiyabase.com/parts/18207-11056757", kind = "fan-site" },
+]
+fits = [
+  { kit = "kit/tamiya/tt-02", releases = ["release/tamiya/58671"], type = "direct", source = "doc/tamiya/58671-mazda-3-beiblatt", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
