@@ -11,7 +11,7 @@ links = [
   { site = "Schumacher (Wayback Machine)", url = "https://web.archive.org/web/20190208154721/http://www.racing-cars.com/scp/New_Cars_and_Parts/Eclipse_2.html", kind = "archive" },
 ]
 documents = ["doc/schumacher/eclipse2-exploded", "doc/schumacher/eclipse2-manual"]
-notes = "An older model: the maker's technical-information page holds its manual and exploded view; no item number is printed"
+notes = "An older model: the maker's technical-information page holds its manual and exploded view"
 contains = [
   { part = "part/schumacher/CR005", role = "listed", source = "doc/schumacher/eclipse2-manual" },
   { part = "part/schumacher/CR006", role = "listed", source = "doc/schumacher/eclipse2-manual" },
@@ -353,3 +353,7 @@ contains = [
   { part = "part/schumacher/U7488", role = "listed", source = "doc/schumacher/eclipse2-manual" },
   { part = "part/schumacher/U7489", role = "listed", source = "doc/schumacher/eclipse2-manual" },
 ]
+number = "K177"
+
+[sources]
+number = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Eclipse2_Manual.pdf"
