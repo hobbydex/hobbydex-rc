@@ -8,8 +8,7 @@ gtin = "4548565473694"
 category = "chassis"
 documents = ["doc/kyosho/la526-product-page", "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts"]
 fits = [
-  { kit = "kit/kyosho/lazer-sb", type = "direct", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts" },
-  { kit = "kit/kyosho/lazer-sb", releases = ["release/kyosho/34321"], type = "replaces", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts" },
+  { kit = "kit/kyosho/lazer-sb", type = "direct", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts", releases = ["release/kyosho/34321"] },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/la526.html" },

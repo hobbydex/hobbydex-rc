@@ -11,9 +11,7 @@ category = "wheel"
 documents = ["doc/kyosho/w5029wb-product-page", "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts", "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts"]
 fits = [
   { kit = "kit/kyosho/ultima-rb7-5", type = "direct", source = "doc/kyosho/34305-t02-ultima-rb7-5-spop" },
-  { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
-  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34311", "release/kyosho/34311c"], type = "replaces", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
-  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34312"], type = "replaces", source = "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
+  { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts", releases = ["release/kyosho/34311", "release/kyosho/34311c", "release/kyosho/34312"], notes = "Also listed by doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
 ]
 position = "front"
 color = "white"

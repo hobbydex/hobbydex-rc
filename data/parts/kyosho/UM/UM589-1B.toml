@@ -8,8 +8,7 @@ documents = ["doc/kyosho/um589-1b-product-page", "doc/kyosho/34321-lazer-sb-dirt
 material = "plastic"
 fits = [
   { kit = "kit/kyosho/lazer-sb", type = "direct", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts" },
-  { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
-  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34312"], type = "replaces", source = "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
+  { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts", notes = "Also listed by doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/um589-1b.html" },

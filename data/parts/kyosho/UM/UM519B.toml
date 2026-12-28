@@ -8,9 +8,7 @@ gtin = "4548565470631"
 category = "suspension"
 documents = ["doc/kyosho/um519b-product-page", "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts", "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts"]
 fits = [
-  { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
-  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34311", "release/kyosho/34311c"], type = "replaces", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
-  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34312"], type = "replaces", source = "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
+  { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts", releases = ["release/kyosho/34311", "release/kyosho/34311c", "release/kyosho/34312"], notes = "Also listed by doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/um519b.html" },

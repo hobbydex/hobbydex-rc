@@ -10,8 +10,8 @@ gtin = "4548565431151"
 category = "ball-end"
 documents = ["doc/kyosho/w0201b-product-page", "doc/kyosho/33028-inferno-mp11-spare-and-option-parts", "doc/kyosho/34119-inferno-mp11e-spare-and-option-parts"]
 fits = [
-  { kit = "kit/kyosho/inferno-mp11", type = "direct", source = "doc/kyosho/33028-inferno-mp11-spare-and-option-parts" },
-  { kit = "kit/kyosho/inferno-mp11e", type = "direct", source = "doc/kyosho/34119-inferno-mp11e-spare-and-option-parts" },
+  { kit = "kit/kyosho/inferno-mp11", type = "direct", source = "doc/kyosho/33028-inferno-mp11-spare-and-option-parts", releases = ["release/kyosho/33028"] },
+  { kit = "kit/kyosho/inferno-mp11e", type = "direct", source = "doc/kyosho/34119-inferno-mp11e-spare-and-option-parts", releases = ["release/kyosho/34119"] },
   { kit = "kit/kyosho/javelin", type = "direct", source = "doc/kyosho/30618-javelin-spare-and-option-parts" },
   { kit = "kit/kyosho/optima", type = "direct", source = "doc/kyosho/30617-05-optima-spop" },
   { kit = "kit/kyosho/optima-mid", type = "direct", source = "doc/kyosho/30643-mid-87wc-spop" },
@@ -19,8 +19,6 @@ fits = [
   { kit = "kit/kyosho/turbo-optima", type = "direct", source = "doc/kyosho/30619-07-turbo-optima-spop" },
   { kit = "kit/kyosho/ultima", type = "direct", source = "doc/kyosho/30625-mm03-spop" },
   { kit = "kit/kyosho/ultima-pro", type = "direct", source = "doc/kyosho/30626-30626-mm02-spop" },
-  { kit = "kit/kyosho/inferno-mp11", releases = ["release/kyosho/33028"], type = "direct", source = "doc/kyosho/33028-inferno-mp11-spare-and-option-parts" },
-  { kit = "kit/kyosho/inferno-mp11e", releases = ["release/kyosho/34119"], type = "direct", source = "doc/kyosho/34119-inferno-mp11e-spare-and-option-parts" },
 ]
 ball_mm = 5.8
 material = "steel"

@@ -11,11 +11,9 @@ pack_qty = 2
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/kyosho/ez-series", type = "replaces", source = "doc/kyosho/34405-sandmaster2-0-spop" },
-  { kit = "kit/kyosho/lazer-sb", type = "replaces", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts" },
-  { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
+  { kit = "kit/kyosho/lazer-sb", type = "replaces", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts", releases = ["release/kyosho/34321"] },
+  { kit = "kit/kyosho/ultima-sb", type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts", notes = "Also listed by doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
   { kit = "kit/kyosho/turbo-optima", type = "replaces", source = "doc/kyosho/30619-07-turbo-optima-spop" },
-  { kit = "kit/kyosho/lazer-sb", releases = ["release/kyosho/34321"], type = "replaces", source = "doc/kyosho/34321-lazer-sb-dirt-cross-spare-and-option-parts" },
-  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34312"], type = "replaces", source = "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/w5309-34.html" },
