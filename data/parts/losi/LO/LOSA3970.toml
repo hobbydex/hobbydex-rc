@@ -1,0 +1,14 @@
+id = "part/losi/LOSA3970"
+brand = "brand/losi"
+number = "LOSA3970"
+name = "Kevlar Spur Gear, 128T, 64P"
+name_source = "manual"
+documents = ["doc/losi/losa0255-jrx-s-manual-part-1", "doc/losi/valkyrie-jrx-s-type-r-0256-manual"]
+category = "spur-gear"
+category_source = "curated"
+teeth = 128
+pitch_dp = 64
+fits = [
+  { kit = "kit/losi/jrx-s", type = "direct", source = "doc/losi/losa0255-jrx-s-manual-part-1" },
+  { kit = "kit/losi/jrxs-type-r", type = "direct", source = "doc/losi/valkyrie-jrx-s-type-r-0256-manual" },
+]
