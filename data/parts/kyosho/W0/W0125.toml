@@ -7,6 +7,7 @@ seen_by_source = "https://web.archive.org/web/20000510050052/http://www.kyosho.c
 fits = [
   { kit = "kit/kyosho/ultima-rb", type = "replaces", source = "doc/kyosho/30073-ep-ultimarb-r-evo-p" },
   { kit = "kit/kyosho/lazer-zx-s", type = "replaces", source = "doc/kyosho/30075-lazerzx-evo-p" },
+  { kit = "kit/kyosho/lazer-zx-r", type = "direct", source = "doc/kyosho/rcscrapyard-lazer-zxr-3147-manual" },
 ]
 equivalent_to = [
   { spec = "spec/pinion/48dp-25t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
@@ -14,7 +15,7 @@ equivalent_to = [
 category = "pinion"
 teeth = 25
 pitch_dp = 48
-documents = ["doc/kyosho/30073-ep-ultimarb-r-evo-p"]
+documents = ["doc/kyosho/30073-ep-ultimarb-r-evo-p", "doc/kyosho/rcscrapyard-lazer-zxr-3147-manual"]
 
 [unstated]
 bore = "doc/kyosho/30065-ultima-rt5-sp"
