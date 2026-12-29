@@ -7,7 +7,9 @@ seen_by_source = "doc/kyosho/30077-lazer-zx5-sp-m"
 notes = "Name read by OCR from a scanned kyosho manual; verify before relying on exact wording"
 name_source = "ocr"
 category = "tool"
-documents = ["doc/kyosho/30077-lazer-zx5-sp-m"]
+documents = ["doc/kyosho/30077-lazer-zx5-sp-m", "doc/kyosho/rcscrapyard-ultima-pro-3119-manual", "doc/kyosho/rcscrapyard-pro-x-30331-30333-manual"]
 fits = [
   { kit = "kit/kyosho/lazer-zx-r", type = "direct", source = "doc/kyosho/rcscrapyard-lazer-zxr-3147-manual" },
+  { kit = "kit/kyosho/ultima-pro", type = "direct", source = "doc/kyosho/rcscrapyard-ultima-pro-3119-manual" },
+  { kit = "kit/kyosho/pro-x", type = "direct", source = "doc/kyosho/rcscrapyard-pro-x-30331-30333-manual" },
 ]
