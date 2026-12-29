@@ -9,3 +9,7 @@ documents = ["doc/team-associated/4001-rc12i-manual"]
 fits = [
   { kit = "kit/team-associated/rc12", type = "direct", source = "doc/team-associated/4001-rc12i-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/screw/unc-8-32x1-2in-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "aluminium"
