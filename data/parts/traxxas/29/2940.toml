@@ -3,10 +3,12 @@ brand = "brand/traxxas"
 number = "2940"
 name = "Battery, Series 3 Power Cell, 3300mAh (NiMH, 7-C flat, 8.4V)"
 name_source = "manual"
-documents = ["doc/traxxas/5605-5603-parts", "doc/traxxas/6807-parts-list"]
+documents = ["doc/traxxas/5605-5603-parts", "doc/traxxas/6807-parts-list", "doc/traxxas/3903-parts-list", "doc/traxxas/3908-parts-list", "doc/traxxas/5607-parts-list", "doc/traxxas/6808-parts-list"]
 fits = [
   { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
   { kit = "kit/traxxas/slash-4x4", type = "direct", source = "doc/traxxas/6807-parts-list" },
+  { kit = "kit/traxxas/e-maxx", type = "direct", source = "doc/traxxas/3903-parts-list" },
+  { kit = "kit/traxxas/summit", type = "direct", source = "doc/traxxas/5607-parts-list" },
 ]
 category = "battery"
 chemistry = "nimh"
