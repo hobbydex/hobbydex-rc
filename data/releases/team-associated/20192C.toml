@@ -2,7 +2,7 @@ id = "release/team-associated/20192C"
 kit = "kit/team-associated/sr27"
 brand = "brand/team-associated"
 number = "20192C"
-name = "SR27 Nissan Z RTR, Blue LiPo Combo"
+name = "SR27 Nissan Z RTR, Blue NiMH Combo"
 kind = "rtr"
 status = "released"
 seen_by = "2024-09-11"
@@ -11,7 +11,36 @@ gtin = "784695983519"
 links = [
   { site = "Associated Electrics", url = "https://www.associatedelectrics.com/teamassociated/cars_and_trucks/SR27/Nissan_Z_RTR/" },
 ]
-documents = ["doc/team-associated/20189-page", "doc/team-associated/youtube-9Zrx5A_gIPc"]
+documents = ["doc/team-associated/20189-page", "doc/team-associated/youtube-9Zrx5A_gIPc", "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024"]
 depicts = { make = "Nissan", model = "Z", wikidata = "Q338545", wikipedia = "Nissan Z-car" }
 color = "blue"
-range = "team-associated/sr27-nissan-z-rtr-lipo-combo-colours"
+range = "team-associated/sr27-nissan-z-rtr-nimh-combo-colours"
+contains = [
+  { part = "part/reedy/27204", role = "kit", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/reedy/27398", role = "kit", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21800", role = "kit", step = "Electronics Install - Step 2; Steering Install - Step 3; Batteries Install - Step 1", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21801", role = "kit", step = "Electronics Install - Step 3; Steering Install - Step 1; Steering Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21802", role = "kit", step = "Rear End - Step 2; Rear End - Step 3", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21803", role = "kit", step = "Electronics Install - Step 3; Steering Install - Step 1; Steering Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21804", role = "kit", step = "Rear End - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21805", role = "kit", qty = 2, step = "Steering Install - Step 1", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21806", role = "kit", step = "Rear End - Step 1; Rear End - Step 3; Shcok Install - Step 1; Shcok Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21807", role = "kit", step = "Electronics Install - Step 1", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21808", role = "kit", step = "Rear End - Step 4; Rear End - Step 5; Rear End - Step 6; Wheel and Tire Install - Step 1; Wheel and Tire Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21809", role = "kit", step = "Wheel and Tire Install - Step 1; Wheel and Tire Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21810", role = "kit", step = "Body Mounts Install - Step 1; Body Mounts Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21815", role = "listed", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024", notes = "Built on the Datsun 240Z" },
+  { part = "part/team-associated/21817", role = "listed", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024", notes = "Clear body to paint" },
+  { part = "part/team-associated/21820", role = "kit", qty = 4, step = "Wheel and Tire Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21821", role = "listed", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21822", role = "listed", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21823", role = "listed", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21824", role = "kit", step = "Electronics Install - Step 2; Electronics Install - Step 3; Steering Install - Step 2; Steering Install - Step 3; Rear End - Step 1; Rear End - Step 3; Rear End - Step 7; Shcok Install - Step 2; Body Mounts Install - Step 1; Body Mounts Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21825", role = "kit", step = "Rear End - Step 4; Wheel and Tire Install - Step 1; Wheel and Tire Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21826", role = "kit", step = "Steering Install - Step 2; Shcok Install - Step 1", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21828", role = "kit", qty = 1, step = "Rear End - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21829", role = "kit", qty = 1, step = "Electronics Install - Step 2", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21830", role = "kit", qty = 1, step = "Electronics Install - Step 1", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+  { part = "part/team-associated/21831", role = "listed", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024", notes = "Body of another colour version" },
+  { part = "part/team-associated/21832", role = "kit", source = "doc/team-associated/sr27-rtr-manual-narrow-and-wide-cars-v2-10-2-2024" },
+]
