@@ -1,0 +1,19 @@
+id = "part/spektrum/SPMS603"
+brand = "brand/spektrum"
+number = "SPMS603"
+name = "3KG Plastic Gear Servo, Waterproof, 23T"
+name_source = "manual"
+category = "servo"
+documents = ["doc/ecx/ecx01015t1-t2-manual-en", "doc/ecx/ecx03048-manual-en", "doc/losi/los03033-manual-en", "doc/losi/los03034-v100-chevy-rtr-manual-en"]
+gear_material = "plastic"
+waterproof = true
+spline_teeth = 23
+torque_kgcm = 3
+fits = [
+  { kit = "kit/ecx/temper", type = "direct", source = "doc/ecx/ecx01015t1-t2-manual-en" },
+]
+
+[unstated]
+speed = "doc/ecx/ecx01015t1-t2-manual-en"
+voltage = "doc/ecx/ecx01015t1-t2-manual-en"
+voltage-range = "doc/ecx/ecx01015t1-t2-manual-en"

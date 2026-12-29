@@ -1,0 +1,17 @@
+id = "part/losi/HRZ00003"
+brand = "brand/losi"
+number = "HRZ00003"
+name = "Horizon 2-in-1 ESC/Rx: 1/10 45A"
+name_source = "manual"
+category = "esc"
+documents = ["doc/losi/los03033-manual-en", "doc/losi/los03034-v100-chevy-rtr-manual-en", "doc/vaterra/vtr03102-manual-en"]
+motor_type = "brushed"
+current_a = 45
+notes = "Horizon Hobby's own number"
+fits = [
+  { kit = "kit/vaterra/v100", type = "direct", source = "doc/vaterra/vtr03102-manual-en" },
+]
+
+[unstated]
+cells = "doc/losi/los03033-manual-en"
+connector = "doc/losi/los03033-manual-en"

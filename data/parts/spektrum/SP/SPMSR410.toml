@@ -1,0 +1,13 @@
+id = "part/spektrum/SPMSR410"
+brand = "brand/spektrum"
+number = "SPMSR410"
+name = "SR410 4-Channel DSMR Sport Surface Receiver"
+name_source = "manual"
+category = "radio"
+documents = ["doc/losi/los05001-manual"]
+protocol = "DSMR"
+protocols = ["spec/protocol/spektrum-dsmr"]
+channels = 4
+fits = [
+  { kit = "kit/losi/dbxl", type = "direct", source = "doc/losi/los05001-manual" },
+]
