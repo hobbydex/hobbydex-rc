@@ -3,17 +3,15 @@ kit = "kit/amewi/evo-x6000-comp"
 brand = "brand/amewi"
 number = "22345"
 name = "EvoX6000 comp."
-kind = "roller"
-power = "none"
-power_source = "kind"
+kind = "kit"
 status = "released"
 seen_by = "2021-11"
 seen_by_source = "https://web.archive.org/web/20211130021829/https://amewi.com/evoX6000-comp-Buggy-4WD-1-10-Competition-Roller"
-notes = "Release year unknown"
+notes = "Release year unknown. A kit to build: the manual is an assembly instruction. Motor, ESC and servo are not included"
 links = [
   { site = "Amewi", url = "https://amewi.com/Ersatzteilliste-336" },
 ]
-documents = ["doc/amewi/parts-list-336"]
+documents = ["doc/amewi/parts-list-336", "doc/amewi/22345_de_en-manual"]
 contains = [
   { part = "part/amewi/009-ET1026", role = "listed", source = "doc/amewi/parts-list-336" },
   { part = "part/amewi/009-MA307", role = "listed", source = "doc/amewi/parts-list-336" },
