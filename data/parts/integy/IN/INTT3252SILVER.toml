@@ -11,7 +11,9 @@ links = [
 category = "steering"
 color = "silver"
 fits = [
-  { kit = "kit/traxxas/revo", type = "replaces", source = "doc/integy/store", notes = "Listed for the 1/10 Revo (link_car_kits.py)" },
+  { kit = "kit/traxxas/revo", type = "replaces", source = "doc/integy/store", notes = "Listed for the 1/10 Revo (link_car_kits.py)", releases = ["release/traxxas/5308", "release/traxxas/5310"] },
   { kit = "kit/traxxas/e-revo", type = "replaces", source = "doc/integy/store", notes = "Listed for the E-Revo (link_car_kits.py)" },
-  { kit = "kit/traxxas/summit", type = "replaces", source = "doc/integy/store", notes = "Listed for the Summit (link_car_kits.py)" },
+  { kit = "kit/traxxas/summit", type = "replaces", source = "doc/integy/store", notes = "Listed for the Summit (link_car_kits.py)", releases = ["release/traxxas/5610"] },
+  { kit = "kit/traxxas/e-maxx", releases = ["release/traxxas/3905"], source = "doc/integy/store" },
+  { kit = "kit/traxxas/t-maxx", releases = ["release/traxxas/4908"], source = "doc/integy/store" },
 ]
