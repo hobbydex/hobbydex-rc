@@ -8,8 +8,56 @@ power_source = "kit"
 status = "discontinued"
 seen_by = "2013-11"
 seen_by_source = "https://web.archive.org/web/20131127152743/http://www.serpent.com:80/product/903013/"
-documents = ["doc/serpent/903013-product-page"]
+documents = ["doc/serpent/903013-product-page", "doc/serpent/903013-spares", "doc/serpent/903013-options"]
 links = [
   { site = "Serpent", url = "https://serpent.com/products/ser903013" },
 ]
-contains = []
+contains = [
+  { part = "part/serpent/160116", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/160311", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/190546", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/600117", role = "listed", source = "doc/serpent/903013-spares" },
+  { part = "part/serpent/6626", role = "listed", source = "doc/serpent/903013-spares" },
+  { part = "part/serpent/804291", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/804399", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903232", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903260", role = "listed", source = "doc/serpent/903013-spares" },
+  { part = "part/serpent/903302", role = "listed", source = "doc/serpent/903013-spares" },
+  { part = "part/serpent/903607", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903608", role = "listed", source = "doc/serpent/903013-spares" },
+  { part = "part/serpent/903613", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903615", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903616", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903618", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903650", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903651", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903653", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903656", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903657", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903658", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903659", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903660", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903661", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903662", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903663", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903697", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903706", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903717", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903718", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903787", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903790", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903791", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903793", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903803", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903806", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903854", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903855", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903856", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903865", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903866", role = "listed", source = "doc/serpent/903013-spares" },
+  { part = "part/serpent/903867", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903884", role = "listed", source = "doc/serpent/903013-spares" },
+  { part = "part/serpent/903886", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903901", role = "option", source = "doc/serpent/903013-options" },
+  { part = "part/serpent/903905", role = "option", source = "doc/serpent/903013-options" },
+]
