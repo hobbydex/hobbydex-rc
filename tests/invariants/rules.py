@@ -81,6 +81,52 @@ def unbalanced(s):
     return depth != 0
 
 
+# document-of-another-car: words of a car's name or a paper's title and address that tell no car from another. The
+# linkers of hobbydex-tools compare the same way (car_words_left_out in tools/data/manual_link_tables.toml)
+CAR_WORDS_LEFT_OUT = frozenset(
+    "and assembly associated brushed brushless buggy car chassis combo com edition electric exploded factory for http "
+    "https instruction instructions kit list manual manuals nitro of parts pdf plus pro race ready rtr run scale set "
+    "setup sheet sheets spec sport team the to truck view with www 2wd 4wd".split())
+CAR_WORD = re.compile(r"[a-z0-9]+(?:\.[0-9][a-z0-9]*)*")   # "rc10t3" and "sc10.2" are one word each
+
+
+def car_words(text):
+    """The words of a name, title or address that can tell one car from another ("SC10.2", "t3", "lett")."""
+    return {w for w in CAR_WORD.findall(re.sub(r"[-_/]", " ", text.lower())) if len(w) > 1 and w not in CAR_WORDS_LEFT_OUT}
+
+
+def paper_words(doc):
+    """What a document record says it is about: the words of its title, file, page and address."""
+    return car_words(" ".join(str(doc.get(k) or "") for k in ("title", "file", "page", "url")))
+
+
+def same_number_cars(cars, platforms):
+    """{release id: (its words, {other release id: its words})} for the numbers that cars of two platforms of one brand
+    carry (Team Associated's 7038 is the RC10T3 Team Kit and the SC10.2). The words are those of the car's name and its
+    platform's name, the shared number left out."""
+    by_number, out = collections.defaultdict(set), {}
+    for rid, car in cars.items():
+        for n in [car.get("number"), *(car.get("numbers") or [])]:
+            if n and car.get("brand"):
+                by_number[car["brand"], re.sub(r"[^a-z0-9]", "", str(n).lower())].add(rid)
+    for (_, number), ids in by_number.items():
+        if len({cars[i].get("kit") for i in ids}) < 2:
+            continue
+        words = {i: {w for w in car_words(f"{cars[i].get('name') or ''} {platforms.get(cars[i].get('kit')) or ''}")
+                     if re.sub(r"[^a-z0-9]", "", w) != number} for i in ids}
+        for i in ids:
+            others = {j: words[j] for j in ids if cars[j].get("kit") != cars[i].get("kit")}
+            if others:
+                out.setdefault(i, (words[i], {}))[1].update(others)
+    return out
+
+
+def fits_another_car(twins, release, paper):
+    """The other car of the release's number that the paper's words name better, or None."""
+    own, others = twins.get(release, (set(), {}))
+    return next((o for o, words in sorted(others.items()) if len(words & paper) > len(own & paper)), None)
+
+
 def norm_name(name):
     """A name or number in lower-case letters and digits, one space between the words."""
     return " ".join(re.sub(r"[^a-z0-9]+", " ", name.lower()).split())
