@@ -1,0 +1,24 @@
+id = "part/absima/2030002"
+brand = "brand/absima"
+number = "2030002"
+name = "Servo \"S60MH\" 6kg 25T/JR Metal Gear"
+category = "servo"
+fits = [
+  { kit = "kit/absima/ab2-4-ab3-4", type = "direct", source = "doc/absima/12205-manual" },
+  { kit = "kit/absima/at2-4-at3-4", type = "direct", source = "doc/absima/12206-manual" },
+  { kit = "kit/absima/amt2-4-amt3-4", type = "direct", source = "doc/absima/12207-manual" },
+]
+gtin = "4250650906290"
+torque_kgcm = 6
+speed_s = 0.19
+voltage = 4.8
+voltage_range = "4.8V - 6.0V"
+weight_g = 52
+name_source = "manufacturer"
+links = [
+  { site = "Absima", url = "https://www.absima.shop/pp/absima-S60MH-6kg-servo-25t-metalgear.htm?shop=absima_en&a=article&ProdNr=2030002&p=19129" },
+]
+
+equivalent_to = [
+  { spec = "spec/servo/standard-25t", match = "functional", basis = "maker", notes = "Standard size and 25 tooth spline stated by the maker; check the mounting holes" },
+]
