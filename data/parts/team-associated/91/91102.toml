@@ -22,7 +22,9 @@ fits = [
   { kit = "kit/team-associated/sc10b", type = "direct", source = "doc/team-associated/store" },
   { kit = "kit/team-associated/sc10gt", type = "direct", source = "doc/team-associated/store" },
 ]
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for SC10.3 Lucas Oil Brushless Ready-to-Run are 12 mm" },
+]
 [unstated]
 offset = "https://teamassociated.com/parts/details/91102/"
 size = "https://teamassociated.com/parts/details/91102/"
-hex = "https://teamassociated.com/parts/details/91102/"
