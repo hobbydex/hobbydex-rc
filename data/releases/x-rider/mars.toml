@@ -1,12 +1,15 @@
 id = "release/x-rider/mars"
 kit = "kit/x-rider/mars"
 brand = "brand/x-rider"
-name = "Mars"
+number = "MARS-KIT"
+name = "Mars Kit"
+kind = "kit"
 status = "released"
 seen_by = "2021-01"
 seen_by_source = "https://web.archive.org/web/20210121212320/http://www.cx3rider.com/product/detail?product_id=9"
 documents = ["doc/x-rider/mars-product-page", "doc/x-rider/mars-parts"]
-notes = "The maker's own product page lists the 1:8 Mars as a model (product_id 9); no item number is printed on it."
+notes = "The maker's own product page lists the 1:8 Mars as a model (product_id 9); no item number is printed on it; the number of the kit is from the dealer's page."
+sources = { number = "https://www.asiatees.com/display?X-Rider-Mars-Parts-Hop-Ups-Upgrades&brand=X-Rider&model=Mars&id=139533&pid=1" }
 contains = [
   { part = "part/x-rider/MS8101RD", role = "listed", source = "doc/x-rider/mars-parts" },
   { part = "part/x-rider/MS8102", role = "listed", source = "doc/x-rider/mars-parts" },
