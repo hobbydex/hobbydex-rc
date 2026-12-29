@@ -2,7 +2,11 @@
 # 2x10mm shaft): test_releases.py, misread-card-row. Each row was looked at on the page. No car takes `not` from `paper`.
 # Not here: 50585 on 58203-manual-de and 13451416 on 58726-manual. Each of these pages prints both numbers, 50585 beside
 # 4x10mm Step Screw and 50595 beside Nylon Band w/Metal Hook, 13451415 beside Motor Mount and 13451416 beside 67mm Propeller Shaft.
+# HPI misprints 87402 for 87042 (slipper spring and washer set) in the papers of the Savage XL: 87402 is an arm brace of the Baja 5B.
 rows = [
+  { paper = "doc/hpi/115894-vol02-savage-xl-5-9-rtr-060415", page = 30, not = "part/hpi/87402", prints = "part/hpi/87042" },
+  { paper = "doc/hpi/115894-vol02-savage-xl-5-9-rtr-060415-e", page = 2, not = "part/hpi/87402", prints = "part/hpi/87042" },
+  { paper = "doc/hpi/12039-savage-xl-glb-v3", page = 51, not = "part/hpi/87402", prints = "part/hpi/87042" },
   { paper = "doc/hpi/i12015-wheely-king-glb-m-v1", page = 30, not = "part/hpi/Z908", prints = "part/hpi/Z903" },
   { paper = "doc/tamiya/44029-manual-de", page = 32, not = "part/tamiya/1054126", prints = "part/tamiya/1054186" },
   { paper = "doc/tamiya/44030-manual-usa", page = 32, not = "part/tamiya/50585", prints = "part/tamiya/50595" },
