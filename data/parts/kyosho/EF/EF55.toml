@@ -9,3 +9,6 @@ category_source = "curated"
 fits = [
   { kit = "kit/kyosho/plazma-mk3", type = "direct", source = "doc/kyosho/rcscrapyard-plazma-mk-iii-3151-3152-manual", releases = ["release/kyosho/3151"] },
 ]
+equivalent_to = [
+  { spec = "spec/bearing/3x6x2.5", match = "close", notes = "Width not stated in the name; 2.5 mm is the standard width of a 3x6 bearing (MR63)" },
+]

@@ -2,6 +2,8 @@ id = "part/serpent/401132"
 brand = "brand/serpent"
 number = "401132"
 name = "Ball Bearing flanged 1/4x3/8x1/8"
+seen_by = "2007-12-12"
+seen_by_source = "https://web.archive.org/web/20071212185405/http://www.serpent.com/product/401132/"
 fits = [
   { kit = "kit/serpent/s120", type = "direct", source = "doc/serpent/410001-old-4926" },
 ]
@@ -9,3 +11,6 @@ pack_qty = 2
 pack_qty_basis = "manual"
 category = "bearing"
 documents = ["doc/serpent/410001-old-4926"]
+equivalent_to = [
+  { spec = "spec/bearing/flanged-1-4x3-8x1-8-in", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

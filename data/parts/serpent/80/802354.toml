@@ -2,6 +2,8 @@ id = "part/serpent/802354"
 brand = "brand/serpent"
 number = "802354"
 name = "Pin 3x9.8mm"
+seen_by = "2007-11-11"
+seen_by_source = "https://web.archive.org/web/20071111061306/http://www.serpent.com/product/802354/"
 name_source = "manual"
 category = "pin"
 pack_qty = 4
@@ -13,3 +15,6 @@ fits = [
 ]
 documents = ["doc/serpent/804000-old-4982"]
 provenance = "Name from doc/serpent/804000-old-4982; the number stands on the drawings or lists of 804000"
+equivalent_to = [
+  { spec = "spec/pin/3x9.8", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

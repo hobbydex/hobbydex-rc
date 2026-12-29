@@ -2,10 +2,18 @@ id = "part/amewi/014-K949-81"
 brand = "brand/amewi"
 number = "014-K949-81"
 name = "Rolling bearing 4x8x3 DUNE Buggy 1:10"
+seen_by = "2024-06-18"
+seen_by_source = "https://web.archive.org/web/20240618031332/https://amewi.com/Rolling-bearing-4x8x3-DUNE-Buggy-1-10"
+gtin = "4260564621110"
 links = [
   { site = "Amewi", url = "https://amewi.com/Rolling-bearing-4x8x3-DUNE-Buggy-1-10" },
 ]
 category = "bearing"
 fits = [
   { kit = "kit/amewi/dune-buggy", type = "direct", source = "doc/amewi/parts-list-322" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/bearing/4x8x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

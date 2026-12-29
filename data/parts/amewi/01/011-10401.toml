@@ -2,10 +2,17 @@ id = "part/amewi/011-10401"
 brand = "brand/amewi"
 number = "011-10401"
 name = "Brushed Motor 550"
+seen_by = "2021-05-11"
+seen_by_source = "https://web.archive.org/web/20210511142845/https://amewi.com/Brushed-Motor-550"
+gtin = "4260189062756"
 links = [
   { site = "Amewi", url = "https://amewi.com/Brushed-Motor-550" },
 ]
 category = "motor"
+motor_type = "brushed"
 fits = [
   { kit = "kit/amewi/u-s-military-dump-truck", type = "direct", source = "doc/amewi/parts-list-500" },
+]
+equivalent_to = [
+  { spec = "spec/motor/brushed-550-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
 ]

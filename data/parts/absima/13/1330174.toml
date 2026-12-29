@@ -2,6 +2,8 @@ id = "part/absima/1330174"
 brand = "brand/absima"
 number = "1330174"
 name = "Pin 2x10 (6)"
+seen_by = "2016-04"
+seen_by_source = "doc/absima/13202-manual"
 category = "pin"
 fits = [
   { kit = "kit/absima/ab2-8", type = "direct", source = "doc/absima/13202-manual" },
@@ -10,3 +12,6 @@ pack_qty = 6
 pack_qty_basis = "name"
 name_source = "manual"
 documents = ["doc/absima/13202-manual"]
+equivalent_to = [
+  { spec = "spec/pin/2x10", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

@@ -3,5 +3,10 @@ brand = "brand/g-force"
 number = "GKP190"
 documents = ["doc/g-force/gk050-xtrada-explodedview", "doc/g-force/gk050-xtrada-manual"]
 name = "Washer 3x7.6x0.2mm"
+seen_by = "2025-08"
+seen_by_source = "doc/g-force/gk050-xtrada-manual"
 name_source = "manual"
 category = "washer-shim"
+equivalent_to = [
+  { spec = "spec/washer/3x7.6x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

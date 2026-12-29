@@ -3,5 +3,10 @@ brand = "brand/g-force"
 number = "GKP148"
 documents = ["doc/g-force/gk050-xtrada-explodedview", "doc/g-force/gk050-xtrada-manual", "doc/g-force/gk200-genova2-explodedview", "doc/g-force/gk200-genova2-manual"]
 name = "Set Screw 3x3mm"
+seen_by = "2025-03"
+seen_by_source = "doc/g-force/gk200-genova2-manual"
 name_source = "manual"
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m3x3-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
