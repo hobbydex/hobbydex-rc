@@ -1,7 +1,8 @@
 """Documents: one record per product page and per video, and the fields every document needs."""
 import json
 
-from rules import NON_ENGLISH, OWN_LANGUAGE_FILES, foreign_kits, placeholder_title
+from rules import (NON_ENGLISH, OWN_LANGUAGE_FILES, fits_another_car, foreign_kits, paper_words, placeholder_title,
+                   same_number_cars)
 
 
 
@@ -72,6 +73,22 @@ def test_manual_kit_of_no_release(hard, db):
         if mine - {None}:
             rows += [(did, f"names {k}, which none of its releases has") for k in foreign_kits(doc, mine, kits, numbers)]
     hard(rows, name="manual-kit-of-no-release")
+
+
+def test_document_of_another_car(hard, db):
+    """Two cars of one brand on different platforms can carry the same number (Team Associated's 7038 is the RC10T3 Team
+    Kit and the SC10.2). A document and the release it is linked to, on either record, are such a mix-up when the
+    document's title, file, page or address names the other car better. Take the link off both records, and add the pair
+    to tools/data/manual_release_rejects.tsv of hobbydex-tools, or the nightly linker puts it back."""
+    platforms = dict(db.execute("SELECT id, json_extract(data, '$.name') FROM records WHERE kind = 'kit'"))
+    cars = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'release'")}
+    twins = same_number_cars(cars, platforms)
+    docs = {i: json.loads(d) for i, d in db.execute("SELECT id, data FROM records WHERE kind = 'doc'")}
+    pairs = {(d, r) for d, doc in docs.items() for r in doc.get("releases") or [] if r in twins}
+    pairs |= {(d, r) for r in twins for d in cars[r].get("documents") or [] if d in docs}
+    rows = [(d, f"is linked to {r}, but names {other}, a car of the same number") for d, r in sorted(pairs)
+            if (other := fits_another_car(twins, r, paper_words(docs[d])))]
+    hard(rows, name="document-of-another-car")
 
 
 def test_horizon_doc_no_page(ratchet):

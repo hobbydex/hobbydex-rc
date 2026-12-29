@@ -51,6 +51,11 @@ Kit of no release (`test_documents.py`, hard): `manual-kit-of-no-release` fails 
 lists releases and names in `kits` a kit that is not the kit of one of them, unless the document's title, id, file, address
 or notes say the kit's name or a number of it. Remove the kit, or add the release the paper is also for.
 
+Document of another car (`test_documents.py`, hard): `document-of-another-car` fails a document linked to a release, on
+either record, when a car of the same brand and number on another platform fits the document's title, file, page and
+address better (Team Associated's 7038 is the RC10T3 Team Kit and the SC10.2). Take the link off both records and add the
+pair to `tools/data/manual_release_rejects.tsv` of hobbydex-tools: that file keeps the nightly linker from adding it again.
+
 A parts list without rows (`test_releases.py`, ratchet): `parts-list-without-rows` lists a release with no `contains`
 although at least five parts of its platform cite its own parts list. Write the rows from the list: `kit` and `option`
 where the list is the car's own and parts the two, else `listed`. A list for cars of several platforms is not counted.

@@ -21,6 +21,34 @@ class KitModelNumber(unittest.TestCase):
         self.assertEqual(rules.model_numbers("HL-3818-1-Pro, TH17244-UK, 2.4G 7.0"), {"3818"})
 
 
+class SameNumberCars(unittest.TestCase):
+    """document-of-another-car: one number on two cars of a brand, and the papers of each."""
+    CARS = {"t3": {"brand": "ae", "number": "7038", "name": "RC10T3 Team Kit", "kit": "rc10t3"},
+            "sc": {"brand": "ae", "number": "7038", "name": "SC10.2 Factory Team Kit", "kit": "sc10-2"},
+            "sc-c": {"brand": "ae", "number": "7037", "numbers": ["7038"], "name": "SC10.2 Kit", "kit": "sc10-2"},
+            "other brand": {"brand": "x", "number": "7038", "name": "Buggy", "kit": "b"},
+            "alone": {"brand": "ae", "number": "7039", "name": "SC10.2", "kit": "sc10-2"}}
+
+    def setUp(self):
+        self.twins = rules.same_number_cars(self.CARS, {"rc10t3": "RC10T3", "sc10-2": "SC10.2"})
+
+    def fits(self, car, **doc):
+        return rules.fits_another_car(self.twins, car, rules.paper_words(doc))
+
+    def test_only_cars_of_one_brand_on_two_platforms(self):
+        self.assertEqual({r: set(o) for r, (_, o) in self.twins.items()}, {"t3": {"sc", "sc-c"}, "sc": {"t3"}, "sc-c": {"t3"}})
+
+    def test_paper_of_the_other_car(self):
+        self.assertEqual(self.fits("t3", title="SC10.2 Factory Team: Manual", file="7038-manual.pdf"), "sc")
+        self.assertEqual(self.fits("sc", title="7038", url="https://example.com/RC10T3/rc10t3_manual.pdf"), "t3")
+
+    def test_own_paper_and_a_paper_that_names_no_car(self):
+        self.assertIsNone(self.fits("sc", title="SC10.2 Factory Team: Manual"))
+        self.assertIsNone(self.fits("t3", title="7038 instruction manual"))
+        self.assertIsNone(self.fits("t3", title="RC10T3 and SC10.2 parts list"))
+        self.assertIsNone(self.fits("alone", title="RC10T3 manual"))
+
+
 class DepictsListingText(unittest.TestCase):
     """depicts-model-listing-text: listing words in a depicts model."""
 
