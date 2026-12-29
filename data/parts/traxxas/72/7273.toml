@@ -1,8 +1,14 @@
 id = "part/traxxas/7273"
 brand = "brand/traxxas"
 number = "7273"
-name = "7273"
+name = "Wheels, Geode 2.2\" (chrome, blue beadlock style) (12mm hex)"
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/72076-3-exploded-front-assembly"]
+documents = ["doc/traxxas/72076-3-exploded-front-assembly", "doc/traxxas/7207-parts-list"]
 category = "misc"
 category_source = "fallback"
+fits = [
+  { kit = "kit/traxxas/summit-1-16", type = "direct", source = "doc/traxxas/7207-parts-list" },
+]
