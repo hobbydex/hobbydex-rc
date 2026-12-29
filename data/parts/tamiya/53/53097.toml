@@ -2,6 +2,12 @@ id = "part/tamiya/53097"
 brand = "brand/tamiya"
 number = "53097"
 name = "4x42mm Titanium Countersunk Head Screw"
+seen_by = "2005-04-20"
+seen_by_source = "https://web.archive.org/web/20050420125439/http://www.tamiyausa.com:80/product/rcpss.php?command=kits&part_id=53097"
 name_source = "manual"
 category = "screw"
 documents = ["doc/tamiya/58153-manual-de"]
+equivalent_to = [
+  { spec = "spec/screw/m4x42-countersunk-jis", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "titanium"
