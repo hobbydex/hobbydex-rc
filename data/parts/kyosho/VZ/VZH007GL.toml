@@ -9,6 +9,10 @@ gtin = "4548565094189"
 name_source = "manual"
 category = "wheel"
 color = "gold"
-documents = ["doc/kyosho/30813-tf-5s-chassis-kit-p"]
+documents = ["doc/kyosho/30813-tf-5s-chassis-kit-p", "doc/kyosho/fazer-ve-x-spop"]
 range = "kyosho/vzh007-colours"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/vzh007gl.html" } ]
+fits = [
+  { kit = "kit/kyosho/fazer", type = "replaces", source = "doc/kyosho/fazer-ve-x-spop" },
+  { kit = "kit/kyosho/tf-5", type = "direct", source = "doc/kyosho/30813-tf-5s-chassis-kit-p" },
+]

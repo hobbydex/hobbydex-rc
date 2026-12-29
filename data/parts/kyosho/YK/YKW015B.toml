@@ -6,12 +6,17 @@ seen_by = "2015-09"
 seen_by_source = "doc/kyosho/30026-t01-tf7-im"
 gtin = "4548565109098"
 category = "tool"
-documents = ["doc/kyosho/ykw015b-product-page", "doc/kyosho/30026-t01-tf7-im"]
+documents = ["doc/kyosho/ykw015b-product-page", "doc/kyosho/30026-t01-tf7-im", "doc/kyosho/33025t1s-inferno-mp10-readyset-spare-and-option-parts", "doc/kyosho/34113t1-inferno-mp10e-kit-spare-and-option-parts", "doc/kyosho/34113t1s-inferno-mp10e-readyset-spare-and-option-parts"]
 fits = [
   { kit = "kit/kyosho/fantom-ep-4wd", type = "direct", source = "doc/kyosho/30637-mm02-spop" },
   { kit = "kit/kyosho/plazma-mk3", type = "direct", source = "doc/kyosho/30639-mm01-rev1-spop" },
   { kit = "kit/kyosho/tomahawk", type = "direct", source = "doc/kyosho/30646-mm01-spop" },
   { kit = "kit/kyosho/ultima", type = "direct", source = "doc/kyosho/30625-mm03-spop" },
+  { kit = "kit/kyosho/inferno-mp10", releases = ["release/kyosho/33025t1s"], type = "direct", source = "doc/kyosho/33025t1s-inferno-mp10-readyset-spare-and-option-parts" },
+  { kit = "kit/kyosho/inferno-mp10e", releases = ["release/kyosho/34113t1"], type = "direct", source = "doc/kyosho/34113t1-inferno-mp10e-kit-spare-and-option-parts" },
+  { kit = "kit/kyosho/inferno-mp10e", releases = ["release/kyosho/34113t1s"], type = "direct", source = "doc/kyosho/34113t1s-inferno-mp10e-readyset-spare-and-option-parts" },
+  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34311", "release/kyosho/34311c"], type = "direct", source = "doc/kyosho/34311-ultima-sb-dirt-master-spare-and-option-parts" },
+  { kit = "kit/kyosho/ultima-sb", releases = ["release/kyosho/34312"], type = "direct", source = "doc/kyosho/34312-ultima-sb-dune-master-spare-and-option-parts" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/ykw015b.html" },
