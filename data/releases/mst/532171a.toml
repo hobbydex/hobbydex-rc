@@ -5,13 +5,11 @@ number = "532171A"
 name = "TCR EG6 KIT"
 kind = "kit"
 status = "released"
-announced = "2020-07-02"
-announced_source = "https://www.youtube.com/watch?v=dr55rv-FZg8"
 documents = ["doc/mst/532171a-page", "doc/mst/tcr-ff-instruction-manual", "doc/mst/youtube-dr55rv-FZg8"]
 links = [
   { site = "MST", url = "https://www.rc-mst.com/product_car_info.php?class_sn=26&class_sn2=137&sn=3266" },
 ]
-notes = "The listing gives only the item number; named after the model"
+notes = "The listing gives only the item number; named after the model. Online by: MST numbers its web pages in order. This car's page is 3266; an MST list of 2019-02-08 already links to page 3324, a later one"
 contains = [
   { part = "part/mst/101031", role = "listed", source = "doc/mst/tcr-ff-instruction-manual" },
   { part = "part/mst/110002", role = "listed", source = "doc/mst/tcr-ff-instruction-manual" },
@@ -89,3 +87,5 @@ contains = [
   { part = "part/mst/820126", role = "listed", source = "doc/mst/tcr-ff-instruction-manual" },
   { part = "part/mst/820132", role = "listed", source = "doc/mst/tcr-ff-instruction-manual" },
 ]
+seen_by = "2019-02-08"
+seen_by_source = "https://web.archive.org/web/20190208101508/http://rc-mst.com:80/product.php?class_sn=25&class_sn2=114"
