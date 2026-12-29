@@ -2,6 +2,8 @@ id = "part/serpent/803177"
 brand = "brand/serpent"
 number = "803177"
 name = "Spacer alu 6x5.5x3.1"
+seen_by = "2007-11-03"
+seen_by_source = "https://web.archive.org/web/20071103004205/http://www.serpent.com:80/product/803177/"
 fits = [
   { kit = "kit/serpent/720", type = "direct", source = "doc/serpent/803005-old-4718" },
 ]
@@ -11,4 +13,8 @@ category = "washer-shim"
 documents = ["doc/serpent/803005-old-4718", "doc/serpent/803005-spares"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/803177/" },
+]
+material = "aluminium"
+equivalent_to = [
+  { spec = "spec/washer/5.5x6x3.1", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

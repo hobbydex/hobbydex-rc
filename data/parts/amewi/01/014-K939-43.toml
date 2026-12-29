@@ -2,10 +2,16 @@ id = "part/amewi/014-K939-43"
 brand = "brand/amewi"
 number = "014-K939-43"
 name = "M2.5 Locknut SCT10"
+gtin = "4260564622995"
 links = [
   { site = "Amewi", url = "https://amewi.com/M25-Locknut-SCT10" },
 ]
 category = "nut"
 fits = [
   { kit = "kit/amewi/sct10", type = "direct", source = "doc/amewi/parts-list-323" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/nut/m2.5-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
 ]

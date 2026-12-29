@@ -3,5 +3,11 @@ brand = "brand/g-force"
 number = "GSP030"
 documents = ["doc/g-force/gk050-xtrada-manual", "doc/g-force/gk200-genova2-manual"]
 name = "Hard Steel Pinion Gear Set (48P/23T)"
+seen_by = "2023-02-03"
+seen_by_source = "https://web.archive.org/web/20230203173814/https://gforce-hobby.jp/images/products/GSP030.jpg"
 name_source = "manual"
 category = "pinion"
+material = "steel"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-23t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

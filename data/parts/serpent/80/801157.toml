@@ -9,6 +9,8 @@ documents = ["doc/serpent/802000-old-2498", "doc/serpent/808075-old-1820"]
 fits = [
   { kit = "kit/serpent/710", type = "direct", source = "doc/serpent/802000-old-2498" },
   { kit = "kit/serpent/835", type = "direct", source = "doc/serpent/808075-old-1820" },
+  { kit = "kit/serpent/705", type = "replaces", replaces = "part/serpent/801156", source = "doc/serpent/801040-old-1514", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/720", type = "replaces", replaces = "part/serpent/801156", source = "doc/serpent/803005-old-4718", notes = "Same part in another material (link_upgrades.py)" },
 ]
 category = "engine-fuel"
 material = "carbon"

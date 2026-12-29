@@ -1,12 +1,17 @@
 id = "part/kyosho/RS16-gear-set"
 brand = "brand/kyosho"
 number = "RS16"
-name = "Gear Set (A)"
-name_source = "manual"
+name = "Rear Upper Rod"
+status = "discontinued"
+name_source = "manufacturer"
 documents = ["doc/kyosho/rcscrapyard-turbo-scorpion-3091-manual"]
 category = "gear"
 category_source = "curated"
 fits = [
   { kit = "kit/kyosho/turbo-scorpion", type = "direct", source = "doc/kyosho/rcscrapyard-turbo-scorpion-3091-manual" },
   { kit = "kit/kyosho/tomahawk", type = "direct", source = "doc/kyosho/rcscrapyard-tomahawk-3065-manual", releases = ["release/kyosho/3065"] },
+]
+former_names = ["Gear Set (A)"]
+links = [
+  { site = "Kyosho", url = "https://rc.kyosho.com/en/rs16.html" },
 ]

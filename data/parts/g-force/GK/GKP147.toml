@@ -3,7 +3,12 @@ brand = "brand/g-force"
 number = "GKP147"
 documents = ["doc/g-force/gk050-xtrada-explodedview", "doc/g-force/gk050-xtrada-manual", "doc/g-force/gk200-genova2-explodedview", "doc/g-force/gk200-genova2-manual"]
 name = "Pinion Gear 23T"
+seen_by = "2025-03"
+seen_by_source = "doc/g-force/gk200-genova2-manual"
 name_source = "manual"
 category = "pinion"
 teeth = 23
 pitch_dp = 48
+equivalent_to = [
+  { spec = "spec/pinion/48dp-23t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

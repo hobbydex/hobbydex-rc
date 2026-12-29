@@ -2,13 +2,16 @@ id = "part/serpent/411146"
 brand = "brand/serpent"
 number = "411146"
 name = "Set screw M3x6mm"
+seen_by = "2008-08-03"
+seen_by_source = "https://web.archive.org/web/20080803152005/http://www.serpent.com:80/product/411146/"
 fits = [
   { kit = "kit/serpent/s120", type = "direct", source = "doc/serpent/410001-old-4926" },
 ]
-pack_qty = 10
-pack_qty_basis = "page"
 category = "screw"
 documents = ["doc/serpent/410001-old-4926"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/411146/" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x6-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
