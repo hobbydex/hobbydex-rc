@@ -2,10 +2,16 @@ id = "part/redcat/RER43605"
 brand = "brand/redcat"
 number = "RER43605"
 name = "3x10mm Cap Head Screw"
+seen_by = "2026-12-22"
+seen_by_source = "https://www.redcatracing.com/products/rer43605"
 pack_qty = 10
 pack_qty_basis = "manual"
 category = "screw"
 documents = ["doc/redcat/vertex-10-manual", "doc/redcat/vertex-10w-manual"]
 equivalent_to = [
   { spec = "spec/screw/m3x10-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+applies_to = "VERTEX 10 SPORT"
+links = [
+  { site = "Redcat Racing", url = "https://www.redcatracing.com/products/rer43605" },
 ]
