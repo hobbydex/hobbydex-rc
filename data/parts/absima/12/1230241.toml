@@ -1,0 +1,18 @@
+id = "part/absima/1230241"
+brand = "brand/absima"
+number = "1230241"
+name = "Alu Wheel Hex Hub 12mm"
+name_de = "Alu Radmitnehmer 12mm"
+category = "drivetrain"
+fits = [
+  { kit = "kit/absima/atc-v2", type = "direct", source = "doc/absima/12221v2-manual" },
+  { kit = "kit/absima/atc", type = "direct", source = "doc/absima/12221v2-manual" },
+  { kit = "kit/absima/ab-v2", type = "direct", source = "doc/absima/12242v2-manual" },
+  { kit = "kit/absima/at-v2", type = "direct", source = "doc/absima/12243v2-manual" },
+  { kit = "kit/absima/amt-v2", type = "direct", source = "doc/absima/12244v2-manual" },
+]
+material = "aluminium"
+name_source = "manual"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
