@@ -1,0 +1,16 @@
+id = "part/spektrum/SPMXSE2025RXF"
+brand = "brand/spektrum"
+number = "SPMXSE2025RXF"
+name = "SLT 25A Brushed 2-in-1 ESC/Receiver, 1/18 (FS)"
+name_source = "manual"
+category = "esc"
+documents = ["doc/losi/los01020-mini-jrx2-manual-en", "doc/losi/los01021-manual-en"]
+motor_type = "brushed"
+current_a = 25
+fits = [
+  { kit = "kit/losi/mini-jrx2", type = "direct", source = "doc/losi/los01020-mini-jrx2-manual-en" },
+]
+
+[unstated]
+cells = "doc/losi/los01020-mini-jrx2-manual-en"
+connector = "doc/losi/los01020-mini-jrx2-manual-en"

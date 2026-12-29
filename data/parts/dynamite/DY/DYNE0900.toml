@@ -1,0 +1,12 @@
+id = "part/dynamite/DYNE0900"
+brand = "brand/dynamite"
+number = "DYNE0900"
+name = "Gasoline Pull-Start Engine"
+name_source = "manual"
+category = "engine-fuel"
+documents = ["doc/losi/los05001-manual", "doc/losi/los05002-manual-multi"]
+notes = "29cc in the LOS05002 manual, 23cc in the LOS05001 manual"
+fits = [
+  { kit = "kit/losi/5ive-t", type = "direct", source = "doc/losi/los05002-manual-multi" },
+  { kit = "kit/losi/dbxl", type = "direct", source = "doc/losi/los05001-manual" },
+]

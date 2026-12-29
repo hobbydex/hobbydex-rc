@@ -1,0 +1,13 @@
+id = "part/spektrum/SPM2330"
+brand = "brand/spektrum"
+number = "SPM2330"
+name = "DX2E 2.4GHz Transmitter"
+name_source = "manual"
+category = "radio"
+documents = ["doc/losi/los03007-manual-en", "doc/losi/los03008-manual-en", "doc/losi/los03009-manual-en", "doc/losi/los04010-los04011-manual-en", "doc/losi/los04014-manual-en", "doc/losi/los05009-manual-multi", "doc/losi/los05012-manual-en", "doc/vaterra/vtr03090-manual-multi"]
+fits = [
+  { kit = "kit/losi/8ight", type = "direct", source = "doc/losi/los04010-los04011-manual-en" },
+  { kit = "kit/losi/8ight-e", type = "direct", source = "doc/losi/los04014-manual-en" },
+  { kit = "kit/losi/dbxl-e", type = "direct", source = "doc/losi/los05012-manual-en" },
+  { kit = "kit/losi/mtxl", type = "direct", source = "doc/losi/los05009-manual-multi" },
+]

@@ -1,0 +1,17 @@
+id = "part/dynamite/DYN1453"
+brand = "brand/dynamite"
+number = "DYN1453"
+name = "6V 1600mAh Ni-MH Receiver Pack, 3+2 Hump"
+name_source = "manual"
+category = "battery"
+documents = ["doc/losi/los04010-los04011-manual-en", "doc/losi/los04010v2-manual-en"]
+chemistry = "nimh"
+cells = 5
+capacity_mah = 1600
+fits = [
+  { kit = "kit/losi/8ight", type = "direct", source = "doc/losi/los04010-los04011-manual-en" },
+]
+voltage = 6.0
+
+[unstated]
+connector = "doc/losi/los04010-los04011-manual-en"

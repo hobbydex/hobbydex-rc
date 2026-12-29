@@ -1,0 +1,18 @@
+id = "part/spektrum/SPMSS1000"
+brand = "brand/spektrum"
+number = "SPMSS1000"
+name = "HV Large Scale Metal Gear Surface Servo 15T"
+name_source = "manual"
+category = "servo"
+documents = ["doc/losi/los05025-manual-en"]
+gear_material = "metal"
+spline_teeth = 15
+fits = [
+  { kit = "kit/losi/5ive-tg-3", type = "direct", source = "doc/losi/los05025-manual-en" },
+]
+
+[unstated]
+torque = "doc/losi/los05025-manual-en"
+speed = "doc/losi/los05025-manual-en"
+voltage = "doc/losi/los05025-manual-en"
+voltage-range = "doc/losi/los05025-manual-en"

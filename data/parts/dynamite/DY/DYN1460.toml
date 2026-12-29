@@ -1,0 +1,17 @@
+id = "part/dynamite/DYN1460"
+brand = "brand/dynamite"
+number = "DYN1460"
+name = "6V 1700mAh Ni-MH 5-Cell Flat Receiver Pack"
+name_source = "manual"
+category = "battery"
+documents = ["doc/losi/los05001-manual"]
+chemistry = "nimh"
+cells = 5
+capacity_mah = 1700
+fits = [
+  { kit = "kit/losi/dbxl", type = "direct", source = "doc/losi/los05001-manual" },
+]
+voltage = 6.0
+
+[unstated]
+connector = "doc/losi/los05001-manual"

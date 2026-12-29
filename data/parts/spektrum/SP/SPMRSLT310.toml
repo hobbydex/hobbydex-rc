@@ -1,0 +1,13 @@
+id = "part/spektrum/SPMRSLT310"
+brand = "brand/spektrum"
+number = "SPMRSLT310"
+name = "SLT3 3-Channel 2.4GHz Transmitter"
+name_source = "manual"
+category = "radio"
+documents = ["doc/axial/axi00003-manual-en"]
+protocol = "SLT"
+protocols = ["spec/protocol/spektrum-slt"]
+channels = 3
+fits = [
+  { kit = "kit/axial/ax24", type = "direct", source = "doc/axial/axi00003-manual-en" },
+]
