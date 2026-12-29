@@ -2,6 +2,8 @@ id = "part/amewi/004-11174"
 brand = "brand/amewi"
 number = "004-11174"
 name = "Motor pinion 14 teeth module 1"
+seen_by = "2024-08-16"
+seen_by_source = "https://web.archive.org/web/20240816035554/https://amewi.com/11174-Motorritzel-14-Zaehne-Modul-1"
 name_de = "11174 Motorritzel 14 Zähne Modul 1"
 name_source = "manufacturer"
 links = [
@@ -13,4 +15,7 @@ teeth = 14
 module = 1.0
 fits = [
   { kit = "kit/amewi/planet-pro-mt", type = "direct", source = "doc/amewi/parts-list-307" },
+]
+equivalent_to = [
+  { spec = "spec/pinion/mod1-14t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]

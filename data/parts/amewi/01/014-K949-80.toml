@@ -2,10 +2,16 @@ id = "part/amewi/014-K949-80"
 brand = "brand/amewi"
 number = "014-K949-80"
 name = "Rolling bearing 3x6x2.5 DUNE Buggy 1:10"
+gtin = "4260564621103"
 links = [
   { site = "Amewi", url = "https://amewi.com/Rolling-bearing-3x6x25-DUNE-Buggy-1-10" },
 ]
 category = "bearing"
 fits = [
   { kit = "kit/amewi/dune-buggy", type = "direct", source = "doc/amewi/parts-list-322" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/bearing/3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

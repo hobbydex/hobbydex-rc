@@ -12,3 +12,6 @@ documents = ["doc/kyosho/rcscrapyard-impacta-baja-circuit-2000-3048-manual", "do
 category = "bearing"
 pack_qty = 2
 pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/bearing/5x8x2.5", match = "close", notes = "Width not stated in the name; 2.5 mm is the standard width of a 5x8 bearing (MR85)" },
+]
