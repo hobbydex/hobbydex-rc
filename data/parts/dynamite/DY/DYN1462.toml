@@ -1,0 +1,15 @@
+id = "part/dynamite/DYN1462"
+brand = "brand/dynamite"
+number = "DYN1462"
+name = "7.2V 900mAh Ni-MH Battery with EC3 Connector"
+name_source = "manual"
+category = "battery"
+documents = ["doc/ecx/ecx01000-manual-en", "doc/ecx/ecx01013-manual-en"]
+chemistry = "nimh"
+cells = 6
+capacity_mah = 900
+connector = "EC3"
+fits = [
+  { kit = "kit/ecx/ruckus-1-18", type = "direct", source = "doc/ecx/ecx01000-manual-en" },
+]
+voltage = 7.2

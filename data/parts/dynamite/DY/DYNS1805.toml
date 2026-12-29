@@ -1,0 +1,16 @@
+id = "part/dynamite/DYNS1805"
+brand = "brand/dynamite"
+number = "DYNS1805"
+name = "Fuze 1/8 Scale 2500Kv Brushless Sensorless Motor"
+name_source = "manual"
+category = "motor"
+documents = ["doc/losi/los04014-manual-en"]
+motor_type = "brushless"
+kv = 2500
+sensored = false
+fits = [
+  { kit = "kit/losi/8ight-e", type = "direct", source = "doc/losi/los04014-manual-en" },
+]
+
+[unstated]
+can = "doc/losi/los04014-manual-en"
