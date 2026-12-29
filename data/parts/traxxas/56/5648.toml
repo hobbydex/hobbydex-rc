@@ -3,8 +3,11 @@ brand = "brand/traxxas"
 number = "5648"
 name = "Spring, shock (red) (GTR) (4.9 rate double yellow stripe) (1 pair)"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/56036-4-exploded-front-assembly", "doc/traxxas/56076-1-exploded-front-assembly", "doc/traxxas/56076-4-exploded-front-assembly"]
+documents = ["doc/traxxas/56036-4-exploded-front-assembly", "doc/traxxas/56076-1-exploded-front-assembly", "doc/traxxas/56076-4-exploded-front-assembly", "doc/traxxas/5607-parts-list"]
 category = "shock-spring"
 name_source = "manufacturer"
+fits = [
+  { kit = "kit/traxxas/summit", type = "direct", source = "doc/traxxas/5607-parts-list" },
+]
 pack_qty = 2
 pack_qty_basis = "name"
