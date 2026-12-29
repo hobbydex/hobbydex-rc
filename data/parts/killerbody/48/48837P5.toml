@@ -1,0 +1,18 @@
+id = "part/killerbody/48837P5"
+brand = "brand/killerbody"
+number = "48837P5"
+name = "7.4V 3000mAh Li-ion Battery"
+category = "battery"
+chemistry = "liion"
+cells = 2
+capacity_mah = 3000
+voltage = 7.4
+name_source = "manual"
+fits = [
+  { kit = "kit/killerbody/venus", type = "direct", source = "doc/killerbody/48837r-manual" },
+]
+documents = ["doc/killerbody/48837r-manual"]
+
+[unstated]
+c-rating = "doc/killerbody/48837r-manual"
+connector = "doc/killerbody/48837r-manual"
