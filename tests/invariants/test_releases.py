@@ -649,7 +649,7 @@ def test_misread_card_row(hard, db):
     rows = []
     for owner, paper, part in db.execute("""SELECT owner, json_extract(row, '$.source'), json_extract(row, '$.part')
             FROM list_rows WHERE field = 'contains'
-            AND (json_extract(row, '$.part') LIKE 'part/tamiya/%' OR json_extract(row, '$.part') LIKE 'part/kyosho/%')"""):
+            AND json_extract(row, '$.source') IN (SELECT value FROM json_each(?))""", (json.dumps(sorted({r["paper"] for r in MISREAD_ROWS})),)):
         r = prints.get((paper, part))
         if r:
             rows.append((owner, f"contains {part} from {paper}, whose page {r['page']} prints {r['prints']}"))
