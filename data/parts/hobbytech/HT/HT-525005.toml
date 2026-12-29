@@ -2,7 +2,12 @@ id = "part/hobbytech/HT-525005"
 brand = "brand/hobbytech"
 number = "HT-525005"
 name = "Shims 13x16x0.2mm"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_fr = "Rondelles de calage"
 name_source = "manual"
 documents = ["doc/hobbytech/str8straight"]
 category = "washer-shim"
+equivalent_to = [
+  { spec = "spec/washer/13x16x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

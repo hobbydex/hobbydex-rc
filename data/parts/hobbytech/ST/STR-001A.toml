@@ -2,6 +2,13 @@ id = "part/hobbytech/STR-001A"
 brand = "brand/hobbytech"
 number = "STR-001A"
 name = "7075 CNC Main Chassis"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_source = "manual"
 documents = ["doc/hobbytech/str8straight"]
 category = "chassis"
+material = "aluminium"
+material_grade = "7075"
+fits = [
+  { kit = "kit/hobbytech/str8", type = "replaces", replaces = "part/hobbytech/STR-001", source = "doc/hobbytech/str8straight", notes = "Same part in another material (link_upgrades.py)" },
+]
