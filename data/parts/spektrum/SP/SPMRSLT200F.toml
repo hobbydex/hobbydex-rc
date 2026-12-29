@@ -1,0 +1,13 @@
+id = "part/spektrum/SPMRSLT200F"
+brand = "brand/spektrum"
+number = "SPMRSLT200F"
+name = "SLT2 2-Channel 2.4GHz Transmitter (FS & OEM)"
+name_source = "manual"
+category = "radio"
+documents = ["doc/axial/axi01002-manual-en", "doc/axial/axi03025-manual-en", "doc/losi/los01020-mini-jrx2-manual-en", "doc/losi/los01021-manual-en", "doc/losi/los01026t3-manual-en", "doc/losi/los01026t4-manual-ml", "doc/losi/los01026t5-manual-en"]
+protocol = "SLT"
+protocols = ["spec/protocol/spektrum-slt"]
+channels = 2
+fits = [
+  { kit = "kit/losi/mini-jrx2", type = "direct", source = "doc/losi/los01020-mini-jrx2-manual-en" },
+]

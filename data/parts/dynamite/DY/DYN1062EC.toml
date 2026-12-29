@@ -1,0 +1,17 @@
+id = "part/dynamite/DYN1062EC"
+brand = "brand/dynamite"
+number = "DYN1062EC"
+name = "Speedpack 8.4V Ni-MH Battery"
+name_source = "manual"
+category = "battery"
+documents = ["doc/ecx/ecx03043-manual-en"]
+chemistry = "nimh"
+cells = 7
+fits = [
+  { kit = "kit/ecx/torment-4wd", type = "direct", source = "doc/ecx/ecx03043-manual-en" },
+]
+voltage = 8.4
+
+[unstated]
+capacity = "doc/ecx/ecx03043-manual-en"
+connector = "doc/ecx/ecx03043-manual-en"
