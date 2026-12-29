@@ -5,6 +5,9 @@ name = "6 x 10 Bearing (w/ Flange)"
 name_source = "manual"
 documents = ["doc/kyosho/rcscrapyard-pegasus-3082-manual"]
 category = "bearing"
+pack_qty = 2
+pack_qty_basis = "manual"
 fits = [
   { kit = "kit/kyosho/pegasus", type = "direct", source = "doc/kyosho/rcscrapyard-pegasus-3082-manual" },
+  { kit = "kit/kyosho/icarus", type = "direct", source = "doc/kyosho/rcscrapyard-kyosho-icarus-manual" },
 ]
