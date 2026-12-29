@@ -7,12 +7,13 @@ seen_by = "2008-06"
 seen_by_source = "doc/kyosho/31262-v-one-rrr-evo2-m"
 gtin = "4955439070338"
 category = "shock-spring"
-documents = ["doc/kyosho/31262-v-one-rrr-evo2-m", "doc/kyosho/vz242-4516-product-page"]
+documents = ["doc/kyosho/31262-v-one-rrr-evo2-m", "doc/kyosho/vz242-4516-product-page", "doc/kyosho/31259-vonerrr-evo-p", "doc/kyosho/31264-v-one-rrr-shimo-edition-p", "doc/kyosho/31265-t01-v-one-r4-op", "doc/kyosho/33204-v-one-r4-evo-im"]
 name_source = "manufacturer"
 color = "light blue"
 fits = [
   { kit = "kit/kyosho/v-one-r4", type = "direct", source = "doc/kyosho/31265-t01-v-one-r4-op" },
   { kit = "kit/kyosho/v-one-rrr", type = "direct", source = "doc/kyosho/31264-v-one-rrr-shimo-edition-p" },
   { kit = "kit/kyosho/v-one-sr", type = "direct", source = "doc/kyosho/31588-t01-v-one-sr-gxr15-spop" },
+  { kit = "kit/kyosho/v-one-rrr", type = "replaces", source = "doc/kyosho/31259-vonerrr-evo-p" },
 ]
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/vz242-4516.html" } ]
