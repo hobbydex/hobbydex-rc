@@ -1,0 +1,13 @@
+id = "part/spektrum/SPMSRS4220"
+brand = "brand/spektrum"
+number = "SPMSRS4220"
+name = "SRS4220 4-Channel DSMR AVC Surface Receiver"
+name_source = "manual"
+category = "radio"
+documents = ["doc/losi/los03008-manual-en", "doc/losi/los03009-manual-en", "doc/losi/los05012-manual-en"]
+protocol = "DSMR"
+protocols = ["spec/protocol/spektrum-dsmr"]
+channels = 4
+fits = [
+  { kit = "kit/losi/dbxl-e", type = "direct", source = "doc/losi/los05012-manual-en" },
+]
