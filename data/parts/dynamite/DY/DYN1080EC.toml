@@ -13,3 +13,6 @@ fits = [
   { kit = "kit/vaterra/v100", type = "direct", source = "doc/vaterra/vtr03102-manual-en" },
 ]
 voltage = 7.2
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-4500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
