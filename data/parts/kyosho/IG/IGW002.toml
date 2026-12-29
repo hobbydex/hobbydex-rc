@@ -3,7 +3,9 @@ brand = "brand/kyosho"
 number = "IGW002"
 name = "Aluminum Rear Hub Carrier"
 fits = [
-  { kit = "kit/kyosho/inferno-gt2", type = "replaces", source = "doc/kyosho/31833-t01-inferno-gt2-rs-spop" },
+  { kit = "kit/kyosho/inferno-gt2", type = "replaces", source = "doc/kyosho/31833-t01-inferno-gt2-rs-spop", replaces = "part/kyosho/IF114" },
+  { kit = "kit/kyosho/inferno-gt2", type = "replaces", replaces = "part/kyosho/IF114B", source = "doc/kyosho/31833-t01-inferno-gt2-rs-spop", notes = "Same part in another material (link_upgrades.py)" },
 ]
 category = "suspension"
 documents = ["doc/kyosho/31833-t01-inferno-gt2-rs-spop"]
+material = "aluminium"
