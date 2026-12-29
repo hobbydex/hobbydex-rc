@@ -15,3 +15,7 @@ equivalent_to = [
   { spec = "spec/bearing/20x27x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
 category = "bearing"
+documents = ["doc/traxxas/5607-parts-list"]
+fits = [
+  { kit = "kit/traxxas/summit", type = "direct", source = "doc/traxxas/5607-parts-list" },
+]
