@@ -1,0 +1,18 @@
+id = "part/schumacher/U2123V"
+brand = "brand/schumacher"
+number = "U2123V"
+name = "Wheel, 5 spoke 20mm Std. Offset - White"
+name_source = "manual"
+documents = ["doc/schumacher/axis-exploded", "doc/schumacher/axis2-exploded", "doc/schumacher/sstsportexplode"]
+category = "wheel"
+color = "white"
+fits = [
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-exploded" },
+  { kit = "kit/schumacher/sst-sport", type = "direct", source = "doc/schumacher/sstsportexplode" },
+]
+
+[unchecked]
+size = "doc/schumacher/axis-exploded"
+hex = "doc/schumacher/axis-exploded"
+offset = "doc/schumacher/axis-exploded"

@@ -1,0 +1,15 @@
+id = "part/schumacher/U1924N"
+brand = "brand/schumacher"
+number = "U1924N"
+name = "Blue Shock Springs - SST; rate 15 (pr)"
+name_source = "manual"
+documents = ["doc/schumacher/axis-exploded", "doc/schumacher/axis2-exploded", "doc/schumacher/sstsportexplode"]
+category = "shock-spring"
+pack_qty = 2
+pack_qty_basis = "name"
+color = "blue"
+fits = [
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-exploded" },
+  { kit = "kit/schumacher/sst-sport", type = "direct", source = "doc/schumacher/sstsportexplode" },
+]

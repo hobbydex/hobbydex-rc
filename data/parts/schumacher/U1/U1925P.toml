@@ -1,0 +1,15 @@
+id = "part/schumacher/U1925P"
+brand = "brand/schumacher"
+number = "U1925P"
+name = "Red Shock Springs - SST; rate 20 (pr)"
+name_source = "manual"
+documents = ["doc/schumacher/axis-exploded", "doc/schumacher/axis2-exploded", "doc/schumacher/sstsportexplode"]
+category = "shock-spring"
+pack_qty = 2
+pack_qty_basis = "name"
+color = "red"
+fits = [
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-exploded" },
+  { kit = "kit/schumacher/sst-sport", type = "direct", source = "doc/schumacher/sstsportexplode" },
+]
