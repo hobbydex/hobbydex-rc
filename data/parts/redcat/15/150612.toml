@@ -1,10 +1,14 @@
 id = "part/redcat/150612"
 brand = "brand/redcat"
 number = "150612"
-name = "150612"
+name = "6x12x4mm Bearing"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925154617/https://dealer.redcatracing.com/manuals/TRMT8EMANUAL.pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "bearing"
 documents = ["doc/redcat/tr-mt8e-be6s-manual"]
+name_source = "manual"
+pack_qty = 4
+pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/bearing/6x12x4", match = "functional", notes = "Size from the name" },
+]

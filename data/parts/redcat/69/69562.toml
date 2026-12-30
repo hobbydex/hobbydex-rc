@@ -1,8 +1,13 @@
 id = "part/redcat/69562"
 brand = "brand/redcat"
 number = "69562"
-name = "69562"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+name = "Brushless Motor (KV 2574)"
+category = "motor"
 documents = ["doc/redcat/mirage-manual"]
+name_source = "manual"
+kv = 2574
+motor_type = "brushless"
+
+[unstated]
+can = "doc/redcat/mirage-manual"
+sensored = "doc/redcat/mirage-manual"

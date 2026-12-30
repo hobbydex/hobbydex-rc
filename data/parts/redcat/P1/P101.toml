@@ -1,10 +1,15 @@
 id = "part/redcat/P101"
 brand = "brand/redcat"
 number = "P101"
-name = "P101"
+name = "Motor Pad"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925162901/https://dealer.redcatracing.com/manuals/TsunamiProManual.pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "chassis"
+category_source = "curated"
 documents = ["doc/redcat/mirage-manual", "doc/redcat/tsunami-pro-manual"]
+name_source = "manual"
+pack_qty = 4
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/P101", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
+]
