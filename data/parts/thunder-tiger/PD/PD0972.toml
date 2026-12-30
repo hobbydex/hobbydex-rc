@@ -2,6 +2,8 @@ id = "part/thunder-tiger/PD0972"
 brand = "brand/thunder-tiger"
 number = "PD0972"
 name = "Lock Nut (20), M4"
+seen_by = "2003-07"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ssk-6710-exploded"]
 category = "nut"
@@ -9,4 +11,7 @@ pack_qty = 20
 pack_qty_basis = "name"
 fits = [
   { kit = "kit/thunder-tiger/ssk", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded" },
+]
+equivalent_to = [
+  { spec = "spec/nut/m4-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
 ]

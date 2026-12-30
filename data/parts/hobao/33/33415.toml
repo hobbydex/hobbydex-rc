@@ -5,3 +5,9 @@ name = "M4x15 BUTTON HEAD SCREW"
 name_source = "manual"
 documents = ["doc/hobao/gt2-manual-20230725", "doc/hobao/gt2-part-list"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m4x15-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/hobao/gt2-part-list"

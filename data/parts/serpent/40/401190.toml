@@ -2,6 +2,11 @@ id = "part/serpent/401190"
 brand = "brand/serpent"
 number = "401190"
 name = "Ball-bearing 5x10 Cera"
+seen_by = "2007-12-11"
+seen_by_source = "https://web.archive.org/web/20071211133043/http://www.serpent.com:80/product/401190"
 name_source = "manual"
 documents = ["doc/serpent/903009-old-4945"]
 category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "close", notes = "Width not stated in the name; 4 mm is the standard width of a 5x10 bearing (MR105)" },
+]

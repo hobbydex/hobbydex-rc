@@ -9,3 +9,9 @@ links = [
 ]
 shock_part = "body"
 material = "aluminium"
+fits = [
+  { kit = "kit/hong-nor/crt-5", releases = ["release/hong-nor/crt-5-pro"], type = "replaces", source = "doc/hong-nor/crt-5-pro-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/nexx10", releases = ["release/hong-nor/nexx10"], type = "replaces", source = "doc/hong-nor/nexx10-sc-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/scrt10-e", releases = ["release/hong-nor/scrt10-e-80", "release/hong-nor/scrt10-e-rtr"], type = "replaces", source = "doc/hong-nor/scrt10-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/scrt10-n", releases = ["release/hong-nor/scrt10-n-rtr"], type = "replaces", source = "doc/hong-nor/scrt10-n-rtr-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

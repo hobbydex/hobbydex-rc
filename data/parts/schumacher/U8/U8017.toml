@@ -10,3 +10,10 @@ teeth = 17
 fits = [
   { kit = "kit/schumacher/cat-2000-classic", type = "direct", source = "doc/schumacher/cat2000-classic-manual-v2" },
 ]
+pitch_dp = 48
+equivalent_to = [
+  { spec = "spec/pinion/48dp-17t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unstated]
+bore = "doc/schumacher/cat2000-classic-manual-v2"

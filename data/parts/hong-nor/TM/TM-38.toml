@@ -9,5 +9,9 @@ links = [
 ]
 material = "plastic"
 
+fits = [
+  { kit = "kit/hong-nor/scrt10-e", releases = ["release/hong-nor/scrt10-e-80", "release/hong-nor/scrt10-e-rtr"], type = "direct", source = "doc/hong-nor/scrt10-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/scrt10-n", releases = ["release/hong-nor/scrt10-n-rtr"], type = "direct", source = "doc/hong-nor/scrt10-n-rtr-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unstated]
 pack-count = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=20&dhpage=2"

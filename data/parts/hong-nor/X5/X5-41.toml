@@ -7,3 +7,7 @@ category = "steering"
 links = [
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=84&dhpage=5", kind = "maker" },
 ]
+fits = [
+  { kit = "kit/hong-nor/x5b", releases = ["release/hong-nor/x5b-kit"], type = "replaces", source = "doc/hong-nor/x5b-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/ix5b", releases = ["release/hong-nor/ix5b-kit"], type = "replaces", source = "doc/hong-nor/ix5b-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

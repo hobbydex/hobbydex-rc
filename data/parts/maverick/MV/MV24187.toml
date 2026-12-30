@@ -2,6 +2,11 @@ id = "part/maverick/MV24187"
 brand = "brand/maverick"
 number = "MV24187"
 name = "Blackout XB 2013 Pre-Painted Bodyshell"
+seen_by = "2017-08-29"
+seen_by_source = "https://web.archive.org/web/20170829101343/http://www.maverick-rc.com/graphics/parts/mv24187/mv24187_01h.jpg"
 name_source = "manual"
 documents = ["doc/maverick/mv24190-vol01-blackout"]
 category = "body"
+fits = [
+  { kit = "kit/maverick/blackout-mt", releases = ["release/maverick/MV12404"], type = "replaces", source = "doc/maverick/mv24190-vol01-blackout", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

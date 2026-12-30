@@ -7,3 +7,7 @@ category = "chassis"
 links = [
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=63&dhpage=5", kind = "maker" },
 ]
+fits = [
+  { kit = "kit/hong-nor/x3-gt-electric", releases = ["release/hong-nor/x3-gt-electric"], type = "replaces", source = "doc/hong-nor/x3-gt-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-gt-nitro", releases = ["release/hong-nor/x3-gt-nitro"], type = "replaces", source = "doc/hong-nor/x3-gt-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

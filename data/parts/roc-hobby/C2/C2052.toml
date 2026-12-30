@@ -2,8 +2,19 @@ id = "part/roc-hobby/C2052"
 brand = "brand/roc-hobby"
 number = "C2052"
 name = "FMS LIPO Battery 2S LIPO 380mAh"
+seen_by = "2023-04-02"
+seen_by_source = "https://web.archive.org/web/20230402032234/https://www.fmshobby.com/products/c2052-lipo-battery-2s-lipo-380mah"
 name_source = "manual"
 documents = ["doc/roc-hobby/11804-11804-fire-horse"]
 category = "battery"
 chemistry = "lipo"
 cells = 2
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+capacity_mah = 380
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-380mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+
+[unstated]
+connector = "doc/roc-hobby/11804-11804-fire-horse"
