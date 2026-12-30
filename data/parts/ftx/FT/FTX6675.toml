@@ -1,10 +1,12 @@
 id = "part/ftx/FTX6675"
 brand = "brand/ftx"
 number = "FTX6675"
-name = "FTX6675"
+name = "Siege Chassis"
 seen_by = "2012-10-27"
 seen_by_source = "https://web.archive.org/web/20121027060945/http://ftx-rc.com:80/ftx-spares-parts/ftx-siege-spares"
-notes = "Read by OCR from a scanned FTX document; no name could be read (the part appears only on drawings or in an unreadable cell)"
-documents = ["doc/ftx/cml-edge-exploded-diagram", "doc/ftx/cml-siege-exploded-diagram"]
-category = "misc"
-category_source = "fallback"
+notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+name_source = "manufacturer"
+sources = { name = "https://web.archive.org/web/20121027060945/http://ftx-rc.com:80/ftx-spares-parts/ftx-siege-spares" }
+category = "chassis"
+category_source = "curated"
+documents = ["doc/ftx/cml-siege-exploded-diagram"]
