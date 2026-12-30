@@ -9,6 +9,12 @@ pack_qty_basis = "page"
 fits = [
   { kit = "kit/serpent/natrix-750e", type = "direct", source = "doc/serpent/natrix-750-e-options" },
   { kit = "kit/serpent/natrix-750", type = "direct", source = "doc/serpent/natrix-750-evo-options" },
+  { kit = "kit/serpent/747", type = "replaces", replaces = "part/serpent/802335", source = "doc/serpent/804005-old-5695", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/747e", type = "replaces", replaces = "part/serpent/802335", source = "doc/serpent/804006-old-5921", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/natrix-748", type = "replaces", replaces = "part/serpent/802335", source = "doc/serpent/804008-old-6204", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/natrix-748e", type = "replaces", replaces = "part/serpent/802335", source = "doc/serpent/804009-options", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/natrix-748", type = "replaces", replaces = "part/serpent/903341", source = "doc/serpent/804008-old-6204", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/natrix-748", type = "replaces", replaces = "part/serpent/903342", source = "doc/serpent/804008-old-6204", notes = "Same part in another material (link_upgrades.py)" },
 ]
 links = [
   { site = "Serpent", url = "https://serpent.com/products/ser804254" },

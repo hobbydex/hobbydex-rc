@@ -8,3 +8,6 @@ documents = ["doc/tamiya/56317-56317"]
 notes = "Name read by OCR from a scanned Tamiya manual; verify before relying on exact wording"
 name_source = "ocr"
 category = "parts-tree"
+fits = [
+  { kit = "kit/tamiya/cr-01", releases = ["release/tamiya/58592"], type = "replaces", source = "doc/tamiya/58592-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

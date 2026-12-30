@@ -2,6 +2,8 @@ id = "part/spektrum/SPMSR310"
 brand = "brand/spektrum"
 number = "SPMSR310"
 name = "3-Channel DSMR Surface Receiver"
+seen_by = "2015-03-16"
+seen_by_source = "https://web.archive.org/web/20150316001619/http://spektrumrc.com/ProdInfo/SPM/250/SPMSR310-250.jpg"
 name_source = "manual"
 category = "radio"
 documents = ["doc/losi/los04010-los04011-manual-en", "doc/losi/los04014-manual-en", "doc/vaterra/vtr03090-manual-multi", "doc/vaterra/vtr03093-manual-en"]
@@ -11,4 +13,7 @@ channels = 3
 fits = [
   { kit = "kit/losi/8ight", type = "direct", source = "doc/losi/los04010-los04011-manual-en" },
   { kit = "kit/losi/8ight-e", type = "direct", source = "doc/losi/los04014-manual-en" },
+]
+links = [
+  { site = "Horizon Hobby (Internet Archive)", url = "https://web.archive.org/web/20201026131955/https://www.horizonhobby.com/product/sr310-dsmr-3-channel-sport-receiver/SPMSR310.html", kind = "archive" },
 ]

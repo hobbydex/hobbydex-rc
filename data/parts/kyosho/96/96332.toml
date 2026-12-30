@@ -1,0 +1,16 @@
+id = "part/kyosho/96332"
+brand = "brand/kyosho"
+number = "96332"
+name = "Pinion Gear 48p/27T"
+name_source = "manual"
+documents = ["doc/kyosho/rcscrapyard-outlaw-rampage-pro-31326-manual"]
+category = "pinion"
+category_source = "curated"
+teeth = 27
+pitch_dp = 48
+fits = [
+  { kit = "kit/kyosho/outlaw-rampage-pro", type = "direct", source = "doc/kyosho/rcscrapyard-outlaw-rampage-pro-31326-manual" },
+]
+equivalent_to = [
+  { spec = "spec/pinion/48dp-27t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

@@ -4,12 +4,14 @@ number = "2065"
 name = "Servo Assembly"
 name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/56076-1-exploded-shift-assembly", "doc/traxxas/82066-4-exploded-transmission-assembly", "doc/traxxas/82096-4-exploded-chassis-assembly", "doc/traxxas/3905-3905-parts-071016", "doc/traxxas/5605-5603-parts"]
+documents = ["doc/traxxas/56076-1-exploded-shift-assembly", "doc/traxxas/82066-4-exploded-transmission-assembly", "doc/traxxas/82096-4-exploded-chassis-assembly", "doc/traxxas/3905-3905-parts-071016", "doc/traxxas/5605-5603-parts", "doc/traxxas/3903-parts-list", "doc/traxxas/3908-parts-list", "doc/traxxas/5309-parts-list", "doc/traxxas/5607-parts-list", "doc/traxxas/5608-parts-list"]
 category = "servo"
 
 fits = [
   { kit = "kit/traxxas/e-maxx", type = "direct", source = "doc/traxxas/3905-3905-parts-071016" },
   { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+  { kit = "kit/traxxas/revo", type = "direct", source = "doc/traxxas/5309-parts-list" },
+  { kit = "kit/traxxas/summit", type = "direct", source = "doc/traxxas/5607-parts-list" },
 ]
 [unstated]
 torque = "doc/traxxas/56076-1-exploded-shift-assembly"

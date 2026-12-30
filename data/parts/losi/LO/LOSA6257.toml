@@ -1,0 +1,18 @@
+id = "part/losi/LOSA6257"
+brand = "brand/losi"
+number = "LOSA6257"
+name = "Button Head Screws, 4-40 x 3/16\" (10)"
+seen_by = "2008-11-18"
+seen_by_source = "https://web.archive.org/web/20081118112442/http://www.losi.com/ProdInfo/LOS/100/LOSA6257-100.jpg"
+name_source = "manual"
+documents = ["doc/losi/valkyrie-jrx-s-type-r-0256-manual"]
+category = "screw"
+category_source = "curated"
+pack_qty = 10
+pack_qty_basis = "name"
+fits = [
+  { kit = "kit/losi/jrxs-type-r", type = "direct", source = "doc/losi/valkyrie-jrx-s-type-r-0256-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/unc-4-40x3-16in-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

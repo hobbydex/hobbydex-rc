@@ -2,10 +2,18 @@ id = "part/amewi/014-A929-81"
 brand = "brand/amewi"
 number = "014-A929-81"
 name = "Round head screw 3x8 DUNE Buggy 1:10"
+seen_by = "2024-06-16"
+seen_by_source = "https://web.archive.org/web/20240616235759/https://amewi.com/Round-head-screw-3x8-DUNE-Buggy-1-10"
+gtin = "4260564621509"
 links = [
   { site = "Amewi", url = "https://amewi.com/Round-head-screw-3x8-DUNE-Buggy-1-10" },
 ]
 category = "screw"
 fits = [
   { kit = "kit/amewi/dune-buggy", type = "direct", source = "doc/amewi/parts-list-322" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/screw/m3x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

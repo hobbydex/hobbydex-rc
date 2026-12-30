@@ -1,0 +1,17 @@
+id = "part/losi/LOSA6237"
+brand = "brand/losi"
+number = "LOSA6237"
+name = "8-32 x 1/8\" Hardened Set Screws"
+seen_by = "2008-11-18"
+seen_by_source = "https://web.archive.org/web/20081118111406/http://www.losi.com/ProdInfo/LOS/100/LOSA6237-100.jpg"
+name_source = "manual"
+documents = ["doc/losi/valkyrie-xxx-nt-adam-drake-0845-manual"]
+category = "screw"
+category_source = "curated"
+fits = [
+  { kit = "kit/losi/xxx-nt", type = "direct", source = "doc/losi/valkyrie-xxx-nt-adam-drake-0845-manual" },
+]
+material = "steel"
+equivalent_to = [
+  { spec = "spec/screw/unc-8-32x1-8in-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

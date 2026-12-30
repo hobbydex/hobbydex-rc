@@ -2,8 +2,8 @@ id = "part/traxxas/5622X"
 brand = "brand/traxxas"
 number = "5622X"
 name = "Chassis, E-Revo & Summit/ foam pad"
-seen_by = "2013-09-08"
-seen_by_source = "https://web.archive.org/web/20130908085213/http://buy.traxxas.com/images/products/5622X.jpg"
+seen_by = "2011-08-17"
+seen_by_source = "https://web.archive.org/web/20110817094635/http://traxxas.com/sites/default/files/5607_parts.pdf"
 gtin = "020334562296"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
 name_source = "manufacturer"
@@ -11,7 +11,8 @@ links = [
   { site = "Traxxas", url = "https://traxxas.com/5622x-chassis" },
 ]
 category = "chassis"
-documents = ["doc/traxxas/5605-5603-parts"]
+documents = ["doc/traxxas/5605-5603-parts", "doc/traxxas/5607-parts-list"]
 fits = [
   { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+  { kit = "kit/traxxas/summit", type = "direct", source = "doc/traxxas/5607-parts-list" },
 ]
