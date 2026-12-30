@@ -1,6 +1,6 @@
 """The word rules and small helpers the invariants share: data-shape rules (what a name, title or date may look like),
 nothing about fetching. Each pattern says which invariant reads it."""
-import collections, os, re, sys, tomllib, unicodedata, urllib.parse
+import collections, itertools, os, re, sys, tomllib, unicodedata, urllib.parse
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
 from required_facts import PACK_COUNT, sold_in_packs, unstated  # noqa: E402,F401 (sold_in_packs: read from here by the tests)
@@ -384,6 +384,19 @@ def name_number_as_count(p):
 
 # "W=26mm Offset 3.5mm", "Rim 20mm OFFSET 3 (TYPE 1)", "red r11 offset 1": the rim's own figure, then the offset
 RIM_THEN_OFFSET = re.compile(r"(?i)(?:\bW=|\b[fr]|\s)(\d{1,2})\s?(?:mm)? offset (\d+(?:\.\d+)?)(?![\d./])(?!\s?mm \(pr\))")
+
+
+def two_fit_types(p):
+    """[(kit, types)] for the kits a part has `fits` rows of different types on for the same car: rows that both name
+    cars (releases or car) and share none are about different cars and pass; a row without a type counts as one."""
+    def apart(a, b):
+        return bool(a.get("releases") and b.get("releases") and not set(a["releases"]) & set(b["releases"])) or bool(
+            a.get("car") and b.get("car") and a["car"] != b["car"])
+    out = {}
+    for a, b in itertools.combinations(p.get("fits", []), 2):
+        if a.get("kit") and a.get("kit") == b.get("kit") and a.get("type") != b.get("type") and not apart(a, b):
+            out.setdefault(a["kit"], set()).update(str(r.get("type", "no type")) for r in (a, b))
+    return [(kit, sorted(types)) for kit, types in sorted(out.items())]
 
 
 def rim_size_as_offset(p):

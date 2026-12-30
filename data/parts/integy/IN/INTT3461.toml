@@ -13,14 +13,10 @@ pack_qty_basis = "page"
 gtin = "917890082248"
 category = "shock-spring"
 fits = [
-  { kit = "kit/traxxas/e-revo-1-16", type = "replaces", source = "doc/integy/horizon-pages", notes = "The dealer title or fit list names the Traxxas 1/16 E-Revo, Slash, Summit, Rally" },
-  { kit = "kit/traxxas/slash-1-16", type = "replaces", source = "doc/integy/horizon-pages", notes = "The dealer title or fit list names the Traxxas 1/16 E-Revo, Slash, Summit, Rally" },
-  { kit = "kit/traxxas/summit-1-16", type = "replaces", source = "doc/integy/horizon-pages", notes = "The dealer title or fit list names the Traxxas 1/16 E-Revo, Slash, Summit, Rally" },
-  { kit = "kit/traxxas/rally-1-16", type = "replaces", source = "doc/integy/horizon-pages", notes = "The dealer title or fit list names the Traxxas 1/16 E-Revo, Slash, Summit, Rally" },
-  { kit = "kit/traxxas/slash-1-16", releases = ["release/traxxas/7005", "release/traxxas/70054", "release/traxxas/70054-1", "release/traxxas/70054-8"], source = "doc/integy/store" },
-  { kit = "kit/traxxas/rally-1-16", source = "doc/integy/store" },
-  { kit = "kit/traxxas/summit-1-16", releases = ["release/traxxas/72074", "release/traxxas/72074-1"], source = "doc/integy/store" },
-  { kit = "kit/traxxas/e-revo-1-16", releases = ["release/traxxas/7107", "release/traxxas/71074", "release/traxxas/71074-1"], source = "doc/integy/store" },
+  { kit = "kit/traxxas/slash-1-16", releases = ["release/traxxas/7005", "release/traxxas/70054", "release/traxxas/70054-1", "release/traxxas/70054-8"], source = "doc/integy/store", type = "replaces" },
+  { kit = "kit/traxxas/rally-1-16", source = "doc/integy/store", type = "replaces" },
+  { kit = "kit/traxxas/summit-1-16", releases = ["release/traxxas/72074", "release/traxxas/72074-1"], source = "doc/integy/store", type = "replaces" },
+  { kit = "kit/traxxas/e-revo-1-16", releases = ["release/traxxas/7107", "release/traxxas/71074", "release/traxxas/71074-1"], source = "doc/integy/store", type = "replaces" },
 ]
 numbers = ["T3461"]
 applies_to = "Traxxas 1/16 E-Revo, Slash, Summit, Rally"
