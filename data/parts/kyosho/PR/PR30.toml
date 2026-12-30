@@ -1,0 +1,12 @@
+id = "part/kyosho/PR30"
+brand = "brand/kyosho"
+number = "PR30"
+name = "Clutch Shoe"
+name_source = "manual"
+documents = ["doc/kyosho/rcscrapyard-indiana-jeep-3001-manual"]
+category = "engine-fuel"
+category_source = "curated"
+fits = [
+  { kit = "kit/kyosho/jeep-indiana", type = "direct", source = "doc/kyosho/rcscrapyard-indiana-jeep-3001-manual" },
+  { kit = "kit/kyosho/peanuts-racer", type = "direct", source = "doc/kyosho/rcscrapyard-peanuts-racer-2366-manual", releases = ["release/kyosho/2366", "release/kyosho/2390"] },
+]
