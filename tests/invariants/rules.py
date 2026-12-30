@@ -1241,3 +1241,18 @@ def foreign_kits(doc, own, kits, numbers):
             continue
         out.append(k)
     return out
+
+
+# fan-page-longer-number: the RC Scrapyard page of another item number. Thunder Tiger writes the colour of a car as digits
+# after "-F" (6580-F281 is the red 6580-F); any other letters there (-K10, -A281, -ACF4, -S) are another version.
+def is_page_of_another_number(url, number, numbers=(), brand=""):
+    """True when the RC Scrapyard page `url` is of a longer item number than `number`: digits go on after it, or, at
+    Thunder Tiger, a version code that is not one of the car's own `numbers`."""
+    if not url.startswith("https://www.rcscrapyard.net/") or len(number) < (4 if brand == "brand/thunder-tiger" else 5):
+        return False
+    slug, number = url.lower(), number.lower()
+    if any(re.search(f"-{re.escape(n.lower())}(?![0-9a-z])", slug) for n in numbers):
+        return False
+    if re.search(f"-{re.escape(number)}[0-9]", slug):
+        return not (brand == "brand/thunder-tiger" and number.endswith("-f"))
+    return brand == "brand/thunder-tiger" and re.search(f"-{re.escape(number)}-(?!f(?![a-z]))[a-z]+[0-9]*(?=[.]htm)", slug) is not None
