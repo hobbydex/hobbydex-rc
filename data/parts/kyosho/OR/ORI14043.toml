@@ -1,10 +1,17 @@
 id = "part/kyosho/ORI14043"
 brand = "brand/kyosho"
 number = "ORI14043"
-name = "ORI14043"
+name = "Carbon Pro LiPo 5000mAh 90C 7.4V (Tube Plug)"
 seen_by = "2012-02"
 seen_by_source = "doc/kyosho/30025-tf6sp-t01-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30025-tf6sp-t01-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30025-tf6sp-t01-im", "doc/kyosho/30067-t02_ultimarb5_sp2_wc_ltd_im"]
+category = "battery"
+name_source = "manual"
+chemistry = "lipo"
+capacity_mah = 5000
+c_rating = 90
+voltage = 7.4
+cells = 2
+
+[unstated]
+connector = "doc/kyosho/30067-t02_ultimarb5_sp2_wc_ltd_im"

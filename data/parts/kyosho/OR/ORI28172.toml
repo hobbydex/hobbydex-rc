@@ -1,10 +1,15 @@
 id = "part/kyosho/ORI28172"
 brand = "brand/kyosho"
 number = "ORI28172"
-name = "ORI28172"
+name = "Vortex BL Experience Motor (15T) for Drift"
 seen_by = "2009-07"
 seen_by_source = "doc/kyosho/30065-ultima-rt5-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30065-ultima-rt5-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30065-ultima-rt5-im", "doc/kyosho/30862-lazer-zx-5-orion-m"]
+category = "motor"
+name_source = "manual"
+turns = 15
+motor_type = "brushless"
+
+[unstated]
+can = "doc/kyosho/30862-lazer-zx-5-orion-m"
+sensored = "doc/kyosho/30862-lazer-zx-5-orion-m"

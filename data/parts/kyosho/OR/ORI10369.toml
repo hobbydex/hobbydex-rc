@@ -1,10 +1,15 @@
 id = "part/kyosho/ORI10369"
 brand = "brand/kyosho"
 number = "ORI10369"
-name = "ORI10369"
+name = "Rocket2 NiMH 2700 (Tamiya, Deans, TRX, Venom)"
 seen_by = "2012-02"
 seen_by_source = "doc/kyosho/30025-tf6sp-t01-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30025-tf6sp-t01-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30025-tf6sp-t01-im", "doc/kyosho/30067-t02_ultimarb5_sp2_wc_ltd_im"]
+category = "battery"
+name_source = "manual"
+chemistry = "nimh"
+capacity_mah = 2700
+
+[unstated]
+cells = "doc/kyosho/30067-t02_ultimarb5_sp2_wc_ltd_im"
+connector = "doc/kyosho/30067-t02_ultimarb5_sp2_wc_ltd_im"

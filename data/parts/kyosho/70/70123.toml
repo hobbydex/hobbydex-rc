@@ -1,13 +1,18 @@
 id = "part/kyosho/70123"
 brand = "brand/kyosho"
 number = "70123"
-name = "70123"
+name = "Power Zone DS Stock23 FT-S (High Torque Standup)"
 seen_by = "2007-07"
 seen_by_source = "doc/kyosho/30023-stalionshin-m"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
 documents = ["doc/kyosho/30023-stalionshin-m"]
-category = "misc"
-category_source = "fallback"
+category = "motor"
+category_source = "curated"
 fits = [
   { kit = "kit/kyosho/rock-force", type = "replaces", source = "doc/kyosho/30984-rockforce-p" },
 ]
+name_source = "manual"
+
+[unstated]
+type = "doc/kyosho/30023-stalionshin-m"
+winding = "doc/kyosho/30023-stalionshin-m"
+can = "doc/kyosho/30023-stalionshin-m"
