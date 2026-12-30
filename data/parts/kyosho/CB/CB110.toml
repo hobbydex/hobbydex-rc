@@ -2,6 +2,8 @@ id = "part/kyosho/CB110"
 brand = "brand/kyosho"
 number = "CB110"
 name = "Air Cleaner"
+seen_by = "1998-02-04"
+seen_by_source = "https://web.archive.org/web/19980204234005/http://www.kyosho.com:80/parts/xr31552h.html"
 name_source = "manual"
 fits = [
   { kit = "kit/kyosho/fantom-gp", type = "direct", source = "doc/kyosho/31041-fantom-sports-p" },
@@ -12,6 +14,9 @@ fits = [
   { kit = "kit/kyosho/vanning", type = "direct", source = "doc/kyosho/rcscrapyard-integra-4wd-vanning-3058-manual" },
   { kit = "kit/kyosho/land-jump", type = "direct", source = "doc/kyosho/rcscrapyard-landjump-integra-3011-manual" },
   { kit = "kit/kyosho/turbo-burns", type = "direct", source = "doc/kyosho/rcscrapyard-turbo-burns-3097-manual" },
+  { kit = "kit/kyosho/inferno", type = "direct", source = "doc/kyosho/rcscrapyard-inferno-4wd-3281-manual" },
+  { kit = "kit/kyosho/turbo-inferno", type = "direct", source = "doc/kyosho/rcscrapyard-turbo-inferno-31346-manual" },
+  { kit = "kit/kyosho/circuit-20", type = "direct", source = "doc/kyosho/rcscrapyard-circuit-20-toyota-hilux-3027-manual", releases = ["release/kyosho/3027", "release/kyosho/3028"] },
 ]
 documents = ["doc/kyosho/31041-fantom-sports-p"]
 category = "engine-fuel"

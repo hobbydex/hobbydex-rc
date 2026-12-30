@@ -358,6 +358,30 @@ def gear_pitch_as_count(p):
     return None
 
 
+# parts sold in ones, twos and fours: a bare number above a dozen in their name is a hardness, a length or a code
+FEW_PER_PACK = {"body", "shock-spring", "steering", "tire", "wheel", "wing"}
+# "Servo Saver (9)", "FBC-19B(4) Wall Charger", "K(11) Parts", "Spring M1.1 x 31 (9)": the item's own code or figure
+OWN_NUMBER = re.compile(r"(?i:\bservo sav[eo]r\s*\(\s*(9|1\d)\s*\))|(?<![A-Za-z0-9])[A-Z]{2,}-\d+[A-Z]\(\s*(\d{1,3})\s*\)"
+                        r"|(?<![A-Za-z0-9])[A-Z]\(\s*(\d{1,3})\s*\)\s*Parts\b"
+                        r"|(?i:\bspring M\d(?:\.\d+)?\s*[x*]\s*\d+(?:\.\d+)?\s*\(\s*(\d{1,2})\s*\))")
+
+
+def name_number_as_count(p):
+    """Why a pack_qty with the basis "name" is another number of the name, or None: a hardness ("Super Front Tire (35)"),
+    the item's own code or figure (OWN_NUMBER), or a bearing's type ("5X13MM Ceramic Ball Bearing - 695 Ball Bearing").
+    A count the name states in words ("(35 pcs)") is never one."""
+    pq, name = p.get("pack_qty"), p.get("name") or ""
+    if pq is None or p.get("pack_qty_basis") != "name" or re.search(rf"(?i)(?<!\d){pq}\s*-?\s*(?:pcs?|pieces?|pk|pack)\b|\bx\s?{pq}\b", name):
+        return None
+    if any(int(g) == pq for m in OWN_NUMBER.finditer(name) for g in m.groups() if g):
+        return f"pack_qty {pq} is the item's own number in {name!r}"
+    if pq > 12 and p.get("category") in FEW_PER_PACK and re.search(rf"\(\s*{pq}\s*\)", name):
+        return f"pack_qty {pq} is a hardness, length or code in {name!r}"
+    if p.get("category") == "bearing" and 600 <= pq <= 699:
+        return f"pack_qty {pq} is the bearing's type in {name!r}"
+    return None
+
+
 # "W=26mm Offset 3.5mm", "Rim 20mm OFFSET 3 (TYPE 1)", "red r11 offset 1": the rim's own figure, then the offset
 RIM_THEN_OFFSET = re.compile(r"(?i)(?:\bW=|\b[fr]|\s)(\d{1,2})\s?(?:mm)? offset (\d+(?:\.\d+)?)(?![\d./])(?!\s?mm \(pr\))")
 

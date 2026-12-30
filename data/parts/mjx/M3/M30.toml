@@ -2,10 +2,15 @@ id = "part/mjx/M30"
 brand = "brand/mjx"
 number = "M30"
 name = "3mm Nut"
-documents = ["doc/mjx/10210-shop-parts", "doc/mjx/10306-shop-parts"]
+documents = ["doc/mjx/10210-shop-parts", "doc/mjx/10306-shop-parts", "doc/mjx/mjx-rc-10208-197", "doc/mjx/mjx-rc-h8p-201", "doc/mjx/mjx-rc-7304-205", "doc/mjx/mjx-rc-7303-206"]
 links = [
   { site = "MJX", url = "https://www.hypergorc.com/products/m30-rc-car-3mm-nut8pcs" },
 ]
 pack_qty = 8
 pack_qty_basis = "page"
 category = "nut"
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/nut/m3-hex", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]

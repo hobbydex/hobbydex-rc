@@ -2,6 +2,8 @@ id = "part/serpent/411150"
 brand = "brand/serpent"
 number = "411150"
 name = "Screw BH M3x8mm"
+seen_by = "2008-08-03"
+seen_by_source = "https://web.archive.org/web/20080803151225/http://www.serpent.com:80/product/411150/"
 fits = [
   { kit = "kit/serpent/s120", type = "direct", source = "doc/serpent/410001-old-4926" },
 ]
@@ -11,4 +13,7 @@ category = "screw"
 documents = ["doc/serpent/410001-old-4926"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/411150/" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x8-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

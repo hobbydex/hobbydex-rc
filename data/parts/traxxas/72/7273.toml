@@ -13,3 +13,11 @@ category_source = "curated"
 fits = [
   { kit = "kit/traxxas/summit-1-16", type = "direct", source = "doc/traxxas/7207-parts-list" },
 ]
+wheel_size = "2.2\""
+beadlock = true
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the name" },
+]
+
+[unstated]
+offset = "doc/traxxas/7207-parts-list"

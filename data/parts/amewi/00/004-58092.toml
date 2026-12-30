@@ -2,6 +2,8 @@ id = "part/amewi/004-58092"
 brand = "brand/amewi"
 number = "004-58092"
 name = "Motor pinion 17 teeth module 0.4"
+seen_by = "2024-10-07"
+seen_by_source = "https://web.archive.org/web/20241007092026/https://amewi.com/Motorritzel-17-Zaehne-Modul-04"
 name_de = "Motorritzel 17 Zähne Modul 0,4"
 name_source = "manufacturer"
 links = [
@@ -13,4 +15,7 @@ teeth = 17
 module = 0.4
 fits = [
   { kit = "kit/amewi/caster", type = "direct", source = "doc/amewi/parts-list-347" },
+]
+equivalent_to = [
+  { spec = "spec/pinion/mod0.4-17t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]

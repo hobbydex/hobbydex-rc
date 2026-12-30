@@ -2,6 +2,8 @@ id = "part/kyosho/H3048"
 brand = "brand/kyosho"
 number = "H3048"
 name = "6x10mm Bearing"
+seen_by = "2003-04-16"
+seen_by_source = "https://web.archive.org/web/20030416032322/http://kyosho.com:80/manuals/kyoe0250/kyoe0250-manual-p35.pdf"
 name_source = "manual"
 fits = [
   { kit = "kit/kyosho/pro-x", type = "direct", source = "doc/kyosho/rcscrapyard-pro-x-30331-30333-manual" },
@@ -11,3 +13,6 @@ category = "bearing"
 category_source = "curated"
 pack_qty = 2
 pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/bearing/6x10x3", match = "close", notes = "Width not stated in the name; 3 mm is the standard width of a 6x10 bearing (MR106)" },
+]

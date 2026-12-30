@@ -2,6 +2,8 @@ id = "part/serpent/600517"
 brand = "brand/serpent"
 number = "600517"
 name = "Shim 8x11x0.1"
+seen_by = "2012-08-31"
+seen_by_source = "https://web.archive.org/web/20120831053716/http://www.serpent.com:80/product/600517/"
 fits = [
   { kit = "kit/serpent/cobra-811-be", type = "direct", source = "doc/serpent/600016-spares" },
   { kit = "kit/serpent/cobra-t-811", type = "direct", source = "doc/serpent/600035-old-5572" },
@@ -13,4 +15,7 @@ category = "washer-shim"
 documents = ["doc/serpent/600016-spares"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/600517/" },
+]
+equivalent_to = [
+  { spec = "spec/washer/8x11x0.1", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

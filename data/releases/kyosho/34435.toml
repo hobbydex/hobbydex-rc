@@ -4,14 +4,15 @@ brand = "brand/kyosho"
 number = "34435"
 name = "FAZER Mk2 FZ02L 1966 Chevy C10 Fleetside Pickup"
 kind = "rtr"
+dimensions = { length_mm = 453, width_mm = 205, height_mm = 165, wheelbase_mm = 274, weight_g = 1650, source = "https://rc.kyosho.com/en/34435t1.html" }
 sources = { kind = "https://rc.kyosho.com/en/34415t1c.html" }
 name_ja = "フェーザーMk2 FZ02L 1966 シボレー C10 フリートサイド ピックアップ"
 status = "released"
 seen_by = "2023-12-01"
 seen_by_source = "https://web.archive.org/web/20231201220847/https://rc.kyosho.com/en/34435t1.html"
-power = "brushless"
-power_source = "doc/kyosho/34435-1966chevyc10-fleetsidepickup-opc"
-documents = ["doc/kyosho/34435-1966chevyc10-fleetsidepickup-opc", "doc/kyosho/fazer-vol01-20191122", "doc/kyosho/fz02-fz02l-t03"]
+power = "brushed"
+power_source = "part/kyosho/82245B"
+documents = ["doc/kyosho/34435-1966chevyc10-fleetsidepickup-opc", "doc/kyosho/fazer-vol01-20191122", "doc/kyosho/fz02-fz02l-t03", "doc/kyosho/youtube-vS5boWZDABg"]
 depicts = { make = "Chevrolet", model = "C10", year = 1966, wikidata = "Q1071075", wikipedia = "Chevrolet C/K" }
 contains = [
   { part = "part/kyosho/1-E025", role = "kit", source = "doc/kyosho/fz02-fz02l-t03" },
