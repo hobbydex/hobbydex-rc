@@ -11,5 +11,9 @@ category_source = "curated"
 name_source = "manual"
 former_numbers = ["A040O"]
 
+material = "stainless"
+equivalent_to = [
+  { spec = "spec/screw/m3x20-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
 [sources]
 former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Procat_manual.pdf"

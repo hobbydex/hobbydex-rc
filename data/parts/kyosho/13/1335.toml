@@ -10,3 +10,6 @@ name_source = "manual"
 category = "screw"
 material = "titanium"
 documents = ["doc/kyosho/30021-tf-5-m", "doc/kyosho/30022-tf-5-stallion-m", "doc/kyosho/30023-stalionshin-m"]
+equivalent_to = [
+  { spec = "spec/screw/m4x6-countersunk-jis", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

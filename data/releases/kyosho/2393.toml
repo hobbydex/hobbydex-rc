@@ -4,9 +4,16 @@ brand = "brand/kyosho"
 number = "2393"
 name = "Circuit 10 Baja West Coast"
 kind = "kit"
+power = "nitro"
+power_source = "part/kyosho/CK31"
 status = "discontinued"
+seen_by = "1976"
+seen_by_source = "https://www.rcscrapyard.net/kyosho-baja-west-coast.htm"
 documents = ["doc/kyosho/rcscrapyard-circuit-10-manual"]
 
+links = [
+  { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/kyosho-baja-west-coast.htm", kind = "fan-site" },
+]
 contains = [
   { part = "part/kyosho/CK1", role = "kit", source = "doc/kyosho/rcscrapyard-circuit-10-manual" },
   { part = "part/kyosho/CK2", role = "kit", source = "doc/kyosho/rcscrapyard-circuit-10-manual" },

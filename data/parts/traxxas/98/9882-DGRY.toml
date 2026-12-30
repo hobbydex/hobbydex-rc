@@ -2,6 +2,8 @@ id = "part/traxxas/9882-DGRY"
 brand = "brand/traxxas"
 number = "9882-DGRY"
 name = "Body, Toyota® 4Runner®, complete (dark gray) (includes front grille, side mirrors, door handles, fender flares, windshield wipers, & clipless mounting) (requires #9861 front & rear bumpers)"
+seen_by = "2026"
+seen_by_source = "doc/traxxas/97034-1-parts-list"
 name_source = "manual"
 documents = ["doc/traxxas/97034-1-parts-list"]
 fits = [
@@ -9,3 +11,8 @@ fits = [
 ]
 category = "body"
 color = "dark gray"
+scale = "1/18"
+related = [
+  { part = "part/traxxas/9861", relation = "requires", notes = "link_part_refs" },
+]
+range = "traxxas/9882-colours"
