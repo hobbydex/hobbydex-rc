@@ -17,7 +17,7 @@ documents = ["doc/axial/axi03030-exploded-view-multi", "doc/axial/axi03030-manua
 color = "black"
 contains = [
   { part = "part/arrma/ARAC9759", role = "kit", source = "doc/axial/horizon-part-pages" },
-  { part = "part/axial/AXI-1376", role = "kit", source = "doc/axial/axi03030-product-page", qty = 1, notes = "In the box: Dynamite 35T 540 Brushed Motor" },
+  { part = "part/axial/AXI-1376", role = "listed", source = "doc/axial/axi03030-product-page", notes = "Chosen by name from the product page; the manual's box list names DYNS1216" },
   { part = "part/axial/AXI231046", role = "kit", source = "doc/axial/axi03030-exploded-view-multi" },
   { part = "part/axial/AXI232006", role = "kit", source = "doc/axial/axi03030-exploded-view-multi" },
   { part = "part/axial/AXI232007", role = "kit", source = "doc/axial/axi03030-exploded-view-multi" },
@@ -156,4 +156,9 @@ contains = [
   { part = "part/axial/AXIC4406", role = "listed", source = "doc/axial/axi03030-exploded-view-multi" },
   { part = "part/axial/AXIC4407", role = "listed", source = "doc/axial/axi03030-exploded-view-multi" },
   { part = "part/spektrum/SPMSLT300", role = "listed", source = "doc/axial/axi03030-manual-en" },
+  { part = "part/dynamite/DYNS1216", role = "kit", source = "doc/axial/axi03030-exploded-view-multi" },
+  { part = "part/dynamite/DYNC2030", role = "listed", source = "doc/axial/axi03030-exploded-view-multi" },
+  { part = "part/dynamite/DYNC3015", role = "listed", source = "doc/axial/axi03030-exploded-view-multi" },
+  { part = "part/dynamite/DYNC3016", role = "listed", source = "doc/axial/axi03030-exploded-view-multi" },
+  { part = "part/dynamite/DYNS0900", role = "listed", source = "doc/axial/axi03030-exploded-view-multi" },
 ]
