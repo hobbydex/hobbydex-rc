@@ -3,7 +3,7 @@ their audit names)."""
 import collections, json, re
 
 from rules import (BALANCE_NAME, bearing_inch_id, BATTERY_ACCESSORY, BATTERY_ITSELF, ELEC_FIELDS, HW, MAT_WORDS, PLUG, count_unstated,
-                   gear_pitch_as_count, kit_sum, rim_size_as_offset, servo_named, servo_plugs, sold_in_packs,
+                   gear_pitch_as_count, kit_sum, name_number_as_count, rim_size_as_offset, servo_named, servo_plugs, sold_in_packs,
                    spec_mismatches)
 
 
@@ -84,6 +84,13 @@ def test_pack_qty_is_pitch(hard, db):
         if why:
             rows.append((p["id"], why))
     hard(rows, name="pack-qty-is-pitch")
+
+
+def test_pack_qty_is_another_number_of_the_name(hard, db):
+    """A pack_qty read from the name is a count: not a tire's hardness ("Super Front Tire (35)"), a number of the item
+    itself ("Servo Saver (9)", "FBC-19B(4)", "K(11) Parts", "Spring M1.1 x 31 (9)") or a bearing's type ("695")."""
+    rows = [(p["id"], name_number_as_count(p)) for p in _parts(db, "json_extract(p.data, '$.pack_qty_basis') = 'name'")]
+    hard([(i, why) for i, why in rows if why], name="pack-qty-is-a-name-number")
 
 
 def test_offset_is_the_rim_size(hard, db):

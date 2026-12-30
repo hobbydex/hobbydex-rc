@@ -2,10 +2,17 @@ id = "part/amewi/014-K949-76"
 brand = "brand/amewi"
 number = "014-K949-76"
 name = "Elektromotor 540 brushed 1:10"
+seen_by = "2023-03-27"
+seen_by_source = "https://web.archive.org/web/20230327045532/https://amewi.com/media/produkte/thumbnails/014-K949-76.jpg"
+gtin = "4260564621066"
 links = [
   { site = "Amewi", url = "https://amewi.com/Elektromotor-540-brushed-1-10" },
 ]
 category = "motor"
+motor_type = "brushed"
 fits = [
   { kit = "kit/amewi/dune-buggy", type = "direct", source = "doc/amewi/parts-list-322" },
+]
+equivalent_to = [
+  { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
 ]

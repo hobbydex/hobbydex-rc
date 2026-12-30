@@ -2,6 +2,8 @@ id = "part/amewi/004-60072R"
 brand = "brand/amewi"
 number = "004-60072R"
 name = "Suspension arm pins front/rear lower 3.5x64mm"
+seen_by = "2025-09-07"
+seen_by_source = "https://web.archive.org/web/20250907060023/https://amewi.com/60072R-Querlenkerstifte-vorne-hinten-unten-35x64mm-2-Stueck"
 name_de = "60072R Querlenkerstifte vorne/ hinten unten 3,5x64mm"
 name_source = "manufacturer"
 pack_qty = 2
@@ -9,8 +11,13 @@ pack_qty_basis = "name"
 links = [
   { site = "Amewi", url = "https://amewi.com/60072R-Querlenkerstifte-vorne-hinten-unten-35x64mm-2-Stueck" },
 ]
-notes = "English translated by Hobbydex from the maker's German name (name_de)"
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
 category = "pin"
 fits = [
   { kit = "kit/amewi/planet-pro-mt", type = "direct", source = "doc/amewi/parts-list-307" },
+]
+color = "black"
+equivalent_to = [
+  { spec = "spec/pin/3.5x64", match = "close", notes = "Hinge or pivot pin: may have E-clip grooves or a threaded end; check the part" },
 ]

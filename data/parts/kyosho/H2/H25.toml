@@ -1,0 +1,17 @@
+id = "part/kyosho/H25"
+brand = "brand/kyosho"
+number = "H25"
+name = "Bearing 3x6mm (2)"
+name_source = "manual"
+documents = ["doc/kyosho/rcscrapyard-kyosho-pureten-ep-spider-tf2-opel-calibra-v6-dtm-version-30513-manual"]
+pack_qty = 2
+pack_qty_basis = "name"
+category = "bearing"
+category_source = "curated"
+fits = [
+  { kit = "kit/kyosho/taisan-starcard-gt-2", type = "direct", source = "doc/kyosho/rcscrapyard-kyosho-gp-spider-taisan-starcard-gt-2-31522-manual" },
+  { kit = "kit/kyosho/tf-2", type = "direct", source = "doc/kyosho/rcscrapyard-kyosho-pureten-ep-spider-tf2-opel-calibra-v6-dtm-version-30513-manual" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/3x6x2.5", match = "close", notes = "Width not stated in the name; 2.5 mm is the standard width of a 3x6 bearing (MR63)" },
+]

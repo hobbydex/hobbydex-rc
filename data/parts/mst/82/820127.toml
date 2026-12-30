@@ -10,3 +10,9 @@ notes = "Read by OCR from an MST manual parts list"
 category = "chassis"
 material = "aluminium"
 documents = ["doc/mst/fxx-2-0-kmw-exploded-manual-a", "doc/mst/fmx-2-0-lcg-kmw-instruction"]
+fits = [
+  { kit = "kit/mst/fmx-2-0", releases = ["release/mst/532168", "release/mst/532190r", "release/mst/532191a"], type = "replaces", source = "doc/mst/fmx-2-0-instruction-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/mst/fxx-2-0", releases = ["release/mst/532184r", "release/mst/532184s"], type = "replaces", source = "doc/mst/fxx-2-0-kmw-exploded-manual-a", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/mst/rmx-2-0", releases = ["release/mst/532175"], type = "replaces", source = "doc/mst/rmx-2-0-kmw-exploded-manual-b", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/mst/rmx-3-0", releases = ["release/mst/rmx-3-0-kmw"], type = "replaces", source = "doc/mst/rmx-3-0-kmw", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

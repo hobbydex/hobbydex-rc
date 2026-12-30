@@ -2,6 +2,8 @@ id = "part/serpent/120124"
 brand = "brand/serpent"
 number = "120124"
 name = "Motor-pinion alu hard 64P / 37T"
+seen_by = "2016-04-26"
+seen_by_source = "https://web.archive.org/web/20160426070505/http://www.serpent.com:80/product/120124/"
 fits = [
   { kit = "kit/serpent/s411", type = "direct", source = "doc/serpent/400006-old-5558" },
 ]
@@ -9,3 +11,7 @@ category = "pinion"
 teeth = 37
 pitch_dp = 64
 documents = ["doc/serpent/400006-old-5558"]
+material = "aluminium"
+equivalent_to = [
+  { spec = "spec/pinion/64dp-37t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

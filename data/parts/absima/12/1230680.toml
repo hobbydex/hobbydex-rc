@@ -7,6 +7,7 @@ seen_by_source = "https://web.archive.org/web/20200810191918/https://www.absima.
 gtin = "4250650944308"
 fits = [
   { kit = "kit/absima/cr3-4", type = "direct", source = "doc/absima/spares-cr3-4" },
+  { kit = "kit/absima/cr3-4-sherpa", type = "replaces", replaces = "part/absima/1230563", source = "doc/absima/12010-12013-sherpa-manual", notes = "Same part in another material (link_upgrades.py)" },
 ]
 category = "suspension"
 material = "aluminium"

@@ -9,6 +9,7 @@ pack_qty = 2
 pack_qty_basis = "name"
 fits = [
   { kit = "kit/absima/amt-v2", type = "direct", source = "doc/absima/spares-amt-v2" },
+  { kit = "kit/absima/amt2-4-amt3-4", type = "replaces", replaces = "part/absima/1230324", source = "doc/absima/12207-manual", notes = "Same part in another material (link_upgrades.py)" },
 ]
 category = "suspension"
 material = "aluminium"

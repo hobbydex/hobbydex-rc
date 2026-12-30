@@ -1,10 +1,19 @@
 id = "part/kyosho/BS41"
 brand = "brand/kyosho"
 number = "BS41"
-name = "Diff. Gear Housing"
-name_source = "manual"
+name = "Diff. Housing"
+status = "discontinued"
+seen_by = "2019-08-25"
+seen_by_source = "https://web.archive.org/web/20190825072150/https://rc.kyosho.com/en/bs41.html"
+gtin = "4955439629574"
+name_source = "manufacturer"
 fits = [
   { kit = "kit/kyosho/turbo-burns", type = "direct", source = "doc/kyosho/rcscrapyard-turbo-burns-3097-manual" },
+  { kit = "kit/kyosho/inferno-dx", type = "direct", source = "doc/kyosho/rcscrapyard-kyosho-inferno-dx-2-manual" },
+  { kit = "kit/kyosho/inferno", type = "direct", source = "doc/kyosho/rcscrapyard-inferno-4wd-3281-manual" },
+  { kit = "kit/kyosho/turbo-inferno", type = "direct", source = "doc/kyosho/rcscrapyard-turbo-inferno-31346-manual" },
 ]
 documents = ["doc/kyosho/rcscrapyard-turbo-burns-3097-manual"]
 category = "differential"
+links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/bs41.html" } ]
+former_names = ["Diff. Gear Housing"]

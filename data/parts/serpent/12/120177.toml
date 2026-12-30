@@ -2,6 +2,8 @@ id = "part/serpent/120177"
 brand = "brand/serpent"
 number = "120177"
 name = "Motor-pinion alu hard 48P / 39T"
+seen_by = "2021-06-19"
+seen_by_source = "https://web.archive.org/web/20210619052737/https://oldmain.serpent.com/product/120177/"
 fits = [
   { kit = "kit/serpent/s411", type = "direct", source = "doc/serpent/400006-old-5558" },
 ]
@@ -9,3 +11,10 @@ category = "pinion"
 teeth = 39
 pitch_dp = 48
 documents = ["doc/serpent/400006-old-5558"]
+material = "aluminium"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-39t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unstated]
+bore = "doc/serpent/400006-old-5558"

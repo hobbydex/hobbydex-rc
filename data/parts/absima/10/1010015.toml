@@ -20,3 +20,8 @@ gtin = "4250650954437"
 rebrand_of = [
   { part = "part/hobbyplus/HBP240174", notes = "Absima's shop sells it as item HBP240174 and gives 1010015 as the alternative reference number" },
 ]
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-360mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]

@@ -9,4 +9,7 @@ category = "chassis"
 documents = ["doc/absima/12010-12013-sherpa-manual"]
 fits = [
   { kit = "kit/absima/cr3-4-sherpa", type = "direct", source = "doc/absima/12010-12013-sherpa-manual" },
+  { kit = "kit/absima/cr1-8", type = "replaces", replaces = "part/absima/1230504", source = "doc/absima/13001-manual", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/absima/cr3-4", type = "replaces", replaces = "part/absima/1230504", source = "doc/absima/12025-manual", notes = "Same part in another material (link_upgrades.py)" },
 ]
+material = "aluminium"
