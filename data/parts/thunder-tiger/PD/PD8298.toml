@@ -3,5 +3,9 @@ brand = "brand/thunder-tiger"
 number = "PD8298"
 name = "Decal Set, Nissan R35"
 name_source = "manual"
-documents = ["doc/thunder-tiger/rcscrapyard-sparrowhawk-dx-ii-exploded"]
+documents = ["doc/thunder-tiger/rcscrapyard-sparrowhawk-dx-ii-exploded", "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded"]
 category = "decal"
+fits = [
+  { kit = "kit/thunder-tiger/ts2e", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
+  { kit = "kit/thunder-tiger/ts4e", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
+]

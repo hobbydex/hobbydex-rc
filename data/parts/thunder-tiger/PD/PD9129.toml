@@ -3,12 +3,13 @@ brand = "brand/thunder-tiger"
 number = "PD9129"
 name = "Bearing (4), 10x15x4"
 name_source = "manual"
-documents = ["doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
+documents = ["doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded", "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded"]
 category = "bearing"
 pack_qty = 4
 pack_qty_basis = "name"
 fits = [
   { kit = "kit/thunder-tiger/tomahawk-xl", type = "direct", source = "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded" },
+  { kit = "kit/thunder-tiger/tomahawk-st", type = "direct", source = "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded" },
 ]
 equivalent_to = [
   { spec = "spec/bearing/10x15x4", match = "functional", notes = "Size parsed from the manufacturer's description" },

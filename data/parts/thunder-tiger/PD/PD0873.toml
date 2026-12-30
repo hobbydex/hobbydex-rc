@@ -3,13 +3,14 @@ brand = "brand/thunder-tiger"
 number = "PD0873"
 name = "Ball Bearing (2), 4x8x3mm"
 name_source = "manual"
-documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
+documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", "doc/thunder-tiger/rcscrapyard-zk2-6551-exploded"]
 category = "bearing"
 pack_qty = 2
 pack_qty_basis = "name"
 fits = [
   { kit = "kit/thunder-tiger/ts4n-plus-3-5", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
   { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+  { kit = "kit/thunder-tiger/zk2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-zk2-6551-exploded" },
 ]
 equivalent_to = [
   { spec = "spec/bearing/4x8x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
