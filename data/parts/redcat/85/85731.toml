@@ -1,10 +1,15 @@
 id = "part/redcat/85731"
 brand = "brand/redcat"
 number = "85731"
-name = "85731"
+name = "Front Lower Suspension Arm"
 seen_by = "2017-12-13"
 seen_by_source = "https://web.archive.org/web/20171213041536/http://www.redcatracing.com/85731.jpg"
-category = "misc"
-category_source = "fallback"
+category = "suspension"
 documents = ["doc/redcat/hurricane-xte-manual"]
 notes = "The scanned manual was read as a side only (\"Front Lower\"); no source gives the full name."
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/85731", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
+]

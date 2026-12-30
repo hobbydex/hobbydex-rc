@@ -1,14 +1,17 @@
 id = "part/redcat/85751"
 brand = "brand/redcat"
 number = "85751"
-name = "85751"
+name = "Front Upper Inside Hinge Pins 51mm 2P & Rear Lower Outside Hinge Pins 49.5mm 2P"
 gtin = "609132449925"
 seen_by = "2020-10-01"
 seen_by_source = "https://web.archive.org/web/20201001160351/https://www.redcatracing.com/products/85751"
-category = "misc"
-category_source = "fallback"
+category = "pin"
 documents = ["doc/redcat/hurricane-xte-manual"]
 notes = "The scanned manual was read as a side only (\"Front Lower\"); no source gives the full name."
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20201001160351/https://www.redcatracing.com/products/85751", kind = "archive" },
+]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/85751", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

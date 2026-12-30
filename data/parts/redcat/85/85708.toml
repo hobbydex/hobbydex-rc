@@ -1,14 +1,16 @@
 id = "part/redcat/85708"
 brand = "brand/redcat"
 number = "85708"
-name = "85708"
+name = "Front Top Plate"
 gtin = "609132450198"
 seen_by = "2020-09-27"
 seen_by_source = "https://web.archive.org/web/20200927141638/https://www.redcatracing.com/products/85708"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "chassis"
 documents = ["doc/redcat/monsoon-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200927141638/https://www.redcatracing.com/products/85708", kind = "archive" },
+]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/85708", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

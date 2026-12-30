@@ -1,14 +1,17 @@
 id = "part/redcat/85761"
 brand = "brand/redcat"
 number = "85761"
-name = "85761"
+name = "Fuel Filter Holder + Splash Guard"
 gtin = "609132451478"
 seen_by = "2020-09-28"
 seen_by_source = "https://web.archive.org/web/20200928060037/https://www.redcatracing.com/products/85761"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "engine-fuel"
+category_source = "curated"
 documents = ["doc/redcat/hurricane-xte-manual", "doc/redcat/monsoon-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200928060037/https://www.redcatracing.com/products/85761", kind = "archive" },
+]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/85761", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

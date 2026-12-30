@@ -1,14 +1,18 @@
 id = "part/redcat/85711"
 brand = "brand/redcat"
 number = "85711"
-name = "85711"
+name = "Wheel Hex. + Nuts"
 gtin = "609132461583"
 seen_by = "2020-09-27"
 seen_by_source = "https://web.archive.org/web/20200927134602/https://www.redcatracing.com/products/85711"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "drivetrain"
 documents = ["doc/redcat/hurricane-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200927134602/https://www.redcatracing.com/products/85711", kind = "archive" },
+]
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/85711", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

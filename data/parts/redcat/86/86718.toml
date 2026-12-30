@@ -1,14 +1,18 @@
 id = "part/redcat/86718"
 brand = "brand/redcat"
 number = "86718"
-name = "86718"
+name = "Vertical Dogbones"
 gtin = "609132464881"
 seen_by = "2020-08-11"
 seen_by_source = "https://web.archive.org/web/20200811133845/https://www.redcatracing.com/products/86718"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "drivetrain"
 documents = ["doc/redcat/monsoon-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200811133845/https://www.redcatracing.com/products/86718", kind = "archive" },
+]
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/86718", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

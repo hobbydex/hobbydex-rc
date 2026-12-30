@@ -1,10 +1,12 @@
 id = "part/redcat/85795"
 brand = "brand/redcat"
 number = "85795"
-name = "85795"
+name = "Radio Plate Posts"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925153710/https://dealer.redcatracing.com/manuals/94885-HurricaneXTR.XTEManual.pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "chassis"
 documents = ["doc/redcat/hurricane-xte-manual"]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/85795", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
+]

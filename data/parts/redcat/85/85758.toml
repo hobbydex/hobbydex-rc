@@ -1,14 +1,18 @@
 id = "part/redcat/85758"
 brand = "brand/redcat"
 number = "85758"
-name = "85758"
+name = "Wing Stay"
 gtin = "609132451447"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925135204/https://www.redcatracing.com/products/85758"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "wing"
 documents = ["doc/redcat/hurricane-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200925135204/https://www.redcatracing.com/products/85758", kind = "archive" },
+]
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/85758", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

@@ -1,8 +1,12 @@
 id = "part/redcat/H036"
 brand = "brand/redcat"
 number = "H036"
-name = "H036"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+name = "Ball Bearing 8x16x5"
+category = "bearing"
 documents = ["doc/redcat/rockslide-rs-10-manual"]
+name_source = "manual"
+pack_qty = 6
+pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/bearing/8x16x5", match = "functional", notes = "Size from the name" },
+]

@@ -1,13 +1,19 @@
 id = "part/redcat/24602"
 brand = "brand/redcat"
 number = "24602"
-name = "24602"
+name = "Main Drive Ball Bearings (2x6x2.5mm) x2, Wheel Shaft Ball Bearings (5x8x3mm) x8, Diff. Ball Bearings (6x10x3mm) x4"
 seen_by = "2017-10-31"
 seen_by_source = "https://web.archive.org/web/20171031061120/http://www.redcatracing.com:80/24602-Upgrade-Parts"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "bearing"
 documents = ["doc/redcat/sumo-rc-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20171031061120/http://www.redcatracing.com:80/24602-Upgrade-Parts", kind = "archive" },
 ]
+name_source = "manual"
+includes = [
+  { spec = "spec/bearing/2x6x2.5", qty = 2, source = "doc/redcat/sumo-rc-manual" },
+  { spec = "spec/bearing/5x8x3", qty = 8, source = "doc/redcat/sumo-rc-manual" },
+  { spec = "spec/bearing/6x10x3", qty = 4, source = "doc/redcat/sumo-rc-manual" },
+]
+pack_qty = 14
+pack_qty_basis = "includes"

@@ -1,8 +1,14 @@
 id = "part/redcat/E310"
 brand = "brand/redcat"
 number = "E310"
-name = "E310"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+name = "Rechargeable Battery Pack 7.2V, 1800mAh"
+category = "battery"
 documents = ["doc/redcat/rockslide-rs-10-manual"]
+name_source = "manual"
+capacity_mah = 1800
+voltage = 7.2
+
+[unstated]
+chemistry = "doc/redcat/rockslide-rs-10-manual"
+cells = "doc/redcat/rockslide-rs-10-manual"
+connector = "doc/redcat/rockslide-rs-10-manual"

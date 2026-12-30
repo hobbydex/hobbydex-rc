@@ -1,10 +1,15 @@
 id = "part/redcat/86704"
 brand = "brand/redcat"
 number = "86704"
-name = "86704"
+name = "Rear Lower Suspension Arms"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925170359/https://dealer.redcatracing.com/manuals/94886-MonsoonXTR.XTEManual.pdf"
-category = "misc"
-category_source = "fallback"
+category = "suspension"
 documents = ["doc/redcat/monsoon-xte-manual"]
 notes = "The scanned manual was read as a side only (\"Front Lower\"); no source gives the full name."
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/86704", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
+]
