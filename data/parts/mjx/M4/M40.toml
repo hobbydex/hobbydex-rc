@@ -2,8 +2,11 @@ id = "part/mjx/M40"
 brand = "brand/mjx"
 number = "M40"
 name = "M4 Wheel Lock Nut"
-documents = ["doc/mjx/mjx-rc-14301-14302-169", "doc/mjx/mjx-rc-14304-186", "doc/mjx/mjx-rc-16208-16209-16210-190", "doc/mjx/mjx-rc-16207-191", "doc/mjx/mjx-rc-14210-195"]
+documents = ["doc/mjx/mjx-rc-14301-14302-169", "doc/mjx/mjx-rc-14304-186", "doc/mjx/mjx-rc-16208-16209-16210-190", "doc/mjx/mjx-rc-16207-191", "doc/mjx/mjx-rc-14210-195", "doc/mjx/mjx-rc-14303-192", "doc/mjx/mjx-rc-14302-193", "doc/mjx/mjx-rc-14209-194", "doc/mjx/mjx-rc-14211-196", "doc/mjx/mjx-rc-10208-197", "doc/mjx/mjx-rc-h12y-h12y-198", "doc/mjx/mjx-rc-h12p-199", "doc/mjx/mjx-rc-12212-200", "doc/mjx/mjx-rc-h8p-201", "doc/mjx/mjx-rc-14208-203", "doc/mjx/mjx-rc-14207-204", "doc/mjx/mjx-rc-7304-205", "doc/mjx/mjx-rc-7303-206", "doc/mjx/mjx-rc-10303-207", "doc/mjx/mjx-rc-10304-208", "doc/mjx/mjx-rc-16212-16213-16218-214", "doc/mjx/mjx-14212-216"]
 name_source = "manual"
 category = "nut"
 pack_qty = 8
 pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/nut/m4-wheel", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]

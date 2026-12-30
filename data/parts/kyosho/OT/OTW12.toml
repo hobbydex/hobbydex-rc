@@ -6,7 +6,9 @@ seen_by = "2004-12-04"
 seen_by_source = "https://web.archive.org/web/20041204142659/http://www.kyosho.com:80/manuals/30101-manual.pdf"
 gtin = "4955439610220"
 category = "turnbuckle"
-documents = ["doc/kyosho/otw12-product-page"]
+pack_qty = 2
+pack_qty_basis = "manual"
+documents = ["doc/kyosho/otw12-product-page", "doc/kyosho/rcscrapyard-ultima-pro-3119-manual"]
 fits = [
   { kit = "kit/kyosho/inferno-gt2", type = "direct", source = "doc/kyosho/31833-t01-inferno-gt2-rs-spop" },
   { kit = "kit/kyosho/inferno-gt2-ve", type = "direct", source = "doc/kyosho/30935-mm01-infernogt2veracespec-spop" },
@@ -30,6 +32,9 @@ fits = [
   { kit = "kit/kyosho/ultima-rb", type = "direct", source = "doc/kyosho/30072-ep-ultimarb-sports-p" },
   { kit = "kit/kyosho/turbo-optima", type = "direct", source = "doc/kyosho/30623-mm02-spop" },
   { kit = "kit/kyosho/lazer-zx-s", type = "direct", source = "doc/kyosho/30075-lazerzx-evo-p" },
+  { kit = "kit/kyosho/lazer-zx-r", type = "direct", source = "doc/kyosho/rcscrapyard-lazer-zxr-3147-manual" },
+  { kit = "kit/kyosho/ultima-pro", type = "direct", source = "doc/kyosho/rcscrapyard-ultima-pro-3119-manual" },
+  { kit = "kit/kyosho/inferno-10", type = "direct", source = "doc/kyosho/rcscrapyard-inferno-10-31345-31431-manual" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/otw12.html" },

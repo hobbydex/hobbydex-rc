@@ -4,7 +4,7 @@ brand = "brand/kyosho"
 number = "32809CR"
 name = "Ferrari 360 Challenge"
 status = "discontinued"
-depicts = { make = "Ferrari", model = "360 Challenge" }
+depicts = { make = "Ferrari", model = "360 Challenge", wikidata = "Q117235", wikipedia = "Ferrari 360" }
 seen_by = "2019-07"
 seen_by_source = "https://web.archive.org/web/20190722051826/https://rc.kyosho.com/en/32809cr.html"
 gtin = "4548565160303"
@@ -28,4 +28,7 @@ contains = [
   { part = "part/kyosho/MZ6BK-09", role = "listed", source = "doc/kyosho/32809cr-product-page" },
   { part = "part/kyosho/MZ9PB", role = "listed", source = "doc/kyosho/32809cr-product-page" },
   { part = "part/kyosho/MZPP331CR", role = "listed", source = "doc/kyosho/32809cr-product-page" },
+]
+links = [
+  { site = "Kyosho", url = "https://rc.kyosho.com/en/32809cr.html" },
 ]

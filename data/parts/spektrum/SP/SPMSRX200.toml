@@ -2,6 +2,8 @@ id = "part/spektrum/SPMSRX200"
 brand = "brand/spektrum"
 number = "SPMSRX200"
 name = "SRX200 2-Channel Receiver"
+seen_by = "2017-02"
+seen_by_source = "doc/losi/los01009-manual-en"
 name_source = "manual"
 category = "radio"
 documents = ["doc/axial/axi03001-manual-multi", "doc/axial/axi03002-manual-multi", "doc/axial/axi03019-manual-multi", "doc/axial/axi90074-manual-en", "doc/ecx/ecx03055-manual-en", "doc/ecx/ecx03056-manual-en", "doc/ecx/ecx03431-manual-en", "doc/ecx/ecx03433-manual-en", "doc/losi/los01009-manual-en", "doc/losi/los03015-manual-en", "doc/losi/los03022t1-t2-manual-en", "doc/losi/los03024t1-t2-manual-en"]
@@ -9,4 +11,7 @@ channels = 2
 fits = [
   { kit = "kit/ecx/brutus", type = "direct", source = "doc/ecx/ecx03055-manual-en" },
   { kit = "kit/losi/mini-8ight-db", type = "direct", source = "doc/losi/los01009-manual-en" },
+]
+links = [
+  { site = "Horizon Hobby (Internet Archive)", url = "https://web.archive.org/web/20201112030037/https://www.horizonhobby.com/product/srx200-3ch-2.4ghz-fhss-receiver/SPMSRX200.html", kind = "archive" },
 ]

@@ -10,6 +10,8 @@ pack_qty_basis = "name"
 fits = [
   { kit = "kit/absima/ab-v2", type = "direct", source = "doc/absima/spares-ab-v2" },
   { kit = "kit/absima/at-v2", type = "direct", source = "doc/absima/spares-at-v2" },
+  { kit = "kit/absima/ab2-4-ab3-4", type = "replaces", replaces = "part/absima/1230284", source = "doc/absima/12205-manual", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/absima/at2-4-at3-4", type = "replaces", replaces = "part/absima/1230284", source = "doc/absima/12206-manual", notes = "Same part in another material (link_upgrades.py)" },
 ]
 category = "shock"
 shock_part = "complete"

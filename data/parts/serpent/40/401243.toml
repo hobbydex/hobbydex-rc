@@ -2,6 +2,8 @@ id = "part/serpent/401243"
 brand = "brand/serpent"
 number = "401243"
 name = "Perfect pinion gear 64P 35T"
+seen_by = "2007-11-17"
+seen_by_source = "https://web.archive.org/web/20071117103910/http://www.serpent.com:80/product/401243/"
 fits = [
   { kit = "kit/serpent/s120", type = "direct", source = "doc/serpent/410001-old-4926" },
 ]
@@ -9,3 +11,9 @@ category = "pinion"
 teeth = 35
 pitch_dp = 64
 documents = ["doc/serpent/410001-old-4926"]
+equivalent_to = [
+  { spec = "spec/pinion/64dp-35t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unstated]
+bore = "doc/serpent/410001-old-4926"

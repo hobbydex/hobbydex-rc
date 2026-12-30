@@ -1,13 +1,12 @@
 id = "part/g-force/GKP121"
 brand = "brand/g-force"
 number = "GKP121"
-name = "0477 12x1,.5mm x 2 0-Ring 12x1.5mm"
-seen_by = "2026"
-seen_by_source = "doc/g-force/gk201-manual"
-notes = "Name read by OCR from a scanned g-force manual; verify before relying on exact wording"
-name_source = "ocr"
-documents = ["doc/g-force/gk201-manual"]
-pack_qty = 2
-pack_qty_basis = "name"
-category = "misc"
-category_source = "fallback"
+name = "O-Ring 12x1.5mm"
+seen_by = "2025-03"
+seen_by_source = "doc/g-force/gk200-genova2-manual"
+name_source = "manual"
+documents = ["doc/g-force/gk201-manual", "doc/g-force/gk050-xtrada-explodedview", "doc/g-force/gk050-xtrada-manual", "doc/g-force/gk200-genova2-explodedview", "doc/g-force/gk200-genova2-manual"]
+category = "o-ring-seal"
+equivalent_to = [
+  { spec = "spec/o-ring/12x1.5", match = "functional" },
+]

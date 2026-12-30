@@ -6,6 +6,7 @@ seen_by = "2011-07-05"
 seen_by_source = "https://web.archive.org/web/20110705214925/http://www.serpent.com:80/product/401368/"
 fits = [
   { kit = "kit/serpent/s411", type = "direct", source = "doc/serpent/s411-team-spares" },
+  { kit = "kit/serpent/eryx-411", type = "replaces", replaces = "part/serpent/401607", source = "doc/serpent/400013-old-5626", notes = "Same part in another material (link_upgrades.py)" },
 ]
 links = [
   { site = "Serpent", url = "https://serpent.com/products/ser401368" },

@@ -1,0 +1,21 @@
+id = "part/schumacher/T234"
+brand = "brand/schumacher"
+number = "T234"
+name = "22T Pinion - 48 D.P."
+name_source = "manual"
+category = "pinion"
+category_source = "curated"
+documents = ["doc/schumacher/procat-manual"]
+fits = [
+  { kit = "kit/schumacher/procat", type = "direct", source = "doc/schumacher/procat-manual" },
+]
+former_numbers = ["T234P"]
+notes = "The kit contents list of the ProCat prints it as T234P"
+teeth = 22
+pitch_dp = 48
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Procat_manual.pdf"
+
+[unstated]
+bore = "doc/schumacher/procat-manual"

@@ -1,0 +1,27 @@
+id = "part/amewi/004-11120"
+brand = "brand/amewi"
+number = "004-11120"
+name = "Motor pinion 18 teeth module 0.6"
+seen_by = "2022-01-16"
+seen_by_source = "https://web.archive.org/web/20220116231059/https://amewi.com/Motorritzel-18-Zaehne-Modul-06"
+gtin = "4260476351167"
+name_de = "Motorritzel 18 Zähne Modul 0,6"
+name_source = "manufacturer"
+links = [
+  { site = "Amewi", url = "https://amewi.com/Motorritzel-18-Zaehne-Modul-06" },
+]
+notes = "English translated by Hobbydex from the maker's German name (name_de)."
+provenance = "Colour read from the maker's product photo"
+category = "pinion"
+teeth = 18
+module = 0.6
+fits = [
+  { kit = "kit/amewi/t-head", type = "direct", source = "doc/amewi/parts-list-304" },
+  { kit = "kit/amewi/t-head-pro", type = "direct", source = "doc/amewi/parts-list-305" },
+  { kit = "kit/amewi/terminator-pro", type = "direct", source = "doc/amewi/parts-list-327" },
+  { kit = "kit/amewi/terminator", type = "direct", source = "doc/amewi/parts-list-330" },
+]
+color = "gold"
+equivalent_to = [
+  { spec = "spec/pinion/mod0.6-18t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

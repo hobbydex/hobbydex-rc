@@ -7,9 +7,9 @@ pack_qty_basis = "name"
 seen_by = "2010-02-06"
 seen_by_source = "https://web.archive.org/web/20100206190051/http://www.racing-cars.com:80/scp/Old_Cars_and_Parts/search.asp?subcatid=162&templateid=69&sortname1=partno"
 gtin = "5051294010997"
-notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording"
+notes = "Name read by OCR from a scanned schumacher manual; verify before relying on exact wording. Schumacher's older manuals print it as T650T"
 name_source = "ocr"
-documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-kd-spares-archive", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-k2-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/cougar-kc-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/cougar-kr-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive"]
+documents = ["doc/schumacher/cat-k1-aero-manual", "doc/schumacher/cougar-kd-spares-archive", "doc/schumacher/cougar-kf-spares-archive", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-k2-spares-archive", "doc/schumacher/cat-l1-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/cougar-kc-spares-archive", "doc/schumacher/cougar-kf2-spares-archive", "doc/schumacher/cougar-kr-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive", "doc/schumacher/bosscat-manual", "doc/schumacher/procat-manual"]
 category = "tire"
 fits = [
   { kit = "kit/schumacher/cougar-kd", type = "direct", source = "doc/schumacher/cougar-kd-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
@@ -32,6 +32,11 @@ compound = "Soft"
 position = "rear"
 mounting = "unmounted"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/full-spike-2-rear-tyres-yellow-cat-pr-t650" } ]
+former_numbers = ["T650T"]
+former_ids = ["part/schumacher/T650T"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Procat_manual.pdf"
 
 [unstated]
 size = "https://www.racing-cars.com/wheels-tyres/off-road-tyres/full-spike-2-rear-tyres-yellow-cat-pr-t650"
