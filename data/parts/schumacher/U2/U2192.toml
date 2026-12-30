@@ -1,0 +1,18 @@
+id = "part/schumacher/U2192"
+brand = "brand/schumacher"
+number = "U2192"
+name = "Silver Shock Springs - SST; rate 35 (pr)"
+name_source = "manual"
+documents = ["doc/schumacher/axis-exploded", "doc/schumacher/axis2-exploded"]
+category = "shock-spring"
+pack_qty = 2
+pack_qty_basis = "name"
+color = "silver"
+fits = [
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-exploded" },
+]
+former_numbers = ["U2192C"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/axis_exploded.pdf"

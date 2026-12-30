@@ -1,0 +1,19 @@
+id = "part/schumacher/U1926"
+brand = "brand/schumacher"
+number = "U1926"
+name = "Yellow Shock Springs - SST; rate 25 (pr)"
+name_source = "manual"
+documents = ["doc/schumacher/axis-exploded", "doc/schumacher/axis2-exploded", "doc/schumacher/sstsportexplode"]
+category = "shock-spring"
+pack_qty = 2
+pack_qty_basis = "name"
+color = "yellow"
+fits = [
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-exploded" },
+  { kit = "kit/schumacher/sst-sport", type = "direct", source = "doc/schumacher/sstsportexplode" },
+]
+former_numbers = ["U1926R"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/axis_exploded.pdf"

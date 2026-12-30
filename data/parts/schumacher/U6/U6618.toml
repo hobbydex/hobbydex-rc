@@ -1,0 +1,15 @@
+id = "part/schumacher/U6618"
+brand = "brand/schumacher"
+number = "U6618"
+name = "SST Med \"Sponges\""
+name_source = "manual"
+documents = ["doc/schumacher/axis-exploded", "doc/schumacher/sstsportexplode"]
+category = "tire"
+fits = [
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded" },
+  { kit = "kit/schumacher/sst-sport", type = "direct", source = "doc/schumacher/sstsportexplode" },
+]
+former_numbers = ["U6618I"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/axis_exploded.pdf"
