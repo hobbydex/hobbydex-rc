@@ -2,6 +2,8 @@ id = "part/hobbytech/KN-BRUSH-WP-1060"
 brand = "brand/hobbytech"
 number = "KN-BRUSH-WP-1060"
 name = "Konect brushed ESC 60 amp waterproof"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_fr = "Variateur 60 amp étanche brushed konect"
 name_source = "manual"
 documents = ["doc/hobbytech/rogue-terra-brushed-guide-de-ref"]
@@ -9,3 +11,6 @@ category = "esc"
 current_a = 60
 waterproof = true
 motor_type = "brushed"
+rebrand_of = [
+  { part = "part/hobbywing/30120200", notes = "The number gives Hobbywing's model code \"WP-1060\" (QuicRun WP 1060 Brushed); firmware, plug or packaging may differ (link_rebrands.py)" },
+]

@@ -2,6 +2,8 @@ id = "part/serpent/120136"
 brand = "brand/serpent"
 number = "120136"
 name = "Motor-pinion alu hard 64P / 49T"
+seen_by = "2013-04-13"
+seen_by_source = "https://web.archive.org/web/20130413213304/http://serpent.com/product/120136/"
 fits = [
   { kit = "kit/serpent/eryx-411", type = "direct", source = "doc/serpent/400016-options" },
 ]
@@ -11,4 +13,8 @@ pitch_dp = 64
 documents = ["doc/serpent/400016-options"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/120136/" },
+]
+material = "aluminium"
+equivalent_to = [
+  { spec = "spec/pinion/64dp-49t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]

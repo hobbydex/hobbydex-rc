@@ -2,10 +2,15 @@ id = "part/team-associated/3616"
 brand = "brand/team-associated"
 number = "3616"
 name = "Setscrew, 10-32 x 1/4 in, and 3/32 in Allen Wrench"
+seen_by = "1982"
+seen_by_source = "doc/team-associated/4001-rc12i-manual"
 category = "screw"
 category_source = "curated"
 name_source = "manual"
 documents = ["doc/team-associated/4001-rc12i-manual"]
 fits = [
   { kit = "kit/team-associated/rc12", type = "direct", source = "doc/team-associated/4001-rc12i-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/unf-10-32x1-4in-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

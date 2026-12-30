@@ -2,6 +2,8 @@ id = "part/dynamite/DYN1080EC"
 brand = "brand/dynamite"
 number = "DYN1080EC"
 name = "Speedpack 7.2V 4500mAh Ni-MH 6-Cell Flat with EC3 Connector"
+seen_by = "2013-03-25"
+seen_by_source = "https://web.archive.org/web/20130325072207/http://www.horizonhobby.com/products/aux-DYN1080EC"
 name_source = "manual"
 category = "battery"
 documents = ["doc/vaterra/vtr03102-manual-en"]
@@ -13,3 +15,6 @@ fits = [
   { kit = "kit/vaterra/v100", type = "direct", source = "doc/vaterra/vtr03102-manual-en" },
 ]
 voltage = 7.2
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-4500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]

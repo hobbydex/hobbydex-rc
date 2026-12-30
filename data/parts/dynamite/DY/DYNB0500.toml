@@ -2,6 +2,8 @@ id = "part/dynamite/DYNB0500"
 brand = "brand/dynamite"
 number = "DYNB0500"
 name = "7.4V 5200mAh LiPo Receiver Pack"
+seen_by = "2014-12-13"
+seen_by_source = "https://web.archive.org/web/20141213081908/http://www.horizonhobby.com:80/product/great-gifts-for-great-people--1/holiday-2014/specials/1-5-5ive-t-4wd-off-road-truck-black-bind-n-drive-losb0019blkbd"
 name_source = "manual"
 category = "battery"
 documents = ["doc/losi/los05002-manual-multi"]
@@ -13,6 +15,11 @@ fits = [
 ]
 voltage = 7.4
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unstated]
 connector = "doc/losi/los05002-manual-multi"
 c-rating = "doc/losi/los05002-manual-multi"

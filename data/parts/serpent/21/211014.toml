@@ -4,8 +4,15 @@ number = "211014"
 name = "Speed controller DS-8 150A WP"
 name_source = "manual"
 category = "esc"
+motor_type = "brushless"
+waterproof = true
+current_a = 150
 fits = [
   { kit = "kit/serpent/cobra-truggy-e", type = "direct", source = "doc/serpent/600039-cobra-truggy-e-rtr-manual" },
 ]
 documents = ["doc/serpent/600039-b-old-6540", "doc/serpent/600039-cobra-truggy-e-rtr-manual", "doc/serpent/dragon-rc-ds-8-150a-speed-controller-manual"]
 provenance = "Name from the speed controller's own manual (RTR-ESC-DS-8-150A-WP-MANUAL.pdf) on Serpent's page for the 600039 manual"
+
+[unstated]
+cells = "doc/serpent/600039-b-old-6540"
+connector = "doc/serpent/600039-b-old-6540"

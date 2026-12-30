@@ -1,0 +1,16 @@
+id = "part/absima/1330747"
+brand = "brand/absima"
+number = "1330747"
+name = "Button Head Screws M3*25"
+category = "screw"
+fits = [
+  { kit = "kit/absima/cr1-8", type = "direct", source = "doc/absima/13004-manual" },
+]
+name_source = "manual"
+documents = ["doc/absima/13004-manual"]
+equivalent_to = [
+  { spec = "spec/screw/m3x25-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/absima/13004-manual"

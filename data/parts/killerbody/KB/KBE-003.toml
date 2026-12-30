@@ -1,0 +1,19 @@
+id = "part/killerbody/KBE-003"
+brand = "brand/killerbody"
+number = "KBE-003"
+name = "Flysky 2in1 40A/200A ESC receiver and light control FS-R4D-ESC-BS"
+category = "esc"
+peak_current_a = 200
+current_a = 40
+name_source = "manual"
+fits = [
+  { kit = "kit/killerbody/venus", type = "direct", source = "doc/killerbody/48837r-manual" },
+]
+documents = ["doc/killerbody/48837r-manual"]
+
+rebrand_of = [
+  { part = "part/flysky/FS-R4D-ESC-BS", notes = "The name gives FlySky's model code \"FS-R4D-ESC-BS\" (FS-R4D-ESC-BS); firmware, plug or packaging may differ (link_rebrands.py)" },
+]
+[unstated]
+cells = "doc/killerbody/48837r-manual"
+connector = "doc/killerbody/48837r-manual"

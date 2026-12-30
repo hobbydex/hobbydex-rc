@@ -2,6 +2,8 @@ id = "part/serpent/401250"
 brand = "brand/serpent"
 number = "401250"
 name = "Perfect pinion gear 64P 42T"
+seen_by = "2007-12-24"
+seen_by_source = "https://web.archive.org/web/20071224014507/http://www.serpent.com:80/product/401250/"
 fits = [
   { kit = "kit/serpent/s240", type = "direct", source = "doc/serpent/420001-spares" },
 ]
@@ -11,4 +13,7 @@ pitch_dp = 64
 documents = ["doc/serpent/420001-spares"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/401250/" },
+]
+equivalent_to = [
+  { spec = "spec/pinion/64dp-42t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
 ]

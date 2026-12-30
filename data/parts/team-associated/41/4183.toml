@@ -2,6 +2,8 @@ id = "part/team-associated/4183"
 brand = "brand/team-associated"
 number = "4183"
 name = "Screws, 8-32 x 1/2 in, round head, aluminum"
+seen_by = "1982"
+seen_by_source = "doc/team-associated/4001-rc12i-manual"
 category = "screw"
 category_source = "curated"
 name_source = "manual"
@@ -9,3 +11,7 @@ documents = ["doc/team-associated/4001-rc12i-manual"]
 fits = [
   { kit = "kit/team-associated/rc12", type = "direct", source = "doc/team-associated/4001-rc12i-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/screw/unc-8-32x1-2in-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+material = "aluminium"

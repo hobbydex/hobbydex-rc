@@ -2,6 +2,7 @@ id = "part/schumacher/U3652"
 brand = "brand/schumacher"
 number = "U3652"
 name = "Pinion; Hard Alloy 64dp - 52T"
+gtin = "5051294041564"
 seen_by = "2025-07-20"
 seen_by_source = "https://web.archive.org/web/20250720191057/https://www.racing-cars.com/1-10th-touring/mi6evo/pinion-hard-alloy-64dp-52t-u3652?returnurl=%2F1-10th-touring%2Fmi6evo%2F"
 name_source = "manual"
@@ -12,4 +13,10 @@ material = "aluminium"
 documents = ["doc/schumacher/mi10-instruction-manual"]
 equivalent_to = [
   { spec = "spec/pinion/64dp-52t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+links = [
+  { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-touring/mi6evo/pinion-hard-alloy-64dp-52t-u3652" },
+]
+fits = [
+  { kit = "kit/schumacher/mi6evo", type = "direct", source = "doc/schumacher/shop", notes = "Filed under the Mi6evo in the maker's shop (https://www.racing-cars.com/1-10th-touring/mi6evo/pinion-hard-alloy-64dp-52t-u3652)" },
 ]

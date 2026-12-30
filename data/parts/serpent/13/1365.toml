@@ -9,3 +9,6 @@ pack_qty = 10
 pack_qty_basis = "manual"
 category = "bearing"
 documents = ["doc/serpent/803005-old-4718"]
+equivalent_to = [
+  { spec = "spec/bearing/12x18x4", match = "close", notes = "Width not stated in the name; 4 mm is the standard width of a 12x18 bearing (6701)" },
+]

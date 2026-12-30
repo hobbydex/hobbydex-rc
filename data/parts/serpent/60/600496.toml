@@ -2,11 +2,16 @@ id = "part/serpent/600496"
 brand = "brand/serpent"
 number = "600496"
 name = "Upright L+R V2 alu"
+seen_by = "2011-11-21"
+seen_by_source = "https://web.archive.org/web/20111121041724/http://www.serpent.com:80/product/600496"
 fits = [
   { kit = "kit/serpent/cobra-811-be", type = "direct", source = "doc/serpent/600016-options" },
+  { kit = "kit/serpent/cobra-811", type = "replaces", replaces = "part/serpent/600125", source = "doc/serpent/600002-options", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-811", type = "replaces", replaces = "part/serpent/600476", source = "doc/serpent/600002-options", notes = "Same part in another material (link_upgrades.py)" },
 ]
 category = "suspension"
 documents = ["doc/serpent/600016-options"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/600496/" },
 ]
+material = "aluminium"

@@ -1,0 +1,23 @@
+id = "part/ruddog/RP-0914"
+brand = "brand/ruddog"
+number = "RP-0914"
+name = "Racing RR2 480mAh 100C/50C 7.4V 24mm 1/28th Pack LiPo Battery"
+category = "battery"
+gtin = "4052133038753"
+weight_g = 22
+dimensions_mm = [44.5, 24, 13]
+documents = ["doc/ruddog/store"]
+links = [
+  { site = "RUDDOG", url = "https://www.ruddog.eu/RUDDOG-Racing-RR2-480mAh-100C-50C-74V-24mm-1-28th-Pack-LiPo-Battery_1" },
+]
+chemistry = "lipo"
+cells = 2
+voltage = 7.4
+capacity_mah = 480
+c_rating = 50
+connector = "2mm bullet"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-480mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]

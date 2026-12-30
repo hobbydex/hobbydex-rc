@@ -2,8 +2,13 @@ id = "part/serpent/600482"
 brand = "brand/serpent"
 number = "600482"
 name = "Wheelaxle RR alu V2"
+seen_by = "2011-11-12"
+seen_by_source = "https://web.archive.org/web/20111112132703/http://www.serpent.com:80/product/600482"
 fits = [
   { kit = "kit/serpent/cobra-gt-e", type = "direct", source = "doc/serpent/600051-options" },
+  { kit = "kit/serpent/cobra-811-be", type = "replaces", replaces = "part/serpent/600474", source = "doc/serpent/600004-old-5296", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-gt", type = "replaces", replaces = "part/serpent/600474", source = "doc/serpent/600047-options", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-truggy-e", type = "replaces", replaces = "part/serpent/600474", source = "doc/serpent/600033-options", notes = "Same part in another material (link_upgrades.py)" },
 ]
 pack_qty = 2
 pack_qty_basis = "page"
@@ -12,3 +17,4 @@ documents = ["doc/serpent/600051-options"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/600482/" },
 ]
+material = "aluminium"

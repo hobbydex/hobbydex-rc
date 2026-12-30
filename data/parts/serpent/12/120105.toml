@@ -2,6 +2,8 @@ id = "part/serpent/120105"
 brand = "brand/serpent"
 number = "120105"
 name = "Motor-pinion alu hard 64P / 18T"
+seen_by = "2021-07-31"
+seen_by_source = "https://web.archive.org/web/20210731020310/https://oldmain.serpent.com/product/120105/"
 fits = [
   { kit = "kit/serpent/s411", type = "direct", source = "doc/serpent/400006-old-5558" },
 ]
@@ -9,3 +11,7 @@ category = "pinion"
 teeth = 18
 pitch_dp = 64
 documents = ["doc/serpent/400006-old-5558"]
+material = "aluminium"
+equivalent_to = [
+  { spec = "spec/pinion/64dp-18t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
