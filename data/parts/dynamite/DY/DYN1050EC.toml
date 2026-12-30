@@ -2,6 +2,8 @@ id = "part/dynamite/DYN1050EC"
 brand = "brand/dynamite"
 number = "DYN1050EC"
 name = "Speedpack 7.2V 1800mAh Ni-MH 6-Cell Flat with EC3 Connector"
+seen_by = "2013-03-25"
+seen_by_source = "https://web.archive.org/web/20130325035440/http://www.horizonhobby.com/products/speedpack-1800mah-ni-mh-6-cell-flat-with-ec3-conn-DYN1050EC"
 name_source = "manual"
 category = "battery"
 documents = ["doc/ecx/ecx03028-manual-multi", "doc/ecx/ecx03048-manual-en"]
@@ -13,3 +15,6 @@ fits = [
   { kit = "kit/ecx/amp-mt", type = "direct", source = "doc/ecx/ecx03028-manual-multi" },
 ]
 voltage = 7.2
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-1800mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]

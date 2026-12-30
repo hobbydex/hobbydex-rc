@@ -5,9 +5,11 @@ name = "Rod Set"
 status = "discontinued"
 gtin = "4955439603413"
 category = "suspension"
-documents = ["doc/kyosho/la24-product-page"]
+documents = ["doc/kyosho/la24-product-page", "doc/kyosho/rcscrapyard-ultima-pro-3119-manual"]
 fits = [
   { kit = "kit/kyosho/inferno-tr-15", type = "direct", source = "doc/kyosho/31091-inferno-tr15-p" },
+  { kit = "kit/kyosho/lazer-zx", type = "direct", source = "doc/kyosho/rcscrapyard-kyosho-lazer-zx-manual" },
+  { kit = "kit/kyosho/ultima-pro", type = "direct", source = "doc/kyosho/rcscrapyard-ultima-pro-3119-manual" },
 ]
 links = [
   { site = "Kyosho", url = "https://rc.kyosho.com/en/la24.html" },

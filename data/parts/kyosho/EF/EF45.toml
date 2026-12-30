@@ -1,0 +1,13 @@
+id = "part/kyosho/EF45"
+brand = "brand/kyosho"
+number = "EF45"
+name = "Pinion Gear (15T)"
+name_source = "manual"
+documents = ["doc/kyosho/rcscrapyard-plazma-mk-iii-3151-3152-manual"]
+category = "pinion"
+category_source = "curated"
+teeth = 15
+fits = [
+  { kit = "kit/kyosho/plazma-mk3", type = "direct", source = "doc/kyosho/rcscrapyard-plazma-mk-iii-3151-3152-manual", releases = ["release/kyosho/3151"] },
+  { kit = "kit/kyosho/fantom-ep-4wd-ext", type = "direct", source = "doc/kyosho/rcscrapyard-fantom-ep-4wd-extra-manual" },
+]

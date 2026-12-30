@@ -2,6 +2,8 @@ id = "part/dynamite/DYN1473"
 brand = "brand/dynamite"
 number = "DYN1473"
 name = "7.2V 1200mAh Ni-MH Battery Long with EC3 Connector"
+seen_by = "2015-01-02"
+seen_by_source = "https://web.archive.org/web/20150102115838/http://www.horizonhobby.com:80/product/cars-and-trucks/electric-cars-and-trucks/electric-cars-and-trucks/72v-1200mah-ni-mh-battery-long-with-ec3%3A-minis-dyn1473"
 name_source = "manual"
 category = "battery"
 documents = ["doc/losi/los01009-manual-en"]
@@ -13,3 +15,6 @@ fits = [
   { kit = "kit/losi/mini-8ight-db", type = "direct", source = "doc/losi/los01009-manual-en" },
 ]
 voltage = 7.2
+equivalent_to = [
+  { spec = "spec/battery/nimh-6s-1200mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]

@@ -6,8 +6,6 @@ dimensions = { wheelbase_mm = 387, source = "https://www.horizonhobby.com/produc
 links = [{ site = "Axial", url = "https://www.axialadventure.com/product/axial-1-10-rbx10-ryft-4wd-rock-bouncer-kit-gray/AXI03009.html" }]
 name = "RBX10 Ryft 4WD Rock Bouncer Kit, gray"
 kind = "kit"
-power = "brushless"
-power_source = "part/spektrum/SPMXSE1150"
 status = "discontinued"
 announced = "2021-05-06"
 announced_source = "https://www.youtube.com/watch?v=4EzAEseBNBQ"
@@ -123,24 +121,24 @@ contains = [
   { part = "part/losi/LOSA3577", role = "kit", source = "doc/axial/axi03009-ryft-manual-multi", step = "D15" },
   { part = "part/losi/LOSA6940", role = "kit", source = "doc/axial/axi03009-ryft-manual-multi", qty = 21, step = "B1; B4; B5; C7; C10; D3; D7; D8" },
   { part = "part/losi/LOSA6956", role = "kit", source = "doc/axial/axi03009-ryft-manual-multi", qty = 9, step = "B2; C8; D3; D7; D8" },
-  { part = "part/spektrum/SPM5200", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPM9068", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPM9070", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMR5010", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMR5115", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMR5200G", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMR5200O", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMSS6250", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMSS6280", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMX50003S100H5", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMX50003S50H5", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMX50004S100H5", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMX50004S30", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMX50004S50H5", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMXCA200", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMXPS4", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMXPS8HC", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
-  { part = "part/spektrum/SPMXSE1150", role = "kit", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPM5200", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPM9068", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPM9070", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMR5010", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMR5115", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMR5200G", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMR5200O", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMSS6250", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMSS6280", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMX50003S100H5", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMX50003S50H5", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMX50004S100H5", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMX50004S30", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMX50004S50H5", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMXCA200", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMXPS4", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMXPS8HC", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
+  { part = "part/spektrum/SPMXSE1150", role = "option", source = "doc/axial/axi03009-parts-explosion-multi" },
   { part = "part/tlr/TLR245011", role = "kit", source = "doc/axial/axi03009-ryft-manual-multi", qty = 2, step = "D12" },
   { part = "part/tlr/TLR255001", role = "kit", source = "doc/axial/axi03009-ryft-manual-multi", qty = 16, step = "B4" },
   { part = "part/tlr/TLR5900", role = "kit", source = "doc/axial/axi03009-ryft-manual-multi", qty = 4, step = "B6" },

@@ -7,6 +7,10 @@ seen_by_source = "https://web.archive.org/web/20000510050052/http://www.kyosho.c
 fits = [
   { kit = "kit/kyosho/ultima-rb", type = "replaces", source = "doc/kyosho/30073-ep-ultimarb-r-evo-p" },
   { kit = "kit/kyosho/lazer-zx-s", type = "replaces", source = "doc/kyosho/30075-lazerzx-evo-p" },
+  { kit = "kit/kyosho/lazer-zx-r", type = "direct", source = "doc/kyosho/rcscrapyard-lazer-zxr-3147-manual" },
+  { kit = "kit/kyosho/pro-x", type = "direct", source = "doc/kyosho/rcscrapyard-pro-x-30331-30333-manual" },
+  { kit = "kit/kyosho/triumph", type = "direct", source = "doc/kyosho/rcscrapyard-triumph-4301-manual" },
+  { kit = "kit/kyosho/tf-2", type = "direct", source = "doc/kyosho/rcscrapyard-kyosho-pureten-ep-spider-tf2-opel-calibra-v6-dtm-version-30513-manual" },
 ]
 equivalent_to = [
   { spec = "spec/pinion/48dp-24t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
@@ -14,7 +18,7 @@ equivalent_to = [
 category = "pinion"
 teeth = 24
 pitch_dp = 48
-documents = ["doc/kyosho/30073-ep-ultimarb-r-evo-p"]
+documents = ["doc/kyosho/30073-ep-ultimarb-r-evo-p", "doc/kyosho/rcscrapyard-lazer-zxr-3147-manual", "doc/kyosho/rcscrapyard-pro-x-30331-30333-manual"]
 
 [unstated]
 bore = "doc/kyosho/30065-ultima-rt5-sp"

@@ -12,4 +12,12 @@ category = "chassis"
 material = "titanium"
 fits = [
   { kit = "kit/serpent/cobra-gt", type = "direct", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres" },
+  { kit = "kit/serpent/cobra-811", type = "replaces", replaces = "part/serpent/600179", source = "doc/serpent/600001-old-5210", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-811-be", type = "replaces", replaces = "part/serpent/600179", source = "doc/serpent/600005-options", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-gt-e", type = "replaces", replaces = "part/serpent/600179", source = "doc/serpent/600043-cobra-811gt-e-manual-23-07-lowres", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-t-811", type = "replaces", replaces = "part/serpent/600179", source = "doc/serpent/600035-old-5572", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-truggy-e", type = "replaces", replaces = "part/serpent/600179", source = "doc/serpent/600033-old-5940", notes = "Same part in another material (link_upgrades.py)" },
+]
+links = [
+  { site = "Serpent (Internet Archive)", url = "https://web.archive.org/web/20110108024203/http://www.serpent.com:80/product/600273/", kind = "archive" },
 ]

@@ -2,8 +2,13 @@ id = "part/hobbytech/HT-530163"
 brand = "brand/hobbytech"
 number = "HT-530163"
 name = "Servo Saver Ball Bearing 6x10x3mm"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 name_fr = "Roulement de sauve-servo"
 name_source = "manual"
 documents = ["doc/hobbytech/str8straight"]
 category = "bearing"
 category_source = "curated"
+equivalent_to = [
+  { spec = "spec/bearing/6x10x3", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

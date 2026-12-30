@@ -2,6 +2,8 @@ id = "part/dynamite/DYNS1495"
 brand = "brand/dynamite"
 number = "DYNS1495"
 name = "Fuze Sport Brushless Motor: 3300Kv"
+seen_by = "2018-04"
+seen_by_source = "doc/losi/los03013t1-manual-en"
 name_source = "manual"
 category = "motor"
 documents = ["doc/losi/los03013t1-manual-en", "doc/losi/los03017-manual-en"]
@@ -9,6 +11,7 @@ motor_type = "brushless"
 kv = 3300
 fits = [
   { kit = "kit/losi/22s-sct", type = "direct", source = "doc/losi/los03013t1-manual-en" },
+  { kit = "kit/losi/22s-st", type = "direct", source = "doc/losi/los03017-manual-en" },
 ]
 
 [unstated]

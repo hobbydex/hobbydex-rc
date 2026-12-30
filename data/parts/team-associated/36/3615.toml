@@ -2,10 +2,15 @@ id = "part/team-associated/3615"
 brand = "brand/team-associated"
 number = "3615"
 name = "Allen Cap Screws, 5-40 x 3/4 in"
+seen_by = "1982"
+seen_by_source = "doc/team-associated/4001-rc12i-manual"
 category = "screw"
 category_source = "curated"
 name_source = "manual"
 documents = ["doc/team-associated/4001-rc12i-manual"]
 fits = [
   { kit = "kit/team-associated/rc12", type = "direct", source = "doc/team-associated/4001-rc12i-manual" },
+]
+equivalent_to = [
+  { spec = "spec/screw/unc-5-40x3-4in-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

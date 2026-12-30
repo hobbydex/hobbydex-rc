@@ -1,0 +1,22 @@
+id = "part/absima/1010185"
+brand = "brand/absima"
+number = "1010185"
+category = "bearing"
+fits = [
+  { kit = "kit/absima/evo-crawler", type = "direct", source = "doc/absima/18022v2-manual" },
+]
+name = "12X8X3.5 Ball Bearing (Rubber Seal)"
+gtin = "4250650959203"
+rebrand_of = [
+  { part = "part/hobbyplus/HBP240367", notes = "Absima's shop sells it as item HBP240367 and gives 1010185 as the alternative reference number" },
+]
+name_source = "manufacturer"
+links = [
+  { site = "Absima", url = "https://www.absima.shop/index.htm?shop=absima_en&a=article&ProdNr=HBP240367" },
+]
+pack_qty = 10
+pack_qty_basis = "name"
+equivalent_to = [
+  { spec = "spec/bearing/8x12x3.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+seal = "rubber"

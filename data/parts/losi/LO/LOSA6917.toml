@@ -1,0 +1,18 @@
+id = "part/losi/LOSA6917"
+brand = "brand/losi"
+number = "LOSA6917"
+name = "Ball Bearings w/Shields, 4 x 7mm (4)"
+seen_by = "2008-12-06"
+seen_by_source = "https://web.archive.org/web/20081206042802/http://www.losi.com/ProdInfo/Files/jrxs-r-exploded-view.pdf"
+name_source = "manual"
+documents = ["doc/losi/valkyrie-jrx-s-type-r-0256-manual"]
+category = "bearing"
+category_source = "curated"
+pack_qty = 4
+pack_qty_basis = "name"
+fits = [
+  { kit = "kit/losi/jrxs-type-r", type = "direct", source = "doc/losi/valkyrie-jrx-s-type-r-0256-manual" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/4x7x2.5", match = "close", notes = "Width not stated in the name; 2.5 mm is the standard width of a 4x7 bearing (MR74)" },
+]

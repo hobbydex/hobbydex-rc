@@ -1,0 +1,26 @@
+id = "part/amewi/28954"
+brand = "brand/amewi"
+number = "28954"
+name = "AMXRacing 5521MG Digital Servo Standard 20,32kg"
+seen_by = "2023-03-27"
+seen_by_source = "https://web.archive.org/web/20230327045538/https://amewi.com/media/produkte/thumbnails/28954.jpg"
+gtin = "4260564626672"
+links = [
+  { site = "Amewi", url = "https://amewi.com/AMXRacing-5521MG-Digital-Servo-Standard-2032kg" },
+]
+category = "servo"
+torque_kgcm = 20.32
+fits = [
+  { kit = "kit/amewi/u-s-military-dump-truck", type = "direct", source = "doc/amewi/parts-list-500" },
+]
+performance = [
+  { voltage = 4.8, torque_kgcm = 17.25, speed_s = 0.18, source = "doc/amewi/product-pages-amewi-com" },
+  { voltage = 6, torque_kgcm = 20.32, speed_s = 0.16, source = "doc/amewi/product-pages-amewi-com" },
+]
+voltage = 6
+speed_s = 0.16
+dimensions_mm = [40.5, 20.2, 38]
+equivalent_to = [
+  { spec = "spec/servo/standard", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (40.5x20.2x38 mm); spline not stated; check the mounting holes" },
+]
+weight_g = 55.6
