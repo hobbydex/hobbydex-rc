@@ -1,13 +1,18 @@
 id = "part/redcat/69753"
 brand = "brand/redcat"
 number = "69753"
-name = "69753"
+name = "Brushless Motor (3650 TYPE, KV 2750)"
 seen_by = "2018-08-29"
 seen_by_source = "https://web.archive.org/web/20180829195726/http://www.redcatracing.com:80/69753_2"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "motor"
 documents = ["doc/redcat/tsunami-pro-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20180829195726/http://www.redcatracing.com:80/69753_2", kind = "archive" },
 ]
+name_source = "manual"
+kv = 2750
+motor_type = "brushless"
+can = "3650"
+
+[unstated]
+sensored = "doc/redcat/tsunami-pro-manual"
