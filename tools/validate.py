@@ -413,8 +413,10 @@ def twin_list(root=None):
 
 def check_release_twins(docs, ids, errors):
     """A release is not a part: no part shares its brand and number with a release unless data/release-twins.toml
-    lists it with the reason it is a separate product; the release's own number never appears in its contains."""
+    lists it with the reason it is a separate product; the release's own number never appears in its contains,
+    unless that row says in_box = true (MJX 16210: a car, and its front upper arms)."""
     parts = {d["id"]: (path, d) for path, kind, d in docs if kind == "part"}
+    in_box = {row.get("id") for row in twin_list() if row.get("in_box") is True}
     own = {}
     for path, kind, d in docs:
         if kind == "release":
@@ -425,7 +427,7 @@ def check_release_twins(docs, ids, errors):
             for pid in pids:
                 own.setdefault(pid, path)
             for row in d.get("contains", []) or []:
-                if isinstance(row, dict) and row.get("part") in pids:
+                if isinstance(row, dict) and row.get("part") in pids - in_box:
                     errors.append(f"{path}: contains lists its own number {row.get('part')}: a release is not a part (remove the row)")
     twins = {}
     for row in twin_list():

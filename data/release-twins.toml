@@ -3,6 +3,7 @@
 # part: tools/tomlout.py refuses to create one, and audit part-release-twin lists one. A listed part is the
 # exception, with the reason it is a separate product (a conversion part, a body set, a spare for other kits,
 # or a number that names another product). Add a part here only with such a reason.
+# in_box = true: the part is also in the box of the car of its number, so that car's contains may list it.
 
 [[twin]]
 id = "part/3racing/KIT-86XS"
@@ -111,6 +112,7 @@ reason = "front upper suspension arms of the 14301 and 14304; the release under 
 [[twin]]
 id = "part/mjx/16210"
 reason = "front upper suspension arms of the 16207, 16208, 16209 and 16210; the release under that number is another product, the car"
+in_box = true
 
 [[twin]]
 id = "part/traxxas/2503"
