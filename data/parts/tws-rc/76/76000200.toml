@@ -1,0 +1,22 @@
+id = "part/tws-rc/76000200"
+brand = "brand/tws-rc"
+number = "76000200"
+name = "Brushed motor 540 5S-13T"
+name_source = "manufacturer"
+category = "motor"
+motor_type = "brushed"
+can = "540"
+turns = 13
+kv = 2250
+fits = [
+  { kit = "kit/tws-rc/vtr", type = "replaces" },
+  { kit = "kit/tws-rc/vtg80", type = "replaces" },
+  { kit = "kit/tws-rc/thr", type = "replaces" },
+  { kit = "kit/tws-rc/cts", type = "replaces" },
+]
+links = [
+  { site = "TWS RC", url = "https://store.tws-rc.com/product/brushed-motor-540-5s-13t/" },
+]
+equivalent_to = [
+  { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
+]
