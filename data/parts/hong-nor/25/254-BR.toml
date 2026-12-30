@@ -1,10 +1,12 @@
 id = "part/hong-nor/254-BR"
 brand = "brand/hong-nor"
 number = "254-BR"
-name = "Fuel Filter (Hard-Coated)"
+name = "Fuel Filter, Brown (Hard-Coated)"
 name_source = "manual"
-documents = ["doc/hong-nor/x2-crt-manual"]
+documents = ["doc/hong-nor/x2-crt-manual", "doc/hong-nor/x3-sabre-manual"]
 category = "engine-fuel"
+color = "brown"
 fits = [
   { kit = "kit/hong-nor/x2-crt", type = "direct", source = "doc/hong-nor/x2-crt-manual" },
+  { kit = "kit/hong-nor/x3-sabre-n", type = "direct", source = "doc/hong-nor/x3-sabre-manual" },
 ]
