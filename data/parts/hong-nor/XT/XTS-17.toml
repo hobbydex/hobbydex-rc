@@ -1,0 +1,11 @@
+id = "part/hong-nor/XTS-17"
+brand = "brand/hong-nor"
+number = "XTS-17"
+name = "X2 Graphite Center Diff. Mount Plate"
+name_source = "manual"
+documents = ["doc/hong-nor/x2-crt-manual", "doc/hong-nor/x2-pro-manual"]
+category = "chassis"
+fits = [
+  { kit = "kit/hong-nor/x2-crt", type = "direct", source = "doc/hong-nor/x2-crt-manual" },
+  { kit = "kit/hong-nor/x2-cr", type = "direct", source = "doc/hong-nor/x2-pro-manual" },
+]

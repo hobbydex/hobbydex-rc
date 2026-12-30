@@ -1,0 +1,11 @@
+id = "part/hong-nor/277A"
+brand = "brand/hong-nor"
+number = "277A"
+name = "5x8x2.5 Flange Ball Bearing"
+name_source = "manual"
+documents = ["doc/hong-nor/x2-crt-manual", "doc/hong-nor/x2-pro-manual"]
+category = "bearing"
+fits = [
+  { kit = "kit/hong-nor/x2-crt", type = "direct", source = "doc/hong-nor/x2-crt-manual" },
+  { kit = "kit/hong-nor/x2-cr", type = "direct", source = "doc/hong-nor/x2-pro-manual" },
+]

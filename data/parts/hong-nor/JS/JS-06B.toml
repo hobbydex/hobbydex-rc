@@ -1,0 +1,11 @@
+id = "part/hong-nor/JS-06B"
+brand = "brand/hong-nor"
+number = "JS-06B"
+name = "4x8x3 Flange Ball Bearing"
+name_source = "manual"
+documents = ["doc/hong-nor/x2-crt-manual", "doc/hong-nor/x2-pro-manual"]
+category = "bearing"
+fits = [
+  { kit = "kit/hong-nor/x2-crt", type = "direct", source = "doc/hong-nor/x2-crt-manual" },
+  { kit = "kit/hong-nor/x2-cr", type = "direct", source = "doc/hong-nor/x2-pro-manual" },
+]
