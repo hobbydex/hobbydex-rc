@@ -91,6 +91,20 @@ def test_document_of_another_car(hard, db):
     hard(rows, name="document-of-another-car")
 
 
+def test_manual_and_car_name_each_other(hard):
+    """A manual, parts list or exploded view that lists a car in `releases` stands in that car's `documents`, and the other way
+    round: the contents of a car are read from its own documents, so a link on one side only leaves the car empty."""
+    hard("""WITH papers AS MATERIALIZED (SELECT id FROM records WHERE kind = 'doc'
+              AND json_extract(data, '$.kind') IN ('manual', 'part_list', 'exploded_view')),
+          named AS MATERIALIZED (SELECT v.owner AS doc, v.value AS car FROM list_values v JOIN papers p ON p.id = v.owner WHERE v.field = 'releases'),
+          listed AS MATERIALIZED (SELECT v.value AS doc, v.owner AS car FROM list_values v JOIN papers p ON p.id = v.value
+              WHERE v.field = 'documents' AND v.owner LIKE 'release/%')
+        SELECT doc AS record, 'names ' || car || ', which does not list it' AS problem FROM (SELECT * FROM named EXCEPT SELECT * FROM listed)
+        UNION ALL
+        SELECT car AS record, 'lists ' || doc || ', which does not name it' AS problem FROM (SELECT * FROM listed EXCEPT SELECT * FROM named)""",
+         name="manual-car-one-way")
+
+
 def test_horizon_doc_no_page(ratchet):
     """A document of a Horizon Hobby brand names the maker page that lists it (page). A product_page or owner_report
     is itself the page, a video has none, and a catalog is a site-level record."""

@@ -1,0 +1,13 @@
+id = "part/hong-nor/JS-14B"
+brand = "brand/hong-nor"
+number = "JS-14B"
+name = "6x10 Ball Bearing"
+name_source = "manual"
+documents = ["doc/hong-nor/x2-crt-manual", "doc/hong-nor/x2-pro-manual", "doc/hong-nor/x3-sabre-e-manual", "doc/hong-nor/x3-sabre-manual"]
+category = "bearing"
+fits = [
+  { kit = "kit/hong-nor/x2-crt", type = "direct", source = "doc/hong-nor/x2-crt-manual" },
+  { kit = "kit/hong-nor/x2-cr", type = "direct", source = "doc/hong-nor/x2-pro-manual" },
+  { kit = "kit/hong-nor/x3-sabre-e", type = "direct", source = "doc/hong-nor/x3-sabre-e-manual" },
+  { kit = "kit/hong-nor/x3-sabre-n", type = "direct", source = "doc/hong-nor/x3-sabre-manual" },
+]

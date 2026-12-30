@@ -1,0 +1,12 @@
+id = "part/hong-nor/X1-38"
+brand = "brand/hong-nor"
+number = "X1-38"
+name = "Diff. Case (F&R)"
+name_source = "manual"
+documents = ["doc/hong-nor/nexx8-manual", "doc/hong-nor/x2-crt-manual", "doc/hong-nor/x2-pro-manual"]
+category = "differential"
+fits = [
+  { kit = "kit/hong-nor/nexx8", type = "direct", source = "doc/hong-nor/nexx8-manual" },
+  { kit = "kit/hong-nor/x2-crt", type = "direct", source = "doc/hong-nor/x2-crt-manual" },
+  { kit = "kit/hong-nor/x2-cr", type = "direct", source = "doc/hong-nor/x2-pro-manual" },
+]
