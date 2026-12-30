@@ -6,10 +6,11 @@ gtin = "020334053657"
 category = "radio"
 fits = [
   { kit = "kit/traxxas/txc-4m", type = "direct", source = "doc/traxxas/120074-1-parts-list" },
+  { kit = "kit/traxxas/trx-4m", type = "direct", source = "doc/traxxas/97034-1-parts-list" },
 ]
 links = [
   { site = "Traxxas", url = "https://traxxas.com/6504-2ch-tq-compact-2-channel-transmitter" },
 ]
 protocol = "TQ"
 protocols = ["spec/protocol/traxxas-tq"]
-documents = ["doc/traxxas/120074-1-parts-list"]
+documents = ["doc/traxxas/120074-1-parts-list", "doc/traxxas/97034-1-parts-list"]
