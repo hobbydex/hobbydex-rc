@@ -1,0 +1,15 @@
+id = "part/thunder-tiger/PD7419"
+brand = "brand/thunder-tiger"
+number = "PD7419"
+name = "Bearing Set, 5x14x5mm"
+name_source = "manual"
+documents = ["doc/thunder-tiger/6718-manual-jd6736"]
+category = "bearing"
+pack_qty = 4
+pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/bearing/5x14x5", match = "functional", notes = "Size from the manufacturer's manual" },
+]
+fits = [
+  { kit = "kit/thunder-tiger/man-tractor-truck", type = "direct", source = "doc/thunder-tiger/6718-manual-jd6736" },
+]

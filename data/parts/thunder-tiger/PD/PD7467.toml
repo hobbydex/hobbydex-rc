@@ -3,8 +3,11 @@ brand = "brand/thunder-tiger"
 number = "PD7467"
 name = "LOCK NUT, M2.5"
 name_source = "manual"
-documents = ["doc/thunder-tiger/6402-f-manual-jd7480"]
+documents = ["doc/thunder-tiger/6402-f-manual-jd7480", "doc/thunder-tiger/6718-manual-jd6736"]
 category = "nut"
 equivalent_to = [
   { spec = "spec/nut/m2.5-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+fits = [
+  { kit = "kit/thunder-tiger/man-tractor-truck", type = "direct", source = "doc/thunder-tiger/6718-manual-jd6736" },
 ]
