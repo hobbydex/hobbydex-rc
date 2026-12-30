@@ -8,3 +8,8 @@ links = [
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=4&cat=58&dhpage=6", kind = "maker" },
 ]
 material = "carbon"
+fits = [
+  { kit = "kit/hong-nor/x3-gts", releases = ["release/hong-nor/x3-gts-30th"], type = "replaces", source = "doc/hong-nor/x3-gts-30th-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-gts-e", releases = ["release/hong-nor/x3-gts-e"], type = "replaces", source = "doc/hong-nor/x3-gts-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3s-evo-e", releases = ["release/hong-nor/x3s-evo-e-kit"], type = "replaces", source = "doc/hong-nor/x3s-evo-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

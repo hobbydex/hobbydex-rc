@@ -2,6 +2,8 @@ id = "part/schumacher/U8018"
 brand = "brand/schumacher"
 number = "U8018"
 name = "Pinion - Long Boss Hard Alloy 48DP - 18T"
+seen_by = "2021-06-22"
+seen_by_source = "https://web.archive.org/web/20210622142118/https://www.racing-cars.com/accessories/pinion-gears/pinion-long-boss-hard-alloy-48dp-18t-u8018?returnurl=%2Faccessories%2Fpinion-gears%2F"
 name_source = "manual"
 documents = ["doc/schumacher/cat2000-classic-manual-v2"]
 category = "pinion"
@@ -10,3 +12,10 @@ teeth = 18
 fits = [
   { kit = "kit/schumacher/cat-2000-classic", type = "direct", source = "doc/schumacher/cat2000-classic-manual-v2" },
 ]
+pitch_dp = 48
+equivalent_to = [
+  { spec = "spec/pinion/48dp-18t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unstated]
+bore = "doc/schumacher/cat2000-classic-manual-v2"

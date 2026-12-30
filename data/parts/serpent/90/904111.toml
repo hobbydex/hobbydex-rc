@@ -2,6 +2,11 @@ id = "part/serpent/904111"
 brand = "brand/serpent"
 number = "904111"
 name = "966-E conversion manual"
+seen_by = "2013-09-10"
+seen_by_source = "https://web.archive.org/web/20130910102735/http://serpent.com/product/904111/"
 name_source = "manual"
 documents = ["doc/serpent/904000-old-5031"]
 category = "manual"
+fits = [
+  { kit = "kit/serpent/966", type = "direct", source = "doc/serpent/904000-old-5031", notes = "Car named in the part's name or product page (link_car_names.py)" },
+]

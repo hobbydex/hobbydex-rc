@@ -7,3 +7,8 @@ category = "drivetrain"
 links = [
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=71&dhpage=2", kind = "maker" },
 ]
+fits = [
+  { kit = "kit/hong-nor/ultra-lx2", releases = ["release/hong-nor/ultra-lx2-rtr"], type = "replaces", source = "doc/hong-nor/ultra-lx2-rtr-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-sabre-3-0-evo", releases = ["release/hong-nor/x3-sabre-3-0-evo-kit"], type = "replaces", source = "doc/hong-nor/x3-sabre-3-0-evo-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-sabre-n", releases = ["release/hong-nor/x3-sabre-n-rtr", "release/hong-nor/x3-sabre-pro"], type = "replaces", source = "doc/hong-nor/x3-sabre-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

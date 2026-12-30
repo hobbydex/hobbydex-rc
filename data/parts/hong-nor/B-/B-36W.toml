@@ -13,5 +13,8 @@ vehicle = "truggy"
 universal = true
 universal_basis = "size"
 
+fits = [
+  { kit = "kit/hong-nor/x2-crt", releases = ["release/hong-nor/x2-crt"], type = "replaces", source = "doc/hong-nor/x2-crt-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unstated]
 offset = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=37"

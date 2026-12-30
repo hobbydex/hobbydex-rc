@@ -9,3 +9,7 @@ links = [
 ]
 pack_qty = 2
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/hong-nor/x3-gts", releases = ["release/hong-nor/x3-gts-30th", "release/hong-nor/x3-gts-kit-2023", "release/hong-nor/x3-gts-kit-2023-wc", "release/hong-nor/x3-gts-kit-2026"], type = "replaces", source = "doc/hong-nor/x3-gts-2023-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-gts-e", releases = ["release/hong-nor/x3-gts-e", "release/hong-nor/x3-gts-e-kit-2023"], type = "replaces", source = "doc/hong-nor/x3-gts-e-2023-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

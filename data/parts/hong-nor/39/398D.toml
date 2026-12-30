@@ -10,5 +10,9 @@ links = [
 ball_mm = 7.0
 material = "aluminium"
 
+fits = [
+  { kit = "kit/hong-nor/mega-booster-e", releases = ["release/hong-nor/mega-booster-e"], type = "direct", source = "doc/hong-nor/mega-booster-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/mega-booster-n", releases = ["release/hong-nor/mega-booster-n"], type = "direct", source = "doc/hong-nor/mega-booster-n-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unstated]
 pack-count = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=4&cat=86"
