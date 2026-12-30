@@ -3,12 +3,15 @@ brand = "brand/thunder-tiger"
 number = "PD1784"
 name = "HIGH GRIP TIRE (2), 26mm"
 name_source = "manual"
-documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2"]
+documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2", "doc/thunder-tiger/rcscrapyard-sparrowhawk-dx-ii-exploded"]
 category = "tire"
 pack_qty = 2
 pack_qty_basis = "name"
 
 mounting = "unmounted"
+fits = [
+  { kit = "kit/thunder-tiger/sparrowhawk-dx-ii", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-sparrowhawk-dx-ii-exploded" },
+]
 [unchecked]
 size = "doc/thunder-tiger/6535-f-part-list-jd7138v2"
 compound = "doc/thunder-tiger/6535-f-part-list-jd7138v2"

@@ -5,12 +5,16 @@ name = "Lock Nut (20), M4"
 seen_by = "2003-07"
 seen_by_source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded"
 name_source = "manual"
-documents = ["doc/thunder-tiger/rcscrapyard-ssk-6710-exploded"]
+documents = ["doc/thunder-tiger/rcscrapyard-ssk-6710-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-st-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-bx-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-xt-exploded"]
 category = "nut"
 pack_qty = 20
 pack_qty_basis = "name"
 fits = [
   { kit = "kit/thunder-tiger/ssk", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded" },
+  { kit = "kit/thunder-tiger/phoenix-st", type = "direct", source = "doc/thunder-tiger/rcscrapyard-phoenix-st-exploded" },
+  { kit = "kit/thunder-tiger/phoenix-bx", type = "direct", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-exploded" },
+  { kit = "kit/thunder-tiger/phoenix-bx-ii", type = "direct", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded" },
+  { kit = "kit/thunder-tiger/phoenix-xt", type = "direct", source = "doc/thunder-tiger/rcscrapyard-phoenix-xt-exploded" },
 ]
 equivalent_to = [
   { spec = "spec/nut/m4-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },

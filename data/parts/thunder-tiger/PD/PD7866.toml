@@ -4,4 +4,7 @@ number = "PD7866"
 name = "CFRP CHASSIS"
 category = "chassis"
 material = "carbon"
-documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2"]
+documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2", "doc/thunder-tiger/rcscrapyard-sparrowhawk-dx-ii-exploded"]
+fits = [
+  { kit = "kit/thunder-tiger/sparrowhawk-dx-ii", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-sparrowhawk-dx-ii-exploded" },
+]

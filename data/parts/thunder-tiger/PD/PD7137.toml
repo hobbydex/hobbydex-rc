@@ -3,5 +3,9 @@ brand = "brand/thunder-tiger"
 number = "PD7137"
 name = "ALUM TRANS BRACE"
 category = "chassis"
-documents = ["doc/thunder-tiger/6539-part-list-jd7232v3"]
+documents = ["doc/thunder-tiger/6539-part-list-jd7232v3", "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-xt-exploded"]
 material = "aluminium"
+fits = [
+  { kit = "kit/thunder-tiger/phoenix-bx-ii", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded" },
+  { kit = "kit/thunder-tiger/phoenix-xt", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-phoenix-xt-exploded" },
+]
