@@ -6,9 +6,12 @@ seen_by = "2010"
 seen_by_source = "doc/thunder-tiger/6400-f-part-list-jd7625"
 category = "wheel"
 scale = "1/8"
-documents = ["doc/thunder-tiger/6400-f-part-list-jd7625", "doc/thunder-tiger/6243-f-manual-jd7846", "doc/thunder-tiger/6402-f-manual-jd7480"]
+documents = ["doc/thunder-tiger/6400-f-part-list-jd7625", "doc/thunder-tiger/6243-f-manual-jd7846", "doc/thunder-tiger/6402-f-manual-jd7480", "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
 equivalent_to = [
   { spec = "spec/wheel-hex/17mm", match = "close", notes = "The wheel hexes listed for EB-4 S2.5 Nitro Pro Buggy 4WD 1:8 RTR (Blue/Black) are 17 mm" },
 ]
 universal = true
 universal_basis = "size"
+fits = [
+  { kit = "kit/thunder-tiger/tomahawk-xl", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded" },
+]

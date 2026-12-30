@@ -8,6 +8,7 @@ pack_qty = 20
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/thunder-tiger/eb4-g3", type = "direct", source = "doc/thunder-tiger/shop" },
+  { kit = "kit/thunder-tiger/st-1", type = "direct", source = "doc/thunder-tiger/rcscrapyard-st-1-6233-exploded" },
 ]
 links = [
   { site = "Thunder Tiger", url = "https://shop.thundertiger.com/products/eb-4-g3-buggy-parts-washer-3-2x8x-5mm" },
@@ -16,3 +17,4 @@ category = "washer-shim"
 equivalent_to = [
   { spec = "spec/washer/3.2x8x0.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
+documents = ["doc/thunder-tiger/rcscrapyard-st-1-6233-exploded"]

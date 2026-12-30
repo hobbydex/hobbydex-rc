@@ -3,5 +3,8 @@ brand = "brand/thunder-tiger"
 number = "PD1951"
 name = "ALUM SERVO TRAY POST,S3"
 category = "chassis"
-documents = ["doc/thunder-tiger/6232-k10-part-list-jd1578"]
+documents = ["doc/thunder-tiger/6232-k10-part-list-jd1578", "doc/thunder-tiger/rcscrapyard-st-1-6233-exploded"]
 material = "aluminium"
+fits = [
+  { kit = "kit/thunder-tiger/st-1", type = "direct", source = "doc/thunder-tiger/rcscrapyard-st-1-6233-exploded" },
+]

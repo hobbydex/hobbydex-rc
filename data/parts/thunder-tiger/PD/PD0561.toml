@@ -4,7 +4,10 @@ number = "PD0561"
 name = "FRONT SHOCK SET"
 category = "shock"
 shock_part = "complete"
-documents = ["doc/thunder-tiger/6216-part-list-jd0613v2"]
+documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded"]
 
+fits = [
+  { kit = "kit/thunder-tiger/ssk", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded" },
+]
 [unstated]
 length = "doc/thunder-tiger/6216-part-list-jd0613v2"
