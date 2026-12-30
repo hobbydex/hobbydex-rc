@@ -2,10 +2,18 @@ id = "part/amewi/014-A929-76"
 brand = "brand/amewi"
 number = "014-A929-76"
 name = "Round head screw M4x10 SCT10"
+seen_by = "2024-06-25"
+seen_by_source = "https://web.archive.org/web/20240625060926/https://amewi.com/Round-head-screw-M4x10-SCT10"
+gtin = "4260564622544"
 links = [
   { site = "Amewi", url = "https://amewi.com/Round-head-screw-M4x10-SCT10" },
 ]
 category = "screw"
 fits = [
   { kit = "kit/amewi/sct10", type = "direct", source = "doc/amewi/parts-list-323" },
+]
+color = "black"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/screw/m4x10-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

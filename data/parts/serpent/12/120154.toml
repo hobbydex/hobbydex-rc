@@ -2,6 +2,8 @@ id = "part/serpent/120154"
 brand = "brand/serpent"
 number = "120154"
 name = "Motor-pinion alu hard 48P / 16T"
+seen_by = "2013-03-03"
+seen_by_source = "https://web.archive.org/web/20130303045958/http://serpent.com/product/120154"
 fits = [
   { kit = "kit/serpent/spyder-sct", type = "direct", source = "doc/serpent/500004-old-5929" },
 ]
@@ -9,3 +11,7 @@ category = "pinion"
 teeth = 16
 pitch_dp = 48
 documents = ["doc/serpent/500004-old-5929"]
+material = "aluminium"
+equivalent_to = [
+  { spec = "spec/pinion/48dp-16t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

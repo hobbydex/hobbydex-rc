@@ -9,10 +9,17 @@ gtin = "4548565094189"
 name_source = "manual"
 category = "wheel"
 color = "gold"
-documents = ["doc/kyosho/30813-tf-5s-chassis-kit-p", "doc/kyosho/fazer-ve-x-spop"]
+documents = ["doc/kyosho/30813-tf-5s-chassis-kit-p", "doc/kyosho/fazer-ve-x-spop", "doc/kyosho/vzh007gl-product-page"]
 range = "kyosho/vzh007-colours"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/vzh007gl.html" } ]
 fits = [
   { kit = "kit/kyosho/fazer", type = "replaces", source = "doc/kyosho/fazer-ve-x-spop" },
   { kit = "kit/kyosho/tf-5", type = "direct", source = "doc/kyosho/30813-tf-5s-chassis-kit-p" },
+  { kit = "kit/kyosho/fw-06", releases = ["release/kyosho/31368"], type = "direct", source = "doc/kyosho/vzh007gl-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/pureten-fazer-gp", releases = ["release/kyosho/31383", "release/kyosho/31396", "release/kyosho/31398j", "release/kyosho/31399j", "release/kyosho/31400j", "release/kyosho/pureten-fazer-arta-nsx", "release/kyosho/pureten-fazer-aston-martin-racing-dbr9-le-mans-2006", "release/kyosho/pureten-fazer-audi-a4-dtm-2006-no-4-redbull"], type = "direct", source = "doc/kyosho/vzh007gl-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
+
+[unstated]
+size = "https://rc.kyosho.com/en/vzh007gl.html"
+hex = "https://rc.kyosho.com/en/vzh007gl.html"
+offset = "https://rc.kyosho.com/en/vzh007gl.html"

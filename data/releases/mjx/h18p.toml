@@ -5,6 +5,8 @@ name = "H18P RTR"
 number = "H18P"
 kind = "rtr"
 status = "released"
+seen_by = "2026-05"
+seen_by_source = "https://web.archive.org/web/20260511121823/http://www.mjxrc.net/goodshow/h18p-hyper-go-h18p-ford-bronco-r-baja1000.html"
 documents = ["doc/mjx/mjx-h18p-215"]
 notes = "Year of the manual PDF, which may be later than the car's launch; part codes read from the manual's drawings"
 contains = [
@@ -19,4 +21,7 @@ contains = [
   { part = "part/mjx/JSC2085", role = "kit", source = "doc/mjx/mjx-h18p-215" },
   { part = "part/mjx/JSC2650", role = "kit", source = "doc/mjx/mjx-h18p-215" },
   { part = "part/mjx/JSC3390", role = "kit", source = "doc/mjx/mjx-h18p-215" },
+]
+links = [
+  { site = "MJX", url = "http://www.mjxrc.net/goodshow/h18p-hyper-go-h18p-ford-bronco-r-baja1000.html" },
 ]

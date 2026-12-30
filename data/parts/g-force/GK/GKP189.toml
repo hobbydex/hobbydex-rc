@@ -3,5 +3,10 @@ brand = "brand/g-force"
 number = "GKP189"
 documents = ["doc/g-force/gk050-xtrada-explodedview", "doc/g-force/gk050-xtrada-manual"]
 name = "O-Ring 25x1mm"
+seen_by = "2025-08"
+seen_by_source = "doc/g-force/gk050-xtrada-manual"
 name_source = "manual"
 category = "o-ring-seal"
+equivalent_to = [
+  { spec = "spec/o-ring/25x1", match = "functional" },
+]

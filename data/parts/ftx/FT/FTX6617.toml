@@ -1,16 +1,12 @@
 id = "part/ftx/FTX6617"
 brand = "brand/ftx"
 number = "FTX6617"
-name = "E clip-2.5mm"
+name = "Edge/Siege Washers, Spacers (thick/thin)"
 seen_by = "2012-10-27"
 seen_by_source = "https://web.archive.org/web/20121027061231/http://ftx-rc.com:80/ftx-spares-parts/ftx-edge-spares"
-notes = "Name read from a scanned FTX parts list"
-provenance = "the OCR engines agree"
-pack_qty = 6
-pack_qty_basis = "manual"
-category = "clip"
-name_source = "ocr"
-equivalent_to = [
-  { spec = "spec/eclip/2.5mm", match = "functional", notes = "Shaft size from the name" },
-]
+notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+name_source = "manufacturer"
+sources = { name = "https://web.archive.org/web/20121027061231/http://ftx-rc.com:80/ftx-spares-parts/ftx-edge-spares" }
+category = "washer-shim"
+category_source = "curated"
 documents = ["doc/ftx/cml-edge-exploded-diagram", "doc/ftx/cml-siege-exploded-diagram"]

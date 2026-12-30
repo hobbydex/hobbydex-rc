@@ -2,6 +2,8 @@ id = "part/serpent/120125"
 brand = "brand/serpent"
 number = "120125"
 name = "Motor-pinion alu hard 64P / 38T"
+seen_by = "2015-03-26"
+seen_by_source = "https://web.archive.org/web/20150326103541/http://serpent.com/product/120125"
 fits = [
   { kit = "kit/serpent/s411", type = "direct", source = "doc/serpent/400006-old-5558" },
 ]
@@ -9,3 +11,7 @@ category = "pinion"
 teeth = 38
 pitch_dp = 64
 documents = ["doc/serpent/400006-old-5558"]
+material = "aluminium"
+equivalent_to = [
+  { spec = "spec/pinion/64dp-38t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

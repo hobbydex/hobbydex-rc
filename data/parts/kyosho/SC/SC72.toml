@@ -1,0 +1,12 @@
+id = "part/kyosho/SC72"
+brand = "brand/kyosho"
+number = "SC72"
+name = "Accessory Set"
+name_source = "manual"
+documents = ["doc/kyosho/rcscrapyard-gallop-4wds-3068-manual"]
+category = "body-accessory"
+category_source = "curated"
+fits = [
+  { kit = "kit/kyosho/gallop", type = "direct", source = "doc/kyosho/rcscrapyard-gallop-4wds-3068-manual" },
+  { kit = "kit/kyosho/tomahawk", type = "direct", source = "doc/kyosho/rcscrapyard-tomahawk-3065-manual", releases = ["release/kyosho/3065"] },
+]

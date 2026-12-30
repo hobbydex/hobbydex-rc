@@ -2,6 +2,8 @@ id = "part/serpent/903271"
 brand = "brand/serpent"
 number = "903271"
 name = "Pin 3x22mm"
+seen_by = "2010-04-13"
+seen_by_source = "https://web.archive.org/web/20100413075659/http://www.serpent.com:80/product/903271/"
 fits = [
   { kit = "kit/serpent/966e", type = "direct", source = "doc/serpent/904000-spares" },
 ]
@@ -11,4 +13,7 @@ category = "pin"
 documents = ["doc/serpent/904000-spares"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/903271/" },
+]
+equivalent_to = [
+  { spec = "spec/pin/3x22", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
 ]
