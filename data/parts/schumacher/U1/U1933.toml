@@ -11,13 +11,17 @@ fits = [
   { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/axis2-spares-archive", "doc/schumacher/mi3-5-spares-archive"]
+documents = ["doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/axis2-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/axis-exploded", "doc/schumacher/sstsportexplode"]
 category = "wheel"
 pack_qty = 4
 pack_qty_basis = "name"
 color = "black"
 
+former_numbers = ["U1933A"]
 [unstated]
 hex = "doc/schumacher/axis2-spares-archive"
 offset = "doc/schumacher/axis2-spares-archive"
 size = "doc/schumacher/axis2-spares-archive"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/axis_exploded.pdf"

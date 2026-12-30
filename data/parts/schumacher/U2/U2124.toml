@@ -8,12 +8,16 @@ seen_by_source = "https://web.archive.org/web/20100130022810/http://www.racing-c
 fits = [
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/mi3-spares-archive"]
+documents = ["doc/schumacher/mi3-spares-archive", "doc/schumacher/axis-exploded", "doc/schumacher/sstsportexplode"]
 category = "wheel"
 color = "black"
 vehicle = "touring"
 
+former_numbers = ["U2124W"]
 [unstated]
 offset = "doc/schumacher/mi3-spares-archive"
 size = "doc/schumacher/mi3-spares-archive"
 hex = "doc/schumacher/mi3-spares-archive"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/axis_exploded.pdf"
