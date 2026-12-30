@@ -8,3 +8,7 @@ links = [
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=39", kind = "maker" },
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=20", kind = "maker" },
 ]
+fits = [
+  { kit = "kit/hong-nor/nexx10", releases = ["release/hong-nor/nexx10"], type = "replaces", source = "doc/hong-nor/nexx10-sc-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/scrt10-e", releases = ["release/hong-nor/scrt10-e-80", "release/hong-nor/scrt10-e-rtr"], type = "replaces", source = "doc/hong-nor/scrt10-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

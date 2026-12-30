@@ -2,7 +2,12 @@ id = "part/maverick/MV24188"
 brand = "brand/maverick"
 number = "MV24188"
 name = "Blackout XB 2013 Clear Bodyshell"
+seen_by = "2014-02-22"
+seen_by_source = "https://web.archive.org/web/20140222124629/http://www.maverick-rc.com/graphics/parts/mv24188/mv24188_01h.jpg"
 name_source = "manual"
 documents = ["doc/maverick/mv24190-vol01-blackout"]
 category = "body"
 color = "clear"
+fits = [
+  { kit = "kit/maverick/blackout-mt", releases = ["release/maverick/MV12404"], type = "replaces", source = "doc/maverick/mv24190-vol01-blackout", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

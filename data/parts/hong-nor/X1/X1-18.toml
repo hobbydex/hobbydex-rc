@@ -10,5 +10,9 @@ links = [
 teeth = 48
 material = "steel"
 
+fits = [
+  { kit = "kit/hong-nor/x2-crt", releases = ["release/hong-nor/x2-crt"], type = "replaces", source = "doc/hong-nor/x2-crt-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-sabre-n", releases = ["release/hong-nor/x3-sabre-pro"], type = "replaces", source = "doc/hong-nor/x3-sabre-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unstated]
 pitch = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=31"

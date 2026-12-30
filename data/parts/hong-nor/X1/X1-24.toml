@@ -8,3 +8,8 @@ links = [
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=31", kind = "maker" },
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=5&cat=21&dhpage=2", kind = "maker" },
 ]
+fits = [
+  { kit = "kit/hong-nor/nexx8", releases = ["release/hong-nor/nexx8"], type = "replaces", source = "doc/hong-nor/nexx8-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-gt-electric", releases = ["release/hong-nor/x3-gt-electric"], type = "replaces", source = "doc/hong-nor/x3-gt-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-gt-nitro", releases = ["release/hong-nor/x3-gt-nitro"], type = "replaces", source = "doc/hong-nor/x3-gt-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

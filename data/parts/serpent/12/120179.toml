@@ -2,8 +2,17 @@ id = "part/serpent/120179"
 brand = "brand/serpent"
 number = "120179"
 name = "Motor-pinion alu hard 48P / 61T"
+seen_by = "2013-09-28"
+seen_by_source = "https://web.archive.org/web/20130928010633/http://serpent.com/product/120179/"
 name_source = "manual"
 documents = ["doc/serpent/400006-old-5558", "doc/serpent/400012-old-5515", "doc/serpent/400013-old-5626"]
 category = "pinion"
 material = "aluminium"
 teeth = 61
+pitch_dp = 48
+equivalent_to = [
+  { spec = "spec/pinion/48dp-61t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]
+
+[unstated]
+bore = "doc/serpent/400006-old-5558"

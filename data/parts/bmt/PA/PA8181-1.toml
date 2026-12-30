@@ -5,3 +5,9 @@ name = "M5X5 SET SCREW"
 name_source = "manual"
 documents = ["doc/bmt/801gt-manual"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m5x5-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/bmt/801gt-manual"

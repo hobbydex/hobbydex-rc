@@ -6,3 +6,6 @@ name_source = "manual"
 documents = ["doc/maverick/mv24190-vol01-blackout"]
 category = "wing"
 color = "black"
+fits = [
+  { kit = "kit/maverick/blackout-mt", releases = ["release/maverick/MV12404"], type = "replaces", source = "doc/maverick/mv24190-vol01-blackout", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

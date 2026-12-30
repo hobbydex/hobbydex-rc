@@ -9,3 +9,8 @@ links = [
 ]
 pack_qty = 3
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/hong-nor/mega-booster-e", releases = ["release/hong-nor/mega-booster-e"], type = "replaces", source = "doc/hong-nor/mega-booster-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3-sabre-e", releases = ["release/hong-nor/x3-sabre-e", "release/hong-nor/x3-sabre-e-rtr"], type = "replaces", source = "doc/hong-nor/x3-sabre-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3b-super-sabre-e", releases = ["release/hong-nor/x3b-super-sabre-e-80"], type = "replaces", source = "doc/hong-nor/x3b-super-sabre-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

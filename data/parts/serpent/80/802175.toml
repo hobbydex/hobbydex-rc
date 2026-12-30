@@ -2,6 +2,11 @@ id = "part/serpent/802175"
 brand = "brand/serpent"
 number = "802175"
 name = "Pulley set"
+seen_by = "2007-12-18"
+seen_by_source = "https://web.archive.org/web/20071218071151/http://www.serpent.com:80/product/802175/"
 name_source = "manual"
 documents = ["doc/serpent/802000-old-2145"]
 category = "gear"
+fits = [
+  { kit = "kit/serpent/710", releases = ["release/serpent/710"], type = "replaces", source = "doc/serpent/802000-old-2145", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

@@ -2,6 +2,8 @@ id = "part/thunder-tiger/PD0960"
 brand = "brand/thunder-tiger"
 number = "PD0960"
 name = "Set Screw (20), M3x10"
+seen_by = "2003-07"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ssk-6710-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
 category = "screw"
@@ -12,4 +14,7 @@ fits = [
   { kit = "kit/thunder-tiger/ts4n-plus-3-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
   { kit = "kit/thunder-tiger/ts4n-luxe-3-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
   { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x10-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

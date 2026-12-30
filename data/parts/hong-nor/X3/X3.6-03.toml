@@ -8,3 +8,7 @@ links = [
   { site = "Hong Nor", url = "https://www.hongnor-racing.com/pdt_list_parts.asp?area=4&cat=54", kind = "maker" },
 ]
 material = "carbon"
+fits = [
+  { kit = "kit/hong-nor/x3-sabre-e", releases = ["release/hong-nor/x3-sabre-e-rtr"], type = "replaces", source = "doc/hong-nor/x3-sabre-e-rtr-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hong-nor/x3b-super-sabre-e", releases = ["release/hong-nor/x3b-super-sabre-e-80"], type = "replaces", source = "doc/hong-nor/x3b-super-sabre-e-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
