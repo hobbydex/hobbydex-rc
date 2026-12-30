@@ -22,5 +22,10 @@ equivalent_to = [
 wheel_size = "1.9\""
 universal = true
 universal_basis = "size"
+fits = [
+  { kit = "kit/axial/capra", type = "direct", source = "doc/axial/horizon-part-pages" },
+  { kit = "kit/axial/scx10-iii", type = "direct", source = "doc/axial/horizon-part-pages", notes = "Optional part" },
+  { kit = "kit/axial/wraith", type = "direct", source = "doc/axial/horizon-part-pages", notes = "Optional part" },
+]
 [unstated]
 offset = "https://www.axialadventure.com/product/axial-1.9-raceline-monster-beadlock-wheels-black-2/AXI43004.html"
