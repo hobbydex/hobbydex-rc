@@ -1,0 +1,15 @@
+id = "part/thunder-tiger/PD1166"
+brand = "brand/thunder-tiger"
+number = "PD1166"
+name = "Pinion Gear 22T"
+name_source = "manual"
+documents = ["doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded"]
+category = "pinion"
+teeth = 22
+fits = [
+  { kit = "kit/thunder-tiger/ts2e", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
+  { kit = "kit/thunder-tiger/ts4e", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
+]
+
+[unstated]
+pitch = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded"

@@ -10,8 +10,10 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x10-button-phillips", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
-documents = ["doc/thunder-tiger/6232-k10-part-list-jd1578", "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
+documents = ["doc/thunder-tiger/6232-k10-part-list-jd1578", "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", "doc/thunder-tiger/rcscrapyard-ssr-rally-exploded", "doc/thunder-tiger/rcscrapyard-ssk-v2-6713-exploded"]
 fits = [
   { kit = "kit/thunder-tiger/ssk", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded" },
   { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+  { kit = "kit/thunder-tiger/ssr", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ssr-rally-exploded" },
+  { kit = "kit/thunder-tiger/ssk-v2", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ssk-v2-6713-exploded" },
 ]

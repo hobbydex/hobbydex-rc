@@ -5,7 +5,7 @@ name = "Ball Bearing (4), 5x11x4mm"
 seen_by = "2003-07"
 seen_by_source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded"
 name_source = "manual"
-documents = ["doc/thunder-tiger/rcscrapyard-ssk-6710-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
+documents = ["doc/thunder-tiger/rcscrapyard-ssk-6710-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", "doc/thunder-tiger/rcscrapyard-ssk-v2-6713-exploded"]
 category = "bearing"
 pack_qty = 4
 pack_qty_basis = "name"
@@ -14,6 +14,7 @@ fits = [
   { kit = "kit/thunder-tiger/ts4n-plus-3-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
   { kit = "kit/thunder-tiger/ts4n-luxe-3-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
   { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+  { kit = "kit/thunder-tiger/ssk-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ssk-v2-6713-exploded" },
 ]
 equivalent_to = [
   { spec = "spec/bearing/5x11x4", match = "functional", notes = "Size parsed from the manufacturer's description" },

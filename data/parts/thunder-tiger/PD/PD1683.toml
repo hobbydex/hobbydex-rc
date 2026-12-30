@@ -5,5 +5,8 @@ name = "BT P.M. SCREW W/W"
 name_source = "manual"
 pack_qty = 20
 pack_qty_basis = "manual"
-documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2"]
+documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2", "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded"]
 category = "screw"
+fits = [
+  { kit = "kit/thunder-tiger/tomahawk-st", type = "direct", source = "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded" },
+]

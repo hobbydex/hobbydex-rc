@@ -3,7 +3,7 @@ brand = "brand/thunder-tiger"
 number = "PD0965"
 name = "BT P.T. Screw (20), M3x15"
 name_source = "manual"
-documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
+documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded"]
 category = "screw"
 pack_qty = 20
 pack_qty_basis = "name"
@@ -11,6 +11,8 @@ fits = [
   { kit = "kit/thunder-tiger/ts4n-plus-3-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
   { kit = "kit/thunder-tiger/ts4n-luxe-3-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
   { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+  { kit = "kit/thunder-tiger/ts2e", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
+  { kit = "kit/thunder-tiger/ts4e", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
 ]
 equivalent_to = [
   { spec = "spec/screw/m3x15-button-phillips-tapping", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
