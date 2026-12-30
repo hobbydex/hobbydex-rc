@@ -1,17 +1,16 @@
 id = "part/kyosho/39013"
 brand = "brand/kyosho"
 number = "39013"
-name = "39013"
+name = "Manifold"
 seen_by = "2004-12-04"
 seen_by_source = "https://web.archive.org/web/20041204132857/http://www.kyosho.com:80/manuals/31581-manual.pdf"
 gtin = "4955439736692"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
 documents = ["doc/kyosho/31480jp2-fw05jpe-m", "doc/kyosho/fw-05-060322", "doc/kyosho/tr15-060322"]
-category = "misc"
-category_source = "fallback"
+category = "engine-fuel"
 fits = [
   { kit = "kit/kyosho/fw-05", type = "replaces", source = "doc/kyosho/fw-05-060322", notes = "Marked for the FW-05 (option part) in Kyosho's FW-05 parts acceptable list" },
   { kit = "kit/kyosho/gp-tr-15-rally", type = "replaces", source = "doc/kyosho/tr15-060322", notes = "Marked for the TR15 RALLY (option part) in Kyosho's Inferno TR-15 series parts acceptable list" },
   { kit = "kit/kyosho/inferno-tr-15", type = "replaces", source = "doc/kyosho/tr15-060322", notes = "Marked for the TR15 (option part) in Kyosho's Inferno TR-15 series parts acceptable list" },
   { kit = "kit/kyosho/tr-15-monster-touring", type = "replaces", source = "doc/kyosho/tr15-060322", notes = "Marked for the MONSTER TOURING (option part) in Kyosho's Inferno TR-15 series parts acceptable list" },
 ]
+name_source = "manual"

@@ -1,10 +1,15 @@
 id = "part/kyosho/ORI65102"
 brand = "brand/kyosho"
 number = "ORI65102"
-name = "ORI65102"
+name = "Vortex R10 Pro Brushless ESC (160A, 2-3S)"
 seen_by = "2012-02"
 seen_by_source = "doc/kyosho/30025-tf6sp-t01-im"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
-documents = ["doc/kyosho/30025-tf6sp-t01-im"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/kyosho/30025-tf6sp-t01-im", "doc/kyosho/30067-t02_ultimarb5_sp2_wc_ltd_im"]
+category = "esc"
+name_source = "manual"
+motor_type = "brushless"
+current_a = 160
+lipo_cells = [2, 3]
+
+[unstated]
+connector = "doc/kyosho/30067-t02_ultimarb5_sp2_wc_ltd_im"
