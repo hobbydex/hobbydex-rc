@@ -3,7 +3,10 @@ brand = "brand/thunder-tiger"
 number = "PD9124"
 name = "CT P.M.SCREW(20), M2.5x12"
 name_source = "manual"
-documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2"]
+documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2", "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
 category = "screw"
 pack_qty = 20
 pack_qty_basis = "name"
+fits = [
+  { kit = "kit/thunder-tiger/tomahawk-xl", type = "direct", source = "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded" },
+]

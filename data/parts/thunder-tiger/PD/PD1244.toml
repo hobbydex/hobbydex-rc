@@ -9,8 +9,12 @@ color = "black"
 equivalent_to = [
   { spec = "spec/nut/m3-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
 ]
-documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6231-f-part-list", "doc/thunder-tiger/6232-k10-part-list-jd1578"]
+documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6231-f-part-list", "doc/thunder-tiger/6232-k10-part-list-jd1578", "doc/thunder-tiger/rcscrapyard-st-1-6233-exploded", "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
 links = [ { site = "Thunder Tiger", url = "https://shop.thundertiger.com/products/helico-paptor-e700-e720-mt4-g3-parts-lock-nut" } ]
 
+fits = [
+  { kit = "kit/thunder-tiger/st-1", type = "direct", source = "doc/thunder-tiger/rcscrapyard-st-1-6233-exploded" },
+  { kit = "kit/thunder-tiger/tomahawk-xl", type = "direct", source = "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded" },
+]
 [unstated]
 pack-count = "https://shop.thundertiger.com/products/helico-paptor-e700-e720-mt4-g3-parts-lock-nut"

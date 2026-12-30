@@ -5,7 +5,7 @@ name = "VELOCITY WHL, 1/8 (B)"
 seen_by = "2010"
 seen_by_source = "doc/thunder-tiger/6400-f-part-list-jd7625"
 color = "black"
-documents = ["doc/thunder-tiger/6400-f-part-list-jd7625", "doc/thunder-tiger/6243-f-manual-jd7846", "doc/thunder-tiger/6402-f-manual-jd7480"]
+documents = ["doc/thunder-tiger/6400-f-part-list-jd7625", "doc/thunder-tiger/6243-f-manual-jd7846", "doc/thunder-tiger/6402-f-manual-jd7480", "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
 name_source = "manual"
 category = "wheel"
 scale = "1/8"
@@ -14,3 +14,6 @@ equivalent_to = [
 ]
 universal = true
 universal_basis = "size"
+fits = [
+  { kit = "kit/thunder-tiger/tomahawk-xl", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded" },
+]
