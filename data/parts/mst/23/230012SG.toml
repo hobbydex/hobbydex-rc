@@ -8,6 +8,11 @@ name_source = "manual"
 offset_mm = 1
 color = "silver/gray"
 
+fits = [
+  { kit = "kit/mst/fxx-d", releases = ["release/mst/533301", "release/mst/533302", "release/mst/533303o", "release/mst/533303w", "release/mst/533304b", "release/mst/533304o", "release/mst/533304w", "release/mst/533305s", "release/mst/533306", "release/mst/533307"], type = "replaces", source = "doc/mst/fxx-d-rtr-exploded-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/mst/xxx-d", releases = ["release/mst/531105", "release/mst/531201", "release/mst/531202", "release/mst/531203b", "release/mst/531203r", "release/mst/531204", "release/mst/531206", "release/mst/531207", "release/mst/531208", "release/mst/531209o", "release/mst/531209w", "release/mst/531210b", "release/mst/531210o", "release/mst/531210w", "release/mst/531211", "release/mst/531212s", "release/mst/531213b", "release/mst/531214", "release/mst/532128", "release/mst/533105", "release/mst/533201", "release/mst/533202", "release/mst/533203b", "release/mst/533203r", "release/mst/533204", "release/mst/533206", "release/mst/533207", "release/mst/533208", "release/mst/533209o", "release/mst/533209w", "release/mst/533210b", "release/mst/533210o", "release/mst/533210w", "release/mst/533211", "release/mst/533212s", "release/mst/533213b", "release/mst/533214"], type = "replaces", source = "doc/mst/xxx-d-rtr-exploded-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/mst/xxx-rally", releases = ["release/mst/531401", "release/mst/531402", "release/mst/531403", "release/mst/531404b", "release/mst/531404r", "release/mst/532162"], type = "replaces", source = "doc/mst/xxx-rally-rtr-exploded-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
 [unstated]
 size = "doc/mst/fxx-d-rtr-exploded-manual"
 hex = "doc/mst/fxx-d-rtr-exploded-manual"

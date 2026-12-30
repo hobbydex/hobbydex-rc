@@ -2,8 +2,13 @@ id = "part/ftx/FTX6656"
 brand = "brand/ftx"
 number = "FTX6656"
 name = "Ball Bearings (3*6*2.5mm)"
+seen_by = "2013-12-21"
+seen_by_source = "https://web.archive.org/web/20131221064204/http://ftx-rc.com/image/cache/data/thumbs/FTX6656-125x125.jpg"
 name_source = "manual"
 category = "bearing"
 documents = ["doc/ftx/siege-manualsplus"]
 pack_qty = 6
 pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/bearing/3x6x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

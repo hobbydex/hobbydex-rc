@@ -2,6 +2,8 @@ id = "part/schumacher/A035"
 brand = "brand/schumacher"
 number = "A035"
 name = "Stainless Steel Screw M3 x 6 Cap Head"
+seen_by = "2019-01-25"
+seen_by_source = "https://www.racing-cars.com/sitemap_0.xml"
 name_source = "manual"
 category = "screw"
 category_source = "curated"
@@ -9,5 +11,9 @@ documents = ["doc/schumacher/procat-manual"]
 former_numbers = ["A035J"]
 notes = "The kit contents list of the ProCat prints it as A035J"
 
+material = "stainless"
+equivalent_to = [
+  { spec = "spec/screw/m3x6-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
 [sources]
 former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Instruction-Manuals/Procat_manual.pdf"

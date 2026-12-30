@@ -1,10 +1,13 @@
 id = "part/kyosho/2000C"
 brand = "brand/kyosho"
 number = "2000C"
-name = "2000C"
+name = "Silicone Oil #2000 (40cc)"
 seen_by = "2025"
 seen_by_source = "doc/kyosho/33025t1s-inferno-mp10-readyset-mm"
-notes = "Named by its number only: the name on the scanned kyosho manual page was not clear enough to take"
 documents = ["doc/kyosho/33025t1s-inferno-mp10-readyset-mm"]
-category = "misc"
-category_source = "fallback"
+category = "oil-grease"
+name_source = "manufacturer"
+volume_ml = 40
+equivalent_to = [
+  { spec = "spec/oil/silicone-2000cst", match = "functional", notes = "Viscosity number #2000 as the brand states it, on the cSt scale; measuring temperature not given" },
+]

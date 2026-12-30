@@ -11,3 +11,7 @@ fits = [
   { kit = "kit/infinity/if14-2-fwd-rs", releases = ["release/infinity/if14-2-fwd-rs"], type = "replaces", source = "doc/infinity/10224-002", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
   { kit = "kit/infinity/if14-2-team-edition", releases = ["release/infinity/if14-2-team-edition"], type = "replaces", source = "doc/infinity/10180-001", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
 ]
+equivalent_to = [
+  { spec = "spec/bearing/4x7x2.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
+lubricant = "oil"

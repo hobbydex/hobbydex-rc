@@ -9,3 +9,6 @@ pack_qty_basis = "name"
 name_source = "manual"
 category = "screw"
 documents = ["doc/kyosho/30065-ultima-rt5-im", "doc/kyosho/30813-tf-5s-chassis-kit-m", "doc/kyosho/31042k-drx-chassis-kit-m"]
+equivalent_to = [
+  { spec = "spec/screw/m4x20-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

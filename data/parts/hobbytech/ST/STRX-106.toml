@@ -2,7 +2,12 @@ id = "part/hobbytech/STRX-106"
 brand = "brand/hobbytech"
 number = "STRX-106"
 name = "Center CVD Pin 2.5x14mm"
+seen_by = "2026-09-01"
+seen_by_source = "https://www.hobbytech-rc.com/wp-sitemap-posts-page-1.xml"
 notes = "Name read by OCR from a scanned hobbytech manual; verify before relying on exact wording"
 name_source = "ocr"
 documents = ["doc/hobbytech/str8epx2"]
 category = "pin"
+equivalent_to = [
+  { spec = "spec/pin/2.5x14", match = "functional", notes = "Size read from the name; hardness and tolerance not stated" },
+]

@@ -16,6 +16,8 @@ color = "gray"
 documents = ["doc/carten/m210-manual", "doc/carten/m210fwd-manual"]
 links = [ { site = "CARTEN", url = "http://carten-rc.com/a/Products/M_Chassis_Tires_wheels/2019/0227/184.html" } ]
 
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for M210 are 12 mm" },
+]
 [unstated]
 size = "http://carten-rc.com/a/Products/M_Chassis_Tires_wheels/2019/0227/184.html"
-hex = "http://carten-rc.com/a/Products/M_Chassis_Tires_wheels/2019/0227/184.html"
