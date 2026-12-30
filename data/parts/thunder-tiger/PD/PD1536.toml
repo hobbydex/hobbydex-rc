@@ -8,4 +8,9 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m3x16-button-phillips", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
-documents = ["doc/thunder-tiger/6225-f-part-list-jd6755v2", "doc/thunder-tiger/6228-f-part-list-jd6270v3", "doc/thunder-tiger/6238-f-part-list-jd6786", "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
+documents = ["doc/thunder-tiger/6225-f-part-list-jd6755v2", "doc/thunder-tiger/6228-f-part-list-jd6270v3", "doc/thunder-tiger/6238-f-part-list-jd6786", "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded", "doc/thunder-tiger/rcscrapyard-mta-4-6218-f-exploded", "doc/thunder-tiger/rcscrapyard-mta-4-sledge-hammer-s50-se-6229-f-exploded", "doc/thunder-tiger/rcscrapyard-rta-4-s28-6241-exploded"]
+fits = [
+  { kit = "kit/thunder-tiger/mta4", type = "direct", source = "doc/thunder-tiger/rcscrapyard-mta-4-6218-f-exploded" },
+  { kit = "kit/thunder-tiger/sledge-hammer-s50-se-2-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-mta-4-sledge-hammer-s50-se-6229-f-exploded" },
+  { kit = "kit/thunder-tiger/rta4-s28", type = "direct", source = "doc/thunder-tiger/rcscrapyard-rta-4-s28-6241-exploded" },
+]

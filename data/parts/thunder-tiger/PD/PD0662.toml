@@ -9,7 +9,11 @@ equivalent_to = [
   { spec = "spec/bearing/8x16x5", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]
 seal = "rubber"
-documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6231-f-part-list", "doc/thunder-tiger/6232-k10-part-list-jd1578", "doc/thunder-tiger/rcscrapyard-st-1-6233-exploded"]
+documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6231-f-part-list", "doc/thunder-tiger/6232-k10-part-list-jd1578", "doc/thunder-tiger/rcscrapyard-st-1-6233-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded"]
 fits = [
   { kit = "kit/thunder-tiger/st-1", type = "direct", source = "doc/thunder-tiger/rcscrapyard-st-1-6233-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-pro", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-pro-sc", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-rally-car", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-5-rally-game", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded" },
 ]

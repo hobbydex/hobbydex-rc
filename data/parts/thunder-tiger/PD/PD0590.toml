@@ -13,6 +13,11 @@ universal = true
 universal_basis = "size"
 mounting = "unmounted"
 
+documents = ["doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded"]
+fits = [
+  { kit = "kit/thunder-tiger/eb4-s2-pro", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s3", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded" },
+]
 [unstated]
 size = "https://shop.thundertiger.com/products/1-8-tire-w-foam-cubic-pd0590"
 compound = "https://shop.thundertiger.com/products/1-8-tire-w-foam-cubic-pd0590"

@@ -8,9 +8,13 @@ color = "blue"
 equivalent_to = [
   { spec = "spec/nut/m3-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
 ]
-documents = ["doc/thunder-tiger/6225-f-part-list-jd6755v2", "doc/thunder-tiger/6228-f-part-list-jd6270v3", "doc/thunder-tiger/6539-part-list-jd7232v3", "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded"]
+documents = ["doc/thunder-tiger/6225-f-part-list-jd6755v2", "doc/thunder-tiger/6228-f-part-list-jd6270v3", "doc/thunder-tiger/6539-part-list-jd7232v3", "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-mta-4-6218-f-exploded", "doc/thunder-tiger/rcscrapyard-mta-4-sledge-hammer-s50-se-6229-f-exploded", "doc/thunder-tiger/rcscrapyard-rta-4-s28-6241-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
 fits = [
   { kit = "kit/thunder-tiger/ssk", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ssk-6710-exploded" },
   { kit = "kit/thunder-tiger/ts4n-plus-3-5", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
   { kit = "kit/thunder-tiger/ts4n-luxe-3-5", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
+  { kit = "kit/thunder-tiger/mta4", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-mta-4-6218-f-exploded" },
+  { kit = "kit/thunder-tiger/sledge-hammer-s50-se-2-5", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-mta-4-sledge-hammer-s50-se-6229-f-exploded" },
+  { kit = "kit/thunder-tiger/rta4-s28", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-rta-4-s28-6241-exploded" },
+  { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
 ]

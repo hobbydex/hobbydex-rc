@@ -4,7 +4,11 @@ number = "PD1874"
 name = "FR BALL UNIVERSAL(2),S3"
 pack_qty = 2
 pack_qty_basis = "name"
-category = "ball-end"
-documents = ["doc/thunder-tiger/6232-k10-part-list-jd1578"]
+category = "drivetrain"
+documents = ["doc/thunder-tiger/6232-k10-part-list-jd1578", "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded"]
 universal = true
 universal_basis = "maker"
+category_source = "curated"
+fits = [
+  { kit = "kit/thunder-tiger/eb4-s3", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded" },
+]

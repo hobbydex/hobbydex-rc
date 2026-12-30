@@ -15,9 +15,11 @@ equivalent_to = [
 universal = true
 universal_basis = "size"
 
-documents = ["doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
+documents = ["doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded"]
 fits = [
   { kit = "kit/thunder-tiger/tomahawk-xl", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-pro-sc", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s3", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded" },
 ]
 [unstated]
 size = "https://shop.thundertiger.com/products/multi-spoke-whl-1-8b-pd1981-b"

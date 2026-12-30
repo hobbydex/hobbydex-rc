@@ -4,4 +4,8 @@ number = "PD0771"
 name = "CARBON BATT PLATE"
 category = "chassis"
 material = "carbon"
-documents = ["doc/thunder-tiger/6216-part-list-jd0613v2"]
+documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded"]
+fits = [
+  { kit = "kit/thunder-tiger/eb4-s2-pro", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-rally-car", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded" },
+]
