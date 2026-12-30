@@ -4,10 +4,14 @@ number = "INTC29014BLACK"
 name = "LED Roof Housing, Black"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-led-roof-housing-black-losi-1-5-desert-buggy/INTC29014BLACK.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/losi-1-5-desert-buggy-xl-e-c29014black" },
 ]
 applies_to = "Losi 1/5 Desert Buggy"
 gtin = "917890363750"
 category = "light"
 color = "black"
 range = "integy/intc29014-colours"
+numbers = ["C29014BLACK"]
+fits = [
+  { kit = "kit/losi/dbxl-e", releases = ["release/losi/los05012t1", "release/losi/los05012t2", "release/losi/los05020t1", "release/losi/los05020t2", "release/losi/los05020v2t1", "release/losi/los05020v2t2"], type = "replaces", replaces = "part/losi/LOS250019", source = "doc/integy/store" },
+]

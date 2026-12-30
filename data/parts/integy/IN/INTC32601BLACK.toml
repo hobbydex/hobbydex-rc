@@ -4,12 +4,16 @@ number = "INTC32601BLACK"
 name = "Alloy Machined Front & Rear Chassis Braces for ARRMA 1/7 Limitless & Infraction 6S"
 status = "discontinued"
 links = [
-  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/integy-alloy-machined-front-and-rear-chassis-braces-for-arrma-1-7-limitless-and-infraction-6s/INTC32601BLACK.html", kind = "dealer" },
+  { site = "Integy", url = "https://integy.com/products/arrma-1-7-limitless-all-road-speed-bash-c32601black" },
 ]
 category = "chassis"
 color = "black"
 fits = [
   { kit = "kit/arrma/infraction", type = "replaces", source = "doc/integy/horizon-pages", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
   { kit = "kit/arrma/limitless", type = "replaces", source = "doc/integy/horizon-pages", notes = "Car named on the maker's product text (link_brand_fitment.py)" },
+  { kit = "kit/arrma/felony", releases = ["release/arrma/ara7617v2t1", "release/arrma/ara7617v2t2"], type = "replaces", replaces = "part/arrma/ARA320511", source = "doc/integy/store" },
 ]
 material = "aluminium"
+numbers = ["C32601BLACK"]
+gtin = "917890446804"
+applies_to = "Arrma 1/7 Limitless & Infraction ARA320511"
