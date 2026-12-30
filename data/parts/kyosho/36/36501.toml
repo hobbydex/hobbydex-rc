@@ -1,0 +1,23 @@
+id = "part/kyosho/36501"
+brand = "brand/kyosho"
+number = "36501"
+name = "FW-05RR Conversion Kit"
+name_ja = "FW-05RR コンバージョンキット"
+name_source = "manual"
+category = "chassis"
+category_source = "curated"
+seen_by = "2004-11"
+seen_by_source = "doc/kyosho/36501-fw05rr-conv-m"
+documents = ["doc/kyosho/36501-fw05rr-conv-m", "doc/kyosho/36501-fw05rr-conv-p", "doc/kyosho/36501-fw05rr-conv-t"]
+includes = [
+  { part = "part/kyosho/VS023", qty = 1, source = "doc/kyosho/36501-fw05rr-conv-p" },
+  { part = "part/kyosho/VS037", qty = 1, source = "doc/kyosho/36501-fw05rr-conv-p" },
+  { part = "part/kyosho/VS038", qty = 1, source = "doc/kyosho/36501-fw05rr-conv-p" },
+  { part = "part/kyosho/VS039", qty = 1, source = "doc/kyosho/36501-fw05rr-conv-p" },
+  { part = "part/kyosho/VZ201", qty = 1, source = "doc/kyosho/36501-fw05rr-conv-p" },
+  { part = "part/kyosho/VZ202", qty = 1, source = "doc/kyosho/36501-fw05rr-conv-p" },
+]
+fits = [
+  { kit = "kit/kyosho/fw-05r", releases = ["release/kyosho/31582"], type = "modification", source = "doc/kyosho/36501-fw05rr-conv-m", notes = "Converts the FW-05R foam tyre version (31582) into an FW-05RR with foam tyres" },
+]
+notes = "Also holds two wheel shafts and the rear suspension arms, sold as spares in VZ013 and VZ004C"
