@@ -1,15 +1,17 @@
 id = "part/hpi/104120"
 brand = "brand/hpi"
 number = "104120"
-name = "ORANGE LIGHT WEIGHT TITANIUM TOP SHAFT 5x48mm"
+name = "ALUMINUM THIN LOCK NUT M3 (ORANGE)"
 seen_by = "2010-07-09"
 seen_by_source = "https://web.archive.org/web/20100709081237/http://www.hpiracing.com:80/products/en/104120/"
 pack_qty = 10
 pack_qty_basis = "page"
-notes = "Name read by OCR from a scanned hpi manual; verify before relying on exact wording"
-name_source = "ocr"
-category = "drivetrain"
+name_source = "manual"
+category = "nut"
 color = "orange"
 documents = ["doc/hpi/115873-vol03-rtr-blitz-short-course-060115"]
-material = "titanium"
+material = "aluminium"
 links = [ { site = "HPI Racing", url = "https://www.hpiracing.com/en/part/104120" } ]
+fits = [
+  { kit = "kit/hpi/blitz", type = "replaces", replaces = "part/hpi/103375", source = "doc/hpi/115873-vol03-rtr-blitz-short-course-060115", notes = "Same part in another material (link_upgrades.py)" },
+]

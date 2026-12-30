@@ -7,3 +7,6 @@ seen_by = "2026-04"
 seen_by_source = "doc/axial/axi-2755-manual-ml"
 documents = ["doc/axial/axi-2037-manual-exploded-view", "doc/axial/axi-2062-exploded-view", "doc/axial/axi-2755-manual-ml"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m2.5x18-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

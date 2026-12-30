@@ -2,8 +2,11 @@ id = "part/serpent/600264"
 brand = "brand/serpent"
 number = "600264"
 name = "Wheelaxle alu"
+seen_by = "2010-08-20"
+seen_by_source = "https://web.archive.org/web/20100820034655/http://www.serpent.com:80/product/600264"
 fits = [
   { kit = "kit/serpent/cobra-811", type = "direct", source = "doc/serpent/600001-old-5210" },
+  { kit = "kit/serpent/cobra-t-811", type = "replaces", replaces = "part/serpent/600107", source = "doc/serpent/600035-old-5572", notes = "Same part in another material (link_upgrades.py)" },
 ]
 pack_qty = 2
 pack_qty_basis = "page"
@@ -12,3 +15,4 @@ documents = ["doc/serpent/600001-old-5210"]
 links = [
   { site = "Serpent", url = "https://oldmain.serpent.com/product/600264/" },
 ]
+material = "aluminium"

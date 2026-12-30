@@ -6,8 +6,6 @@ name = "Hyper VSTE"
 kind = "kit"
 sources = { kind = "https://www.cmldistribution.co.uk/manuals?brand=HoBao" }
 status = "discontinued"
-power = "brushless"
-power_source = "part/hobao/89325"
 documents = ["doc/hobao/cml-hb-vste-instruction-manual"]
 notes = "Release year unknown (the archive's documents are later scans). Part numbers read from the drawings, scans by OCR"
 contains = [
@@ -128,9 +126,9 @@ contains = [
   { part = "part/hobao/88030", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },
   { part = "part/hobao/89311", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },
   { part = "part/hobao/89312", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },
-  { part = "part/hobao/89322", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },
+  { part = "part/hobao/89322", role = "option", source = "doc/hobao/cml-hb-vste-instruction-manual", notes = "Marked OPTION in the manual" },
   { part = "part/hobao/89325", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },
-  { part = "part/hobao/89421WP-1", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },
+  { part = "part/hobao/89421WP-1", role = "option", source = "doc/hobao/cml-hb-vste-instruction-manual", notes = "Marked OPTION in the manual" },
   { part = "part/hobao/89604", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },
   { part = "part/hobao/89635", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },
   { part = "part/hobao/90028", role = "kit", source = "doc/hobao/cml-hb-vste-instruction-manual" },

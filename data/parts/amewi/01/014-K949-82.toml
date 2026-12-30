@@ -2,10 +2,16 @@ id = "part/amewi/014-K949-82"
 brand = "brand/amewi"
 number = "014-K949-82"
 name = "Rolling bearing 5x10x4 DUNE Buggy 1:10"
+seen_by = "2024-06-18"
+seen_by_source = "https://web.archive.org/web/20240618182400/https://amewi.com/Rolling-bearing-5x10x4-DUNE-Buggy-1-10"
+gtin = "4260564621127"
 links = [
   { site = "Amewi", url = "https://amewi.com/Rolling-bearing-5x10x4-DUNE-Buggy-1-10" },
 ]
 category = "bearing"
 fits = [
   { kit = "kit/amewi/dune-buggy", type = "direct", source = "doc/amewi/parts-list-322" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

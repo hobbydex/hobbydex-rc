@@ -5,8 +5,12 @@ name = "E Ring (E10)"
 name_source = "manual"
 fits = [
   { kit = "kit/kyosho/turbo-burns", type = "direct", source = "doc/kyosho/rcscrapyard-turbo-burns-3097-manual" },
+  { kit = "kit/kyosho/turbo-inferno", type = "direct", source = "doc/kyosho/rcscrapyard-turbo-inferno-31346-manual" },
 ]
 documents = ["doc/kyosho/rcscrapyard-turbo-burns-3097-manual"]
 category = "clip"
 pack_qty = 10
 pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/eclip/10mm", match = "functional", notes = "Shaft size from the name" },
+]

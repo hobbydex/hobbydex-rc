@@ -8,6 +8,7 @@ pack_qty = 2
 pack_qty_basis = "page"
 fits = [
   { kit = "kit/serpent/966", type = "direct", source = "doc/serpent/966-te-v2-spares" },
+  { kit = "kit/serpent/960", type = "replaces", replaces = "part/serpent/903105", source = "doc/serpent/903004-old-4089", notes = "Same part in another material (link_upgrades.py)" },
 ]
 links = [
   { site = "Serpent", url = "https://serpent.com/products/ser903161" },

@@ -1,0 +1,14 @@
+id = "part/kyosho/EF70"
+brand = "brand/kyosho"
+number = "EF70"
+name = "E Ring (E-2.5)"
+name_source = "manual"
+documents = ["doc/kyosho/rcscrapyard-plazma-mk-iii-3151-3152-manual"]
+category = "clip"
+category_source = "curated"
+fits = [
+  { kit = "kit/kyosho/plazma-mk3", type = "direct", source = "doc/kyosho/rcscrapyard-plazma-mk-iii-3151-3152-manual", releases = ["release/kyosho/3151"] },
+]
+equivalent_to = [
+  { spec = "spec/eclip/2.5mm", match = "functional", notes = "Shaft size from the name" },
+]

@@ -2,10 +2,16 @@ id = "part/amewi/014-K939-53"
 brand = "brand/amewi"
 number = "014-K939-53"
 name = "Rolling bearing 12x18x4 SCT10"
+gtin = "4260564623084"
 links = [
   { site = "Amewi", url = "https://amewi.com/Rolling-bearing-12x18x4-SCT10" },
 ]
 category = "bearing"
 fits = [
   { kit = "kit/amewi/sct10", type = "direct", source = "doc/amewi/parts-list-323" },
+]
+color = "silver"
+provenance = "Colour read from the maker's product photo"
+equivalent_to = [
+  { spec = "spec/bearing/12x18x4", match = "functional", notes = "Size parsed from the manufacturer's description" },
 ]

@@ -5,13 +5,11 @@ number = "531811R"
 name = "TCR-RTR"
 kind = "rtr"
 status = "released"
-announced = "2020-07-02"
-announced_source = "https://www.youtube.com/watch?v=dr55rv-FZg8"
 documents = ["doc/mst/531811r-page", "doc/mst/tcr-ff-rtr-exploded-manual", "doc/mst/youtube-dr55rv-FZg8"]
 links = [
   { site = "MST", url = "https://www.rc-mst.com/product_car_info.php?class_sn=26&class_sn2=139&sn=3395" },
 ]
-notes = "The listing gives only the item number; named after the model"
+notes = "The listing gives only the item number; named after the model. Online by: MST numbers its web pages in order. This car's page is 3395; page 3401, a later one, was online on 2019-08-22"
 contains = [
   { part = "part/mst/110002", role = "listed", source = "doc/mst/tcr-ff-rtr-exploded-manual" },
   { part = "part/mst/110003", role = "listed", source = "doc/mst/tcr-ff-rtr-exploded-manual" },
@@ -82,3 +80,5 @@ contains = [
   { part = "part/mst/831001", role = "listed", source = "doc/mst/tcr-ff-rtr-exploded-manual" },
   { part = "part/mst/832057BK", role = "listed", source = "doc/mst/tcr-ff-rtr-exploded-manual" },
 ]
+seen_by = "2019-08-22"
+seen_by_source = "https://web.archive.org/web/20190822223810/http://rc-mst.com/product_car_info.php?class_sn=25&class_sn2=114&sn=3401"
