@@ -496,11 +496,13 @@ def test_video_of_another_model_year(hard, db):
 
 def test_fan_page_of_a_longer_number(hard):
     """The RC Scrapyard page a release links or takes its year from is not the page of a longer item number:
-    hpi-cup-racer-datsun-510-100595.htm is not a page of HPI 10059."""
+    hpi-cup-racer-datsun-510-100595.htm is not a page of HPI 10059. A Thunder Tiger number that ends in F is another
+    case: the digits after the F are the colour (ts-2e-6580-f281.htm is the red 6580-F)."""
     hard("""SELECT r.id AS record, 'page of another number: ' || t.value AS problem
         FROM records r, json_tree(r.data) t
         WHERE r.kind = 'release' AND t.type = 'text' AND t.value LIKE 'https://www.rcscrapyard.net/%'
           AND length(json_extract(r.data, '$.number')) >= 5
+          AND NOT (json_extract(r.data, '$.brand') = 'brand/thunder-tiger' AND json_extract(r.data, '$.number') LIKE '%-F')
           AND lower(t.value) REGEXP ('-' || lower(json_extract(r.data, '$.number')) || '[0-9]')""",
          name="fan-page-longer-number")
 
