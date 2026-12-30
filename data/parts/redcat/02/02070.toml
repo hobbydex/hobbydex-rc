@@ -1,13 +1,15 @@
 id = "part/redcat/02070"
 brand = "brand/redcat"
 number = "02070"
-name = "02070"
+name = "Battery Compartment"
 seen_by = "2011-02-07"
 seen_by_source = "https://web.archive.org/web/20110207033726/http://www.redcatracing.com:80/RC-Cars/Redcat-Parts/02070"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "chassis"
 documents = ["doc/redcat/volcano-s30-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20110207033726/http://www.redcatracing.com:80/RC-Cars/Redcat-Parts/02070", kind = "archive" },
+]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/02070", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

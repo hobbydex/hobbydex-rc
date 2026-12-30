@@ -1,10 +1,16 @@
 id = "part/redcat/24611"
 brand = "brand/redcat"
 number = "24611"
-name = "24611"
+name = "Rechargeable SC Ni-MH battery (1.2V, 1600mAh)"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925155828/https://dealer.redcatracing.com/manuals/Sumo%20Cars%20Manual-2013-7-25.pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "battery"
 documents = ["doc/redcat/sumo-rc-manual"]
+name_source = "manual"
+chemistry = "nimh"
+cells = 1
+voltage = 1.2
+capacity_mah = 1600
+
+[unstated]
+connector = "doc/redcat/sumo-rc-manual"

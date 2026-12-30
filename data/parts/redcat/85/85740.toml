@@ -1,14 +1,16 @@
 id = "part/redcat/85740"
 brand = "brand/redcat"
 number = "85740"
-name = "85740"
+name = "Front Bumper"
 gtin = "609132449857"
 seen_by = "2020-09-21"
 seen_by_source = "https://web.archive.org/web/20200921002129/https://www.redcatracing.com/products/85740"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "bumper-guard"
 documents = ["doc/redcat/hurricane-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200921002129/https://www.redcatracing.com/products/85740", kind = "archive" },
+]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/85740", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

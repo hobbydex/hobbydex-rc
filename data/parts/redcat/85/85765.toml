@@ -1,14 +1,18 @@
 id = "part/redcat/85765"
 brand = "brand/redcat"
 number = "85765"
-name = "85765"
+name = "Steering Posts"
 gtin = "609132451485"
 seen_by = "2020-08-06"
 seen_by_source = "https://web.archive.org/web/20200806181901/https://www.redcatracing.com/products/85765"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "steering"
 documents = ["doc/redcat/avalanche-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200806181901/https://www.redcatracing.com/products/85765", kind = "archive" },
+]
+name_source = "manual"
+pack_qty = 2
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/85765", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

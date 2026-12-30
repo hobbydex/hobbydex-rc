@@ -1,10 +1,12 @@
 id = "part/redcat/06046"
 brand = "brand/redcat"
 number = "06046"
-name = "06046"
+name = "Rear Gear Box Housing"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925164506/https://dealer.redcatracing.com/manuals/94166-TornadoS30manual.pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "gear"
 documents = ["doc/redcat/volcano-s30-manual"]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/06046", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
+]

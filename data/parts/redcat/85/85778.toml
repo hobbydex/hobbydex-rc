@@ -1,14 +1,18 @@
 id = "part/redcat/85778"
 brand = "brand/redcat"
 number = "85778"
-name = "85778"
+name = "Front Suspension Arm Balls"
 gtin = "609132451294"
 seen_by = "2020-08-11"
 seen_by_source = "https://web.archive.org/web/20200811132932/https://www.redcatracing.com/products/85778"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "ball-end"
 documents = ["doc/redcat/avalanche-xte-manual", "doc/redcat/hurricane-xte-manual", "doc/redcat/monsoon-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200811132932/https://www.redcatracing.com/products/85778", kind = "archive" },
+]
+name_source = "manual"
+pack_qty = 4
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/85778", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

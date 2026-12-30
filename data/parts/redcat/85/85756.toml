@@ -1,14 +1,16 @@
 id = "part/redcat/85756"
 brand = "brand/redcat"
 number = "85756"
-name = "85756"
+name = "Suspension Holders"
 gtin = "609132451423"
 seen_by = "2020-08-05"
 seen_by_source = "https://web.archive.org/web/20200805195649/https://www.redcatracing.com/products/85756"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "suspension"
 documents = ["doc/redcat/hurricane-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200805195649/https://www.redcatracing.com/products/85756", kind = "archive" },
+]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/85756", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]

@@ -2,9 +2,17 @@ id = "part/redcat/E001"
 brand = "brand/redcat"
 number = "E001"
 links = [{ site = "Redcat Racing", url = "https://www.redcatracing.com/products/18859e-e001" }]
-name = "E001"
+name = "3.2kg Servo (LS-3003) + Mount"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925172937/https://dealer.redcatracing.com/manuals/Twister%20XB%20and%20XB%20PRO-2013-7-25.pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "servo"
+category_source = "curated"
+name_source = "manual"
+documents = ["doc/redcat/twister-xb-manual"]
+torque_kgcm = 3.2
+
+[unstated]
+speed = "doc/redcat/twister-xb-manual"
+voltage = "doc/redcat/twister-xb-manual"
+voltage-range = "doc/redcat/twister-xb-manual"
+size = "doc/redcat/twister-xb-manual"

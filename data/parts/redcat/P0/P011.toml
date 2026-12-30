@@ -1,10 +1,14 @@
 id = "part/redcat/P011"
 brand = "brand/redcat"
 number = "P011"
-name = "P011"
+name = "Zip Tie (Small)"
 seen_by = "2013-09-23"
 seen_by_source = "https://web.archive.org/web/20130923115046/http://www.redcatracing.com/manuals/Tremor%20ST%20and%20Tremor%20SG%20manual%20(updated%20on%206th,April,%202013).pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
 category = "misc"
-category_source = "fallback"
 documents = ["doc/redcat/rockslide-rs-10-manual", "doc/redcat/twister-xb-manual"]
+name_source = "manual"
+pack_qty = 8
+pack_qty_basis = "manual"
+rebrand_of = [
+  { part = "part/himoto/P011", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
+]

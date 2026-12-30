@@ -1,10 +1,14 @@
 id = "part/redcat/H008"
 brand = "brand/redcat"
 number = "H008"
-name = "H008"
+name = "Ball Bearings (5x10x4)"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925172937/https://dealer.redcatracing.com/manuals/Twister%20XB%20and%20XB%20PRO-2013-7-25.pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "bearing"
 documents = ["doc/redcat/twister-xb-manual", "doc/redcat/twister-xtg-manual"]
+name_source = "manual"
+pack_qty = 6
+pack_qty_basis = "manual"
+equivalent_to = [
+  { spec = "spec/bearing/5x10x4", match = "functional", notes = "Size from the name" },
+]

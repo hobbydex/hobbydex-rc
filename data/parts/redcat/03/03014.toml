@@ -1,10 +1,16 @@
 id = "part/redcat/03014"
 brand = "brand/redcat"
 number = "03014"
-name = "03014"
+name = "Battery (7.2V 1800mAh)"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925163523/https://dealer.redcatracing.com/manuals/94201-Sandstormmanual.pdf"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "battery"
 documents = ["doc/redcat/lightning-ep-drift-manual", "doc/redcat/sandstorm-manual", "doc/redcat/sandstorm-tk-manual"]
+name_source = "manual"
+capacity_mah = 1800
+voltage = 7.2
+
+[unstated]
+chemistry = "doc/redcat/sandstorm-manual"
+cells = "doc/redcat/sandstorm-manual"
+connector = "doc/redcat/sandstorm-manual"

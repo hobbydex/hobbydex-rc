@@ -1,14 +1,16 @@
 id = "part/redcat/85797"
 brand = "brand/redcat"
 number = "85797"
-name = "85797"
+name = "Manifold"
 gtin = "609132451164"
 seen_by = "2020-08-15"
 seen_by_source = "https://web.archive.org/web/20200815054656/https://www.redcatracing.com/products/85797"
-notes = "Named by its number only: the name on the scanned redcat manual page was not clear enough to take"
-category = "misc"
-category_source = "fallback"
+category = "engine-fuel"
 documents = ["doc/redcat/avalanche-xte-manual", "doc/redcat/hurricane-xte-manual", "doc/redcat/monsoon-xte-manual"]
 links = [
   { site = "Redcat Racing (Internet Archive)", url = "https://web.archive.org/web/20200815054656/https://www.redcatracing.com/products/85797", kind = "archive" },
+]
+name_source = "manual"
+rebrand_of = [
+  { part = "part/himoto/85797", certainty = "likely", notes = "Same number and name in Redcat's manual and Himoto's parts list" },
 ]
