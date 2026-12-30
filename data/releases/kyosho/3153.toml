@@ -54,7 +54,7 @@ contains = [
   { part = "part/kyosho/EF124", role = "kit", source = "doc/kyosho/rcscrapyard-axis-ex-3153-exploded" },
   { part = "part/kyosho/EF13", role = "kit", source = "doc/kyosho/rcscrapyard-axis-ex-3153-exploded" },
   { part = "part/kyosho/EF7", role = "kit", source = "doc/kyosho/rcscrapyard-axis-ex-3153-exploded" },
-  { part = "part/kyosho/EF16", role = "kit", source = "doc/kyosho/rcscrapyard-axis-ex-3153-exploded" },
+  { part = "part/kyosho/EF16", role = "listed", source = "doc/kyosho/rcscrapyard-axis-ex-3153-exploded", notes = "Drawn in the exploded view; the importer's technical data call the rear tires not included" },
   { part = "part/kyosho/EF14", role = "kit", source = "doc/kyosho/rcscrapyard-axis-ex-3153-exploded" },
   { part = "part/kyosho/PG82", role = "kit", source = "doc/kyosho/rcscrapyard-axis-ex-3153-exploded" },
   { part = "part/kyosho/DE22", role = "listed", source = "doc/kyosho/rcscrapyard-axis-ex-3153-parts" },
@@ -74,5 +74,6 @@ contains = [
   { part = "part/kyosho/EF82", role = "option", source = "doc/kyosho/rcscrapyard-axis-ex-3153-parts" },
   { part = "part/kyosho/EF81", role = "option", source = "doc/kyosho/rcscrapyard-axis-ex-3153-parts" },
 ]
+dimensions = { length_mm = 350, width_mm = 170, height_mm = 80, wheelbase_mm = 202, track_front_mm = 143, track_rear_mm = 135, ground_clearance_mm = 5, weight_g = 900, source = "doc/kyosho/rcscrapyard-axis-ex-3153-parts" }
 [sources]
 kind = "https://www.rcscrapyard.net/kyosho-axis-ex.htm"
