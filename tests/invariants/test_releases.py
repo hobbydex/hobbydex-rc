@@ -1,7 +1,7 @@
 """Releases: names, dates and categories (the data-only checks of the daily audit, under their audit names)."""
 import collections, functools, glob, json, os, pathlib, re, tomllib
 
-from rules import HW, LIVERY_MARKET_DAYS, MARKET_DAYS, complete_diff, edition_pair, market_bucket, is_body_set_doc, is_service_pack, norm_name, number_relation, same_product_record
+from rules import HW, LIVERY_MARKET_DAYS, MARKET_DAYS, complete_diff, edition_pair, market_bucket, is_body_set_doc, is_page_of_another_number, is_service_pack, norm_name, number_relation, same_product_record
 from snapshot import RC
 
 
@@ -494,17 +494,16 @@ def test_video_of_another_model_year(hard, db):
     hard(rows, name="video-of-another-model-year")
 
 
-def test_fan_page_of_a_longer_number(hard):
-    """The RC Scrapyard page a release links or takes its year from is not the page of a longer item number:
-    hpi-cup-racer-datsun-510-100595.htm is not a page of HPI 10059. A Thunder Tiger number that ends in F is another
-    case: the digits after the F are the colour (ts-2e-6580-f281.htm is the red 6580-F)."""
-    hard("""SELECT r.id AS record, 'page of another number: ' || t.value AS problem
+def test_fan_page_of_a_longer_number(db, hard):
+    """The RC Scrapyard page a release links or takes its year from is not the page of another item number:
+    hpi-cup-racer-datsun-510-100595.htm is not a page of HPI 10059. The colour pages of a Thunder Tiger car are its own
+    (rules.is_page_of_another_number)."""
+    rows = db.execute("""SELECT r.id, json_extract(r.data, '$.number'), json_extract(r.data, '$.numbers'), json_extract(r.data, '$.brand'), t.value
         FROM records r, json_tree(r.data) t
         WHERE r.kind = 'release' AND t.type = 'text' AND t.value LIKE 'https://www.rcscrapyard.net/%'
-          AND length(json_extract(r.data, '$.number')) >= 5
-          AND NOT (json_extract(r.data, '$.brand') = 'brand/thunder-tiger' AND json_extract(r.data, '$.number') LIKE '%-F')
-          AND lower(t.value) REGEXP ('-' || lower(json_extract(r.data, '$.number')) || '[0-9]')""",
-         name="fan-page-longer-number")
+          AND json_extract(r.data, '$.number') IS NOT NULL""")
+    hard([(rid, "page of another number: " + url) for rid, number, numbers, brand, url in rows
+          if is_page_of_another_number(url, number, json.loads(numbers or "[]"), brand)], name="fan-page-longer-number")
 
 
 PAPERS = ("manual", "part_list", "exploded_view")
