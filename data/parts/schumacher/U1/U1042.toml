@@ -6,7 +6,7 @@ seen_by = "1999-05-06"
 seen_by_source = "https://web.archive.org/web/19990506181056/http://www.racing-cars.com:80/spwild.htm"
 gtin = "5051294011086"
 category = "chassis"
-documents = ["doc/schumacher/c2w-manual", "doc/schumacher/cat2000-classic-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/axis2-spares-archive", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-se-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/club10-mk1-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive", "doc/schumacher/firebladeusa-spares-archive", "doc/schumacher/manic-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive", "doc/schumacher/mi4cx-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive", "doc/schumacher/storm-n2000-spares-archive", "doc/schumacher/supastox-spares-archive", "doc/schumacher/wildcat-spares-archive"]
+documents = ["doc/schumacher/c2w-manual", "doc/schumacher/cat2000-classic-manual", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-spares-archive", "doc/schumacher/supastox-gt-spares-archive", "doc/schumacher/axis2-spares-archive", "doc/schumacher/cat-k1-spares-archive", "doc/schumacher/cat-k1-aero-spares-archive", "doc/schumacher/cat-se-spares-archive", "doc/schumacher/cat-sx-spares-archive", "doc/schumacher/cat-xls-masami-spares-archive", "doc/schumacher/cat3000-spares-archive", "doc/schumacher/club10-mk1-spares-archive", "doc/schumacher/cougar-sv-spares-archive", "doc/schumacher/cougar-sv2-spares-archive", "doc/schumacher/cougar-svr-spares-archive", "doc/schumacher/firebladeusa-spares-archive", "doc/schumacher/manic-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive", "doc/schumacher/mi4cx-spares-archive", "doc/schumacher/nitro10-mk2-spares-archive", "doc/schumacher/nitro21xt-spares-archive", "doc/schumacher/nitro21xtr-spares-archive", "doc/schumacher/nitro21xtr-tt-spares-archive", "doc/schumacher/nitro21xtr3e-spares-archive", "doc/schumacher/storm-n2000-spares-archive", "doc/schumacher/supastox-spares-archive", "doc/schumacher/wildcat-spares-archive", "doc/schumacher/big6-nitro-exploded"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/nitrosst/aerial-mount-universal-u1042" } ]
 universal = true
 universal_basis = "maker"
@@ -44,3 +44,7 @@ fits = [
   { kit = "kit/schumacher/wildcat", type = "direct", source = "doc/schumacher/wildcat-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/procat", type = "direct", source = "doc/schumacher/procat-exploded", notes = "Shown on the car's exploded diagram" },
 ]
+former_numbers = ["U1042W"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/Big6_Nitro_exploded.pdf"

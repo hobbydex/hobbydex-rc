@@ -1,0 +1,17 @@
+id = "part/schumacher/U2144"
+brand = "brand/schumacher"
+number = "U2144"
+name = "Wheel, 5 spoke 25mm Std. Offset - Yellow"
+name_source = "manual"
+documents = ["doc/schumacher/axis-exploded", "doc/schumacher/axis2-exploded", "doc/schumacher/sstsportexplode"]
+category = "wheel"
+color = "yellow"
+fits = [
+  { kit = "kit/schumacher/axis", type = "direct", source = "doc/schumacher/axis-exploded" },
+  { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-exploded" },
+  { kit = "kit/schumacher/sst-sport", type = "direct", source = "doc/schumacher/sstsportexplode" },
+]
+former_numbers = ["U2144V"]
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/axis_exploded.pdf"

@@ -11,13 +11,17 @@ fits = [
   { kit = "kit/schumacher/axis2", type = "direct", source = "doc/schumacher/axis2-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
   { kit = "kit/schumacher/mi3-5", type = "direct", source = "doc/schumacher/mi3-5-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
-documents = ["doc/schumacher/mi3-spares-archive", "doc/schumacher/axis2-spares-archive", "doc/schumacher/mi3-5-spares-archive"]
+documents = ["doc/schumacher/mi3-spares-archive", "doc/schumacher/axis2-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/axis-exploded", "doc/schumacher/axis2-exploded", "doc/schumacher/sstsportexplode"]
 category = "wheel"
 color = "white"
 vehicle = "touring"
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/spares/nitro-on-road/nitrosst/wheel-tc-5sp-20mm-white-u2123" } ]
 
+former_numbers = ["U2123V"]
 [unstated]
 offset = "https://www.racing-cars.com/spares/nitro-on-road/nitrosst/wheel-tc-5sp-20mm-white-u2123"
 size = "https://www.racing-cars.com/spares/nitro-on-road/nitrosst/wheel-tc-5sp-20mm-white-u2123"
 hex = "https://www.racing-cars.com/spares/nitro-on-road/nitrosst/wheel-tc-5sp-20mm-white-u2123"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/axis_exploded.pdf"

@@ -9,7 +9,7 @@ seen_by_source = "https://web.archive.org/web/20081117115704/http://www.racing-c
 gtin = "5051294023959"
 category = "tire"
 category_source = "curated"
-documents = ["doc/schumacher/ft8-manual", "doc/schumacher/mi3-spares-archive", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive"]
+documents = ["doc/schumacher/ft8-manual", "doc/schumacher/mi3-spares-archive", "doc/schumacher/fusion21-spares-archive", "doc/schumacher/mi1-spares-archive", "doc/schumacher/mi3-5-spares-archive", "doc/schumacher/mi4-spares-archive", "doc/schumacher/axis2-exploded"]
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/wheels-tyres/on-road-tyres/sst-carpet-dragon-24-25mm-pr-u6690" } ]
 fits = [
   { kit = "kit/schumacher/mi3", type = "direct", source = "doc/schumacher/mi3-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
@@ -19,6 +19,10 @@ fits = [
   { kit = "kit/schumacher/mi4", type = "direct", source = "doc/schumacher/mi4-spares-archive", notes = "Listed on the maker's spares list for the car (racing-cars.com archive)" },
 ]
 
+former_numbers = ["U6690P"]
 [unstated]
 compound = "https://www.racing-cars.com/wheels-tyres/on-road-tyres/sst-carpet-dragon-24-25mm-pr-u6690"
 size = "https://www.racing-cars.com/wheels-tyres/on-road-tyres/sst-carpet-dragon-24-25mm-pr-u6690"
+
+[sources]
+former_numbers = "https://www.racing-cars.com/content/files/Technical-Info/Exploded-Diagrams/axis2_exploded.pdf"
