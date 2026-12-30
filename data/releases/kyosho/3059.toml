@@ -10,7 +10,7 @@ seen_by = "1985"
 seen_by_source = "https://www.rcscrapyard.net/kyosho-presto.htm"
 notes = "Number and name from the Dirt Burners archive listing of the maker's past range; no dates"
 links = [ { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/kyosho-presto.htm", kind = "fan-site" }, { site = "Dirt Burners", url = "https://www.dirt-burners.com/rcdox/?dir=Manuals%2FKyosho%2FKit%20manuals%2F1-8th%20scale", kind = "fan-site" } ]
-documents = ["doc/kyosho/rcscrapyard-kyosho-presto-manual"]
+documents = ["doc/kyosho/rcscrapyard-kyosho-presto-manual", "doc/kyosho/rcscrapyard-presto-3059-parts"]
 contains = [
   { part = "part/kyosho/LD1", role = "kit", source = "doc/kyosho/rcscrapyard-kyosho-presto-manual" },
   { part = "part/kyosho/LD5", role = "kit", source = "doc/kyosho/rcscrapyard-kyosho-presto-manual" },
@@ -94,3 +94,4 @@ contains = [
   { part = "part/kyosho/KC47", role = "listed", source = "doc/kyosho/rcscrapyard-kyosho-presto-manual" },
   { part = "part/kyosho/97002", role = "kit", source = "doc/kyosho/rcscrapyard-kyosho-presto-manual" },
 ]
+dimensions = { length_mm = 520, width_mm = 285, height_mm = 170, wheelbase_mm = 314, track_front_mm = 230, track_rear_mm = 235, weight_g = 3100, source = "doc/kyosho/rcscrapyard-presto-3059-parts" }
