@@ -3,4 +3,8 @@ brand = "brand/thunder-tiger"
 number = "PD7096"
 name = "RR ARM & SHOCK MOUNT"
 category = "suspension"
-documents = ["doc/thunder-tiger/6539-part-list-jd7232v3"]
+documents = ["doc/thunder-tiger/6539-part-list-jd7232v3", "doc/thunder-tiger/rcscrapyard-phoenix-st-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-xt-exploded"]
+fits = [
+  { kit = "kit/thunder-tiger/phoenix-st", type = "direct", source = "doc/thunder-tiger/rcscrapyard-phoenix-st-exploded" },
+  { kit = "kit/thunder-tiger/phoenix-xt", type = "direct", source = "doc/thunder-tiger/rcscrapyard-phoenix-xt-exploded" },
+]
