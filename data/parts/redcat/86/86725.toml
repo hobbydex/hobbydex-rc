@@ -1,8 +1,10 @@
 id = "part/redcat/86725"
 brand = "brand/redcat"
 number = "86725"
-name = "Rear Sway Bar +"
-notes = "Name read by OCR from a scanned redcat manual; verify before relying on exact wording"
-name_source = "ocr"
+name = "Rear Sway Bar + Links"
+name_source = "manual"
 category = "suspension"
 documents = ["doc/redcat/monsoon-xte-manual"]
+rebrand_of = [
+  { part = "part/himoto/86725", certainty = "likely", notes = "Same number and name in Redcat's manual of the Monsoon XTE and in Himoto's manual of the RXB-1, RXT-1 and RST-1" },
+]
