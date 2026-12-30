@@ -7,14 +7,12 @@ kind = "rtr"
 power = "brushless"
 power_source = "name"
 status = "released"
-announced = "2023-09-20"
-announced_source = "https://www.youtube.com/watch?v=WiCPOgEzux8"
 color = "light blue"
 documents = ["doc/mst/543002lb-page", "doc/mst/rmx-m-rtr-exploded-manual", "doc/mst/youtube-WiCPOgEzux8"]
 links = [
   { site = "MST", url = "https://www.rc-mst.com/product_car_info.php?class_sn=1&class_sn2=171&sn=3855" },
 ]
-notes = "The listing gives only the item number; named after the model"
+notes = "The listing gives only the item number; named after the model. Online by: MST numbers its web pages in order. This car's page is 3855; an MST list of 2023-08-02 already links to page 3859, a later one"
 contains = [
   { part = "part/mst/101039", role = "listed", source = "doc/mst/rmx-m-rtr-exploded-manual" },
   { part = "part/mst/110001", role = "listed", source = "doc/mst/rmx-m-rtr-exploded-manual" },
@@ -129,3 +127,5 @@ contains = [
   { part = "part/mst/841013", role = "listed", source = "doc/mst/rmx-m-rtr-exploded-manual" },
   { part = "part/mst/841015", role = "listed", source = "doc/mst/rmx-m-rtr-exploded-manual" },
 ]
+seen_by = "2023-08-02"
+seen_by_source = "https://web.archive.org/web/20230802125349/https://www.rc-mst.com/product.php?class_sn=1&class_sn2=173"
