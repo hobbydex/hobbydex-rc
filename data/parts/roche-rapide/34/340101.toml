@@ -8,3 +8,9 @@ category = "o-ring-seal"
 fits = [
   { kit = "kit/roche-rapide/rapide-f1-2016", type = "direct", source = "doc/roche-rapide/f1-2016-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/o-ring/13x1.5", match = "functional" },
+]
+
+[unstated]
+pack-count = "doc/roche-rapide/f1-2016-manual"

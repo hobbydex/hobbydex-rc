@@ -5,3 +5,8 @@ name = "Body Stratus 3 & wing 200mm"
 name_source = "manual"
 documents = ["doc/serpent/803005-old-4718"]
 category = "body"
+width_mm = 200
+width_basis = "name"
+fits = [
+  { kit = "kit/serpent/720", releases = ["release/serpent/720", "release/serpent/803005"], type = "replaces", source = "doc/serpent/803005-old-4718", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

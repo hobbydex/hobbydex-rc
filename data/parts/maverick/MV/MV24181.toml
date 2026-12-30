@@ -2,6 +2,15 @@ id = "part/maverick/MV24181"
 brand = "brand/maverick"
 number = "MV24181"
 name = "Blackout ST Wheel Pr"
+seen_by = "2014-02-22"
+seen_by_source = "https://web.archive.org/web/20140222121103/http://www.maverick-rc.com/graphics/parts/mv24181/mv24181_01h.jpg"
 name_source = "manual"
 documents = ["doc/maverick/mv24190-vol01-blackout"]
 category = "wheel"
+fits = [
+  { kit = "kit/maverick/blackout-mt", releases = ["release/maverick/MV12404"], type = "replaces", source = "doc/maverick/mv24190-vol01-blackout", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
+
+[unstated]
+hex = "doc/maverick/mv24190-vol01-blackout"
+offset = "doc/maverick/mv24190-vol01-blackout"

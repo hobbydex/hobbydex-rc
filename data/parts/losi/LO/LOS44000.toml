@@ -2,10 +2,22 @@ id = "part/losi/LOS44000"
 brand = "brand/losi"
 number = "LOS44000"
 name = "420S Force Wheel w/Cap, Blk Chrome (2): LST"
+gtin = "605482569900"
+status = "discontinued"
+seen_by = "2014-09-12"
+seen_by_source = "https://web.archive.org/web/20140912131634/http://losi.com/ProdInfo/LOS/100/LOS44000-100.jpg"
 name_source = "manual"
 documents = ["doc/losi/los04004-los04004-manual-multi"]
 category = "wheel"
 color = "black chrome"
 fits = [
   { kit = "kit/losi/lst-xxl-2-e", type = "direct", source = "doc/losi/los04004-los04004-manual-multi" },
+]
+links = [ { site = "Losi", url = "https://www.losi.com/LOS44000.html" } ]
+scale = "1/8"
+position = "front-rear"
+vehicle = "monster"
+wheel_size = "4.1\""
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "close", notes = "The wheel hexes listed for 1/8 LST XXL2-E RTR Electric 4WD MT with AVC Technology are 17 mm" },
 ]

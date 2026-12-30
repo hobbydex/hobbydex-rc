@@ -2,7 +2,12 @@ id = "part/absima/1230254"
 brand = "brand/absima"
 number = "1230254"
 name = "Body clear"
+seen_by = "2016-08"
+seen_by_source = "doc/absima/12204-manual"
 name_source = "manual"
 documents = ["doc/absima/12204-manual"]
 category = "body"
 color = "clear"
+fits = [
+  { kit = "kit/absima/atc", releases = ["release/absima/12204EU", "release/absima/12213"], type = "replaces", source = "doc/absima/12204-manual", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

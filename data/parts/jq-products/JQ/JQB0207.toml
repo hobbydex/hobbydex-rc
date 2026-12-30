@@ -2,6 +2,12 @@ id = "part/jq-products/JQB0207"
 brand = "brand/jq-products"
 number = "JQB0207"
 name = "2013 Radio Tray & PT Mount (WE, BE)"
+seen_by = "2016-04-17"
+seen_by_source = "https://web.archive.org/web/20160417212209/http://eu.jqracing.com:80/product/209/the-2013-radio-tray-plate-with-transponder-mount"
 name_source = "manual"
 documents = ["doc/jq-products/jqb0777-jqracing-retail-parts-list-01112017v1-3"]
 category = "chassis"
+fits = [
+  { kit = "kit/jq-products/the-car-white-edition", releases = ["release/jq-products/JQB0677"], type = "replaces", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/jq-products/the-ecar-black-edition", releases = ["release/jq-products/JQE0777"], type = "replaces", source = "doc/jq-products/spare-part-compatibility-2015", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]

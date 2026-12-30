@@ -5,3 +5,6 @@ name = "Ball bearing 6x15"
 name_source = "manual"
 documents = ["doc/serpent/902000-old-1449"]
 category = "bearing"
+equivalent_to = [
+  { spec = "spec/bearing/6x15x5", match = "close", notes = "Width not stated in the name; 5 mm is the standard width of a 6x15 bearing (696)" },
+]

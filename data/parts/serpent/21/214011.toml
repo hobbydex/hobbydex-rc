@@ -5,3 +5,10 @@ name = "1/8 moulded insert soft"
 name_source = "manual"
 documents = ["doc/serpent/600006-old-5666", "doc/serpent/600006-old-6274"]
 category = "tire"
+scale = "1/8"
+fits = [
+  { kit = "kit/serpent/cobra-811-be", releases = ["release/serpent/600006"], type = "replaces", source = "doc/serpent/600006-old-5666", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+]
+
+[unstated]
+size = "doc/serpent/600006-old-5666"

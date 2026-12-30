@@ -8,3 +8,9 @@ category = "nut"
 fits = [
   { kit = "kit/udirc/ud1002p", type = "direct", source = "doc/udirc/rc01002pstrd00-ud1002p-guide-env1" },
 ]
+equivalent_to = [
+  { spec = "spec/nut/m5-flanged-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]
+
+[unstated]
+pack-count = "doc/udirc/rc01002pstrd00-ud1002p-guide-env1"
