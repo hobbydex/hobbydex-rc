@@ -1,16 +1,12 @@
 id = "part/ftx/FTX6637"
 brand = "brand/ftx"
 number = "FTX6637"
-name = "Flat Head Hex Screw M3*12"
+name = "Edge/Siege Rear Lower Outer Suspension Pin"
 seen_by = "2012-10-27"
 seen_by_source = "https://web.archive.org/web/20121027060945/http://ftx-rc.com:80/ftx-spares-parts/ftx-siege-spares"
-pack_qty = 6
-pack_qty_basis = "manual"
-notes = "Name read from a scanned FTX parts list"
-provenance = "the OCR engines agree"
-equivalent_to = [
-  { spec = "spec/screw/m3x12-countersunk-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
-]
-category = "screw"
-name_source = "ocr"
-documents = ["doc/ftx/cml-edge-exploded-diagram", "doc/ftx/cml-siege-exploded-diagram"]
+notes = "Name from FTX's spare-parts listing on ftx-rc.com"
+name_source = "manufacturer"
+sources = { name = "https://web.archive.org/web/20121027060945/http://ftx-rc.com:80/ftx-spares-parts/ftx-siege-spares" }
+category = "pin"
+category_source = "curated"
+documents = ["doc/ftx/cml-edge-exploded-diagram", "doc/ftx/cml-siege-exploded-diagram", "doc/ftx/siege-manualsplus"]

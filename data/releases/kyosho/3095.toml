@@ -10,7 +10,7 @@ power = "nitro"
 power_source = "kit"
 notes = "Number and name from the Dirt Burners archive listing of the maker's past range; no dates"
 links = [ { site = "RC Scrapyard", url = "https://www.rcscrapyard.net/kyosho-assault.htm", kind = "fan-site" }, { site = "Dirt Burners", url = "https://www.dirt-burners.com/rcdox/?dir=Manuals%2FKyosho%2FKit%20manuals%2F1-10th%20scale%2FGas%20powered", kind = "fan-site" } ]
-documents = ["doc/kyosho/rcscrapyard-assault-3095-manual"]
+documents = ["doc/kyosho/rcscrapyard-assault-3095-manual", "doc/kyosho/rcscrapyard-assault-3095-parts"]
 contains = [
   { part = "part/kyosho/SC2", role = "kit", source = "doc/kyosho/rcscrapyard-assault-3095-manual" },
   { part = "part/kyosho/SC4", role = "kit", source = "doc/kyosho/rcscrapyard-assault-3095-manual" },
@@ -79,3 +79,4 @@ contains = [
   { part = "part/kyosho/MS26", role = "option", source = "doc/kyosho/rcscrapyard-assault-3095-manual" },
   { part = "part/kyosho/1951", role = "option", source = "doc/kyosho/rcscrapyard-assault-3095-manual" },
 ]
+dimensions = { length_mm = 460, width_mm = 230, height_mm = 160, track_front_mm = 182, track_rear_mm = 186, ground_clearance_mm = 30, weight_g = 1480, source = "doc/kyosho/rcscrapyard-assault-3095-parts" }
