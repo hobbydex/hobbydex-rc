@@ -124,6 +124,11 @@ product whose page the parts link. A weight a list states in the part's own row 
 Material grades (`test_parts.py`, hard): `material-grade-model-year` fails a part with `material_grade = "2024"`: 2024 alone in a
 name is a model year; the alloy is named with its temper (2024-T3).
 
+Fit types (`test_parts.py`, hard): `fits-one-type` fails a part with two `fits` rows of different types (`direct` and
+`replaces`) on one kit for the same cars, or where one of the rows names no cars. Keep one row: `direct` for an ordinary
+part of the car's box, drawing or parts list, `replaces` for an option or an upgrade; the car's own paper goes before a
+dealer's page. Rows that name different cars pass.
+
 Fit scales (`test_parts.py`): `fits-small-line-to-large-kit` (hard) fails a fits row that puts a part of a small-scale
 line (Kyosho MZ/MD Mini-Z, DN dNaNo by number, or Mini-Z/dNaNo in the name of a part not made for any car) on a kit of
 1/18 or larger; `fits-part-scale-contradicts-kit` (blocking ratchet) counts fits rows whose part states a scale

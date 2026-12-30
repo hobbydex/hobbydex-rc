@@ -4,7 +4,7 @@ import collections, itertools, json, os, re, tomllib
 from snapshot import RC
 from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
                    PLUG_FIELDS, plug_specs, scale_divisor, scaled_name_scales, servo_name_gaps, small_line, stated_part_scales, spec_dump_problem,
-                   SPEC_RADIO_UNITS, led_by_own_number, tamiya_maker_linked, twin_class, twin_pairs, unbalanced)
+                   SPEC_RADIO_UNITS, led_by_own_number, tamiya_maker_linked, twin_class, twin_pairs, two_fit_types, unbalanced)
 
 
 def test_name_unbalanced_bracket(ratchet, db):
@@ -197,6 +197,14 @@ def _fits_with_kit_scale(db):
         row = json.loads(row)
         if row.get("kit") in kit_scale:
             yield pid, json.loads(data), row, kit_scale[row["kit"]]
+
+
+def test_fits_one_type(hard, db):
+    """A part fits a car in one way: two `fits` rows on one kit for the same cars (or with no cars named) and with
+    different types (`direct` and `replaces`) contradict each other. Keep the row of the car's own paper: an ordinary
+    part of its box, drawing or parts list is `direct`, an option or an upgrade is `replaces`."""
+    hard([(pid, f"fits {kit} as {' and as '.join(types)}") for pid, data in db.execute("""SELECT id, data FROM records
+            WHERE kind = 'part' AND json_array_length(data, '$.fits') > 1""") for kit, types in two_fit_types(json.loads(data))])
 
 
 def test_fits_small_line_to_large_kit(hard, db):
