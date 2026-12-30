@@ -1,14 +1,12 @@
 id = "part/himoto/82815"
 brand = "brand/himoto"
 number = "82815"
-name = "Rear Supension"
-category = "misc"
-category_source = "fallback"
+name = "Rear Suspension Pins"
+category = "pin"
 documents = ["doc/himoto/option-parts", "doc/himoto/manual-1-16-gp"]
 fits = [
   { kit = "kit/himoto/edc-16", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/exo-16", type = "direct", source = "doc/himoto/option-parts" },
   { kit = "kit/himoto/mini-interceptor", type = "direct", source = "doc/himoto/manual-1-16-gp" },
 ]
-name_source = "ocr"
-notes = "Name read by OCR from a scanned himoto manual; verify before relying on exact wording"
+name_source = "manual"
