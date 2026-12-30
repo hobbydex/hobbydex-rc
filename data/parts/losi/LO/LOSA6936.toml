@@ -1,0 +1,19 @@
+id = "part/losi/LOSA6936"
+brand = "brand/losi"
+number = "LOSA6936"
+name = "Ball Bearings w/Shields, 4 x 8mm (2)"
+seen_by = "2008-12-06"
+seen_by_source = "https://web.archive.org/web/20081206042802/http://www.losi.com/ProdInfo/Files/jrxs-r-exploded-view.pdf"
+name_source = "manual"
+documents = ["doc/losi/losa0255-jrx-s-manual-part-2", "doc/losi/valkyrie-jrx-s-type-r-0256-manual"]
+category = "bearing"
+category_source = "curated"
+pack_qty = 2
+pack_qty_basis = "name"
+fits = [
+  { kit = "kit/losi/jrx-s", type = "direct", source = "doc/losi/losa0255-jrx-s-manual-part-2" },
+  { kit = "kit/losi/jrxs-type-r", type = "direct", source = "doc/losi/valkyrie-jrx-s-type-r-0256-manual" },
+]
+equivalent_to = [
+  { spec = "spec/bearing/4x8x3", match = "close", notes = "Width not stated in the name; 3 mm is the standard width of a 4x8 bearing (MR84)" },
+]

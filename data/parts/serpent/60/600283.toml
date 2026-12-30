@@ -12,6 +12,15 @@ category = "pin"
 material = "aluminium"
 fits = [
   { kit = "kit/serpent/cobra-gt", type = "replaces", source = "doc/serpent/600040-s-811-gt-manual-def-07-05-def-lowres", replaces = "part/serpent/600209", notes = "Same part in another material" },
+  { kit = "kit/serpent/cobra-811", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600001-old-5210", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-811-be", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600005-options", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-gt-e", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600043-cobra-811gt-e-manual-23-07-lowres", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-t-811", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600035-old-5572", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/cobra-truggy-e", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600033-old-5940", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/srx8", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600017-old-6508", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/srx8-gt", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600057-gt-srx8-manualv1", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/srx8-gte", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600058-srx8-gte-lwb-manual-v1", notes = "Same part in another material (link_upgrades.py)" },
+  { kit = "kit/serpent/srx8e", type = "replaces", replaces = "part/serpent/600209", source = "doc/serpent/600018-old-7111", notes = "Same part in another material (link_upgrades.py)" },
 ]
 links = [
   { site = "Serpent (Internet Archive)", url = "https://web.archive.org/web/20120830131231/http://www.serpent.com:80/product/600283/", kind = "archive" },

@@ -4,8 +4,9 @@ number = "5690"
 name = "Plate, motor"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
 category = "chassis"
-documents = ["doc/traxxas/56036-4-exploded-transmission-assembly", "doc/traxxas/5605-5603-parts"]
+documents = ["doc/traxxas/56036-4-exploded-transmission-assembly", "doc/traxxas/5605-5603-parts", "doc/traxxas/5607-parts-list", "doc/traxxas/5608-parts-list"]
 name_source = "manufacturer"
 fits = [
   { kit = "kit/traxxas/e-revo", type = "direct", source = "doc/traxxas/5605-5603-parts" },
+  { kit = "kit/traxxas/summit", type = "direct", source = "doc/traxxas/5607-parts-list" },
 ]

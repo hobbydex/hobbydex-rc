@@ -2,6 +2,8 @@ id = "part/serpent/411143"
 brand = "brand/serpent"
 number = "411143"
 name = "Stop nut M3 low"
+seen_by = "2008-08-03"
+seen_by_source = "https://web.archive.org/web/20080803152000/http://www.serpent.com:80/product/411143/"
 name_source = "manufacturer"
 category = "nut"
 pack_qty = 10
@@ -14,3 +16,6 @@ fits = [
 ]
 documents = ["doc/serpent/410050-old-5120", "doc/serpent/600024-manual-srx8-gen4-v2"]
 provenance = "Name from http://oldmain.serpent.com/product/410001/spares/list/; the number stands on the drawings or lists of 600024, 410050"
+equivalent_to = [
+  { spec = "spec/nut/m3-hex-thin", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
+]

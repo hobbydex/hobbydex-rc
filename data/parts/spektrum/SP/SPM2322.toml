@@ -2,10 +2,15 @@ id = "part/spektrum/SPM2322"
 brand = "brand/spektrum"
 number = "SPM2322"
 name = "DX2E 2.4GHz Transmitter"
+seen_by = "2013-11"
+seen_by_source = "doc/losi/los05001-manual"
 name_source = "manual"
 category = "radio"
 documents = ["doc/losi/los05001-manual", "doc/losi/los05002-manual-multi"]
 fits = [
   { kit = "kit/losi/5ive-t", type = "direct", source = "doc/losi/los05002-manual-multi" },
   { kit = "kit/losi/dbxl", type = "direct", source = "doc/losi/los05001-manual" },
+]
+links = [
+  { site = "Horizon Hobby (Internet Archive)", url = "https://web.archive.org/web/20190824201556/https://www.horizonhobby.com/product/cars-and-trucks/car-and-truck-radios-and-accessories/surface-transmitters/dx2e-2-channel-dsmr-surface-radio-system-spm2322", kind = "archive" },
 ]

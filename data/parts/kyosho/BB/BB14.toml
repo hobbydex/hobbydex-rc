@@ -2,6 +2,8 @@ id = "part/kyosho/BB14"
 brand = "brand/kyosho"
 number = "BB14"
 name = "Rear Wheel Shaft"
+seen_by = "1999-05-05"
+seen_by_source = "https://web.archive.org/web/19990505075217/http://www.kyosho.com:80/parts/xr3106.html"
 name_source = "manual"
 documents = ["doc/kyosho/rcscrapyard-kyosho-big-boss-manual"]
 category = "drivetrain"
@@ -9,4 +11,7 @@ pack_qty = 2
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/kyosho/big-boss", type = "direct", source = "doc/kyosho/rcscrapyard-kyosho-big-boss-manual" },
+  { kit = "kit/kyosho/big-brute", type = "direct", source = "doc/kyosho/rcscrapyard-big-brute-3105-manual" },
+  { kit = "kit/kyosho/double-dare", type = "direct", source = "doc/kyosho/rcscrapyard-double-dare-3106-manual" },
+  { kit = "kit/kyosho/hi-rider-corvette", type = "direct", source = "doc/kyosho/rcscrapyard-hi-rider-corvette-3107-manual" },
 ]

@@ -1,8 +1,13 @@
 id = "part/traxxas/7221"
 brand = "brand/traxxas"
 number = "7221"
-name = "7221"
+name = "Lightbar, roof (chrome)"
+name_source = "manual"
 notes = "Read by OCR from a Traxxas exploded-view image; no parts list names it"
-documents = ["doc/traxxas/72076-3-exploded-driveshafts-assembly"]
-category = "misc"
-category_source = "fallback"
+documents = ["doc/traxxas/72076-3-exploded-driveshafts-assembly", "doc/traxxas/7207-parts-list"]
+category = "body-accessory"
+category_source = "curated"
+fits = [
+  { kit = "kit/traxxas/summit-1-16", type = "direct", source = "doc/traxxas/7207-parts-list" },
+]
+color = "chrome"

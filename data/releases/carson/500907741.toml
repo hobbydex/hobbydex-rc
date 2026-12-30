@@ -9,7 +9,16 @@ seen_by = "2026-10"
 seen_by_source = "https://www.carson-modelsport.com/carson_en/categories/truck-model-making/models-trailers/1-14-3-axle-box-trailer-model-kit-moving-floor-500907741-en.html"
 gtin = "4005299018862"
 notes = "Release year unknown: the shop and the manuals state none"
-documents = ["doc/carson/500907741-page"]
+documents = ["doc/carson/500907741-page", "doc/carson/500907741-manual"]
 links = [
   { site = "Carson", url = "https://www.carson-modelsport.com/carson_en/categories/truck-model-making/models-trailers/1-14-3-axle-box-trailer-model-kit-moving-floor-500907741-en.html" },
+]
+contains = [
+  { part = "part/carson/500907071", role = "option", source = "doc/carson/500907741-manual" },
+  { part = "part/carson/500907199", role = "option", source = "doc/carson/500907741-manual" },
+  { part = "part/carson/500907218", role = "option", source = "doc/carson/500907741-manual" },
+  { part = "part/carson/500907387", role = "option", source = "doc/carson/500907741-manual" },
+  { part = "part/carson/500907645", role = "option", source = "doc/carson/500907741-manual" },
+  { part = "part/carson/500907646", role = "option", source = "doc/carson/500907741-manual" },
+  { part = "part/carson/500907651", role = "option", source = "doc/carson/500907741-manual" },
 ]

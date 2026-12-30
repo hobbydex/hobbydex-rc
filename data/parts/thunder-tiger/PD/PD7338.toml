@@ -7,5 +7,8 @@ documents = ["doc/thunder-tiger/6535-f-part-list-jd7138v2", "doc/thunder-tiger/6
 motor_type = "brushed"
 can = "540"
 
+equivalent_to = [
+  { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
+]
 [unstated]
 winding = "doc/thunder-tiger/6539-part-list-jd7232v3"

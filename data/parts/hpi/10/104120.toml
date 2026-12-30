@@ -12,3 +12,6 @@ color = "orange"
 documents = ["doc/hpi/115873-vol03-rtr-blitz-short-course-060115"]
 material = "aluminium"
 links = [ { site = "HPI Racing", url = "https://www.hpiracing.com/en/part/104120" } ]
+fits = [
+  { kit = "kit/hpi/blitz", type = "replaces", replaces = "part/hpi/103375", source = "doc/hpi/115873-vol03-rtr-blitz-short-course-060115", notes = "Same part in another material (link_upgrades.py)" },
+]

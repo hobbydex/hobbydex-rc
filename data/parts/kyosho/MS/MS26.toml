@@ -5,6 +5,17 @@ name = "6 x 10 Bearing (w/ Flange)"
 name_source = "manual"
 documents = ["doc/kyosho/rcscrapyard-pegasus-3082-manual"]
 category = "bearing"
+pack_qty = 2
+pack_qty_basis = "manual"
 fits = [
   { kit = "kit/kyosho/pegasus", type = "direct", source = "doc/kyosho/rcscrapyard-pegasus-3082-manual" },
+  { kit = "kit/kyosho/turbo-scorpion", type = "direct", source = "doc/kyosho/rcscrapyard-turbo-scorpion-3091-manual" },
+  { kit = "kit/kyosho/assault", type = "direct", source = "doc/kyosho/rcscrapyard-assault-3095-manual" },
+  { kit = "kit/kyosho/icarus", type = "direct", source = "doc/kyosho/rcscrapyard-kyosho-icarus-manual" },
+  { kit = "kit/kyosho/gallop", type = "direct", source = "doc/kyosho/rcscrapyard-gallop-4wds-3068-manual" },
+  { kit = "kit/kyosho/tomahawk", type = "direct", source = "doc/kyosho/rcscrapyard-tomahawk-3065-manual", releases = ["release/kyosho/3065"] },
+  { kit = "kit/kyosho/scorpion-2136", type = "direct", source = "doc/kyosho/rcscrapyard-scorpion-2136-manual" },
+  { kit = "kit/kyosho/dirt-road-10-datsun-4wd", type = "direct", source = "doc/kyosho/rcscrapyard-dirt-road-10-datsun-4wd-3038-manual" },
+  { kit = "kit/kyosho/beetle-off-road-racer", type = "direct", source = "doc/kyosho/rcscrapyard-beetle-2138-manual" },
+  { kit = "kit/kyosho/cosmo", type = "direct", source = "doc/kyosho/rcscrapyard-cosmo-3084-manual" },
 ]

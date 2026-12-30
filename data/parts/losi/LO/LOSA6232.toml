@@ -9,3 +9,7 @@ equivalent_to = [
   { spec = "spec/screw/unc-2-56x1-4in-socket-cap-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
 documents = ["doc/losi/losa0804-partsexplosion", "doc/losi/losk0804eu-partsexplosion-english", "doc/losi/tlr0805-parts-explosion"]
+fits = [
+  { kit = "kit/losi/jrx-s", type = "direct", source = "doc/losi/losa0255-jrx-s-manual-part-2" },
+  { kit = "kit/losi/jrxs-type-r", type = "direct", source = "doc/losi/valkyrie-jrx-s-type-r-0256-manual" },
+]
