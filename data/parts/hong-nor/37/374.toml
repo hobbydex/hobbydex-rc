@@ -1,0 +1,14 @@
+id = "part/hong-nor/374"
+brand = "brand/hong-nor"
+number = "374"
+name = "3x20mm Left-hand Threaded Screw"
+name_source = "manual"
+documents = ["doc/hong-nor/x2-crt-manual", "doc/hong-nor/x2-pro-manual", "doc/hong-nor/x3-sabre-e-manual", "doc/hong-nor/x3-sabre-manual"]
+category = "misc"
+category_source = "fallback"
+fits = [
+  { kit = "kit/hong-nor/x2-crt", type = "direct", source = "doc/hong-nor/x2-crt-manual" },
+  { kit = "kit/hong-nor/x2-cr", type = "direct", source = "doc/hong-nor/x2-pro-manual" },
+  { kit = "kit/hong-nor/x3-sabre-e", type = "direct", source = "doc/hong-nor/x3-sabre-e-manual" },
+  { kit = "kit/hong-nor/x3-sabre-n", type = "direct", source = "doc/hong-nor/x3-sabre-manual" },
+]
