@@ -8,4 +8,7 @@ category = "screw"
 equivalent_to = [
   { spec = "spec/screw/m4x6-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]
-documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6402-f-manual-jd7480"]
+documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6402-f-manual-jd7480", "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
+fits = [
+  { kit = "kit/thunder-tiger/eb4-s2-5-rally-game", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded" },
+]

@@ -5,7 +5,7 @@ name = "VELOCITY WHL, 1/8 (B)"
 seen_by = "2010"
 seen_by_source = "doc/thunder-tiger/6400-f-part-list-jd7625"
 color = "black"
-documents = ["doc/thunder-tiger/6400-f-part-list-jd7625", "doc/thunder-tiger/6243-f-manual-jd7846", "doc/thunder-tiger/6402-f-manual-jd7480", "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
+documents = ["doc/thunder-tiger/6400-f-part-list-jd7625", "doc/thunder-tiger/6243-f-manual-jd7846", "doc/thunder-tiger/6402-f-manual-jd7480", "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded"]
 name_source = "manual"
 category = "wheel"
 scale = "1/8"
@@ -16,4 +16,7 @@ universal = true
 universal_basis = "size"
 fits = [
   { kit = "kit/thunder-tiger/tomahawk-xl", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-pro", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-pro-sc", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-5-rally-game", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded" },
 ]

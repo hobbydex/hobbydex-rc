@@ -3,10 +3,13 @@ brand = "brand/thunder-tiger"
 number = "PD7471"
 name = "BT P.M. SCREW (20), M2.5x6"
 name_source = "manual"
-documents = ["doc/thunder-tiger/6403-f-manual-jd7839"]
+documents = ["doc/thunder-tiger/6403-f-manual-jd7839", "doc/thunder-tiger/rcscrapyard-mta-4-sledge-hammer-s50-se-6229-f-exploded"]
 category = "screw"
 pack_qty = 20
 pack_qty_basis = "name"
 equivalent_to = [
   { spec = "spec/screw/m2.5x6-button-phillips", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
+fits = [
+  { kit = "kit/thunder-tiger/sledge-hammer-s50-se-2-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-mta-4-sledge-hammer-s50-se-6229-f-exploded" },
 ]

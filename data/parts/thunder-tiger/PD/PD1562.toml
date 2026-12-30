@@ -8,4 +8,8 @@ category = "nut"
 equivalent_to = [
   { spec = "spec/nut/m4-flanged-lock", match = "functional", notes = "Thread and type read from the manufacturer's description; the standard is not cited by the brand" },
 ]
-documents = ["doc/thunder-tiger/6228-f-part-list-jd6270v3", "doc/thunder-tiger/6542-f-part-list-jd7248", "doc/thunder-tiger/6568-f-part-list-jd7384"]
+documents = ["doc/thunder-tiger/6228-f-part-list-jd6270v3", "doc/thunder-tiger/6542-f-part-list-jd7248", "doc/thunder-tiger/6568-f-part-list-jd7384", "doc/thunder-tiger/rcscrapyard-mta-4-6218-f-exploded", "doc/thunder-tiger/rcscrapyard-rta-4-s28-6241-exploded"]
+fits = [
+  { kit = "kit/thunder-tiger/mta4", type = "direct", source = "doc/thunder-tiger/rcscrapyard-mta-4-6218-f-exploded" },
+  { kit = "kit/thunder-tiger/rta4-s28", type = "direct", source = "doc/thunder-tiger/rcscrapyard-rta-4-s28-6241-exploded" },
+]

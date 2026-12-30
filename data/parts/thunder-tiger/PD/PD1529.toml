@@ -5,5 +5,8 @@ name = "TIRES (2), MTA4"
 pack_qty = 2
 pack_qty_basis = "name"
 category = "tire"
-documents = ["doc/thunder-tiger/6228-f-part-list-jd6270v3"]
+documents = ["doc/thunder-tiger/6228-f-part-list-jd6270v3", "doc/thunder-tiger/rcscrapyard-mta-4-6218-f-exploded"]
 mounting = "unmounted"
+fits = [
+  { kit = "kit/thunder-tiger/mta4", type = "direct", source = "doc/thunder-tiger/rcscrapyard-mta-4-6218-f-exploded" },
+]

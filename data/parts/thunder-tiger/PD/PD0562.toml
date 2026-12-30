@@ -4,4 +4,10 @@ number = "PD0562"
 name = "SHOCK PLASTIC PARTS"
 category = "shock"
 material = "plastic"
-documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6243-f-manual-jd7846"]
+documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6243-f-manual-jd7846", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded"]
+fits = [
+  { kit = "kit/thunder-tiger/eb4-s2-pro", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-pro-sc", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-rally-car", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-5-rally-game", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded" },
+]

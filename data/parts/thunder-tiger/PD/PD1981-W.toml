@@ -7,6 +7,9 @@ seen_by_source = "https://web.archive.org/web/20190719001312/https://shop.thunde
 fits = [
   { kit = "kit/thunder-tiger/eb4-g3", type = "direct", source = "doc/thunder-tiger/shop" },
   { kit = "kit/thunder-tiger/tomahawk-xl", type = "direct", source = "doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-pro-sc", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s3", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded" },
+  { kit = "kit/thunder-tiger/eb4-s2-5-rally-game", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded" },
 ]
 links = [
   { site = "Thunder Tiger", url = "https://shop.thundertiger.com/products/eb-4-g3-buggy-parts-wheel-multi-spoke-white" },
@@ -18,7 +21,7 @@ equivalent_to = [
   { spec = "spec/wheel-hex/17mm", match = "close", notes = "The wheel hexes listed for EB-4 S2.5 Nitro Pro Buggy 4WD 1:8 RTR (Blue/Black) are 17 mm" },
 ]
 
-documents = ["doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded"]
+documents = ["doc/thunder-tiger/rcscrapyard-tomahawk-xl-6723-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s3-6230-k-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded"]
 [unstated]
 size = "https://shop.thundertiger.com/products/eb-4-g3-buggy-parts-wheel-multi-spoke-white"
 offset = "https://shop.thundertiger.com/products/eb-4-g3-buggy-parts-wheel-multi-spoke-white"

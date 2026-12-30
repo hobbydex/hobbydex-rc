@@ -5,10 +5,13 @@ name = "TIRE W/FOAM RALLY,1/8"
 category = "tire"
 scale = "1/8"
 vehicle = "rally"
-documents = ["doc/thunder-tiger/6232-k10-part-list-jd1578"]
+documents = ["doc/thunder-tiger/6232-k10-part-list-jd1578", "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded"]
 universal = true
 universal_basis = "size"
 mounting = "unmounted"
 
+fits = [
+  { kit = "kit/thunder-tiger/eb4-s2-rally-car", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded" },
+]
 [unstated]
 size = "doc/thunder-tiger/6232-k10-part-list-jd1578"
