@@ -1,12 +1,15 @@
 id = "part/hong-nor/J-45-BK"
 brand = "brand/hong-nor"
 number = "J-45-BK"
+numbers = ["J-45B"]
+former_ids = ["part/hong-nor/J-45B"]
 name = "Muffler Stay Post (Black)"
 name_source = "manual"
-documents = ["doc/hong-nor/x3-gts-manual"]
+documents = ["doc/hong-nor/x3-gts-manual", "doc/hong-nor/mega-booster-n-manual"]
 category = "engine-fuel"
 color = "black"
 fits = [
+  { kit = "kit/hong-nor/mega-booster-n", type = "direct", source = "doc/hong-nor/mega-booster-n-manual" },
   { kit = "kit/hong-nor/x3-gts", type = "direct", source = "doc/hong-nor/x3-gts-manual" },
 ]
 range = "hong-nor/j-45-colours"
