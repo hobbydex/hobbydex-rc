@@ -2,9 +2,15 @@ id = "part/kyosho/695027"
 brand = "brand/kyosho"
 number = "695027"
 name = "Body Set DODGE STRATUS 2.1 (200mm)"
+seen_by = "2004-12-04"
+seen_by_source = "https://web.archive.org/web/20041204132857/http://www.kyosho.com:80/manuals/31581-manual.pdf"
 name_source = "manual"
 documents = ["doc/kyosho/31581-fw05r-m", "doc/kyosho/31581-fw05r-p"]
 category = "body"
+depicts = { make = "Dodge", model = "Stratus 2.1" }
 fits = [
   { kit = "kit/kyosho/fw-05r", type = "replaces", source = "doc/kyosho/31581-fw05r-m" },
 ]
+width_mm = 200
+width_basis = "name"
+scale = "1/10"

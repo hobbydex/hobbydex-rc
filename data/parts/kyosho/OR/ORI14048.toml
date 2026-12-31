@@ -13,5 +13,11 @@ c_rating = 90
 voltage = 7.4
 cells = 2
 
+equivalent_to = [
+  { spec = "spec/battery/lipo-2s-5500mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+material = "carbon"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
 [unstated]
 connector = "doc/kyosho/30067-t02_ultimarb5_sp2_wc_ltd_im"
