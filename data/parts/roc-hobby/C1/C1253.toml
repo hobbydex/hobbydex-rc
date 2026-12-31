@@ -8,8 +8,15 @@ name_source = "manual"
 documents = ["doc/roc-hobby/1-12-the-peoples-car-manual"]
 category = "screw"
 
-links = [ { site = "FMS", url = "https://www.fmshobby.com/products/1-12-kommandeurwagen-m2-screw-nut" } ]
+links = [{ site = "FMS", url = "https://www.fmshobby.com/products/1-12-kommandeurwagen-m2-screw-nut" }, { site = "beez2b", url = "https://www.beez2b.com/en/cat/14950-rocc1253-ROCC1253-5404039217357", kind = "dealer" }]
 color = "black"
 provenance = "Colour read from the maker's product photo"
+gtin = "5404039217357"
+fits = [
+  { kit = "kit/roc-hobby/type-82e", type = "direct", source = "doc/fms/store", notes = "Named for the 1/12 Kommandeurwagen on FMS's part page" },
+]
+former_names = ["1/12 Type 82 Kubelwagen & 82e Beetle - m2 screw nut"]
+numbers = ["ROCC1253"]
+
 [unstated]
 pack-count = "doc/roc-hobby/1-12-the-peoples-car-manual"

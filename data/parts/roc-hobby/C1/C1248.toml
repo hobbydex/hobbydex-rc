@@ -8,14 +8,18 @@ name_source = "manual"
 documents = ["doc/roc-hobby/1-12-the-peoples-car-manual"]
 category = "bearing"
 fits = [
-  { kit = "kit/roc-hobby/type-82e", type = "direct", source = "doc/roc-hobby/1-12-the-peoples-car-manual" },
+  { kit = "kit/roc-hobby/type-82e", type = "direct", source = "doc/roc-hobby/1-12-the-peoples-car-manual", notes = "Also listed by doc/fms/store; Named for the 1/12 Kommandeurwagen on FMS's part page" },
 ]
 
 links = [
   { site = "ROC Hobby (Internet Archive)", url = "https://web.archive.org/web/20221004124316/https://www.fmshobby.com/products/1-12-kommandeurwagen-bushing", kind = "archive" },
+  { site = "beez2b", url = "https://www.beez2b.com/en/cat/14945-rocc1248-ROCC1248-5404039217302", kind = "dealer" },
 ]
+gtin = "5404039217302"
+former_names = ["1/12 Type 82 Kubelwagen & 82e Beetle - bushing"]
 [unchecked]
 size = "doc/roc-hobby/1-12-the-peoples-car-manual"
+numbers = ["ROCC1248"]
 
 [unstated]
 pack-count = "doc/roc-hobby/1-12-the-peoples-car-manual"

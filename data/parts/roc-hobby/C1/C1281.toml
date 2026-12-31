@@ -12,6 +12,13 @@ motor_type = "brushed"
 can = "130"
 links = [
   { site = "ROC Hobby (Internet Archive)", url = "https://web.archive.org/web/20230207222938/https://www.fmshobby.com/products/130-motor", kind = "archive" },
+  { site = "beez2b", url = "https://www.beez2b.com/en/cat/14978-rocc1281-ROCC1281-5404039217630", kind = "dealer" },
 ]
+gtin = "5404039217630"
+fits = [
+  { kit = "kit/roc-hobby/type-82e", type = "direct", source = "doc/fms/store", notes = "Named for the 1/12 Kommandeurwagen on FMS's part page" },
+]
+former_names = ["1/12 Type 82 Kubelwagen & 82e Beetle - 130 motor"]
 [unchecked]
 winding = "doc/roc-hobby/1-12-the-peoples-car-manual"
+numbers = ["ROCC1281"]
