@@ -55,13 +55,24 @@ class DepictsListingText(unittest.TestCase):
     def test_listing_words_are_found(self):
         for model in ["serie 11043", "serie 11043RSYL", "Defender 100%", "Range Rover 285mm Custom Wide",
                       "Range Rover ABS Hard Plastic", "D90 FCX24M", "Ranger SCX24 6.1", "Land Cruiser Prado UCX1802PRO",
-                      "Estima MR-015MM-N", "504 pick-up 313mm licensed", "CorvetteTM C7.R"]:
+                      "Estima MR-015MM-N", "504 pick-up 313mm licensed", "CorvetteTM C7.R", "Impreza/Inferno GT", "Impreza WRC /DRX"]:
             self.assertTrue(rules.depicts_listing_text(model), model)
 
     def test_real_models_pass(self):
         for model in ["Series IIA", "Defender 90", "Actros 3363 GigaSpace", "2002 Turbo", "Countach LP500S", "GT-One TS020",
                       "Mustang Mach-E 1400", "Impreza WRC2008", "Skyline 2000GT-R", "TRX", "NSX", "C7.R"]:
             self.assertEqual(rules.depicts_listing_text(model), [], model)
+
+
+class BatteryPack(unittest.TestCase):
+    """battery-pack-material: a pack by its name, not a holder."""
+
+    def test_packs_and_holders(self):
+        for name in ["CarbonProLiPo5500mAh", "Carbon Power LiFe 3800 V2 (Square/Tubes)", "Carbon Pro Shorty 4000mAh 90C (7.4V)"]:
+            self.assertTrue(rules.BATTERY_PACK.search(name), name)
+        for name in ["Lipo-battery-holder carbon 411", "DT-03 Aluminum Battery Bar", "Aluminium LiPo connectors 5 mm",
+                     "Composite LiPo Battery Pack Conversion for #104400"]:
+            self.assertFalse(rules.BATTERY_PACK.search(name), name)
 
 
 class SpecDump(unittest.TestCase):
