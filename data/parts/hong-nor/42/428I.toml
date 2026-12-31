@@ -8,3 +8,6 @@ category = "bearing"
 fits = [
   { kit = "kit/hong-nor/x3-gts", type = "direct", source = "doc/hong-nor/x3-gts-manual" },
 ]
+equivalent_to = [
+  { spec = "spec/bearing/8x12x3.5", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]
