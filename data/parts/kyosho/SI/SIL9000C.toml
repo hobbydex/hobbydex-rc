@@ -2,8 +2,12 @@ id = "part/kyosho/SIL9000C"
 brand = "brand/kyosho"
 number = "SIL9000C"
 name = "Silicone Oil #9000 (40cc)"
-seen_by = "2026"
-seen_by_source = "doc/kyosho/34364-outlawrenegade-im"
-documents = ["doc/kyosho/34364-outlawrenegade-im"]
+seen_by = "2025"
+seen_by_source = "doc/kyosho/33025t1s-inferno-mp10-readyset-mm"
+documents = ["doc/kyosho/34364-outlawrenegade-im", "doc/kyosho/33025t1s-inferno-mp10-readyset-mm"]
 category = "oil-grease"
 name_source = "manual"
+volume_ml = 40
+equivalent_to = [
+  { spec = "spec/oil/silicone-9000cst", match = "functional", notes = "Viscosity number #9000 as the brand states it, on the cSt scale; measuring temperature not given" },
+]
