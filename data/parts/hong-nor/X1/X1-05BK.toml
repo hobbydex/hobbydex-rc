@@ -1,13 +1,17 @@
 id = "part/hong-nor/X1-05BK"
 brand = "brand/hong-nor"
 number = "X1-05BK"
+numbers = ["X1-05B"]
+former_ids = ["part/hong-nor/X1-05B"]
 name = "Alum. Front Plate, Black"
 name_source = "manual"
-documents = ["doc/hong-nor/dm-one-e-manual"]
+documents = ["doc/hong-nor/dm-one-e-manual", "doc/hong-nor/mega-booster-n-manual", "doc/hong-nor/mega-booster-e-manual"]
 category = "chassis"
 material = "aluminium"
 color = "black"
 fits = [
+  { kit = "kit/hong-nor/mega-booster-n", type = "direct", source = "doc/hong-nor/mega-booster-n-manual" },
+  { kit = "kit/hong-nor/mega-booster-e", type = "direct", source = "doc/hong-nor/mega-booster-e-manual" },
   { kit = "kit/hong-nor/dm-one-e", type = "direct", source = "doc/hong-nor/dm-one-e-manual" },
 ]
 range = "hong-nor/x1-05-colours"

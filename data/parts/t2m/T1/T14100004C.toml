@@ -1,0 +1,25 @@
+id = "part/t2m/T14100004C"
+brand = "brand/t2m"
+number = "T14100004C"
+name = "Accu LiPo 4S 15.2V 10000 mAh 40C"
+seen_by = "2026-12-29"
+seen_by_source = "https://www.t2m.fr/product/t2m-accu-lipo-4s-15-2v-10000-mah-40c-T14100004C"
+first_seen = "2026-12-29"
+documents = ["doc/t2m/t2m-shop"]
+links = [
+  { site = "t2m.fr", url = "https://www.t2m.fr/product/t2m-accu-lipo-4s-15-2v-10000-mah-40c-T14100004C" },
+]
+category = "battery"
+chemistry = "lipo"
+cells = 4
+voltage = 15.2
+equivalent_to = [
+  { spec = "spec/battery/lipo-4s-10000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]
+capacity_mah = 10000
+c_rating = 40
+balance_connector = "JST-XH"
+balance_connector_basis = "maker"
+
+[unchecked]
+connector = "https://www.t2m.fr/product/t2m-accu-lipo-4s-15-2v-10000-mah-40c-T14100004C"
