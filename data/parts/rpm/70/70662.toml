@@ -1,13 +1,20 @@
 id = "part/rpm/70662"
 brand = "brand/rpm"
 number = "70662"
+numbers = ["RPM70662"]
 name = "Wide Front A-arms Black"
 seen_by = "2017-08-12"
 seen_by_source = "https://web.archive.org/web/20170812120945/http://www.rpmrcproducts.com/wp-content/uploads/2015/03/70662.jpg"
 name_source = "dealer"
-applies_to = "Rustler"
+applies_to = "Rustler, Stampede 2WD"
 links = [
   { site = "AsiaTees", url = "https://www.asiatees.com/display?Traxxas-Rustler-Parts-Hop-Ups-Upgrades&brand=Traxxas&model=Rustler&id=107273&pid=1", kind = "dealer" },
+  { site = "Horizon Hobby", url = "https://www.horizonhobby.com/product/rpm-wide-front-a-arms-black-rustler-stampede-2wd/RPM70662.html", kind = "dealer" },
 ]
 category = "suspension"
 color = "black"
+gtin = "672415706626"
+fits = [
+  { kit = "kit/traxxas/rustler-2wd", type = "replaces", source = "doc/rpm/horizon-pages", notes = "Car named in the part's title on the distributor's page (horizonhobby.com)" },
+  { kit = "kit/traxxas/stampede-2wd", type = "replaces", source = "doc/rpm/horizon-pages", notes = "Car named in the part's title on the distributor's page (horizonhobby.com)" },
+]

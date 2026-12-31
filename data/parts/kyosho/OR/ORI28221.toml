@@ -5,5 +5,14 @@ name = "Vortex VST PRO Modified 3.0"
 seen_by = "2011-12"
 seen_by_source = "doc/kyosho/30422-t02-plazma-ra-im"
 name_source = "manual"
-documents = ["doc/kyosho/30422-t02-plazma-ra-im"]
+documents = ["doc/kyosho/30422-t02-plazma-ra-im", "doc/kyosho/30422-t02-plazma-ra-spop"]
 category = "motor"
+fits = [
+  { kit = "kit/kyosho/plazma-ra", type = "replaces", source = "doc/kyosho/30422-t02-plazma-ra-spop" },
+]
+motor_type = "brushless"
+
+[unstated]
+winding = "doc/kyosho/30422-t02-plazma-ra-spop"
+can = "doc/kyosho/30422-t02-plazma-ra-spop"
+sensored = "doc/kyosho/30422-t02-plazma-ra-spop"
