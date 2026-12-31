@@ -7,10 +7,9 @@ kind = "rtr"
 power = "brushless"
 power_source = "part/mjx/B3970B"
 status = "released"
-seen_by = "2025-11"
-seen_by_source = "https://web.archive.org/web/20251115112523/http://www.mjxrc.net/downshow/mjx-rc-7303-instruction.html"
+seen_by = "2025-05-18"
+seen_by_source = "https://web.archive.org/web/20250518131639/http://www.mjxrc.net/goodshow/7303dc-hyper-go-7303dc-citroen-c3-wrc.html"
 documents = ["doc/mjx/mjx-rc-7303-206"]
-notes = "Year of the manual PDF, which may be later than the car's launch; part codes read from the manual's drawings"
 contains = [
   { part = "part/mjx/10397B", role = "kit", source = "doc/mjx/mjx-rc-7303-206" },
   { part = "part/mjx/P73000", role = "kit", source = "doc/mjx/mjx-rc-7303-206" },
@@ -111,4 +110,9 @@ contains = [
   { part = "part/mjx/T3D", role = "kit", source = "doc/mjx/mjx-rc-7303-206" },
   { part = "part/mjx/T65357", role = "kit", source = "doc/mjx/mjx-rc-7303-206" },
   { part = "part/mjx/T80465", role = "kit", source = "doc/mjx/mjx-rc-7303-206" },
+]
+numbers = ["7303DC"]
+notes = "7303DC is the same car with a 4S 5000 mAh battery and a charger"
+links = [
+  { site = "Naughty Boy RC", url = "https://naughtyboyrc.com/products/mjx-hyper-go-7303dc-1-7-brushless-rc-rally-car-citroen-rtr-4s-lipo-racing-wrc", kind = "dealer" },
 ]
