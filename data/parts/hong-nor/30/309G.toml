@@ -5,3 +5,6 @@ name = "6x6mm Set Screw"
 name_source = "manual"
 documents = ["doc/hong-nor/x3-gt-manual"]
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m6x6-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

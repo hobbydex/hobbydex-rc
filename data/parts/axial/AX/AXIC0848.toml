@@ -10,3 +10,6 @@ documents = ["doc/axial/axi03020-manual-multi"]
 links = [
   { site = "Horizon Hobby (Internet Archive)", url = "https://web.archive.org/web/20190825003857/https://www.horizonhobby.com/product/axial-option-parts/all-surface-parts/axial-option-parts/steel-spur-gear-32p-56t-yeti-axic0848", kind = "archive" },
 ]
+fits = [
+  { kit = "kit/axial/smt10", type = "replaces", replaces = "part/axial/AXIC1027", source = "doc/axial/axi03020-manual-multi", notes = "Same part in another material (link_upgrades.py)" },
+]
