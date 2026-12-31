@@ -1,13 +1,14 @@
-id = "part/hong-nor/X1-26BK"
+id = "part/hong-nor/X1-26-BK"
 brand = "brand/hong-nor"
-number = "X1-26BK"
+number = "X1-26-BK"
 name = "17mm Wheel Hub"
 name_source = "manual"
-documents = ["doc/hong-nor/x3-gts-30th-manual", "doc/hong-nor/x3-gts-e-manual"]
+documents = ["doc/hong-nor/x3-gts-30th-manual", "doc/hong-nor/x3-gts-e-manual", "doc/hong-nor/x3s-evo-e-manual"]
 category = "drivetrain"
 fits = [
+  { kit = "kit/hong-nor/x3s-evo-e", type = "direct", source = "doc/hong-nor/x3s-evo-e-manual" },
   { kit = "kit/hong-nor/x3-gts", type = "direct", source = "doc/hong-nor/x3-gts-30th-manual" },
   { kit = "kit/hong-nor/x3-gts-e", type = "direct", source = "doc/hong-nor/x3-gts-e-manual" },
 ]
 color = "black"
-numbers = ["X1-26-BK"]
+numbers = ["X1-26BK"]

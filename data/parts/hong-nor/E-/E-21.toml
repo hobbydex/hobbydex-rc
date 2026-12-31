@@ -3,8 +3,9 @@ brand = "brand/hong-nor"
 number = "E-21"
 name = "M3 x 15 Turnbuckle"
 name_source = "manual"
-documents = ["doc/hong-nor/x3-gts-e-manual"]
+documents = ["doc/hong-nor/x3-gts-e-manual", "doc/hong-nor/x3s-evo-e-manual"]
 category = "turnbuckle"
 fits = [
+  { kit = "kit/hong-nor/x3s-evo-e", type = "direct", source = "doc/hong-nor/x3s-evo-e-manual" },
   { kit = "kit/hong-nor/x3-gts-e", type = "direct", source = "doc/hong-nor/x3-gts-e-manual" },
 ]
