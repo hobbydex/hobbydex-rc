@@ -1,12 +1,17 @@
 id = "part/hong-nor/X1-07BK"
 brand = "brand/hong-nor"
 number = "X1-07BK"
+numbers = ["X1-07B"]
+former_ids = ["part/hong-nor/X1-07B"]
 name = "Alum. Servo Saver Connecting Plate"
 name_source = "manual"
-documents = ["doc/hong-nor/dm-one-e-manual"]
+documents = ["doc/hong-nor/dm-one-e-manual", "doc/hong-nor/mega-booster-n-manual", "doc/hong-nor/mega-booster-e-manual"]
 category = "steering"
 material = "aluminium"
+color = "black"
 fits = [
+  { kit = "kit/hong-nor/mega-booster-n", type = "direct", source = "doc/hong-nor/mega-booster-n-manual" },
+  { kit = "kit/hong-nor/mega-booster-e", type = "direct", source = "doc/hong-nor/mega-booster-e-manual" },
   { kit = "kit/hong-nor/dm-one-e", type = "direct", source = "doc/hong-nor/dm-one-e-manual" },
 ]
 range = "hong-nor/x1-07-colours"
