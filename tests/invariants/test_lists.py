@@ -10,7 +10,8 @@ def test_list_entry_unique(hard):
 
 
 def test_link_url_unique(hard):
-    """No page twice in a record's links (scheme, www., trailing slash and fragment ignored): keep one row, with the
+    """No page twice in a record's links (scheme, www., trailing slash, fragment and the encoding of its letters
+    ignored): keep one row, with the
     fields of both."""
     hard("""SELECT owner AS record, 'links lists ' || min(url) || ' ' || count(*) || ' times' AS problem
         FROM links WHERE nurl IS NOT NULL GROUP BY owner, nurl HAVING count(*) > 1""")

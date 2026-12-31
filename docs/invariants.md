@@ -13,7 +13,8 @@ The data tree is parsed once per run into an SQLite snapshot (`tests/invariants/
 processes, about 700 MB under `~/.cache`, or `INVARIANTS_TMP`; removed after the run); every test worker opens that file read-only, so each check is one query. `records(id, kind, path, data)`
 holds every record file, `data` the record as JSON (`json_extract`, `json_each`); the tables `docs`, `links`,
 `list_values` (the plain string lists) and `list_rows` (fits, contains and includes rows) are built from it with
-their indexes. `norm_url(u)` compares pages without scheme, `www.`, fragment or trailing slash; `video_id(u)` gives
+their indexes. `norm_url(u)` compares pages without scheme, `www.`, fragment or trailing slash, and with their
+letters in one encoding (`%C3%A9` and the letter itself are one page); `video_id(u)` gives
 the YouTube id of a URL; `truthy(v)` is Python's truth of a field (no field, `false`, 0, `""` and an empty list are
 false); `text REGEXP 'pattern'` is Python's `re.search` (so `(?i)`, `\b` and lookarounds work). The word lists and
 small rules the checks share (what a name, title or date may look like) are in `tests/invariants/rules.py`, with their
