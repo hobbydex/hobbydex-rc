@@ -19,15 +19,29 @@ WORKERS = int(os.environ.get("INVARIANTS_WORKERS") or min(4, os.cpu_count() or 1
 CHUNK = 2000   # files per task
 
 
+URL_DELIMITERS = "/?#%&=+"   # an escaped one of these is data, not a separator: it stays escaped
+
+
+def one_encoding(path):
+    """A URL's path or query in one spelling: letters outside ASCII and spaces escaped, the escapes in upper case, and
+    a printable ASCII character written plainly unless it is a delimiter (the same rule as hobbydex-tools' link key)."""
+    def plain(m):
+        c = chr(int(m.group(1), 16))
+        return c if "!" <= c <= "~" and c not in URL_DELIMITERS else m.group(0).upper()
+    escaped = "".join(c if "!" <= c <= "~" else "".join(f"%{b:02X}" for b in c.encode("utf-8", "surrogatepass")) for c in path)
+    return re.sub(r"%([0-9A-Fa-f]{2})", plain, escaped)
+
+
 def norm_url(u):
-    """A URL as a key: no scheme, no leading www., no fragment, no trailing slash, the host in lower case."""
+    """A URL as a key: no scheme, no leading www., no fragment, no trailing slash, the host in lower case, and path and
+    query in one encoding."""
     if not isinstance(u, str) or not u.strip():
         return None
     s = urllib.parse.urlsplit(u.strip())
     host = (s.hostname or "").removeprefix("www.")
     if s.port:
         host += f":{s.port}"
-    return host + s.path.rstrip("/") + (f"?{s.query}" if s.query else "")
+    return host + one_encoding(s.path).rstrip("/") + (f"?{one_encoding(s.query)}" if s.query else "")
 
 
 def video_id(u):
