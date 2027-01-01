@@ -2,8 +2,13 @@ id = "part/yokomo/ZC-SS325L"
 brand = "brand/yokomo"
 number = "ZC-SS325L"
 name = "Set Screw (Thread Lock ) M3x2.5"
+seen_by = "2011-01-19"
+seen_by_source = "https://web.archive.org/web/20110119074538/http://www.teamyokomo.com:80/jpn/partslist/chassis/drb.html"
 documents = ["doc/yokomo/b-max4-iii-instruction-manual"]
 notes = "Name as Yokomo prints it on the manual's step page, not in the store"
 name_ja = "M3x2.5 セットスクリュー(ネジロック加工済)"
 name_source = "manual"
 category = "screw"
+equivalent_to = [
+  { spec = "spec/screw/m3x2.5-set-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]
