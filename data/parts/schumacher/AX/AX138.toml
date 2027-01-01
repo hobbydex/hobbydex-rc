@@ -4,10 +4,15 @@ number = "AX138"
 name = "AEROX Wing Button C/F - LD2/LD3/PB/L1"
 links = [
   { site = "Schumacher", url = "https://www.racing-cars.com/aerox-1pc-wing-button-c-f-ld2-ld3-pb-l1-ax138" },
+  { site = "Schumacher", url = "https://www.racing-cars.com/aerox-1pc-wing-button-c-f-ld2-ld3-pb-r-l1-ax138", kind = "maker" },
 ]
 category = "wing"
 gtin = "5051294220488"
 fits = [
   { kit = "kit/schumacher/cougar-ld2", type = "replaces", notes = "The maker's product title names the LD2/LD3" },
   { kit = "kit/schumacher/cougar-ld3", type = "replaces", notes = "The maker's product title names the LD2/LD3" },
+  { kit = "kit/schumacher/cat-l1r", type = "direct", source = "doc/schumacher/shop" },
+  { kit = "kit/schumacher/cat-pb", type = "direct", source = "doc/schumacher/shop" },
+  { kit = "kit/schumacher/cat-pbr", type = "direct", source = "doc/schumacher/shop" },
 ]
+name_source = "manufacturer"

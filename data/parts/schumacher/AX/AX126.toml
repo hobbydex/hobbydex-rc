@@ -3,7 +3,7 @@ brand = "brand/schumacher"
 number = "AX126"
 name = "AEROX Internal Shock Spring - Silver 0.5N/mm (pk4)"
 links = [
-  { site = "Schumacher", url = "https://www.racing-cars.com/aerox-internal-shock-spring-silver-0-5n-mm-pk4-ax126" },
+  { site = "Schumacher", url = "https://www.racing-cars.com/aerox-internal-shock-spring-silver-0-5n-mm-pk4-ax126", kind = "maker" },
 ]
 pack_qty = 4
 pack_qty_basis = "name"
@@ -12,3 +12,8 @@ color = "silver"
 gtin = "5051294217396"
 rate_n_mm = 0.5
 range = "schumacher/aerox-internal-shock-spring-pk-rate-springs"
+name_source = "manufacturer"
+fits = [
+  { kit = "kit/schumacher/mi10", type = "direct", source = "doc/schumacher/shop" },
+  { kit = "kit/schumacher/ft9", type = "direct", source = "doc/schumacher/shop" },
+]

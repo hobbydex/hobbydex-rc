@@ -10,10 +10,13 @@ announced_source = "https://www.liverc.com/news/new-schumacher-rc-eclipse-6-stee
 links = [
   { site = "Schumacher", url = "https://www.racing-cars.com/lmp-12/eclipse-6/side-link-steel-chassis-pr-e5-eclipse-6-u9623" },
   { site = "LiveRC", url = "https://www.liverc.com/news/new-schumacher-rc-eclipse-6-steel-chassis/", kind = "press" },
+  { site = "Schumacher", url = "https://www.racing-cars.com/side-links-steel-chassis-pr-e5-eclipse-6-u9623", kind = "maker" },
 ]
 category = "suspension"
 applies_to = "Eclipse 6"
 material = "steel"
 fits = [
   { kit = "kit/schumacher/eclipse-6", releases = ["release/schumacher/k218"], type = "modification", source = "doc/schumacher/racing-cars-shop", notes = "Maker's part page: Steel Chassis Conversion for the Eclipse 6 (and E5)" },
+  { kit = "kit/schumacher/eclipse-5", type = "direct", source = "doc/schumacher/shop" },
 ]
+name_source = "manufacturer"
