@@ -13,3 +13,8 @@ voltage = 11.1
 capacity_mah = 3000
 c_rating = 30
 connector = "Banana"
+balance_connector = "JST-XH"
+balance_connector_basis = "convention"
+equivalent_to = [
+  { spec = "spec/battery/lipo-3s-3000mah", match = "functional", notes = "Chemistry, cells and capacity parsed from the name; check size and plug" },
+]

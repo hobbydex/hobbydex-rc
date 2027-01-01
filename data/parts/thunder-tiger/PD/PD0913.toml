@@ -2,9 +2,12 @@ id = "part/thunder-tiger/PD0913"
 brand = "brand/thunder-tiger"
 number = "PD0913"
 name = "Titanium Adjust Ball, 8mm"
+seen_by = "2003-08"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
 category = "ball-end"
 fits = [
-  { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+  { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", replaces = "part/thunder-tiger/PD0810" },
 ]
+material = "titanium"

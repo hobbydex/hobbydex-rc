@@ -2,11 +2,16 @@ id = "part/thunder-tiger/PD8296-G"
 brand = "brand/thunder-tiger"
 number = "PD8296-G"
 name = "Painted Body, Nissan R35, Gray"
+seen_by = "2010"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-sparrowhawk-dx-ii-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-sparrowhawk-dx-ii-exploded", "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded"]
 category = "body"
+depicts = { make = "Nissan", model = "R35" }
 color = "gray"
 fits = [
   { kit = "kit/thunder-tiger/ts2e", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
   { kit = "kit/thunder-tiger/ts4e", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
 ]
+scale = "1/10"
+range = "thunder-tiger/pd8296-colours"

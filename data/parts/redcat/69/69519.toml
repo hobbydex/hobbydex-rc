@@ -6,7 +6,9 @@ category = "wheel"
 documents = ["doc/redcat/mirage-manual"]
 name_source = "manual"
 
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for Mirage RTR are 12 mm" },
+]
 [unstated]
 size = "doc/redcat/mirage-manual"
-hex = "doc/redcat/mirage-manual"
 offset = "doc/redcat/mirage-manual"

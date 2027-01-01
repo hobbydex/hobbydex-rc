@@ -6,6 +6,7 @@ name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-phoenix-bx-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded"]
 category = "chassis"
 fits = [
-  { kit = "kit/thunder-tiger/phoenix-bx", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-exploded" },
-  { kit = "kit/thunder-tiger/phoenix-bx-ii", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded" },
+  { kit = "kit/thunder-tiger/phoenix-bx", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-exploded", replaces = "part/thunder-tiger/PD8958" },
+  { kit = "kit/thunder-tiger/phoenix-bx-ii", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded", replaces = "part/thunder-tiger/PD8958" },
 ]
+material = "carbon"

@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC27061ORANGE"
 numbers = ["C27061ORANGE"]
 name = "Alloy Machined 500mm Snowplow Main Plate for Yeti XL, 1/10 Summit & E-Maxx, Orange"
+seen_by = "2019-01-21"
+seen_by_source = "https://web.archive.org/web/20190121092910/https://www.integy.com/C27061ORANGE_80w.jpg"
 material = "aluminium"
 applies_to = "Yeti XL, 1/10 Summit & E-Maxx"
 links = [
@@ -11,3 +13,7 @@ links = [
 category = "chassis"
 color = "orange"
 range = "integy/intc27061-colours"
+fits = [
+  { kit = "kit/traxxas/summit", type = "replaces", source = "doc/integy/store", notes = "Listed for the 1/10 Summit (link_car_kits.py)" },
+  { kit = "kit/traxxas/e-maxx", type = "replaces", source = "doc/integy/store", notes = "Listed for the E-Maxx (link_car_kits.py)" },
+]

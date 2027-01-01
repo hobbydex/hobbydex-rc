@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTT6985GREEN"
 numbers = ["T6985GREEN"]
 name = "Skid Plate for Savage XL, Flux & X 4.6 RTR, Green"
+seen_by = "2019-01-21"
+seen_by_source = "https://web.archive.org/web/20190121092921/https://www.integy.com/T6985GREEN_80w.jpg"
 gtin = "917890149309"
 applies_to = "Savage XL, Flux & X 4.6 RTR"
 links = [
@@ -10,3 +12,6 @@ links = [
 ]
 category = "bumper-guard"
 color = "green"
+fits = [
+  { kit = "kit/hpi/savage-xl", type = "replaces", source = "doc/integy/store", notes = "Listed for the Savage XL (link_car_kits.py)" },
+]

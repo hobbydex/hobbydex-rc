@@ -2,12 +2,14 @@ id = "part/thunder-tiger/PD0920"
 brand = "brand/thunder-tiger"
 number = "PD0920"
 name = "Carbon Rear Shock Tower"
+seen_by = "2003-08"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
 category = "chassis"
 fits = [
   { kit = "kit/thunder-tiger/ts4n-plus-3-5", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", replaces = "part/thunder-tiger/PD0953" },
   { kit = "kit/thunder-tiger/ts4n-luxe-3-5", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded" },
-  { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+  { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", replaces = "part/thunder-tiger/PD0953-S" },
 ]
 material = "carbon"

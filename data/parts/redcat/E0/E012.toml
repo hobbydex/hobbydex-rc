@@ -5,10 +5,13 @@ name = "RC 540 Motor (20000rpm)"
 seen_by = "2020-09-25"
 seen_by_source = "https://web.archive.org/web/20200925172937/https://dealer.redcatracing.com/manuals/Twister%20XB%20and%20XB%20PRO-2013-7-25.pdf"
 category = "motor"
+motor_type = "brushed"
 documents = ["doc/redcat/twister-xb-manual", "doc/redcat/twister-xtg-manual"]
 name_source = "manual"
 can = "540"
 
+equivalent_to = [
+  { spec = "spec/motor/brushed-540-3.175mm", match = "functional", notes = "Brushed can size from the name; wind and speed differ" },
+]
 [unstated]
-type = "doc/redcat/twister-xb-manual"
 winding = "doc/redcat/twister-xb-manual"

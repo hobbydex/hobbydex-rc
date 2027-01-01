@@ -2,6 +2,7 @@ id = "part/schumacher/U8018"
 brand = "brand/schumacher"
 number = "U8018"
 name = "Pinion - Long Boss Hard Alloy 48DP - 18T"
+gtin = "5051294151393"
 seen_by = "2021-06-22"
 seen_by_source = "https://web.archive.org/web/20210622142118/https://www.racing-cars.com/accessories/pinion-gears/pinion-long-boss-hard-alloy-48dp-18t-u8018?returnurl=%2Faccessories%2Fpinion-gears%2F"
 name_source = "manual"
@@ -11,6 +12,7 @@ material = "aluminium"
 teeth = 18
 fits = [
   { kit = "kit/schumacher/cat-2000-classic", type = "direct", source = "doc/schumacher/cat2000-classic-manual-v2" },
+  { kit = "kit/schumacher/cat-l1-evo", type = "direct", source = "doc/schumacher/shop", notes = "Filed under the CAT L1 EVO in the maker's shop (https://www.racing-cars.com/1-10th-4wd-buggy/cat-l1-evo/pinion-long-boss-hard-alloy-48dp-18t-u8018)" },
 ]
 pitch_dp = 48
 equivalent_to = [
@@ -20,3 +22,6 @@ equivalent_to = [
 links = [ { site = "Schumacher", url = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-l1-evo/pinion-long-boss-hard-alloy-48dp-18t-u8018" } ]
 [unstated]
 bore = "doc/schumacher/cat2000-classic-manual-v2"
+
+[sources]
+material = "https://www.racing-cars.com/1-10th-4wd-buggy/cat-l1-evo/pinion-long-boss-hard-alloy-48dp-18t-u8018"

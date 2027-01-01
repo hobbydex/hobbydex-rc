@@ -5,3 +5,6 @@ name = "CARBON SERVO TRAY"
 category = "chassis"
 material = "carbon"
 documents = ["doc/thunder-tiger/6216-part-list-jd0613v2"]
+fits = [
+  { kit = "kit/thunder-tiger/ek4-s2", type = "replaces", replaces = "part/thunder-tiger/PD1261", source = "doc/thunder-tiger/6216-part-list-jd0613v2", notes = "Same part in another material (link_upgrades.py)" },
+]

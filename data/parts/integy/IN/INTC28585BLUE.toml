@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC28585BLUE"
 numbers = ["C28585BLUE"]
 name = "T3 Snowmobile & Sandmobile Kit for 1/10 Revo, E-Revo (-2017) & Summit req. T4123, Blue"
+seen_by = "2020-09-12"
+seen_by_source = "https://web.archive.org/web/20200912040640/http://www.integy.com/product-images/C28585BLUE_80w.jpg"
 gtin = "917890344780"
 applies_to = "1/10 Revo, E-Revo (-2017) & Summit req. T4123"
 links = [
@@ -12,3 +14,7 @@ category = "misc"
 category_source = "curated"
 color = "blue"
 range = "integy/intc28585-colours"
+fits = [
+  { kit = "kit/traxxas/revo", type = "replaces", source = "doc/integy/store", notes = "Listed for the 1/10 Revo (link_car_kits.py)" },
+  { kit = "kit/traxxas/e-revo", type = "replaces", source = "doc/integy/store", notes = "Listed for the E-Revo (-2017) (link_car_kits.py)" },
+]

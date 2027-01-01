@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC25295SILVER"
 numbers = ["C25295SILVER"]
 name = "Billet Machined Rear Hub Carriers for Team Associated RC10B4.2 FT, Silver"
+seen_by = "2014-07-25"
+seen_by_source = "https://web.archive.org/web/20140725132039/http://www.integy.com/C25295SILVER_80w.jpg"
 gtin = "917890194293"
 applies_to = "Team Associated RC10B4.2 FT"
 links = [
@@ -11,3 +13,6 @@ links = [
 category = "suspension"
 color = "silver"
 range = "integy/intc25295-colours"
+fits = [
+  { kit = "kit/team-associated/rc10b4", type = "replaces", source = "doc/integy/store", notes = "Listed for the Team Associated RC10B4.2" },
+]

@@ -2,6 +2,8 @@ id = "part/hpi/3909"
 brand = "brand/hpi"
 number = "3909"
 name = "MX60 FOUR SPOKE WHEEL GUNMETAL (3mm OFFSET)"
+seen_by = "2013-10-29"
+seen_by_source = "https://web.archive.org/web/20131029071235/http://www.hpiracing.com/en/part/3909"
 name_source = "manual"
 documents = ["doc/hpi/12053-cup-racer-glb-m-v1"]
 category = "wheel"
@@ -10,4 +12,11 @@ pack_qty = 2
 pack_qty_basis = "manual"
 fits = [
   { kit = "kit/hpi/cup-racer", type = "replaces", source = "doc/hpi/12053-cup-racer-glb-m-v1" },
+]
+links = [
+  { site = "HPI Racing", url = "https://www.hpiracing.com/en/part/3909" },
+]
+offset_mm = 3
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "exact", notes = "Hex size from the product page" },
 ]

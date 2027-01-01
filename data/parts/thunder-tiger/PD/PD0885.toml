@@ -2,6 +2,8 @@ id = "part/thunder-tiger/PD0885"
 brand = "brand/thunder-tiger"
 number = "PD0885"
 name = "CT Phillips Machine Screw, M3x18mm (20)"
+seen_by = "2003-08"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
 category = "screw"
@@ -9,4 +11,7 @@ pack_qty = 20
 pack_qty_basis = "name"
 fits = [
   { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x18-countersunk-phillips", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

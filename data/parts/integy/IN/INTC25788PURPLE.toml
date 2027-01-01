@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC25788PURPLE"
 numbers = ["C25788PURPLE"]
 name = "Billet Machined Shock Set (4) for HPI 1/8 Apache SC Flux, Purple"
+seen_by = "2020-09-13"
+seen_by_source = "https://web.archive.org/web/20200913014611/https://www.integy.com/product-images/C25788PURPLE_80w.jpg"
 pack_qty = 4
 pack_qty_basis = "name"
 applies_to = "HPI 1/8 Apache SC Flux"
@@ -14,5 +16,8 @@ color = "purple"
 shock_part = "complete"
 range = "integy/intc25788-colours"
 
+fits = [
+  { kit = "kit/hpi/apache-sc", type = "replaces", source = "doc/integy/store", notes = "Listed for the HPI Apache SC Flux (link_car_kits.py)" },
+]
 [unstated]
 length = "https://integy.com/products/hpi-1-8-apache-sc-c1-flux-desert-buggy-c25788purple"

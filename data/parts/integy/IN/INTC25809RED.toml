@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC25809RED"
 numbers = ["C25809RED"]
 name = "Billet Machined Rear Suspension Kit for Traxxas 1/10 Telluride 4X4 Trail Rig, Red"
+seen_by = "2019-01-21"
+seen_by_source = "https://web.archive.org/web/20190121093636/https://www.integy.com/C25809RED_80w.jpg"
 applies_to = "Traxxas 1/10 Telluride 4X4 Trail Rig"
 links = [
   { site = "Integy", url = "https://integy.com/products/trx-1-10-telluride-4x4-c25809red" },
@@ -10,3 +12,6 @@ links = [
 category = "suspension"
 color = "red"
 range = "integy/intc25809-colours"
+fits = [
+  { kit = "kit/traxxas/telluride", type = "replaces", source = "doc/integy/store", notes = "Listed for the Traxxas Telluride 4X4 (link_car_kits.py)" },
+]

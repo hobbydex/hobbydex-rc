@@ -2,6 +2,8 @@ id = "part/thunder-tiger/PD0880"
 brand = "brand/thunder-tiger"
 number = "PD0880"
 name = "BT P.M. Screw (20), M3x25"
+seen_by = "2003-08"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-plus-luxe-6724-6725-exploded", "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-st-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-bx-exploded", "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded", "doc/thunder-tiger/rcscrapyard-ssk-v2-6713-exploded", "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded"]
 category = "screw"
@@ -13,4 +15,7 @@ fits = [
   { kit = "kit/thunder-tiger/phoenix-bx", type = "direct", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-exploded" },
   { kit = "kit/thunder-tiger/phoenix-bx-ii", type = "direct", source = "doc/thunder-tiger/rcscrapyard-phoenix-bx-ii-exploded" },
   { kit = "kit/thunder-tiger/tomahawk-st", type = "direct", source = "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x25-button-phillips", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

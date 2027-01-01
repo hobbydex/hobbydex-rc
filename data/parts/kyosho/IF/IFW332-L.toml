@@ -8,9 +8,13 @@ seen_by_source = "doc/kyosho/31353-infstrr-m"
 gtin = "4548565085712"
 name_source = "manual"
 category = "suspension"
-documents = ["doc/kyosho/31353-infstrr-m"]
+documents = ["doc/kyosho/31353-infstrr-m", "doc/kyosho/ifw332-l-product-page"]
 fits = [
   { kit = "kit/kyosho/inferno-st", type = "replaces", source = "doc/kyosho/31353-infstrr-m" },
+  { kit = "kit/kyosho/inferno-neo", releases = ["release/kyosho/31280t1", "release/kyosho/31295t1j", "release/kyosho/31295t2j", "release/kyosho/31682m", "release/kyosho/31682mj"], type = "direct", source = "doc/kyosho/ifw332-l-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo-2-0", releases = ["release/kyosho/31684t1", "release/kyosho/31684t2"], type = "direct", source = "doc/kyosho/ifw332-l-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo-3-0", releases = ["release/kyosho/33012t1", "release/kyosho/33012t2", "release/kyosho/33012t3", "release/kyosho/33012t4"], type = "direct", source = "doc/kyosho/ifw332-l-product-page", notes = "Listed on the maker's Compatible Kits page" },
+  { kit = "kit/kyosho/inferno-neo-st", releases = ["release/kyosho/33016"], type = "direct", source = "doc/kyosho/ifw332-l-product-page", notes = "Listed on the maker's Compatible Kits page" },
 ]
 material = "aluminium"
 links = [ { site = "Kyosho", url = "https://rc.kyosho.com/en/ifw332-l.html" } ]

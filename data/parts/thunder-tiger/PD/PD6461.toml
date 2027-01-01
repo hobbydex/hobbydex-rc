@@ -2,6 +2,8 @@ id = "part/thunder-tiger/PD6461"
 brand = "brand/thunder-tiger"
 number = "PD6461"
 name = "BT P.M. Screw (20), M3x5"
+seen_by = "2004-12"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ssk-v2-6713-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ssk-v2-6713-exploded", "doc/thunder-tiger/6718-manual-jd6736"]
 category = "screw"
@@ -9,4 +11,7 @@ pack_qty = 20
 pack_qty_basis = "name"
 fits = [
   { kit = "kit/thunder-tiger/ssk-v2", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ssk-v2-6713-exploded" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x5-button-phillips", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

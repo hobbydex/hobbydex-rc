@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTT6712RED"
 numbers = ["T6712RED"]
 name = "Billet Machined T2 Lower Arms for Savage Flux, X 4.6 2011 & Savage XL, Red"
+seen_by = "2019-01-21"
+seen_by_source = "https://web.archive.org/web/20190121092921/https://www.integy.com/T6712RED_80w.jpg"
 applies_to = "Savage Flux, X 4.6 2011 & Savage XL"
 links = [
   { site = "Integy", url = "https://integy.com/products/hpi-savage-xl-t6712red" },
@@ -10,3 +12,7 @@ links = [
 category = "suspension"
 color = "red"
 range = "integy/intt6712-colours"
+fits = [
+  { kit = "kit/hpi/savage-flux", type = "replaces", source = "doc/integy/store", notes = "Listed for the Savage Flux (link_car_kits.py)" },
+  { kit = "kit/hpi/savage-xl", type = "replaces", source = "doc/integy/store", notes = "Listed for the Savage XL (link_car_kits.py)" },
+]

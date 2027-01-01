@@ -9,3 +9,7 @@ documents = ["doc/redcat/sumo-rc-manual"]
 name_source = "manual"
 pack_qty = 2
 pack_qty_basis = "manual"
+includes = [
+  { spec = "spec/nut/m2.5-hex", notes = "Size from this item's words in the manufacturer's name" },
+]
+includes_qty = "unstated"

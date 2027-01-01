@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC25304GREEN"
 numbers = ["C25304GREEN"]
 name = "T2 Rear Snowmobile & Sandmobile Kit for Savage XL Flux & 4.6 RTR, require T6708, Green"
+seen_by = "2014-10-29"
+seen_by_source = "https://web.archive.org/web/20141029083745/http://www.integy.com/C25304GREEN_80w.jpg"
 gtin = "917890192091"
 applies_to = "Savage XL Flux & 4.6 RTR, require T6708"
 links = [
@@ -12,3 +14,6 @@ category = "misc"
 category_source = "curated"
 color = "green"
 range = "integy/intc25304-colours"
+fits = [
+  { kit = "kit/hpi/savage-xl", type = "replaces", source = "doc/integy/store", notes = "Listed for the Savage XL Flux (link_car_kits.py)", releases = ["release/hpi/112609", "release/hpi/116386", "release/hpi/160095", "release/hpi/160103"] },
+]
