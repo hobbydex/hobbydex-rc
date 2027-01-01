@@ -3,7 +3,7 @@ brand = "brand/schumacher"
 number = "AX139"
 name = "AEROX MIN1 Coreless 1/12th Servo"
 links = [
-  { site = "Schumacher", url = "https://www.racing-cars.com/aerox-min1-coreless-1-12th-servo-ax139" },
+  { site = "Schumacher", url = "https://www.racing-cars.com/aerox-min1-coreless-1-12th-servo-ax139", kind = "maker" },
 ]
 category = "servo"
 
@@ -20,5 +20,6 @@ dimensions_mm = [35, 15.1, 29.5]
 equivalent_to = [
   { spec = "spec/servo/mini", match = "functional", basis = "dimensions", notes = "Size class from the case dimensions (35x15.1x29.5 mm); spline not stated; check the mounting holes" },
 ]
+name_source = "manufacturer"
 [unstated]
 voltage-range = "https://www.racing-cars.com/aerox-min1-coreless-1-12th-servo-ax139"

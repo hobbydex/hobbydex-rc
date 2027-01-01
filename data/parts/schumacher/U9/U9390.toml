@@ -8,4 +8,9 @@ pack_qty_basis = "name"
 name_source = "manual"
 category = "drivetrain"
 documents = ["doc/schumacher/cat-pbr-manual"]
-links = [ { site = "Schumacher", url = "https://www.racing-cars.com/new-products-1/october-2026/cvd-rear-axle-2mm-pr-pb-r-u9390" } ]
+links = [{ site = "Schumacher", url = "https://www.racing-cars.com/new-products-1/october-2026/cvd-rear-axle-2mm-pr-pb-r-u9390" }, { site = "Schumacher", url = "https://www.racing-cars.com/cvd-rear-axle-2mm-pr-pb-r-u9390", kind = "maker" }]
+fits = [
+  { kit = "kit/schumacher/cat-l1r", type = "direct", source = "doc/schumacher/shop" },
+  { kit = "kit/schumacher/cat-pb", type = "direct", source = "doc/schumacher/shop" },
+  { kit = "kit/schumacher/cat-pbr", type = "direct", source = "doc/schumacher/shop" },
+]

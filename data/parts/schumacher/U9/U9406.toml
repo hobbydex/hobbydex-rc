@@ -10,4 +10,9 @@ category = "shock"
 documents = ["doc/schumacher/cat-pbr-manual"]
 shock_part = "piston"
 bore_mm = 12.8
-links = [ { site = "Schumacher", url = "https://www.racing-cars.com/new-products-1/july-2026/big-bore-piston-square-blank-12-80mm-pr-u9406" } ]
+links = [{ site = "Schumacher", url = "https://www.racing-cars.com/new-products-1/july-2026/big-bore-piston-square-blank-12-80mm-pr-u9406" }, { site = "Schumacher", url = "https://www.racing-cars.com/big-bore-piston-square-blank-12-80mm-pr-u9406", kind = "maker" }]
+fits = [
+  { kit = "kit/schumacher/cougar-ld3", type = "direct", source = "doc/schumacher/shop" },
+  { kit = "kit/schumacher/cat-pb", type = "direct", source = "doc/schumacher/shop" },
+  { kit = "kit/schumacher/cat-pbr", type = "direct", source = "doc/schumacher/shop" },
+]
