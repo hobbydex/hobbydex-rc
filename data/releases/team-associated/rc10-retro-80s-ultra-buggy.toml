@@ -1,13 +1,25 @@
 id = "release/team-associated/rc10-retro-80s-ultra-buggy"
 kit = "kit/team-associated/rc10"
 brand = "brand/team-associated"
-name = "RC10 Retro 80's Ultra Buggy"
+number = "6052"
+name = "RC10 Retro 80's Ultra Buggy Kit"
 kind = "kit"
 status = "announced"
 announced = "2026-11-04"
 announced_source = "https://circusrc.com/2026/11/team-associated-rc10-retro-80s-ultra-buggy-coming-soon/"
+gtin = "784695060524"
+dimensions = { length_mm = 381, width_mm = 226.8, wheelbase_mm = 267.7, source = "https://60years.associatedelectrics.com/rc10-retro-80-s-ultra-buggy-kit/" }
 links = [
+  { site = "Associated Electrics", url = "https://60years.associatedelectrics.com/rc10-retro-80-s-ultra-buggy-kit/" },
   { site = "Circus RC", url = "https://circusrc.com/2026/11/team-associated-rc10-retro-80s-ultra-buggy-coming-soon/", kind = "press" },
 ]
-notes = "Shown with a Beetle body on the RC10 tub chassis; number and final name not stated yet"
-documents = ["doc/team-associated/youtube-7xB9qtgiVI4", "doc/team-associated/youtube-hBRAYVzvrBA"]
+notes = "Pre-order on the maker's store, shipping January 2027"
+documents = ["doc/team-associated/6052-page", "doc/team-associated/6052-rc10-ultra-buggy-manual", "doc/team-associated/youtube-7xB9qtgiVI4", "doc/team-associated/youtube-hBRAYVzvrBA"]
+needs = [
+  { item = "motor", source = "doc/team-associated/6052-page" },
+  { item = "esc", source = "doc/team-associated/6052-page" },
+  { item = "battery", source = "doc/team-associated/6052-page" },
+  { item = "servo", source = "doc/team-associated/6052-page" },
+  { item = "radio", source = "doc/team-associated/6052-page", note = "Radio and Receiver" },
+  { item = "charger", source = "doc/team-associated/6052-page" },
+]
