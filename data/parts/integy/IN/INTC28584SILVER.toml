@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC28584SILVER"
 numbers = ["C28584SILVER"]
 name = "T3 Rear Snowmobile & Sandmobile Kit for Savage XL Flux & 4.6 RTR, require T6708, Silver"
+seen_by = "2020-09-12"
+seen_by_source = "https://web.archive.org/web/20200912040538/https://www.integy.com/product-images/C28584SILVER_80w.jpg"
 gtin = "917890344766"
 applies_to = "Savage XL Flux & 4.6 RTR, require T6708"
 links = [
@@ -12,3 +14,6 @@ category = "misc"
 category_source = "curated"
 color = "silver"
 range = "integy/intc28584-colours"
+fits = [
+  { kit = "kit/hpi/savage-xl", type = "replaces", source = "doc/integy/store", notes = "Listed for the Savage XL Flux (link_car_kits.py)", releases = ["release/hpi/112609", "release/hpi/116386", "release/hpi/160095", "release/hpi/160103"] },
+]

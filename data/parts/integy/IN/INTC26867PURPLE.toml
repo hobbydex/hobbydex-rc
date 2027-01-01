@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC26867PURPLE"
 numbers = ["C26867PURPLE"]
 name = "Billet Machined Steering Bellcrank Set for Axial 1/8 Yeti XL Rock Racer Buggy, Purple"
+seen_by = "2019-01-21"
+seen_by_source = "https://web.archive.org/web/20190121093512/https://www.integy.com/C26867PURPLE_80w.jpg"
 gtin = "917890262350"
 applies_to = "Axial 1/8 Yeti XL Rock Racer Buggy"
 links = [
@@ -11,3 +13,6 @@ links = [
 category = "steering"
 color = "purple"
 range = "integy/intc26867-colours"
+fits = [
+  { kit = "kit/axial/yeti-xl", type = "replaces", source = "doc/integy/store", notes = "Listed for the Axial Yeti XL (link_car_kits.py)" },
+]

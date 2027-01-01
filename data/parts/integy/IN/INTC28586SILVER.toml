@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC28586SILVER"
 numbers = ["C28586SILVER"]
 name = "T3 Snowmobile & Sandmobile Kit for 1/10 T-Maxx 4907, 4908, etc., req. T4123, Silver"
+seen_by = "2020-09-12"
+seen_by_source = "https://web.archive.org/web/20200912040542/http://www.integy.com/product-images/C28586SILVER_80w.jpg"
 gtin = "917890344902"
 applies_to = "1/10 T-Maxx 4907, 4908, etc., req. T4123"
 links = [
@@ -12,3 +14,6 @@ category = "misc"
 category_source = "curated"
 color = "silver"
 range = "integy/intc28586-colours"
+fits = [
+  { kit = "kit/traxxas/t-maxx", type = "replaces", source = "doc/integy/store", notes = "Listed for the 1/10 T-Maxx 4907 (link_car_kits.py)" },
+]

@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC24684RED"
 numbers = ["C24684RED"]
 name = "Rear Snowmobile & Sandmobile Conversion for HPI 1/8 Apache SC & C1 Flux, Red"
+seen_by = "2020-01-06"
+seen_by_source = "https://web.archive.org/web/20200106223621/https://www.integy.com/product-images/C24684RED.jpg"
 gtin = "917890157816"
 applies_to = "HPI 1/8 Apache SC & C1 Flux."
 links = [
@@ -12,3 +14,6 @@ category = "misc"
 category_source = "curated"
 color = "red"
 range = "integy/intc24684-colours"
+fits = [
+  { kit = "kit/hpi/apache-sc", type = "replaces", source = "doc/integy/store", notes = "Listed for the HPI Apache SC (link_car_kits.py)" },
+]

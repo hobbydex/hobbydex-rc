@@ -3,9 +3,14 @@ brand = "brand/integy"
 number = "INTC23640"
 numbers = ["C23640"]
 name = "Plastic Steering Bellcrank and Servo Mount Set for OTA-R31 1/10 Drift Car"
+seen_by = "2019-01-21"
+seen_by_source = "https://web.archive.org/web/20190121093236/https://www.integy.com/C23640_80w.jpg"
 material = "plastic"
 applies_to = "OTA-R31 1/10 Drift Car."
 links = [
   { site = "Integy", url = "https://integy.com/products/street-jam-japan-drift-racing-1-10-rc-cars-ota-r31-accessories-c23640" },
 ]
 category = "steering"
+fits = [
+  { kit = "kit/speed-power/ota-r31", type = "replaces", source = "doc/integy/store", notes = "Listed for the OTA-R31 1/10 Drift Car. (link_car_kits.py)" },
+]

@@ -9,3 +9,7 @@ documents = ["doc/redcat/tr-mt8e-be6s-manual"]
 name_source = "manual"
 pack_qty = 6
 pack_qty_basis = "manual"
+material = "steel"
+equivalent_to = [
+  { spec = "spec/screw/m3.5x20-button-hex", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
+]

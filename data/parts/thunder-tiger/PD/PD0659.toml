@@ -2,8 +2,13 @@ id = "part/thunder-tiger/PD0659"
 brand = "brand/thunder-tiger"
 number = "PD0659"
 name = "WASHER, 3.6x12x0.2mm"
+seen_by = "2003-10"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded"
 pack_qty = 10
 pack_qty_basis = "manual"
 category = "washer-shim"
 documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded"]
 name_source = "manual"
+equivalent_to = [
+  { spec = "spec/washer/3.6x12x0.2", match = "functional", notes = "Size parsed from the manufacturer's description" },
+]

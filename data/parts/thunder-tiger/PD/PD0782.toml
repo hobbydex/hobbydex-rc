@@ -2,6 +2,8 @@ id = "part/thunder-tiger/PD0782"
 brand = "brand/thunder-tiger"
 number = "PD0782"
 name = "TITANIUM TURNBUCKLE, 6x32mm"
+seen_by = "2003-10"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded"
 category = "turnbuckle"
 material = "titanium"
 documents = ["doc/thunder-tiger/6216-part-list-jd0613v2", "doc/thunder-tiger/6243-f-manual-jd7846", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded"]
@@ -10,5 +12,6 @@ fits = [
   { kit = "kit/thunder-tiger/eb4-s2-pro-sc", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6227-f-exploded" },
   { kit = "kit/thunder-tiger/eb4-s2-rally-car", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded" },
   { kit = "kit/thunder-tiger/eb4-s2-5-rally-game", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-5-rally-game-exploded" },
+  { kit = "kit/thunder-tiger/ek4-s2", type = "replaces", replaces = "part/thunder-tiger/PD0586", source = "doc/thunder-tiger/6216-part-list-jd0613v2", notes = "Same part in another material (link_upgrades.py)" },
 ]
 name_source = "manual"

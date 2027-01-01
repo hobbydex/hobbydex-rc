@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTC28849BLUE"
 numbers = ["C28849BLUE"]
 name = "Machined 5mm Bore 0.8 MOD 20T Pinion Gear for Arrma 1/10 Granite 4X4 3S BLX, Blue"
+seen_by = "2021-09-07"
+seen_by_source = "https://web.archive.org/web/20210907112232/https://www.integy.com/product-images/C28849BLUE_80w.jpg"
 applies_to = "Arrma 1/10 Granite 4X4 3S BLX"
 fits = [
   { kit = "kit/arrma/granite", type = "replaces", source = "doc/integy/horizon-pages", notes = "Listed for the Arrma 1/10 Granite 4X4 3S BLX (link_car_kits.py)" },
@@ -16,3 +18,6 @@ color = "blue"
 bore_mm = 5
 teeth = 20
 module = 0.8
+equivalent_to = [
+  { spec = "spec/pinion/mod0.8-20t", match = "functional", notes = "Pitch and teeth parsed from the manufacturer's description; check the bore" },
+]

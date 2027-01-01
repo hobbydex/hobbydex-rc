@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTT6709GREEN"
 numbers = ["T6709GREEN"]
 name = "Snowmobile & Sandmobile Conversion for Savage XL Flux & X 4.6 RTR, require T6708, Green"
+seen_by = "2012-03-14"
+seen_by_source = "https://web.archive.org/web/20120314113721/http://www.integy.com/T6709GREEN_80w.jpg"
 gtin = "917890103288"
 applies_to = "Savage XL Flux & X 4.6 RTR, require T6708"
 links = [
@@ -11,3 +13,6 @@ links = [
 category = "misc"
 category_source = "curated"
 color = "green"
+fits = [
+  { kit = "kit/hpi/savage-xl", type = "replaces", source = "doc/integy/store", notes = "Listed for the Savage XL Flux (link_car_kits.py)", releases = ["release/hpi/112609", "release/hpi/116386", "release/hpi/160095", "release/hpi/160103"] },
+]

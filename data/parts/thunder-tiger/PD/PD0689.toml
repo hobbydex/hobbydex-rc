@@ -2,6 +2,8 @@ id = "part/thunder-tiger/PD0689"
 brand = "brand/thunder-tiger"
 number = "PD0689"
 name = "1/8 Multi-Spoke Wheel, 17mm, White"
+seen_by = "2003-10"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded", "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded"]
 category = "wheel"
@@ -10,3 +12,11 @@ fits = [
   { kit = "kit/thunder-tiger/eb4-s2-pro", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded" },
   { kit = "kit/thunder-tiger/eb4-s2-rally-car", type = "direct", source = "doc/thunder-tiger/rcscrapyard-eb-4-s2-rally-game-6224-exploded" },
 ]
+scale = "1/8"
+equivalent_to = [
+  { spec = "spec/wheel-hex/17mm", match = "close", notes = "The wheel hexes listed for EB-4 S2 Rally Car are 17 mm" },
+]
+
+[unstated]
+size = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded"
+offset = "doc/thunder-tiger/rcscrapyard-eb-4-s2-pro-6226-f-exploded"

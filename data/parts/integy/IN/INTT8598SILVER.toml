@@ -3,6 +3,8 @@ brand = "brand/integy"
 number = "INTT8598SILVER"
 numbers = ["T8598SILVER"]
 name = "Machined Motor Mount Block for 1/10 Stampede 4X4 & Slash 4X4 (Non-LCG) 6860, Silver"
+seen_by = "2013-02-24"
+seen_by_source = "https://web.archive.org/web/20130224045311/http://www.integy.com/T8598SILVER_80w.jpg"
 applies_to = "1/10 Stampede 4X4 & Slash 4X4 (Non-LCG) 6860"
 links = [
   { site = "Integy", url = "https://integy.com/products/trx-1-10-slash-4x4-2023-non-lcg-t8598silver" },
@@ -10,3 +12,6 @@ links = [
 category = "chassis"
 color = "silver"
 range = "integy/intt8598-colours"
+fits = [
+  { kit = "kit/traxxas/stampede-4x4", type = "replaces", source = "doc/integy/store", notes = "Listed for the 1/10 Stampede 4X4 (link_car_kits.py)" },
+]

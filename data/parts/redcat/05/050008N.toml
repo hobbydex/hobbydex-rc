@@ -6,3 +6,7 @@ category = "chassis"
 documents = ["doc/redcat/rampage-mt-manual"]
 name_source = "manual"
 material = "aluminium"
+range = "redcat/050008-colours"
+fits = [
+  { kit = "kit/redcat/rampage", type = "replaces", replaces = "part/redcat/50058", source = "doc/redcat/rampage-mt-manual", notes = "Same part in another material (link_upgrades.py)" },
+]

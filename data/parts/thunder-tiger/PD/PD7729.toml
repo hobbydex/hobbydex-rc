@@ -2,9 +2,16 @@ id = "part/thunder-tiger/PD7729"
 brand = "brand/thunder-tiger"
 number = "PD7729"
 name = "Aluminum Rear Shock Set"
+seen_by = "2008"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded"]
 category = "shock"
 fits = [
-  { kit = "kit/thunder-tiger/tomahawk-st", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded" },
+  { kit = "kit/thunder-tiger/tomahawk-st", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded", replaces = "part/thunder-tiger/PD7986" },
 ]
+material = "aluminium"
+shock_part = "complete"
+
+[unstated]
+length = "doc/thunder-tiger/rcscrapyard-tomahawk-st-6197-exploded"

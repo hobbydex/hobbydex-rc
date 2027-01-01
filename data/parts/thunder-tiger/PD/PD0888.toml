@@ -2,6 +2,8 @@ id = "part/thunder-tiger/PD0888"
 brand = "brand/thunder-tiger"
 number = "PD0888"
 name = "BT Phillips Tap Screw, 3x8mm (20)"
+seen_by = "2003-08"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded"]
 category = "screw"
@@ -10,4 +12,7 @@ pack_qty_basis = "name"
 fits = [
   { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
   { kit = "kit/thunder-tiger/ts4e", type = "direct", source = "doc/thunder-tiger/rcscrapyard-ts-2e-ts-4e-exploded" },
+]
+equivalent_to = [
+  { spec = "spec/screw/m3x8-button-phillips-tapping", match = "functional", notes = "Geometry parsed from the manufacturer's description; the standard is not cited by the brand" },
 ]

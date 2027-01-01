@@ -10,7 +10,10 @@ name_source = "manual"
 pack_qty = 4
 pack_qty_basis = "manual"
 
+vehicle = "buggy"
+equivalent_to = [
+  { spec = "spec/wheel-hex/12mm", match = "close", notes = "The wheel hexes listed for Dukono RTR are 12 mm" },
+]
 [unstated]
 size = "doc/redcat/sumo-rc-manual"
-hex = "doc/redcat/sumo-rc-manual"
 offset = "doc/redcat/sumo-rc-manual"

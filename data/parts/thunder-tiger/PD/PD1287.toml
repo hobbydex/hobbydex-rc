@@ -2,9 +2,12 @@ id = "part/thunder-tiger/PD1287"
 brand = "brand/thunder-tiger"
 number = "PD1287"
 name = "Aluminum Rear Hub Carrier"
+seen_by = "2003-08"
+seen_by_source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"
 name_source = "manual"
 documents = ["doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded"]
 category = "suspension"
 fits = [
-  { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded" },
+  { kit = "kit/thunder-tiger/ts4n-sport-v2", type = "replaces", source = "doc/thunder-tiger/rcscrapyard-ts-4n-sport-v2-6166-exploded", replaces = "part/thunder-tiger/PD0818" },
 ]
+material = "aluminium"
