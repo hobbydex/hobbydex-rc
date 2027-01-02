@@ -10,6 +10,7 @@ category = "chassis"
 fits = [
   { kit = "kit/hpi/bullet-mt", releases = ["release/hpi/107006", "release/hpi/110661"], type = "replaces", source = "doc/hpi/101870-bullet-30-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
   { kit = "kit/hpi/bullet-st", releases = ["release/hpi/107004", "release/hpi/110660"], type = "replaces", source = "doc/hpi/101870-bullet-30-glb-m-v1", notes = "Number printed in the car's manual, parts list or exploded view (link_manual_fits.py)" },
+  { kit = "kit/hpi/bullet-mt", type = "replaces", source = "doc/hpi/part-pages", replaces = "part/hpi/101310" },
 ]
 links = [
   { site = "HPI Racing", url = "https://www.hpiracing.com/en/part/101274" },
