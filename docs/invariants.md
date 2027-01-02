@@ -122,6 +122,9 @@ Weights of a shared page (`test_parts.py`, hard): `part-weight-of-shared-page` f
 categories that link one page and have the same `weight_g`: the weight is that of one product on a list, or of the
 product whose page the parts link. A weight a list states in the part's own row differs from its neighbours'.
 
+Battery packs (`test_parts.py`, hard): `battery-pack-material` fails a battery pack (a voltage, capacity or discharge
+rate in its name) with a `material`: "Carbon" is the series of the pack. Holders, straps and connectors keep theirs.
+
 Material grades (`test_parts.py`, hard): `material-grade-model-year` fails a part with `material_grade = "2024"`: 2024 alone in a
 name is a model year; the alloy is named with its temper (2024-T3).
 
@@ -163,7 +166,7 @@ model year of a car ("X12'21 Exclusive Pre-Release") and that lists a release na
 Vehicle models (`test_kits.py`, hard): `depicts-model-listing-text` fails a release or part whose `depicts.model`
 holds shop listing text instead of the real vehicle's model: a dealer's "serie <item number>", an item number, a
 percentage, a size in mm, a body material (ABS, hard plastic, Lexan), the RC platform or chassis code it is sold on
-(FCX24M, SCX24, MR-015MM-N, Mini-Z), "licensed", a trademark glued to the word ("CorvetteTM"), a scale written with a
+(FCX24M, SCX24, MR-015MM-N, Mini-Z, "/Inferno GT"), "licensed", a trademark glued to the word ("CorvetteTM"), a scale written with a
 space ("1 10"), a wheelbase ("wb 240"), "full metal", "bodyshell", "cab-only", "toy" or what follows a colon. The
 vehicles linker of hobbydex-tools stops a model at the same words and cuts a stated model at them on every run, and its
 make list (tools/vehicle_makes.toml `model_forms`) gives each model one spelling (Land Rover "Series II", "Defender 90",

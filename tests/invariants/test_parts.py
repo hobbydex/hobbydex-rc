@@ -2,7 +2,7 @@
 import collections, itertools, json, os, re, tomllib
 
 from snapshot import RC
-from rules import (has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
+from rules import (BATTERY_PACK, has_maker_page, is_aircraft_part, item_scales_contradict, kit_words, part_scales_contradict,
                    PLUG_FIELDS, plug_specs, scale_divisor, scaled_name_scales, servo_name_gaps, small_line, stated_part_scales, spec_dump_problem,
                    SPEC_RADIO_UNITS, led_by_own_number, tamiya_maker_linked, twin_class, twin_pairs, two_fit_types, unbalanced)
 
@@ -530,6 +530,15 @@ def test_servo_name_figure_missing(hard, db):
         p = json.loads(data)
         out += [(pid, f"{problem}: {p.get('name', '')}") for _, problem in servo_name_gaps(p)]
     hard(out, name="servo-name-figure-missing")
+
+
+def test_battery_pack_material(hard, db):
+    """A battery pack has no one material: "Carbon" in the name of an Orion pack is its series. A battery holder, strap
+    or connector keeps the material its name states."""
+    hard([(rid, f"material {mat!r} on the pack {name!r}") for rid, name, mat in db.execute(
+        """SELECT id, json_extract(data, '$.name'), json_extract(data, '$.material') FROM records
+        WHERE kind = 'part' AND json_extract(data, '$.category') = 'battery'
+          AND truthy(json_extract(data, '$.material'))""") if BATTERY_PACK.search(name or "")], name="battery-pack-material")
 
 
 def test_material_grade_model_year(hard):

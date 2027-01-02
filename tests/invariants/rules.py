@@ -1156,12 +1156,18 @@ DEPICTS_LISTING_TEXT = re.compile(r"""(?ix)
   | \b(?:abs|hard\s+plastic|plastic|lexan|polycarbonate|resin|full\s+metal)\b | \blicensed\b
   | \b(?:fcx|scx|ucx|utb)\d+\w* | \btrx-?\d+\w* | \bm[a-z]-0\d{1,2}\w* | \bmini-z\b | (?-i:[a-z]TM\b)
   | \b1\s(?:5|6|8|10|12|14|16|18|24|28|32|43)\b | \bwb\s?\d{3}\b | \bbodyshell\b | \bcab-only\b | \btoy\b | :\s
+  | \s*/\s*(?:inferno|drx)\b
 """)
 
 
 def depicts_listing_text(model):
     """The listing words in a depicts model (a list of the matches), or [] for a clean model."""
     return [m.group(0) for m in DEPICTS_LISTING_TEXT.finditer(model or "")]
+
+
+# battery-pack-material: a battery pack by its name (a voltage, a capacity, a discharge rate, or its chemistry with a
+# capacity), not a battery holder, strap or connector. "Carbon Pro LiPo 5500mAh" is a pack of Team Orion's Carbon series.
+BATTERY_PACK = re.compile(r"(?i)\d(?:\.\d+)? ?v\b|\d ?mah|\b\d+ ?c\b|\blithium\b|\bli(?:-?po|fe) ?\d{3,}")
 
 
 def depicts_slug_model(model):
